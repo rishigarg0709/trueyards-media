@@ -1,0 +1,79 @@
+{
+ "kind": "batch_submit",
+ "name": "prep-2026-11-29",
+ "model": "gemini-3-pro-image",
+ "images": [
+  {
+   "name": "2026-11-29-midday-1",
+   "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Bright clear late-morning daylight in a dense residential colony in Delhi, India: a narrow lane lined with 3 and 4 storey brick and plaster houses built wall to wall, each a different colour, small balconies, black water tanks on the roofs, a tangle of wires high up, a parked scooter, clean and well lit, the houses clearly visible and in colour, no people visible, no readable signs. Exposure bright enough for a phone at half brightness. photorealistic documentary photograph, high contrast, cool desaturated shadows, overcast or dusk light, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-11-29-midday-2",
+   "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Close still life on an old wooden table in daylight: a thick stack of yellowed Indian property papers on stamp paper, folded and tied with string, a cloth folder, a round rubber stamp and an ink pad, a fountain pen, all papers with illegible blurred writing only, nothing readable, no people visible. photorealistic documentary photograph, high contrast, cool desaturated shadows, overcast or dusk light, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-11-29-midday-3",
+   "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. An empty Indian government registration office counter: a row of steel grille service windows, one window shut with a wooden shutter, a metal queue rail, old files on a shelf behind, tube light and daylight, no people visible, no readable signs. photorealistic documentary photograph, high contrast, cool desaturated shadows, overcast or dusk light, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-11-29-midday-4",
+   "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Still life: a crisp new property deed tied with a red ribbon lying on a printed street map of a dense city colony, a brass house key on top of the deed, soft window light, the writing on the deed blurred and unreadable, no people visible. photorealistic documentary photograph, high contrast, cool desaturated shadows, overcast or dusk light, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-11-29-evening-1",
+   "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Bright clear daylight on a residential street in a north Indian planned colony: a newly finished 3-storey house with a painted cream front, tiled facade strips and a small balcony, while its entire side wall is bare unplastered red brick, standing next to an empty dusty plot with a low boundary marker, blue sky, the brick wall and the painted front both clearly visible at a glance, no people visible, no readable signs. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-11-29-evening-2",
+   "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. A street of small-plot Indian houses built wall to wall in a planned colony, seen from across the road in soft daylight: alternating painted fronts in cream, pale pink and grey, and in two gaps where a plot is still empty the bare red brick side walls of the neighbouring houses show, no people visible, no readable signs. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-11-29-evening-3",
+   "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Clean photoreal architectural cutaway section of two adjoining Indian houses sharing one single brick wall on their plot boundary, the concrete roof slabs of both houses resting on top of that shared wall, plain earth below, bright neutral studio daylight, crisp realistic materials, not a cartoon, no labels, no people visible. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-11-29-evening-4",
+   "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. The same residential street in a north Indian planned colony, same camera position as a before photo: the painted cream 3-storey house now has a new neighbouring house built right against its side, so the bare red brick side wall is completely hidden between the two houses, the empty plot is gone, bright clear daylight, blue sky, no people visible, no readable signs. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-11-29-carousel-1",
+   "prompt": "Vertical 4:5 carousel image, subject large and centred low, generated directly on a flat lime-wash off-white #ECE9E2 background so the edges blend into the slide, upper half calm and empty for headline text. Bright morning light in a room of an old South Indian house: a gleaming polished red oxide cement floor reflecting a shaft of sunlight from a wooden window, a carved wooden door frame, lime-washed walls, the floor large in the lower half and glossy, no people visible. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "4:5",
+   "size": "2K"
+  },
+  {
+   "name": "2026-11-29-carousel-2",
+   "prompt": "Ultra-wide 21:9 panorama for a 7-slide carousel canvas, one continuous scene with no breaks, upper 45% calm lime-wash off-white #ECE9E2 so it blends into the slide background, the floor band in the lower third continuous edge to edge. A row of big photoreal still-life objects standing in a line on one continuous glossy red oxide floor: a paper cement bag, a brass bowl heaped with fine red oxide powder, a mason's trowel, a steel bucket of water, a block of golden beeswax, a heap of rice husk and a pile of coconut pith, evenly spaced along the floor, soft daylight, no people visible, no text. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "21:9",
+   "size": "2K"
+  },
+  {
+   "name": "2026-11-29-carousel-3",
+   "prompt": "Ultra-wide 21:9 panorama for a 7-slide carousel canvas, one continuous scene with no breaks, upper 45% calm lime-wash off-white #ECE9E2 so it blends into the slide background, the floor band in the lower third continuous edge to edge. A long verandah of an old Kerala-style house with one unbroken glossy red oxide floor running the full width, a row of turned wooden pillars, sloping tiled roof edge at the top, a green garden glimpsed at the far end, warm soft daylight, the red floor reflecting the pillars, no people visible. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "21:9",
+   "size": "2K"
+  },
+  {
+   "name": "2026-11-29-carousel-4",
+   "prompt": "Vertical 4:5 carousel image, subject large and centred low, generated directly on a flat lime-wash off-white #ECE9E2 background so the edges blend into the slide, upper half calm and empty for headline text. Close still life of the meeting line between an old glossy red oxide floor and new glossy white vitrified floor tiles, a small lit brass oil lamp standing on the red side, soft daylight, no people visible. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "4:5",
+   "size": "2K"
+  }
+ ]
+}
