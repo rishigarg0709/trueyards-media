@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29 16:14",
+ "at": "2026-11-29 16:37",
  "rows": [
   {
    "id": "120255645738970547",
@@ -8,13 +8,13 @@
    "objective": "OUTCOME_LEADS",
    "created": "2026-11-17",
    "budget_day_inr": 820,
-   "spend_inr": 6023,
-   "spend_today_inr": 610,
-   "impressions": 34962,
-   "reach": 12534,
-   "clicks": 170,
-   "chats": 84,
-   "chats_today": 12
+   "spend_inr": 6037,
+   "spend_today_inr": 624,
+   "impressions": 35079,
+   "reach": 12583,
+   "clicks": 172,
+   "chats": 85,
+   "chats_today": 13
   },
   {
    "id": "120255647260270547",
@@ -23,10 +23,10 @@
    "objective": "OUTCOME_AWARENESS",
    "created": "2026-11-18",
    "budget_day_inr": 300,
-   "spend_inr": 45,
-   "spend_today_inr": 23,
-   "impressions": 181,
-   "reach": 150,
+   "spend_inr": 46,
+   "spend_today_inr": 24,
+   "impressions": 186,
+   "reach": 153,
    "clicks": 0,
    "chats": 0,
    "chats_today": 0
@@ -38,11 +38,11 @@
    "objective": "OUTCOME_TRAFFIC",
    "created": "2026-11-21",
    "budget_day_inr": 200,
-   "spend_inr": 1620,
-   "spend_today_inr": 121,
-   "impressions": 44635,
-   "reach": 36615,
-   "clicks": 2440,
+   "spend_inr": 1623,
+   "spend_today_inr": 123,
+   "impressions": 44757,
+   "reach": 36695,
+   "clicks": 2447,
    "chats": 0,
    "chats_today": 0
   },
