@@ -1,0 +1,228 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IN;font-weight:900;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
+@font-face{font-family:IN;font-weight:800;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:IN;font-weight:600;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+@font-face{font-family:IN;font-weight:700;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}
+@font-face{font-family:IN;font-weight:500;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2)}
+@font-face{font-family:IN;font-weight:100;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-100-normal.woff2)}
+@font-face{font-family:IN;font-weight:200;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-200-normal.woff2)}
+@font-face{font-family:FR;font-weight:600;src:url(../../engine/node_modules/@fontsource/fraunces/files/fraunces-latin-600-normal.woff2)}
+@font-face{font-family:PM;font-weight:500;src:url(../../engine/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#111214}
+#s{position:relative;width:1080px;height:1920px;overflow:hidden;background:#111214;color:#FFFFFF;font-family:IN}
+.sc{position:absolute;inset:0;overflow:hidden;background:#111214}
+.sc>*{position:absolute}
+.ph{left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.sh{left:0;top:0;width:1080px;height:1920px}
+.H{font:700 100px/1.08 IN;letter-spacing:-.025em}
+.HK{font:900 100px/1.0 IN;letter-spacing:-.035em;color:#fff;text-shadow:0 6px 34px rgba(0,0,0,.85),0 2px 6px rgba(0,0,0,.7)}
+.HK .hl{padding:0 .1em;border-radius:12px;text-shadow:none}
+.M{font:800 76px/1.08 IN;letter-spacing:-.035em}
+.B{font:500 44px/1.3 IN;letter-spacing:-.005em}
+.K{font:600 26px/1.2 IN;letter-spacing:.28em;text-transform:uppercase}
+.N{font:100 330px/1 IN;letter-spacing:-.06em}
+.Y{font:600 230px/1 FR;letter-spacing:-.03em;color:#fff}
+.w{display:inline-block;white-space:pre}
+.c{color:#FF6B57}
+.dg{background:#FF6B57;color:#111214;padding:0 .12em;border-radius:8px}
+#fol{position:absolute;inset:0;z-index:22;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(17,18,20,.92);color:#fff;font-family:IN}
+.hl{background:#FF6B57;color:#111214;padding:0 .12em;border-radius:8px;text-shadow:none}
+.ts{text-shadow:0 4px 30px rgba(0,0,0,.8),0 1px 3px rgba(0,0,0,.6)}
+.tag{display:inline-block;background:#FF6B57;color:#111214;padding:12px 20px 10px;font:500 26px/1 PM;letter-spacing:.2em;border-radius:4px;text-transform:uppercase;white-space:nowrap}
+.tagw{display:inline-block;background:#FFFFFF;color:#111214;padding:12px 20px 10px;font:500 26px/1 PM;letter-spacing:.2em;border-radius:4px;text-transform:uppercase;white-space:nowrap}
+.stamp{border:6px solid #FF6B57;color:#FF6B57;font:900 60px/1 IN;letter-spacing:.01em;padding:16px 28px 12px;border-radius:8px;background:rgba(255,107,87,.18);white-space:nowrap}
+#brand{position:absolute;left:70px;top:150px;font:800 32px/1 IN;letter-spacing:-.02em;z-index:21;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.75),0 0 3px rgba(0,0,0,.6)}
+#brand b{color:#28c39d}
+#fine{position:absolute;left:70px;width:860px;top:1612px;font:500 19px/1.35 PM;letter-spacing:.04em;z-index:21;color:rgba(246,241,230,.62)}
+#flash{position:absolute;inset:0;background:#FFF4F2;opacity:0;z-index:30}
+#grain{position:absolute;inset:0;width:1080px;height:1920px;opacity:.07;mix-blend-mode:overlay;z-index:25}
+#vig{position:absolute;inset:0;z-index:24;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 58%,rgba(4,4,6,.26) 100%)}
+</style></head><body><div id="s">
+<div id="brand"><img src="img/logo.png" style="width:48px;height:48px;vertical-align:-12px;margin-right:12px;border-radius:10px">True<b>Yards</b></div>
+<div id="fol"><img src="img/logo.png" style="width:170px;height:170px;border-radius:34px;margin-bottom:40px"><div style="font:800 64px/1.15 IN;letter-spacing:-.03em;text-align:center">Follow for one real estate<br>story a day</div><div style="margin-top:34px;font:500 34px/1 PM;letter-spacing:.08em;color:#FFD9D2">@trueyards.in</div></div><div id="fine"></div><div id="vig"></div><div id="flash"></div>
+<img id="grain" src="img/grain.png">
+</div>
+<script>
+const WS=[["Why", 0.0, 0.209], ["is", 0.255, 0.348], ["the", 0.383, 0.487], ["side", 0.543, 0.765], ["wall", 0.835, 1.113], ["of", 1.183, 1.322], ["so", 1.391, 1.53], ["many", 1.572, 1.739], ["Indian", 1.789, 2.087], ["houses", 2.166, 2.643], ["never", 2.713, 3.061], ["painted?", 3.122, 3.539], ["The", 3.713, 4.026], ["front", 4.072, 4.304], ["gets", 4.36, 4.583], ["tiles,", 4.663, 5.02], ["paint,", 5.194, 5.524], ["a", 5.588, 5.623], ["nameplate.", 5.678, 6.209], ["The", 6.383, 6.539], ["side?", 6.623, 6.944], ["Bare", 7.118, 7.424], ["brick.", 7.494, 7.868], ["Looks", 8.027, 8.607], ["like", 8.635, 8.746], ["the", 8.763, 8.816], ["owner", 8.85, 9.024], ["ran", 9.077, 9.233], ["out", 9.268, 9.372], ["of", 9.396, 9.442], ["money.", 9.488, 9.79], ["Mostly...", 9.963, 10.181], ["that's", 10.355, 10.605], ["not", 10.657, 10.814], ["it.", 10.883, 11.136], ["In", 11.31, 11.82], ["planned", 11.855, 12.098], ["colonies,", 12.152, 12.7], ["small", 12.77, 13.003], ["plots", 13.049, 13.281], ["are", 13.316, 13.42], ["built", 13.455, 13.629], ["wall", 13.684, 13.907], ["to", 13.953, 14.046], ["wall.", 14.116, 14.463], ["A", 14.637, 14.95], ["Tribune", 14.994, 15.298], ["property", 15.337, 15.646], ["column", 15.696, 15.994], ["says", 16.063, 16.342], ["bylaws", 16.435, 16.829], ["mostly", 16.878, 17.177], ["cover", 17.211, 17.385], ["plots", 17.443, 17.733], ["up", 17.779, 17.872], ["to", 17.918, 18.011], ["three", 18.057, 18.29], ["hundred", 18.324, 18.568], ["square", 18.628, 18.985], ["yards.", 19.055, 19.524], ["So", 19.698, 19.977], ["whoever", 20.037, 20.463], ["builds", 20.503, 20.742], ["first", 20.811, 21.159], ["builds", 21.249, 21.785], ["a", 21.855, 21.924], ["common", 21.974, 22.272], ["wall.", 22.342, 22.663], ["Its", 22.837, 23.411], ["centre", 23.451, 23.69], ["sits", 23.745, 23.968], ["exactly", 24.029, 24.455], ["on", 24.501, 24.594], ["the", 24.611, 24.663], ["plot", 24.719, 24.942], ["line...", 24.997, 25.293], ["half", 25.467, 25.634], ["of", 25.68, 25.773], ["it", 25.819, 25.912], ["on", 25.958, 26.051], ["the", 26.069, 26.121], ["neighbour's", 26.149, 26.469], ["land.", 26.524, 26.846], ["When", 27.02, 27.354], ["the", 27.371, 27.423], ["neighbour", 27.451, 27.702], ["builds,", 27.762, 28.223], ["they", 28.397, 28.508], ["pay", 28.56, 28.717], ["half...", 28.8, 29.017], ["and", 29.191, 29.296], ["rest", 29.393, 29.783], ["their", 29.817, 29.991], ["roof", 30.075, 30.409], ["on", 30.478, 30.617], ["that", 30.659, 30.826], ["same", 30.91, 31.243], ["wall.", 31.313, 31.652], ["So", 31.826, 32.568], ["why", 32.655, 32.916], ["paint", 32.962, 33.194], ["a", 33.229, 33.263], ["wall", 33.305, 33.472], ["that", 33.5, 33.611], ["will", 33.625, 33.681], ["end", 33.733, 33.89], ["up", 33.959, 34.098], ["inside", 34.158, 34.516], ["two", 34.585, 34.794], ["houses?", 34.883, 35.518], ["That", 35.692, 36.304], ["bare", 36.36, 36.583], ["brick", 36.629, 36.861], ["isn't", 36.965, 37.417], ["unfinished.", 37.481, 38.203], ["It's", 38.377, 39.003], ["waiting.", 39.072, 39.629]];
+const BEATS=[0.043, 0.716, 1.366, 2.04, 2.713, 3.386, 4.037, 4.71, 5.36, 6.033, 6.707, 7.38, 8.03, 8.704, 9.377, 10.051, 10.701, 11.374, 12.047, 12.698, 13.371, 14.044, 14.718, 15.368, 16.041, 16.715, 17.365, 18.038, 18.712, 19.385, 20.035, 20.708, 21.382, 22.032, 22.705, 23.379, 24.029, 24.702, 25.376, 26.049, 26.699, 27.373, 28.046, 28.696, 29.37, 30.043, 30.693, 31.366, 32.04, 32.713, 33.363, 34.037, 34.71, 35.383, 36.034, 36.707, 37.38, 38.054, 38.704, 39.377, 40.027, 40.701, 41.374, 42.024, 42.698, 43.371, 44.045, 44.695, 45.368, 46.041, 46.692, 47.365, 48.038, 48.712, 49.362, 50.035, 50.709, 51.359, 52.032, 52.706, 53.356, 54.029, 54.702, 55.376, 56.026, 56.699, 57.373, 58.023, 58.696, 59.37, 60.02, 60.693, 61.367, 62.04, 62.69, 63.364, 64.037, 64.71, 65.36, 66.034, 66.707, 67.381, 68.031, 68.704, 69.377];
+const S=document.getElementById('s');
+const CO='#FF6B57',IV='#FFFFFF',NV='#111214';
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},eb=x=>{x=cl(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const w=i=>WS[i][1];
+const mk=(p,cls,css,html)=>{const e=document.createElement('div');if(cls)e.className=cls;e.style.cssText=css||'';if(html!=null)e.innerHTML=html;p.appendChild(e);return e};
+const T=(p,cls,css,toks)=>{const e=mk(p,cls,css);e.ts=[];toks.forEach(k=>{if(k[0]==='\n'){e.appendChild(document.createElement('br'));return}const s=document.createElement('span');s.className='w'+(k[2]?' '+k[2]:'');s.textContent=k[0];e.appendChild(s);e.appendChild(document.createTextNode(' '));s.t=k[1];s.pop=k[3];e.ts.push(s)});return e};
+const rv=(e,_t,out)=>{const t=window.GT;let o2=1;if(out!=null)o2=1-cl((t-out)/.18);e.ts.forEach(s=>{const p=(t-s.t)/.2;const q=eo(p);s.style.opacity=cl(p*2)*o2;s.style.transform=s.pop?`scale(${.6+.4*eb((t-s.t)/.28)})`:`translateY(${(1-q)*30}px)`;s.style.filter=p<1&&p>0?`blur(${(1-q)*6}px)`:'none'})};
+const fade=(e,t,a,du=.25,dy=24)=>{const p=eo((t-a)/du);e.style.opacity=cl((t-a)/du);e.style.transform=`translateY(${(1-p)*dy}px)`};
+const slam=(e,t,a,s0=1.8,rot=-5)=>{const p=eo((t-a)/.18);e.style.opacity=cl((t-a)/.06);e.style.transform=`scale(${s0-(s0-1)*p}) rotate(${rot}deg)`};
+const shake=(t,a,amp=9)=>t>=a&&t<a+.38?Math.sin(t*97)*amp*(1-(t-a)/.38):0;
+const SN=t=>{if(t<=0)return t;let b=BEATS.reduce((a,x)=>Math.abs(x-t)<Math.abs(a-t)?x:a,1e9);return Math.abs(b-t)<=.2?b:t};
+const SC=[];const add=(t0,fn,wipe)=>SC.push({t0:t0<=0?0:SN(t0),raw:t0,fn,wipe});
+const END=WS[WS.length-1][2]+2.3;const OST=END;
+const svg=(p,css,inner)=>{const e=document.createElementNS('http://www.w3.org/2000/svg','svg');e.setAttribute('viewBox','0 0 1080 1920');e.style.cssText='position:absolute;left:0;top:0;width:1080px;height:1920px;'+(css||'');e.innerHTML=inner;p.appendChild(e);return e};
+// full-bleed image in a transformable box
+const box=(p,src,ox,oy,pos)=>{const b=mk(p,'',`left:0;top:0;width:1080px;height:1920px;transform-origin:${ox}px ${oy}px`);const i=document.createElement('img');i.src='img/'+src+'.jpg';i.style.cssText='position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;object-position:'+(pos||'50% 50%');b.appendChild(i);b.im=i;return b};
+// framed image: a 1080 x h window at top y (keeps 2+ source px per layout px for landscape photos), feathered into navy
+const frm=(p,src,y,h,pos,ox,oy)=>{const b=mk(p,'',`left:0;top:${y}px;width:1080px;height:${h}px;overflow:hidden`);const i=document.createElement('img');i.src='img/'+src+'.jpg';i.style.cssText=`position:absolute;left:0;top:0;width:1080px;height:${h}px;object-fit:cover;object-position:${pos||'50% 50%'};transform-origin:${ox||540}px ${oy||h/2}px`;b.appendChild(i);b.im=i;return b};
+const GTOP='linear-gradient(180deg,rgba(17,18,20,.9) 0%,rgba(17,18,20,.55) 17%,rgba(17,18,20,0) 30%';
+const GB=(a)=>GTOP+`,rgba(17,18,20,0) ${a}%,rgba(17,18,20,.82) ${a+16}%,rgba(17,18,20,.96) ${a+28}%,#111214 100%)`;
+const corners=(sc,x0,y0,x1,y1,L=56,th=6)=>{const r=[];[[x0,y0,'border-left','border-top'],[x1-L,y0,'border-right','border-top'],[x0,y1-L,'border-left','border-bottom'],[x1-L,y1-L,'border-right','border-bottom']].forEach(([x,y,a,c])=>r.push(mk(sc,'',`position:absolute;left:${x}px;top:${y}px;width:${L}px;height:${L}px;${a}:${th}px solid ${CO};${c}:${th}px solid ${CO}`)));return r};
+const crn=(br,t,a)=>br.forEach((e,n)=>{const p=eo((t-a-n*.04)/.3);e.style.opacity=cl(p*1.5);e.style.transform=`scale(${1.6-.6*p})`});
+// word lookup by text (nth occurrence), so scenes survive re-alignment
+const nz=s=>s.toLowerCase().replace(/[^a-z0-9\-']/g,'');
+const F=(s,n=1)=>{let c=0;for(let i=0;i<WS.length;i++){if(nz(WS[i][0])===s&&++c===n)return i}throw new Error('no word '+s+' '+n)};
+const wt=(s,n)=>w(F(s,n));
+const HOOKEV=wt('never');
+// ================= SCENES (look F Tokyo Neutral: off-black #111214, white, one soft coral #FF6B57; Inter 600/700, airy spacing) =================
+const BG='#111214';const KC='#FFD9D2';
+const panel=(sc,src,y,h,pos,ox,oy)=>{const b=frm(sc,src,y,h,pos,ox,oy);mk(sc,'sh',`background:linear-gradient(180deg,${BG} ${y-2}px,rgba(17,18,20,0) ${y+140}px,rgba(17,18,20,0) ${y+h-240}px,${BG} ${y+h}px)`);return b};
+const num=(p,css)=>mk(p,'H ts',css+';opacity:0','');
+// coral frame corners around a target, drawn on at time a
+const ring=(sc,x0,y0,x1,y1)=>{const r=corners(sc,x0,y0,x1,y1,60,7);return (t,a)=>crn(r,t,a)};
+// strike line across a text block
+const strike=(sc,x,y,len)=>{const l=mk(sc,'',`left:${x}px;top:${y}px;width:0px;height:12px;border-radius:6px;background:#FF6B57;box-shadow:0 2px 14px rgba(0,0,0,.5);transform:rotate(-4deg);transform-origin:0 50%`);return (t,a)=>{l.style.width=(len*eo((t-a)/.28))+'px'}};
+// ---------- section diagram: two small plots, one common wall on the plot line ----------
+// ground y=1130, plot line x=540, wall x 506..574, house A on the left, house B rises on the right
+const GY=1130,WX0=506,WX1=574,WT=520;
+const bricks=()=>{let s='';for(let r=0;r<30;r++){const y=WT+r*21;const off=r%2?0:-17;for(let c=-1;c<3;c++){const x=WX0+off+c*34;s+=`<rect x="${x+2}" y="${y+2}" width="30" height="17" rx="2" fill="#9A7466"/>`}}return s};
+let DGN=0;const diag=(sc)=>{const id=++DGN;
+ const bg=box(sc,'bt',540,900,'50% 60%');bg.im.style.filter='blur(14px) brightness(.42) saturate(.7)';mk(sc,'sh','background:linear-gradient(180deg,rgba(17,18,20,.85) 0%,rgba(17,18,20,.35) 22%,rgba(17,18,20,.35) 58%,#111214 70%)');
+ const cam=mk(sc,'',`left:0;top:0;width:1080px;height:1920px;transform-origin:540px 700px`);
+ const g=svg(cam,'',`
+  <defs><clipPath id="wc${id}"><rect id="wcr" x="${WX0}" y="${GY}" width="${WX1-WX0}" height="0"/></clipPath>
+  <clipPath id="bc${id}"><rect id="bcr" x="${WX1}" y="${GY}" width="460" height="0"/></clipPath></defs>
+  <line x1="40" y1="${GY}" x2="1040" y2="${GY}" stroke="#fff" stroke-width="5" opacity=".9"/>
+  <g id="hA" opacity="0">
+   <rect x="150" y="600" width="${WX0-150}" height="${GY-600}" fill="rgba(255,255,255,.10)" stroke="#fff" stroke-width="5"/>
+   <line x1="150" y1="776" x2="${WX0}" y2="776" stroke="#fff" stroke-width="5"/><line x1="150" y1="953" x2="${WX0}" y2="953" stroke="#fff" stroke-width="5"/>
+   <rect x="215" y="660" width="90" height="80" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/><rect x="345" y="660" width="90" height="80" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/>
+   <rect x="215" y="836" width="90" height="80" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/><rect x="345" y="836" width="90" height="80" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/>
+   <rect x="215" y="1010" width="80" height="120" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/>
+  </g>
+  <g clip-path="url(#wc${id})"><rect x="${WX0}" y="${WT}" width="${WX1-WX0}" height="${GY-WT}" fill="#D9CFC7"/>${bricks()}</g>
+  <rect id="half" x="540" y="${WT}" width="${WX1-540}" height="${GY-WT}" fill="#FF6B57" opacity="0"/>
+  <g clip-path="url(#bc${id})">
+   <rect x="${WX1}" y="600" width="390" height="${GY-600}" fill="rgba(255,255,255,.10)" stroke="#fff" stroke-width="5"/>
+   <rect x="690" y="660" width="90" height="80" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/><rect x="820" y="660" width="90" height="80" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/>
+   <rect x="690" y="836" width="90" height="80" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/><rect x="820" y="836" width="90" height="80" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/>
+   <rect x="800" y="1010" width="80" height="120" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/>
+  </g>
+  <g id="slab" opacity="0"><line id="s1" x1="964" y1="776" x2="964" y2="776" stroke="#FF6B57" stroke-width="12" stroke-linecap="round"/><line id="s2" x1="964" y1="953" x2="964" y2="953" stroke="#FF6B57" stroke-width="12" stroke-linecap="round"/><line id="s3" x1="964" y1="600" x2="964" y2="600" stroke="#FF6B57" stroke-width="12" stroke-linecap="round"/></g>
+  <line id="pl" x1="540" y1="${WT-70}" x2="540" y2="${WT-70}" stroke="#FF6B57" stroke-width="7" stroke-dasharray="22 14" style="filter:drop-shadow(0 0 10px rgba(255,107,87,.9))"/>
+ `);
+ const q=s=>g.querySelector(s);
+ const tA=mk(cam,'tagw',`position:absolute;left:150px;top:${GY+26}px;opacity:0`,'Your plot');
+ const tB=mk(cam,'tagw',`position:absolute;left:620px;top:${GY+26}px;opacity:0`,"Neighbour's plot");
+ const tL=mk(cam,'tag',`position:absolute;left:566px;top:${WT-118}px;opacity:0`,'Plot line');
+ const t50=mk(cam,'H',`position:absolute;left:596px;top:${WT+150}px;font-size:84px;color:#FF6B57;opacity:0;text-shadow:0 4px 24px rgba(0,0,0,.8)`,'50%');
+ return o=>{ // o: {A,wall,line,half,B,slab,s,ox,oy,ty,tags}
+  q('#hA').setAttribute('opacity',o.A==null?1:o.A);
+  const wh=(GY-WT)*cl(o.wall==null?1:o.wall);q('#wcr').setAttribute('y',GY-wh);q('#wcr').setAttribute('height',wh);
+  const pl=cl(o.line||0);q('#pl').setAttribute('y2',WT-70+(GY+80-(WT-70))*pl);tL.style.opacity=cl(pl*4);
+  q('#half').setAttribute('opacity',.8*cl(o.half||0));t50.style.opacity=o.n50==null?cl((o.half||0)*2):o.n50;
+  const bh=(GY-600+4)*cl(o.B||0);q('#bcr').setAttribute('y',GY-bh);q('#bcr').setAttribute('height',bh);
+  const sp=cl(o.slab||0);q('#slab').setAttribute('opacity',sp>0?1:0);['#s1','#s2','#s3'].forEach((s,i)=>{const p=eo(sp*1.4-i*.2);q(s).setAttribute('x2',964-(964-548)*p)});
+  tA.style.opacity=o.tags==null?1:o.tags;tB.style.opacity=o.tags==null?1:o.tags;
+  cam.style.transformOrigin=`${o.ox||540}px ${o.oy||800}px`;cam.style.transform=`scale(${o.s||1}) translateY(${o.ty||0}px)`;
+ }};
+// 1. HOOK (frame 0): real Delhi lane, the bare brick side wall towering over painted, tiled fronts; push-in toward the brick; BIG hook text on frame 0 (D73)
+const WWX=560,WWY=0;
+add(0,sc=>{const b=box(sc,'ww',WWX,WWY,'50% 50%');b.im.style.filter='brightness(1.1) saturate(1.1) contrast(1.04)';
+ const R=corners(b,385,550,725,810,54,6);
+ mk(sc,'sh','background:linear-gradient(180deg,rgba(17,18,20,.5) 0%,rgba(17,18,20,.12) 26%,rgba(17,18,20,0) 40%)');
+ const h=mk(sc,'HK ts','left:64px;top:250px;width:960px','<div style="font-size:92px;line-height:1.05;white-space:nowrap">Why is this wall</div><div style="font-size:178px;line-height:1.0;margin-top:14px"><span class="hl">NEVER</span></div><div style="font-size:140px;line-height:1.0;margin-top:14px;white-space:nowrap">painted?</div>');
+ const t1=wt('the',2)-.15;
+ return t=>{const p=eio(t/3.6);b.style.transform=`scale(${1.3+.12*p})`;const qq=eo(t/.16);h.style.transform=`scale(${1.06-.06*qq})`;h.style.transformOrigin='0 50%';h.style.opacity=1-cl((t-t1)/.15);crn(R,t,-.3);R.forEach(e=>e.style.opacity=.95)}});
+// 2. Painted fronts (same lane, right side tiles and blue trim). "The front gets tiles, paint, a nameplate."
+add(wt('the',2)-.1,sc=>{const b=box(sc,'ww',900,800,'50% 50%');b.im.style.filter='brightness(1.08) saturate(1.08)';mk(sc,'sh','background:'+GB(54));
+ const k=T(sc,'K ts','left:72px;top:1250px;color:'+KC,[['The',wt('the',2)],['front',wt('front')]]);
+ const h=T(sc,'H ts','left:70px;top:1300px;width:960px;font-size:108px',[['Tiles.',wt('tiles')],['Paint.',wt('paint')],['\n'],['Nameplate.',wt('nameplate'),'hl',1]]);
+ return t=>{b.style.transform=`scale(${1.55+.1*eio(t/2.8)}) translateX(${-40+40*eio(t/2.8)}px)`;rv(k,t);rv(h,t)}},true);
+// 3. Bare brick (real photo, bright sky). "The side? Bare brick."
+add(wt('the',3)-.1,sc=>{const b=box(sc,'h1',540,1500,'50% 100%');b.im.style.filter='brightness(1.06) saturate(1.06)';mk(sc,'sh','background:linear-gradient(180deg,rgba(17,18,20,.55) 0%,rgba(17,18,20,0) 18%)');
+ const k=T(sc,'K ts','left:72px;top:330px;color:#fff',[['The',wt('the',3)],['side?',wt('side',2)]]);
+ const h=T(sc,'H ts','left:70px;top:390px;width:960px;font-size:150px',[['Bare',wt('bare')],['\n'],['brick.',wt('brick'),'hl',1]]);
+ return t=>{b.style.transform=`scale(${1.04+.1*eio(t/1.8)}) translateY(${-60*eio(t/1.8)}px)`;rv(k,t);rv(h,t)}},true);
+// 4. Unfinished brick bays (real). "Looks like the owner ran out of money. Mostly... that's not it." (strike on "not")
+add(wt('looks')-.1,sc=>{const b=panel(sc,'gt',220,1080,'50% 50%',540,540);b.im.style.filter='brightness(1.08) saturate(1.04)';
+ const b0=wt('looks')-.1;
+ const h=T(sc,'H ts','left:70px;top:1300px;width:960px;font-size:104px',[['Ran',wt('ran')],['out',wt('out')],['of',wt('of',2)],['\n'],['money?',wt('money')]]);
+ const S1=strike(sc,62,1448,370);
+ const n=T(sc,'H ts','left:70px;top:1440px;width:960px;font-size:104px;padding-left:470px',[['Not',wt('not'),'hl',1],['it.',wt('it')]]);
+ const k=T(sc,'K ts','left:72px;top:1250px;color:'+KC,[['Looks',wt('looks')],['like',wt('like')]]);
+ return t=>{b.im.style.transform=`scale(${1.08+.12*eio(t/2.9)})`;rv(h,t);rv(k,t);S1(t,wt('mostly')-b0+.1);rv(n,t);b.style.filter=t>wt('mostly')-b0?`saturate(${1-.5*eo((t-(wt('mostly')-b0))/.4)})`:'none'}},true);
+// 5. Dense colony rooftops, built wall to wall (real). "In planned colonies, small plots are built wall to wall."
+add(wt('in')-.1,sc=>{const b=panel(sc,'city',220,1100,'50% 50%',540,550);b.im.style.filter='brightness(1.08) saturate(1.06)';
+ const k=T(sc,'K ts','left:72px;top:1250px;color:'+KC,[['Planned',wt('planned')],['colonies',wt('colonies')]]);
+ const h=T(sc,'H ts','left:70px;top:1300px;width:960px;font-size:108px',[['Small',wt('small')],['plots:',wt('plots')],['\n'],['wall',wt('wall',2),'hl',1],['to',wt('to')],['wall.',wt('wall',3),'hl',1]]);
+ return t=>{b.im.style.transform=`scale(${1.12+.06*eio(t/3.3)}) translateX(${50-100*eio(t/3.3)}px)`;rv(k,t);rv(h,t)}},true);
+// 6. Row of houses shoulder to shoulder (real), counter to 300 sq yd. "A Tribune property column says bylaws mostly cover plots up to 300 square yards."
+add(wt('a',2)-.1,sc=>{const b=panel(sc,'ns',200,1120,'50% 35%',540,500);b.im.style.filter='brightness(1.1) saturate(1.04)';
+ const b0=wt('a',2)-.1;
+ const tg=mk(sc,'tagw','left:72px;top:1180px;opacity:0','The Tribune · 2019');
+ const k=T(sc,'K ts','left:72px;top:1262px;color:'+KC,[['Bylaws',wt('bylaws')],['mostly',wt('mostly',2)],['cover',wt('cover')]]);
+ const pre=T(sc,'H ts','left:70px;top:1310px;width:960px;font-size:92px',[['Plots',wt('plots',2)],['up',wt('up')],['to',wt('to',2)]]);
+ const n=num(sc,'left:66px;top:1410px;font-size:150px;letter-spacing:-.03em;white-space:nowrap');
+ const tn=wt('three')-b0;
+ return t=>{b.im.style.transform=`scale(${1.06+.1*eio(t/5)}) translateY(${-50+60*eio(t/5)}px)`;fade(tg,t,.1,.25,10);rv(k,t);rv(pre,t);n.style.opacity=cl((t-tn+.05)/.12);const v=Math.round(300*eo((t-tn)/.9));n.innerHTML=`<span class="${t>tn+.95?'hl':''}">${v}</span><span style="font-size:76px;font-weight:600;letter-spacing:0"> sq yd</span>`}},true);
+// 7. DIAGRAM A: house A stands, the common wall rises on the boundary. "So whoever builds first builds a common wall."
+add(wt('so',2)-.1,sc=>{const D=diag(sc);const b0=wt('so',2)-.1;
+ const k=T(sc,'K ts','left:72px;top:1300px;color:'+KC,[['Whoever',wt('whoever')],['builds',wt('builds')],['first',wt('first')]]);
+ const h=T(sc,'H ts','left:70px;top:1350px;width:960px;font-size:112px',[['Builds',wt('builds',2)],['a',wt('a',3)],['\n'],['common',wt('common'),'hl',1],['wall.',wt('wall',4),'hl']]);
+ return t=>{const wa=wt('builds',2)-b0;D({A:eo(t/.4),wall:eio((t-wa)/1.4),tags:cl((t-.3)/.3),s:1.05-.05*eio(t/3),oy:820});rv(k,t);rv(h,t)}},true);
+// 8. Real brick wall beside an empty, overgrown plot. "Its centre sits exactly on the plot line..."
+add(wt('its')-.1,sc=>{const b=box(sc,'bt',560,760,'50% 50%');b.im.style.filter='brightness(1.1) saturate(1.06)';mk(sc,'sh','background:'+GB(54));
+ const k=T(sc,'K ts','left:72px;top:1250px;color:'+KC,[['Its',wt('its')],['centre',wt('centre')]]);
+ const h=T(sc,'H ts','left:70px;top:1300px;width:960px;font-size:112px',[['Exactly',wt('exactly')],['on',wt('on')],['\n'],['the',wt('the',5)],['plot',wt('plot'),'hl'],['line.',wt('line'),'hl',1]]);
+ return t=>{b.style.transform=`scale(${1.18+.1*eio(t/1.9)})`;rv(k,t);rv(h,t)}},true);
+// 9. DIAGRAM B (tell-a-friend, held): the plot line draws through the wall, the neighbour's half turns coral. "...half of it on the neighbour's land."
+add(wt('plot')+.25,sc=>{const D=diag(sc);const b0=wt('plot')+.25;
+ const h=T(sc,'H ts','left:70px;top:1350px;width:960px;font-size:100px',[['Half',wt('half'),'hl',1],['of',wt('of',3)],['it',wt('it',2)],['on',wt('on',2)],['\n'],["neighbour's",wt("neighbour's")],['land.',wt('land')]]);
+ const k=T(sc,'K ts','left:72px;top:1300px;color:'+KC,[['The',wt('the',5)],['plot',wt('plot')],['line',wt('line')]]);
+ return t=>{const th=wt('half')-b0;D({line:eo(t/.55),half:eo((t-th)/.35),s:1.04+.07*eio(t/2.4),oy:700});rv(h,t);rv(k,t)}},true);
+// 10. Bricks piled at a doorway (real): the neighbour starts building. "When the neighbour builds, they pay half..."
+add(wt('when')-.1,sc=>{const b=box(sc,'bd',540,1150,'50% 50%');b.im.style.filter='brightness(1.08) saturate(1.06)';mk(sc,'sh','background:'+GB(56));
+ const b0=wt('when')-.1;
+ const k=T(sc,'K ts','left:72px;top:1250px;color:'+KC,[['Neighbour',wt('neighbour')],['builds',wt('builds',3)]]);
+ const h=T(sc,'H ts','left:70px;top:1300px;width:960px;font-size:118px',[['They',wt('they')],['pay',wt('pay')],['\n'],['half.',wt('half',2),'hl',1]]);
+ return t=>{b.style.transform=`scale(${1.2+.12*eio(t/2.2)}) translateY(${-30*eio(t/2.2)}px)`;rv(k,t);rv(h,t)}},true);
+// 11. DIAGRAM C: house B rises against the wall, its slabs rest on it (push-in on the wall top). "...and rest their roof on that same wall."
+add(wt('and')-.1,sc=>{const D=diag(sc);const b0=wt('and')-.1;
+ const h=T(sc,'H ts','left:70px;top:1350px;width:960px;font-size:108px',[['Roof',wt('roof')],['rests',wt('rest')],['on',wt('on',3)],['\n'],['the',wt('that')],['same',wt('same')],['wall.',wt('wall',5),'hl',1]]);
+ const ts=wt('roof')-b0;
+ return t=>{D({line:1,n50:0,half:1-eo((t-ts)/.6)*.6,B:eio(t/1.1),slab:eo((t-ts)/.9),s:1+.16*eio((t-ts)/1.6),ox:560,oy:560,ty:0});rv(h,t)}},true);
+// 12. Back in the lane: the brick wall between painted houses. "So why paint a wall that will end up inside two houses?"
+add(wt('so',3)-.1,sc=>{const b=box(sc,'ww',560,640,'50% 50%');b.im.style.filter='brightness(1.08) saturate(1.06)';mk(sc,'sh','background:'+GB(56));
+ const k=T(sc,'K ts','left:72px;top:1250px;color:'+KC,[['Inside',wt('inside')],['two',wt('two')],['houses',wt('houses',2)]]);
+ const h=T(sc,'H ts','left:70px;top:1300px;width:960px;font-size:140px',[['Why',wt('why')],['paint',wt('paint',2),'hl',1],['\n'],['it?',wt('wall',6)]]);
+ return t=>{b.style.transform=`scale(${1.7-.18*eio(t/3.8)})`;rv(k,t);rv(h,t)}},true);
+// 13. Brick wall and the empty plot beside it, slow push. "That bare brick isn't unfinished."
+add(wt('that',3)-.1,sc=>{const b=box(sc,'bt',600,900,'50% 50%');b.im.style.filter='brightness(1.1) saturate(1.08)';mk(sc,'sh','background:'+GB(56));
+ const h=T(sc,'H ts','left:70px;top:1300px;width:960px;font-size:118px',[['Not',wt("isn't")],['\n'],['unfinished.',wt('unfinished')]]);
+ return t=>{b.style.transform=`scale(${1.08+.1*eio(t/2.6)})`;rv(h,t)}},true);
+// 14. Loop: the frame-0 lane again, zooming back toward the frame-0 framing. "It's waiting."
+add(wt("it's")-.1,sc=>{const b=box(sc,'ww',WWX,WWY,'50% 50%');b.im.style.filter='brightness(1.1) saturate(1.1) contrast(1.04)';mk(sc,'sh','background:'+GB(56));
+ const b0=wt("it's")-.1;
+ const h=T(sc,'H ts','left:70px;top:1300px;width:960px;font-size:150px',[["It's",wt("it's")],['\n'],['waiting.',wt('waiting'),'hl',1]]);
+ const tg=mk(sc,'tagw','left:72px;top:1210px;opacity:0','Why India looks like this · #10');
+ return t=>{const p=eio(t/1.8);b.style.transform=`scale(${1.6-.3*p})`;rv(h,t);fade(tg,t,wt('waiting')-b0+.3,.25,14)}},true);
+const scenes=SC.map((o,i)=>{const sc=mk(S,'sc','');S.insertBefore(sc,document.getElementById('brand'));return {sc,u:o.fn(sc),t0:o.t0,raw:o.raw,t1:i+1<SC.length?SC[i+1].t0:END,wipe:o.wipe}});
+window.DUR=END;
+const FINE=[[0,'Photo: Bibhu Behera / Unsplash.'],[SC[1].t0,'Photo: Bibhu Behera / Unsplash.'],[SC[2].t0,'Photo: Jasram Meena / Unsplash.'],[SC[3].t0,'Photo: Vijay Kumar Gaba / Unsplash.'],[SC[4].t0,'Photo: Unsplash Momin / Unsplash.'],[SC[5].t0,'Photo: Sanaila Rasheed / Unsplash. The Tribune, Jagvir Goyal, 4 May 2019. Rules vary by city.'],[SC[6].t0,'Illustration, not to scale. The Tribune, Jagvir Goyal, 4 May 2019. Rules vary by city.'],[SC[7].t0,'Photo: Danish Puri / Unsplash. The Tribune, Jagvir Goyal, 4 May 2019. Rules vary by city.'],[SC[8].t0,'Illustration, not to scale. The Tribune, Jagvir Goyal, 4 May 2019. Rules vary by city.'],[SC[9].t0,'Photo: Prateek Srivastava / Unsplash. The Tribune, Jagvir Goyal, 4 May 2019. Rules vary by city.'],[SC[10].t0,'Illustration, not to scale. The Tribune, Jagvir Goyal, 4 May 2019. Rules vary by city.'],[SC[11].t0,'Photo: Bibhu Behera / Unsplash. Education only, not advice.'],[SC[12].t0,'Photo: Danish Puri / Unsplash.'],[SC[13].t0,'Photo: Bibhu Behera / Unsplash.'],[END-1.8,'']];
+scenes.forEach(s=>{s.imgs=[...s.sc.querySelectorAll('img')];s.imgs.forEach(i=>{i.dataset.src=i.getAttribute('src');i.removeAttribute('src')})});
+window.ready=Promise.all([document.fonts.ready,...[...document.images].filter(i=>i.getAttribute('src')).map(i=>i.decode().catch(()=>{}))]);
+window.setT=t=>{const P=[];scenes.forEach((s,i)=>{const near=t>=s.t0-.4&&t<s.t1+.4;s.imgs.forEach(im=>{if(near&&!im.getAttribute('src')){im.src=im.dataset.src;P.push(im.decode().catch(()=>{}))}else if(!near&&im.getAttribute('src'))im.removeAttribute('src')})});
+ draw(t);return P.length?Promise.all(P).then(()=>{draw(t)}):undefined};
+const draw=t=>{window.GT=t;
+ scenes.forEach((s,i)=>{const on=t>=s.t0&&t<s.t1;s.sc.style.display=on?'block':'none';s.sc.style.opacity=1;
+  if(on){const lt=t-s.t0;const n=8;if(i>0&&s.wipe&&lt<.32){const p=lt/.32;const prev=scenes[i-1];prev.sc.style.display='block';prev.u(t-prev.raw);
+    s.sc.style.clipPath=`polygon(${(()=>{let a=[];for(let c=0;c<n;c++){const q=eo(cl(p*1.6-c*.07));const x0=c*1080/n,x1=(c+1)*1080/n+1;a.push(`${x0}px 0px`,`${x1}px 0px`,`${x1}px ${1920*q}px`,`${x0}px ${1920*q}px`,`${x0}px 0px`)}return a.join(',')})()})`}
+   else s.sc.style.clipPath='none';
+   s.u(t-s.raw)}});
+
+ let ft='';FINE.forEach(([tt,s])=>{if(t>=tt)ft=s});const fe=document.getElementById('fine');fe.textContent=ft;
+ let fl=0;scenes.forEach((s,i)=>{if(i&&t>=s.t0&&!s.wipe)fl=Math.max(fl,.14*Math.exp(-(t-s.t0)/.06))});
+ [HOOKEV,wt('not'),wt('half'),wt('half',2),wt('waiting')].forEach((e,j)=>{if(e!=null&&t>=e)fl=Math.max(fl,(j<1?.4:.28)*Math.exp(-(t-e)/.08))});document.getElementById('flash').style.opacity=fl;
+ const fo=cl((t-(END-1.75))/.2)*(1-cl((t-(END-.42))/.25));document.getElementById('fol').style.opacity=fo;scenes[scenes.length-1].sc.style.opacity=1-cl(fo*1.4);document.getElementById('brand').style.opacity=1-fo;
+};
+</script></body></html>
