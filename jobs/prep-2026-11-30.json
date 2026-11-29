@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "batch_submit",
+  "name": "prep-2026-11-30",
+  "model": "gemini-3-pro-image",
+  "images": [
+   {
+    "name": "2026-11-30-midday-1",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Bright, clean interior of a modern Indian residential tower lift, close view of a brushed stainless steel button panel with two columns of round blank buttons (no numbers, no symbols on any button), one button softly glowing teal, warm white ceiling light, polished steel walls with soft reflections, very well lit, crisp and clear, no hands, no people. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, shot on a full-frame camera, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-midday-2",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Low angle hyper-realistic photograph of a tall modern Indian residential apartment tower of about 25 storeys in bright late-morning sun, balconies with glass railings, clear blue sky, and exactly one floor in the middle of the tower glowing with a soft teal light band across its whole width as if highlighted, believable scale and shadows, looks like a real news photo, no people. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, shot on a full-frame camera, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-midday-3",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Top-down still life on a light wooden sales-office table in bright daylight: an apartment floor plan drawing with no readable text, a polished brass vastu compass, three apartment keys with blank white tags, a calculator and a pen, soft shadows, crisp detail, no hands, no people, no readable writing. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, shot on a full-frame camera, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-midday-4",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Photorealistic architectural section model of a tall residential tower standing on a white plinth, the front cut away to show about 20 stacked floors with tiny furniture and a lift shaft running through the middle, clean white studio with soft daylight, teal accent on the lift shaft, no labels, no numbers, no people. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, shot on a full-frame camera, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-midday-5",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Clean concrete fire staircase landing in a modern Indian apartment tower, bright even light, a red handrail, a blank rectangular floor sign plate on the wall facing the stairs with nothing written on it, a fire door, spotless and well lit, no people, no readable text. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, shot on a full-frame camera, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-evening-1",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Low angle photograph from the road of a single tall concrete metro pier standing on the median of a busy Indian city arterial road, the elevated viaduct deck overhead running into the distance, cars, auto rickshaws and buses passing on both sides, bright clear midday sun, crisp shadows, the pier and deck clearly lit, no readable signs, no people in focus. photorealistic documentary photograph, bright clear daylight, crisp detail, cool clean blue-grey tones with a subtle cyan accent light, shot on a full-frame camera, no text labels, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-evening-2",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Impossible but real cross-section view of an Indian city road cut open vertically: on top the busy road with cars and an elevated metro viaduct on a single pillar with a train crossing above, below the road surface layers of soil and rock and deep underneath a round metro tunnel with a train inside, both the viaduct and the tunnel clearly visible in one frame, bright daylight above, lit tunnel below. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-evening-3",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Wide view of a large metro precast casting yard in bright daylight: long neat rows of grey concrete U-girders and box segments, a yellow gantry crane over them, dusty ground, blue sky, crisp detail, no workers in focus, no readable signs. photorealistic documentary photograph, bright clear daylight, crisp detail, cool clean blue-grey tones with a subtle cyan accent light, shot on a full-frame camera, no text labels, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-evening-4",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. A metro launching girder lifting a long precast concrete U-girder onto tall pillars above an Indian city road at night, the whole scene brightly lit by strong white work floodlights, road below coned off, a crane with amber lights, the girder and pillars clearly lit and visible, not dark, no people in focus, no readable signs. photorealistic documentary photograph, bright clear daylight, crisp detail, cool clean blue-grey tones with a subtle cyan accent light, shot on a full-frame camera, no text labels, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-evening-5",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. An elevated metro viaduct on a line of identical single pillars curving gently down the middle of a long straight Indian city road into the soft morning haze, aerial three-quarter view from above, a metro train on the track, trees and buildings on both sides, bright soft daylight. photorealistic documentary photograph, bright clear daylight, crisp detail, cool clean blue-grey tones with a subtle cyan accent light, shot on a full-frame camera, no text labels, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-carousel-1",
+    "prompt": "Portrait 4:5 carousel slide, main subject large in the lower 55%, calm clean off-white #F4F7F5 sky or background in the upper part for text, wide framing so 2 crops can be cut. Bright morning on a flat terrace of a Delhi house: a small whitewashed stair-cover room (mumty) with a green wooden door at the top of the stairs, a black plastic water tank on a stand, a clothesline with a few towels, a low parapet wall, clear blue sky, crisp shadows, no people. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, shot on a full-frame camera, no text, no logos, no watermarks",
+    "aspect": "4:5",
+    "size": "2K",
+    "hero": true
+   },
+   {
+    "name": "2026-11-30-carousel-2",
+    "prompt": "Ultra-wide 21:9 panorama for a 7-slide carousel canvas, one continuous scene with no breaks, subjects spread evenly left to right along one continuous surface in the lower 45%, the upper part a calm off-white #F4F7F5 sky field that fades seamlessly into the background colour, no vignette at the edges. A long continuous row of neighbouring flat Indian house roofs in soft morning light, all parapets at one height forming one unbroken line, each roof with its own small stair-cover room (mumty) in a different soft colour (white, pink, pale yellow, mint, terracotta), black water tanks, potted plants, a few clotheslines, no people. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, shot on a full-frame camera, no text, no logos, no watermarks",
+    "aspect": "21:9",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-carousel-3",
+    "prompt": "Portrait 4:5 carousel slide, main subject large in the lower 55%, calm clean off-white #F4F7F5 sky or background in the upper part for text, wide framing so 2 crops can be cut. Photorealistic architectural still life: a scale model of a small rooftop stair-cover room cut open on one side to show the concrete staircase inside, standing on a clean off-white plinth, a slim brass measuring rod standing beside it, soft daylight studio, crisp detail, no labels, no text. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, shot on a full-frame camera, no text, no logos, no watermarks",
+    "aspect": "4:5",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-carousel-4",
+    "prompt": "Ultra-wide 21:9 panorama for a 7-slide carousel canvas, one continuous scene with no breaks, subjects spread evenly left to right along one continuous surface in the lower 45%, the upper part a calm off-white #F4F7F5 sky field that fades seamlessly into the background colour, no vignette at the edges. A long continuous row of flat Indian house roofs in morning light with one parapet line, and on one roof the small stair-cover room has been enlarged into a full room with a window, a split AC unit on the wall and a bed visible through the open door, the neighbouring roofs with ordinary small stair covers and water tanks, no people. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, shot on a full-frame camera, no text, no logos, no watermarks",
+    "aspect": "21:9",
+    "size": "2K"
+   },
+   {
+    "name": "2026-11-30-carousel-5",
+    "prompt": "Portrait 4:5 carousel slide, main subject large in the lower 55%, calm clean off-white #F4F7F5 sky or background in the upper part for text, wide framing so 2 crops can be cut. Bright rooftop terrace of a 4-storey Delhi Development Authority style apartment block: a neat small barsati room built right beside the stair cover, potted plants along the parapet, a plastic chair, clean whitewash, blue sky, crisp daylight, no people. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, shot on a full-frame camera, no text, no logos, no watermarks",
+    "aspect": "4:5",
+    "size": "2K"
+   }
+  ]
+ }
+]
