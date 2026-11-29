@@ -16,3 +16,5 @@ Every handled comment: date | platform | comment id | gist | action | reply
 - 2026-11-27 | Threads | 18232213681333743 | @eauctionhunt: what happens to families if the market slows before the extra space sells | replied (reply 18647122150059461) | "Fair point! Under the plan, the rehab homes for families are built first, before any extra space is sold."
 - 2026-11-28 06:35 UTC run: Instagram 0, Facebook 0, YouTube 0 new; Threads 1 new on Dharavi post (17897763063616993).
 - 2026-11-28 | Threads | 18099398243657618 | @eauctionhunt: thanks for clarifying homes-first order, will watch the timeline | replied | "Thank you for reading so closely, glad it helped!"
+- 2026-11-29 12:22 UTC run: Instagram 0, Facebook 0, YouTube 0 new; Threads 1 new on Delhi colonies post (18183601972437109).
+- 2026-11-29 | Threads | 18076153844491709 | @eauctionhunt (Hinglish): only about 40,000 deeds for 1,731 colonies is slow, is there a time-bound scheme? | replied (reply 18041973575889780) | "Iske liye DDA ki PM-UDAY scheme chal rahi hai, latest status DDA ki official website par milta hai."
