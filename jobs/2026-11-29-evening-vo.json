@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-11-29-evening-vo-1",
+  "voice_id": "yj30vwTGJxSHezdAGsv9",
+  "model": "eleven_v3",
+  "text": "Why is the side wall of so many Indian houses never painted? The front gets tiles, paint, a nameplate. The side? Bare brick. Looks like the owner ran out of money. [short pause] Mostly... that's not it. In planned colonies, small plots are built wall to wall. A Tribune property column says bylaws mostly cover plots up to three hundred square yards. So whoever builds first builds a common wall. Its centre sits exactly on the plot line... half of it on the neighbour's land. When the neighbour builds, they pay half... and rest their roof on that same wall. So why paint a wall that will end up inside two houses? That bare brick isn't unfinished. It's waiting.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-11-29-evening-vo-2",
+  "voice_id": "yj30vwTGJxSHezdAGsv9",
+  "model": "eleven_v3",
+  "text": "Why is the side wall of so many Indian houses never painted? The front gets tiles, paint, a nameplate. The side? Bare brick. Looks like the owner ran out of money. [short pause] Mostly... that's not it. In planned colonies, small plots are built wall to wall. A Tribune property column says bylaws mostly cover plots up to three hundred square yards. So whoever builds first builds a common wall. Its centre sits exactly on the plot line... half of it on the neighbour's land. When the neighbour builds, they pay half... and rest their roof on that same wall. So why paint a wall that will end up inside two houses? That bare brick isn't unfinished. It's waiting.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ }
+]
