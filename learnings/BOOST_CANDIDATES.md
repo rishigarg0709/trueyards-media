@@ -180,3 +180,18 @@ Active after this run: spread ad sets Balcony grill (ad 120255814288050547) and 
 | Gold or property, Flat or plot, pols, Steinway | | 114 to 147 | 55 to 84% | | 0 | | Not candidates (skip or off-lane) |
 | Steel rods (18508881529100400) | 10 days | 1,684 | 35.0% | 42.1% | 1.8 | FB top, YT 692 | Ages out today |
 | Forteasia project reel | | | | | | | Never boost |
+
+## 2026-11-29 (pull 05:18 UTC)
+Active after this run: spread ad sets Balcony grill (ad 120255814288050547) and Chandigarh (ad 120255814289510547), INR 100 a day each, since 26 Nov 17:17. Their 2-day D40 turn ended 28 Nov 17:17. Rotation needs follow_spread (not allowed in this task; NeedsRishi).
+
+| Post | Age | Reach (organic) | Skip | Hold | Sends per 1,000 | Other platforms | Status |
+|---|---|---|---|---|---|---|---|
+| #4 Mumbai refuge floor (17954290689055853) | 38.5 h | 1,073 | 40.1% | 40.8% | 2.8 (3 saves) | YT 145 (p72), X 11 | NEXT for the spread (lane, under 45% skip, never boosted, silent card) |
+| #7 poles buried in wires (18184576609449897) | 14.5 h | 1,083 | 44.7% | 39.0% | 5.5 | X 17 (p92) | Eligible from 20:20 IST 29 Nov; pair with refuge floor if it stays under 45% |
+| Balcony grill (18114493301598863) | 4.6 d | 878 | 38.4% | 52.6% | 1.1 | YT 103 | ACTIVE (spread); ages out 4 Dec |
+| Chandigarh (18038784548709035) | 4.9 d | 1,048 | 38.8% | 21.0% | 1.0 | X 25 (p97) | ACTIVE (spread); ages out 4 Dec |
+| #5 half-built towers (18130011136896642) | 21 h | 248 | 47.3% | 22.8% | 0 | Threads 12 (p69) | Not a candidate (over 45% skip, D61) |
+| #2 Mumbai black tops (18105852527384261) | 45 h | 184 | 55.2% | 16.7% | 0 | Threads 17 (p83) | Not a candidate |
+| Dharavi #1, Gold or property | 62 to 70 h | 134 to 171 | 59 to 63% | | 0 | Dharavi YT 220 | Not candidates |
+| Lane carousels #3, #6 | | 12 to 14 | | | 0 | Threads p86, p56 | Reels only |
+| Forteasia project reel | | | | | | | Never boost |
