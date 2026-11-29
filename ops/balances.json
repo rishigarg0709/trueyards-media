@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29 12:12",
+ "checked_at": "2026-11-29 12:19",
  "checks": [
   {
    "id": "gemini",
@@ -20,11 +20,11 @@
    "unit": "INR",
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
-   "status": "ok",
-   "left": 2579,
+   "status": "low",
+   "left": 2566,
    "burn_per_day": 1320,
-   "runway_days": 2.0,
-   "detail": "About INR 2579 left, spending about INR 1320 a day"
+   "runway_days": 1.9,
+   "detail": "About INR 2566 left, spending about INR 1320 a day"
   },
   {
    "id": "whatsapp",
@@ -33,10 +33,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "check",
-   "left": -1680,
+   "left": -1690,
    "burn_per_day": 760,
    "runway_days": -2.2,
-   "detail": "Estimate is INR -1680, below zero while sends still go through: enter the real balance in the inbox app"
+   "detail": "Estimate is INR -1690, below zero while sends still go through: enter the real balance in the inbox app"
   },
   {
    "id": "elevenlabs",
@@ -77,6 +77,7 @@
  ],
  "alerted": {
   "gemini": "2026-11-29T05:33:13.299992+00:00",
-  "cloudflare": "2026-11-29T06:42:18.823773+00:00"
+  "cloudflare": "2026-11-29T06:42:18.823773+00:00",
+  "meta": "2026-11-29T06:49:05.118915+00:00"
  }
 }
