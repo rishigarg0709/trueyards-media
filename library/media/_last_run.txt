@@ -1,3 +1,4 @@
-2026-11-28 16:27 UTC
-fitweb-gate-v10-1 [image]: HTTP 402: b'{\n  "error": {\n    "code": 402,\n    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ",\n    "status": "RESOURCE_EXHAUSTED"\n  }\n}\n'
-fitweb-gate-v10-2 [image]: HTTP 402: b'{\n  "error": {\n    "code": 402,\n    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ",\n    "status": "RESOURCE_EXHAUSTED"\n  }\n}\n'
+2026-11-29 07:05 UTC
+el-usage [usage]: usage ok
+2026-11-29-midday-vo-1 [voice]: voice ok
+2026-11-29-midday-vo-2 [voice]: voice ok
