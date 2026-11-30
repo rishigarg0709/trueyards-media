@@ -1,0 +1,9 @@
+[
+ {
+  "kind": "omni",
+  "name": "fit-gate-omni-A",
+  "image": "jobs/refs/fit-gate/v10A-1920.jpg",
+  "prompt": "Animate this exact image as an 8 second video. Locked-off camera: no zoom, no pan, no camera movement at all. Keep every building, the gate, the canopy lettering, both logos, the roads, trees and the soft warm light exactly as they are; only vehicles, people, forklifts and flags move, at a calm realistic speed, always on the asphalt and never over grass or buildings. The video must end on a frame that matches the first frame so it loops. No new text, no watermark, no audio needed. Action: the container truck at the barrier drives slowly in under the canopy and up the tree-lined road, the guard lifts the barrier and lowers it after; the tipper truck on the right lane drives out through the gate toward the main road; cars pass along the main road in their lanes; flags flutter gently.",
+  "by": "cos"
+ }
+]
