@@ -1,5 +1,7 @@
 # 2026-12-01 evening: Why India Looks Like This #14
 
+> Organic chat, 30 Nov 23:15 (Rishi): the spoken last line is now exactly "Follow TrueYards for more such content about real estate." The next episode is NOT voiced; it shows only on the animated follow card. Apply learnings/SERIES_PLAYBOOK.md "Hook rules" if the hook below can be made stronger without changing the facts.
+
 > Batch check (nightly planner, 22:40 IST): the prep-2026-12-01 batch submit and the stock photo fetch were NOT yet confirmed (cloud-media and fetch-images runs still in progress after 6 minutes, no failure seen). Daytime run: first look for batches/pending/prep-2026-12-01.json, library/media/2026-12-01-evening-*.png and library/stock/d1201*; if the images are missing, generate them the normal way from the prompts in jobs/prep-2026-12-01.json, and fetch the photos in fetch/2026-12-01.txt.
 
 Planned by the nightly planner (30 Nov 2026, 23:00 IST). Publish 18:00 IST. Face reel (TY Rishi avatar), build per learnings/SERIES_PLAYBOOK.md "Face reels" and brand/rishi/VOICE.md.
@@ -34,7 +36,7 @@ On-screen source line: "Source: IRC:99-2018, Indian Roads Congress"
 8. [SPLIT] So that tall, unpainted lump outside your gate? That's not what the code describes.
 9. [FACE] Ten centimetres. Smooth. Painted. Simple, na?
 10. [FACE] Send this to the friend who scrapes his car on every speed breaker.
-11. [FACE] One of these every evening. Next: why every Indian roof carries a black water tank.
+11. [FACE] Follow TrueYards for more such content about real estate.
 
 Face time (FACE plus SPLIT lines 1, 4, 6, 8, 9, 10, 11): about 22 s. Hindi: one word ("na"), not in the hook. Reveal (the 10 cm rule) lands at line 4 to 6, by about 50 to 60%.
 
@@ -44,7 +46,7 @@ Why India Looks Like This #14: Why do some speed breakers wreck cars?
 The Indian Roads Congress code IRC:99-2018 describes a smooth, rounded hump about 10 cm high, warns that higher humps may damage vehicles, asks for clear marking and does not recommend speed breakers on bus routes. The tall, sharp, unpainted ones are not what the code describes.
 
 Send this to the friend who scrapes his car on every speed breaker.
-Follow for Why India Looks Like This every evening. Next: why every Indian roof carries a black water tank.
+Follow TrueYards for more such content about real estate. Next on Why India Looks Like This: why every Indian roof carries a black water tank.
 
 Source: IRC:99-2018 (Indian Roads Congress). General information, not legal or engineering advice.
 AI-assisted voice and avatar. AI visualisation in some shots.

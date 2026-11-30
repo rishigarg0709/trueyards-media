@@ -1,5 +1,7 @@
 # 2026-12-01 midday: India's Hidden Maps #1
 
+> Organic chat, 30 Nov 23:15 (Rishi): the spoken last line is now exactly "Follow TrueYards for more such content about real estate." The next episode is NOT voiced; it shows only on the animated follow card. Apply learnings/SERIES_PLAYBOOK.md "Hook rules" if the hook below can be made stronger without changing the facts.
+
 > Batch check (nightly planner, 22:40 IST): the prep-2026-12-01 batch submit and the stock photo fetch were NOT yet confirmed (cloud-media and fetch-images runs still in progress after 6 minutes, no failure seen). Daytime run: first look for batches/pending/prep-2026-12-01.json, library/media/2026-12-01-midday-*.png and library/stock/d1201*; if the images are missing, generate them the normal way from the prompts in jobs/prep-2026-12-01.json, and fetch the photos in fetch/2026-12-01.txt.
 
 Planned by the nightly planner (30 Nov 2026, 23:00 IST). Publish 13:30 IST. Faceless.
@@ -36,7 +38,7 @@ On-screen source line: "Sources: Hornby Vellard records, TIFR Bombay history"
 8. By 1845, seven islands had become one.
 9. Mumbai didn't just grow on land. It grew by making land.
 10. Send this to the friend who thinks Mumbai was always one city.
-11. One of these every afternoon. Next: why Connaught Place is a perfect circle.
+11. Follow TrueYards for more such content about real estate.
 
 (Reveal, the wall and the flats becoming land, lands at line 7, about 60%.)
 
@@ -46,7 +48,7 @@ India's Hidden Maps #1: Mumbai was seven islands. Where's the sea?
 Colaba, Old Woman's Island, Bombay, Mazagaon, Parel, Worli and Mahim were separate islands, with creeks and marsh that flooded at every high tide. A sea wall at Worli, the Hornby Vellard (1782 to 1784), shut out the sea, and causeways joined the rest. By 1845 they were one.
 
 Send this to the friend who thinks Mumbai was always one city.
-Follow for India's Hidden Maps every afternoon. Next: why Connaught Place is a perfect circle.
+Follow TrueYards for more such content about real estate. Next on India's Hidden Maps: why Connaught Place is a perfect circle.
 
 Source: Hornby Vellard records, TIFR Bombay history, Seven Islands of Bombay.
 AI visualisation in some shots.
