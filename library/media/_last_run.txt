@@ -1,2 +1,5 @@
-2026-11-30 17:36 UTC
-fitweb-gate-v11-empty [image]: image ok
+2026-11-30 17:49 UTC
+fitweb-gate-v11-docked [image]: image ok
+2026-12-01-morning-hook-1 [voice]: voice ok
+2026-12-01-morning-hook-2 [voice]: voice ok
+2026-12-01-morning-hook-3 [voice]: voice ok
