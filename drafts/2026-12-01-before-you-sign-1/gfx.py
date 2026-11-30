@@ -45,7 +45,7 @@ def squares(W=1080,H=1920,dur=5.24,t0=1.4,td=1.6):
         return im
     write("squares",fr,int(dur*30),W,H)
 
-def follow(W=1080,H=960,dur=4.6,series="Before You Sign",slot="Every morning · 8:30 am",nxt="Next: OC vs possession letter"):
+def follow(W=1080,H=960,dur=4.4,series="Before You Sign",slot="Every morning · 8:30 am",nxt="Next: OC vs possession letter"):
     """Top-half card: logo, profile pill with a Follow button, a tap ripple at 1.2 s, button flips to Following."""
     icon=Image.open("/home/claude/tym/library/brand/trueyards-icon.png").convert("RGBA")
     def fr(t):

@@ -10,6 +10,7 @@ def font(n, s): return ImageFont.truetype(F + n, s)
 ENC = "-c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -r 30"
 for d in ("seg", "ov"): os.makedirs(d, exist_ok=True)
 SEGS = json.load(open("segs.json")); FACEPLAN = {p[0]: p[3] for p in json.load(open("face_plan.json"))}
+FACESRC = {p[0]: (f"face_{p[4]}.mp4" if len(p) > 4 else "face.mp4") for p in json.load(open("face_plan.json"))}
 WORDS = json.load(open("words.json")); T = float(subprocess.check_output("ffprobe -v error -show_entries format=duration -of csv=p=0 full_vo.mp3", shell=True))
 FACE = "face.mp4"; FACE_Y = int(os.environ.get("FACE_Y", "470"))
 IMG = {k: f"img/{k}.jpg" for k in "12345"}
@@ -42,7 +43,7 @@ def face(name, dur, off):
     run(f"ffmpeg -y -loglevel error -ss {off} -i {FACE} -an -vf \"scale={W}:{H},fps={FPS},tpad=stop_mode=clone:stop_duration=1,format=yuv420p\" -frames:v {n} {ENC} seg/{name}.mp4"); return f"seg/{name}.mp4"
 
 def split(name, dur, off, top_img=None, top_clip=None, focus=(0.5, 0.5), z0=1.0, z1=1.06):
-    n = round(dur * FPS)
+    n = round(dur * FPS); FACE = FACESRC.get(name, "face.mp4")
     if top_clip: top_in, top_f = f"-i {top_clip}", f"[0:v]scale={W}:{H // 2},fps={FPS},tpad=stop_mode=clone:stop_duration=3,setsar=1[top]"
     else:
         inp, f = kb(still(name, top_img, W, H // 2, focus), n, W, H // 2, z0, z1); top_in, top_f = inp, f"[0:v]{f},setsar=1[top]"
@@ -53,7 +54,7 @@ def split(name, dur, off, top_img=None, top_clip=None, focus=(0.5, 0.5), z0=1.0,
 S = {s[0]: s for s in SEGS}
 def d(k): return round(S[k][3] - S[k][2], 3)
 segs = [
-    split("A", d("A"), FACEPLAN["A"], top_img=IMG["1"], focus=(0.5, 0.55)),
+    split("A", d("A"), FACEPLAN["A"], top_img=IMG["3"], focus=(0.5, 0.45)),
     vis("B", d("B"), IMG["5"], (0.5, 0.5), 1.0, 1.08),
     vis("C1", 3.0, IMG["2"], (0.5, 0.5), 1.0, 1.06),
     vis("C2", round(d("C") - 3.0, 3), IMG["2"], (0.5, 0.35), 1.10, 1.18, zoom=1.35),
@@ -175,29 +176,38 @@ def label(txt, xy, name, t0, t1, size=28, fill=WHITE, bg=(0, 0, 0, 120), center=
 
 # hook: big title on the top half for the first 5 s, series tag on frame 0
 def hook():
-    for name, a, b, lines in (("h1", 0, 2.6, [("You paid for", None), ("1,200 sq ft.", "1,200")]),
-                              ("h2", 2.6, S["A"][3], [("You can walk on", None), ("840.", "840")])):
-        im = ov(); dr = ImageDraw.Draw(im); f = font("InterDisplay-Black.otf", 118); y = 380
+    t_ex = next(w[2] for w in WORDS if w[0].startswith("exist"))
+    t_dn = next(w[1] for w in WORDS if w[0].startswith("doesn"))
+    f = font("InterDisplay-Black.otf", 118)
+    def card(name, a, b, lines, y=360):
+        im = ov(); dr = ImageDraw.Draw(im)
         for txt, hi in lines:
-            x = (W - dr.textlength(txt, font=f)) / 2
-            if hi:
-                bb = dr.textbbox((x, y), hi, font=f); dr.rounded_rectangle((bb[0] - 16, bb[1] - 12, bb[2] + 16, bb[3] + 16), 20, fill=YEL + (255,))
-                dr.text((x, y), hi, font=f, fill=INK + (255,)); rest = txt[len(hi):]
-                dr.text((x + dr.textlength(hi, font=f), y), rest, font=f, fill=WHITE + (255,), stroke_width=3, stroke_fill=(0, 0, 0, 255))
-            else:
-                for ox, oy in ((0, 6), (3, 4)): dr.text((x + ox, y + oy), txt, font=f, fill=(0, 0, 0, 160))
-                dr.text((x, y), txt, font=f, fill=WHITE + (255,), stroke_width=3, stroke_fill=(0, 0, 0, 255))
+            x = (W - dr.textlength(txt, font=f)) / 2; cx = x
+            for w_ in txt.split(" "):
+                ww = dr.textlength(w_, font=f)
+                if hi and w_.strip(".,") in hi:
+                    bb = dr.textbbox((cx, y), w_, font=f); dr.rounded_rectangle((bb[0] - 14, bb[1] - 12, bb[2] + 14, bb[3] + 16), 20, fill=YEL + (255,))
+                    dr.text((cx, y), w_, font=f, fill=INK + (255,))
+                else:
+                    for ox, oy in ((0, 6), (3, 4)): dr.text((cx + ox, y + oy), w_, font=f, fill=(0, 0, 0, 170))
+                    dr.text((cx, y), w_, font=f, fill=WHITE + (255,), stroke_width=3, stroke_fill=(0, 0, 0, 255))
+                cx += ww + dr.textlength(" ", font=f)
             y += 136
         p = f"ov/{name}.png"; im.save(p); OV.append((p, a, b))
+    card("h1", 0, t_ex + 0.25, [("30% of your", ["30%"]), ("flat doesn't", ["doesn't"]), ("exist.", ["exist"])], y=300)
+    card("h2", t_ex + 0.25, S["A"][3], [("Pay for 1,200.", ["1,200"]), ("Walk on 840.", ["840"])], y=330)
+    # the missing third of the plan turns grey and hatched from "doesn't"
+    for i in range(8):
+        im = ov(); dr = ImageDraw.Draw(im); p_ = (i + 1) / 8; x0 = int(W - 324 * p_)
+        dr.rectangle((x0, 0, W, 960), fill=(40, 44, 48, 190))
+        for k in range(-960, 1080, 46): dr.line((x0 + k, 960, x0 + k + 960, 0), fill=(255, 255, 255, 40), width=6)
+        dr.rectangle((x0, 0, W, 960), outline=YEL + (255,), width=0)
+        pth = f"ov/miss{i}.png"; im.save(pth); t0 = t_dn + i * 0.05
+        OV.append((pth, t0, t0 + 0.05 if i < 7 else S["A"][3]))
 hook()
-label("BEFORE YOU SIGN  #1", (60, 232), "tag", 0, 8.0, fnt=ImageFont.truetype(PM, 40), fill=INK, bg=YEL + (255,))
-label("AI-assisted voice and avatar", (60, 150), "ai", 0, T, size=26)
+label("BEFORE YOU SIGN  #1", (60, 170), "tag", 0, 8.0, fnt=ImageFont.truetype(PM, 40), fill=INK, bg=YEL + (255,))
 label("RERA Act 2016, Section 2(k). General information, not legal advice.", (0, 1640), "src1", S["G"][2], S["G"][3], size=24, center=True)
-label("AI visualisation", (800, 150), "aiv1", 0, S["A"][3], size=22)
-label("AI visualisation", (60, 1640), "aiv2", S["B"][2], S["C"][3], size=22)
-label("AI visualisation", (60, 1600), "aiv3", S["G"][2], S["G"][3], size=22)
-label("AI visualisation", (800, 150), "aiv4", S["H"][2], S["H"][3], size=22)
-OV.sort(key=lambda o: o[1])
+OV.sort(key=lambda o: (0 if "/miss" in o[0] else 1, o[1]))
 inputs = " ".join(f"-i {p}" for p, _, _ in OV)
 chain, last = [], "[0:v]"
 for i, (p, a, b) in enumerate(OV, 1):
