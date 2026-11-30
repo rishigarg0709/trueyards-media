@@ -1164,6 +1164,29 @@ def op_targeting_report(req):
     return out
 OPS["targeting_report"] = op_targeting_report
 
+def op_drop_cities(req):
+    """30 Nov 2026 targeting audit: {"adset": "<exact name>", "cities": ["Noida", ...]} removes those cities from one ad set
+    of this product's campaign and keeps every other targeting field exactly as it is. Refuses to leave the ad set with no cities."""
+    camp = find_campaign()
+    if not camp:
+        return {"error": "no campaign"}
+    s_ = next((x for x in adsets_of(camp["id"]) if x["name"] == req.get("adset")), None)
+    if not s_:
+        return {"error": f"ad set {req.get('adset')} not in this campaign"}
+    full = call(s_["id"], {"fields": "targeting"})
+    t = full.get("targeting") or {}
+    g = t.get("geo_locations") or {}
+    drop = {c.lower() for c in req.get("cities", [])}
+    before = g.get("cities") or []
+    keep = [c for c in before if (c.get("name") or "").lower() not in drop]
+    if not keep or len(keep) == len(before):
+        return {"error": "nothing to drop or would leave no cities", "cities": [c.get("name") for c in before]}
+    g["cities"] = keep
+    t["geo_locations"] = g
+    r = call(s_["id"], {"targeting": json.dumps(t)}, "POST")
+    return r | {"removed": sorted({c.get("name") for c in before} - {c.get("name") for c in keep}), "kept": [c.get("name") for c in keep]}
+OPS["drop_cities"] = op_drop_cities
+
 def op_insights(req):
     """{"preset": "last_14d", "level": "ad", "campaigns": "fit+warm"}: read-only reach, engagement and video watch by ad (aggregates only)."""
     def act(row, key, types=None):
