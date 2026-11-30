@@ -1,2 +1,2 @@
-2026-11-30 16:50 UTC
-fit-gate-omni-A [omni]: HTTP 400: b'{\n  "error": {\n    "code": 400,\n    "message": "This model only supports Interactions API.",\n    "status": "INVALID_ARGUMENT"\n  }\n}\n'
+2026-11-30 16:52 UTC
+fit-gate-omni-A [omni]: HTTP 400: b'{"error":{"message":"store=true is required when response format has video delivery set to URI.","code":"invalid_request"}}'
