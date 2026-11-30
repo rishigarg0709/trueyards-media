@@ -1,0 +1,32 @@
+CwhRBWXzGAHq8TQ4Fs17 | Roger - Laid-Back, Casual, Resonant | {"use_case": "conversational", "language": "en", "gender": "male", "age": "middle_aged", "accent": "american", "descriptive": "classy"}
+EXAVITQu4vr4xnSDxMaL | Sarah - Mature, Reassuring, Confident | {"use_case": "entertainment_tv", "language": "en", "gender": "female", "age": "young", "accent": "american", "descriptive": "professional"}
+FGY2WhTYpPnrIDTdsKH5 | Laura - Enthusiast, Quirky Attitude | {"use_case": "social_media", "language": "en", "gender": "female", "age": "young", "accent": "american", "descriptive": "sassy"}
+IKne3meq5aSn9XLyUdCD | Charlie - Deep, Confident, Energetic | {"use_case": "conversational", "language": "en", "gender": "male", "age": "young", "accent": "australian", "descriptive": "hyped"}
+JBFqnCBsd6RMkjVDRZzb | George - Warm, Captivating Storyteller | {"use_case": "narrative_story", "language": "en", "gender": "male", "age": "middle_aged", "accent": "british", "descriptive": "mature"}
+N2lVS1w4EtoT3dr4eOWO | Callum - Husky Trickster | {"use_case": "characters_animation", "language": "en", "gender": "male", "age": "middle_aged", "accent": "american"}
+SAz9YHcvj6GT2YYXdXww | River - Relaxed, Neutral, Informative | {"use_case": "conversational", "language": "en", "gender": "neutral", "age": "middle_aged", "accent": "american", "descriptive": "calm"}
+SOYHLrjzK2X1ezoPC6cr | Harry - Fierce Warrior | {"use_case": "characters_animation", "language": "en", "gender": "male", "age": "young", "accent": "american", "descriptive": "rough"}
+TX3LPaxmHKxFdv7VOQHJ | Liam - Energetic, Social Media Creator | {"use_case": "social_media", "language": "en", "gender": "male", "age": "young", "accent": "american", "descriptive": "confident"}
+Xb7hH8MSUJpSbSDYk0k2 | Alice - Clear, Engaging Educator | {"use_case": "informative_educational", "language": "en", "gender": "female", "age": "middle_aged", "accent": "british", "descriptive": "professional"}
+XrExE9yKIg1WjnnlVkGX | Matilda - Knowledgable, Professional | {"use_case": "informative_educational", "language": "en", "gender": "female", "age": "middle_aged", "accent": "american", "descriptive": "upbeat"}
+bIHbv24MWmeRgasZH58o | Will - Relaxed Optimist | {"use_case": "conversational", "language": "en", "gender": "male", "age": "young", "accent": "american", "descriptive": "chill"}
+cgSgspJ2msm6clMCkdW9 | Jessica - Playful, Bright, Warm | {"use_case": "conversational", "language": "en", "gender": "female", "age": "young", "accent": "american", "descriptive": "cute"}
+cjVigY5qzO86Huf0OWal | Eric - Smooth, Trustworthy | {"use_case": "conversational", "language": "en", "gender": "male", "age": "middle_aged", "accent": "american", "descriptive": "classy"}
+hpp4J3VqNfWAUOO0d1Us | Bella - Professional, Bright, Warm | {"use_case": "informative_educational", "language": "en", "gender": "female", "age": "middle_aged", "accent": "american", "descriptive": "professional"}
+iP95p4xoKVk53GoZ742B | Chris - Charming, Down-to-Earth | {"use_case": "conversational", "language": "en", "gender": "male", "age": "middle_aged", "accent": "american", "descriptive": "casual"}
+nPczCjzI2devNBz1zQrb | Brian - Deep, Resonant and Comforting | {"use_case": "social_media", "language": "en", "gender": "male", "age": "middle_aged", "accent": "american", "descriptive": "classy"}
+onwK4e9ZLuTAKqWW03F9 | Daniel - Steady Broadcaster | {"use_case": "informative_educational", "language": "en", "gender": "male", "age": "middle_aged", "accent": "british", "descriptive": "formal"}
+pFZP5JQG7iQjIQuC4Bku | Lily - Velvety Actress | {"use_case": "informative_educational", "language": "en", "gender": "female", "age": "middle_aged", "accent": "british", "descriptive": "confident"}
+pNInz6obpgDQGcFmaJgB | Adam - Dominant, Firm | {"use_case": "social_media", "language": "en", "gender": "male", "age": "middle_aged", "accent": "american"}
+pqHfZKP75CvOlQylNhV4 | Bill - Wise, Mature, Balanced | {"use_case": "advertisement", "language": "en", "gender": "male", "age": "old", "accent": "american", "descriptive": "crisp"}
+jdKpAe6rxAe99tFGbsAc | Daniel - Corporate Narration | {"descriptive": "calm", "language": "de", "age": "middle_aged", "use_case": "narrative_story", "accent": "standard", "gender": "male"}
+vYENaCJHl4vFKNDYPr8y | TY Riya | {"descriptive": "professional", "use_case": "narrative_story", "age": "middle_aged", "language": "en", "accent": "indian", "gender": "female"}
+yj30vwTGJxSHezdAGsv9 | TY jessa | {"descriptive": "casual", "use_case": "narrative_story", "age": "young", "language": "en", "gender": "female", "accent": "american"}
+P7vsEyTOpZ6YUTulin8m | TY Tara | {"descriptive": "pleasant", "language": "en", "age": "young", "use_case": "conversational", "gender": "female", "accent": "indian"}
+lxYfHSkYm1EzQzGhdbfc | TY jessica-anne | {"descriptive": "calm", "use_case": "narrative_story", "age": "middle_aged", "language": "en", "gender": "female", "accent": "american"}
+bajNon13EdhNMndG3z05 | TY Viraj | {"descriptive": "confident", "language": "en", "age": "young", "use_case": "narrative_story", "gender": "male", "accent": "indian"}
+MFZUKuGQUsGJPQjTS4wC | TY jon | {"descriptive": "calm", "language": "en", "age": "middle_aged", "use_case": "narrative_story", "gender": "male", "accent": "american"}
+2zRM7PkgwBPiau2jvVXc | TY monika | {"descriptive": "pleasant", "language": "en", "age": "young", "use_case": "social_media", "accent": "indian", "gender": "female"}
+jqcCZkN6Knx8BJ5TBdYR | TY zara | {"descriptive": "confident", "language": "en", "age": "young", "use_case": "social_media", "accent": "american", "gender": "female"}
+2iAXJEMO2o0PqUHzvZwQ | TY ranbir | {"descriptive": "confident", "language": "en", "age": "middle_aged", "use_case": "conversational", "accent": "indian", "gender": "male"}
+JLgVelptv7yMGhTbvq2L | TY Rishi | {"gender": "male", "age": "young", "accent": "en-indian", "language": "en"}
