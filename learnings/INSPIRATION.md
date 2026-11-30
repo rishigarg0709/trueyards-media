@@ -29,3 +29,18 @@ For each shared post: what it is, why it works, what we can borrow, and status (
   4. Funnel-stage diagnosis and experiment discipline: VIRALITY_PLAYBOOK.md sections 6 and 7.
   5. Cross-post claim ledger: REEL_PIPELINE.md step 8 and PLAYBOOK.md step 7b.
 - Parked for later: creator discovery and outreach (collabs feature), Search Console measurement (website articles).
+
+## 2026-11-30 | weekly scan | filter templated replies before reading audience voice | instagram.com/p/DgIEfOEM3l6
+- Seen: on a finance reel about NCR real estate, at least 6 of 15 top comments were near-identical maths replies from different brand or bot accounts, plus a loan ad.
+- Borrow: when mining comments (ours or others'), drop repeated templated replies and promo accounts before clustering; count only distinct human questions. Never reply to our own posts this way.
+- Status: proposed (source: weekly scan).
+
+## 2026-11-30 | weekly scan | a household object as the anchor for a rule | instagram.com/p/DgP-uk8zLNe
+- Seen: "Mummy ka Sona Gaya" (labourlawadvisor) ran 1.9x the creator's median plays; the top comment (16 likes) argues about the gram limit, and people asked what a gift deed is.
+- Borrow: open on an object every Indian home has (the almirah, the locker, the water tank, the nameplate) and let the rule come second. Fits D61 when the object is something urban Indians see daily. Our own wording and visuals only.
+- Status: proposed (source: weekly scan).
+
+## 2026-11-30 | weekly scan | locals check the map | instagram.com/p/DgIEfOEM3l6
+- Seen: the most detailed comment on an NCR reel called out wrong labels (forest marked as South Delhi, a road mislabelled as the expressway), and the post ran at half the creator's median.
+- Borrow: every map or place label in a city reel is checked against an official map before render, because residents are the audience most likely to send it, and also to correct it in public.
+- Status: proposed (source: weekly scan).
