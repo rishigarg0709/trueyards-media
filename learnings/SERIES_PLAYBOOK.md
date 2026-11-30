@@ -43,6 +43,14 @@ Read brand/rishi/VOICE.md first (voice settings, HeyGen settings, D83 and D86 ru
 6. Edit: follow drafts/avatar-pilot-2026-11-30/build2.py (three layouts, one caption system, captions at the seam on split, chest height on full face, centre on full visual; AI label "AI-assisted voice and avatar" on every frame). Captions and outro must be premium (D87); use the newest caption and outro templates in reels/_captions and reels/_outro when they exist.
 7. If HeyGen or the download fails twice, publish the same script as a faceless reel (Jessa voice) the normal way, and say so in log.md and the Activity row. Never post late by more than 2 hours for the face.
 
+## Covers (one template per series, Rishi 30 Nov 2026)
+
+Every reel cover is made with `node scripts/reel/series_cover.cjs <spec.json> <out.jpg>` (replaces scripts/reel/cover.cjs for series reels). Spec: `{"series":"sign"|"maps"|"why","ep":N,"image":"/abs/path-4k.jpg","focus":"50% 40%","title":"Short hook with one <mark>key word</mark>"}`. It writes the 4K master and `<out>-ig.jpg` for Instagram, Facebook and Threads.
+- Same layout every time: TrueYards logo, series label with the episode number, a 2 to 3 line title, the series' daily slot at the bottom. Colours: Before You Sign amber, India's Hidden Maps cream, Why India Looks Like This teal. Never change the colours, fonts or positions.
+- Title: the hook, at most about 9 words, one `<mark>` on the number or key word. Use the reel's strongest real photo or hero image with clear sky or space at the top.
+- Look at the cover at full size and as a small grid tile (3:4 crop from y 240 to 1680) before publishing; if the script prints WARN, shorten the title.
+- Highlight covers for the profile: brand/profile/series/highlight-{start,sign,maps,why}.jpg.
+
 ## Measure (analytics run, every day)
 
 Per reel: reach, skip rate, hold ratio, shares per 1,000 reach, saves per 1,000, profile visits per 1,000, follows per 1,000 (headline), by series, by slot and face vs faceless. Targets in 8 weeks: shares at least 5 per 1,000 reach, follows 3 to 5 per 1,000 reach, skip under 30%. Sunday: drop the bottom third of topics, double the top third.

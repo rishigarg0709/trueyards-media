@@ -13,3 +13,10 @@ Positioning: the profile shows only the education brand. Project ads run as ad-o
 - Pinned (3): steel rods reel; the "Start here" carousel (20 Nov); Delhi skyscrapers reel until a series has an episode 1.
 - Highlights: Start Here, City Files, Rent vs Buy, Megaprojects (covers in this folder).
 - Archive the 13 Nov Forteasia reel (the one grid post that shows the sales side).
+
+## Series update (Rishi, 30 Nov 2026, D88)
+- Bio options given to Rishi in the organic chat on 30 Nov (recommended): "Real estate, explained in under a minute. / The rules, maps and fine print behind every home. / 🔔 3 new stories daily · 8:30 am · 1:30 pm · 6 pm". Applied only when Rishi picks.
+- Name field suggestion: "TrueYards | Real Estate Explained" (Rishi's call, verified badge).
+- Pins: best Why India Looks Like This (side wall), Before You Sign #1, a real-camera intro of Rishi.
+- Highlights replace the 19 Nov set: Start here, Before You Sign, Hidden Maps, Why India (covers in brand/profile/series/).
+- Grid covers: scripts/reel/series_cover.cjs, one template per series (see learnings/SERIES_PLAYBOOK.md "Covers").
