@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-30 17:50",
+ "checked_at": "2026-11-30 18:14",
  "checks": [
   {
    "id": "gemini",
@@ -8,11 +8,11 @@
    "link": "https://ai.studio/projects",
    "action": "Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets",
    "status": "ok",
-   "left": 1932,
+   "left": 1909,
    "burn_per_day": 300,
    "runway_days": 6.4,
-   "detail": "About INR 1932 left of the INR 2000 top-up on 2026-11-29",
-   "spent_today": 68
+   "detail": "About INR 1909 left of the INR 2000 top-up on 2026-11-29",
+   "spent_today": 91
   },
   {
    "id": "meta",
@@ -21,21 +21,22 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "low",
-   "left": 779,
+   "left": 713,
    "burn_per_day": 1340,
-   "runway_days": 0.6,
-   "detail": "About INR 779 left, spending about INR 1340 a day"
+   "runway_days": 0.5,
+   "detail": "About INR 713 left, spending about INR 1340 a day"
   },
   {
    "id": "whatsapp",
-   "name": "whatsapp",
+   "name": "WhatsApp wallet (autopilot, broadcasts, alerts)",
+   "unit": "INR",
+   "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
+   "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "check",
-   "left": null,
-   "burn_per_day": null,
-   "runway_days": null,
-   "detail": "check failed: TimeoutError",
-   "action": "",
-   "link": ""
+   "left": -2614,
+   "burn_per_day": 760,
+   "runway_days": -3.4,
+   "detail": "Estimate is INR -2614, below zero while sends still go through: enter the real balance in the inbox app"
   },
   {
    "id": "elevenlabs",
@@ -44,10 +45,10 @@
    "link": "https://elevenlabs.io/app/subscription",
    "action": "Buy extra credits or upgrade the ElevenLabs plan, or wait for the monthly reset",
    "status": "ok",
-   "left": 74082,
+   "left": 72574,
    "burn_per_day": 5000,
-   "runway_days": 14.8,
-   "detail": "74,082 credits left, resets 2026-12-16 11:59 IST"
+   "runway_days": 14.5,
+   "detail": "72,574 credits left, resets 2026-12-16 11:59 IST"
   },
   {
    "id": "apify",
