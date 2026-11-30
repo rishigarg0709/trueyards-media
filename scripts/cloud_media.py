@@ -40,8 +40,10 @@ def voices(t):
 PRO, FLASH = "gemini-3-pro-image", "gemini-3.1-flash-image"
 
 def pick_model(i):
+    # Rishi, 30 Nov 2026 21:19 ("yes, all images on Pro"): every image on Gemini 3 Pro at 2K (Directive D87).
+    # Replaces the 18 Nov Pro/Flash split (D8), whose Flash shots at 1K looked soft. Flash only when a job asks for it.
     if i.get("model"): return i["model"]  # an explicit per-image model always wins
-    return PRO if i.get("hero") or re.search(r"(-1|cover|hook)$", str(i.get("name", ""))) else FLASH
+    return PRO
 
 def _spend(n, model, mode):
     """Count paid Gemini images so scripts/balances.py can estimate credit left (ops/gemini_spend.jsonl)."""
