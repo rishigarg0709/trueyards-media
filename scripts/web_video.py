@@ -54,7 +54,29 @@ def veo(t):
         f.write(json.dumps({"at": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()), "model": model, "seconds": params.get("durationSeconds", 8), "by": t.get("by", "")}) + "\n")
     return f"video ok {len(data)} bytes"
 
-KINDS = {"list": list_models, "veo": veo}
+
+def omni(t):
+    """30 Nov 2026 (cos): Gemini Omni video from a start image through generateContent. Saves the first video part."""
+    model = t.get("model", "gemini-omni-1.2-flash")
+    parts = [{"inlineData": {"data": _img(t["image"])["bytesBase64Encoded"], "mimeType": _img(t["image"])["mimeType"]}}, {"text": t["prompt"]}]
+    body = {"contents": [{"role": "user", "parts": parts}], "generationConfig": {"responseModalities": t.get("modalities", ["VIDEO"])}}
+    if t.get("video_config"): body["generationConfig"]["videoConfig"] = t["video_config"]
+    j = call(f"{BASE}/models/{model}:generateContent", body)
+    for c in j.get("candidates", []):
+        for part in (c.get("content") or {}).get("parts", []):
+            d = part.get("inlineData") or {}
+            if d.get("data") and "video" in d.get("mimeType", ""):
+                data = base64.b64decode(d["data"]); open(f"{OUT}/{t['name']}.mp4", "wb").write(data)
+                with open("ops/veo_spend.jsonl", "a") as f:
+                    f.write(json.dumps({"at": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()), "model": model, "by": t.get("by", ""), "usage": j.get("usageMetadata")}) + "\n")
+                return f"video ok {len(data)} bytes usage {json.dumps(j.get('usageMetadata'))[:200]}"
+            fd = part.get("fileData") or {}
+            if fd.get("fileUri"):
+                data = call(fd["fileUri"], method="GET", raw=True); open(f"{OUT}/{t['name']}.mp4", "wb").write(data)
+                return f"video ok (file) {len(data)} bytes usage {json.dumps(j.get('usageMetadata'))[:200]}"
+    return "no video: " + json.dumps(j)[:600]
+
+KINDS = {"list": list_models, "veo": veo, "omni": omni}
 for f in sorted(glob.glob("vjobs/*.json")):
     for t in json.load(open(f)):
         try: msg = KINDS[t["kind"]](t)
