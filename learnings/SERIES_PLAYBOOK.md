@@ -12,7 +12,7 @@ Every reel run and the nightly planner read this first. It overrides older slot,
 
 - No carousels (paused until 10,000 followers; they reach 10 to 21 accounts).
 - Number every episode. Continue the existing numbering of "Why India looks like this" (the 30 Nov metro reel was #13). "Before You Sign" and "India's Hidden Maps" start at #1. The series name and number appear on the first frame, the cover, caption line 1 and the closing line.
-- English, about 95% (a pinch of Hindi: one or two words per reel at most, never in the hook). Hinglish scripts are retired.
+- 100% English (Rishi, 30 Nov 23:14): no Hindi words at all, in the voice, captions or on screen. Hinglish scripts are retired.
 - If a run finishes before its publish time, wait until the publish time, then publish.
 
 ## What each series is
@@ -52,7 +52,7 @@ Read brand/rishi/VOICE.md first (voice settings, HeyGen settings, D83 and D86 ru
 3. Face audio: cut the FACE and SPLIT lines from the chosen take, join them with 0.6 s silences into one mp3, push it to drafts/<slug>/face-audio.mp3 in trueyards-media.
 4. HeyGen (connector): create_video_from_avatar with avatarId 9f9e0eef7b414086a8f5512bdb673183, audioUrl = the raw GitHub URL of face-audio.mp3, aspectRatio "9:16", resolution "1080p", engine {"type": "heygen-avatar-6"}, motionExpressiveness "less", motionPrompt from VOICE.md. Poll get_video until completed.
 5. Download: this container cannot reach HeyGen's file hosts. Push fetch/<date>-<slot>-avatar.txt with one line `<date>-<slot>-face <video_url>`; the fetch-images workflow saves it to library/avatar/<date>-<slot>-face.mp4. Pull and check its length matches the face audio (lag check: cross-correlate the audio; it was 0 on 30 Nov).
-6. Edit: follow drafts/avatar-pilot-2026-11-30/build2.py (three layouts, one caption system, captions at the seam on split, chest height on full face, centre on full visual; AI label "AI-assisted voice and avatar" on every frame). Captions and outro must be premium (D87); use the newest caption and outro templates in reels/_captions and reels/_outro when they exist.
+6. Edit: follow drafts/avatar-pilot-2026-11-30/build2.py (three layouts, one caption system, captions at the seam on split, chest height on full face, centre on full visual; no on-screen AI badges (Rishi, 30 Nov 23:14)). Captions and outro must be premium (D87); use the newest caption and outro templates in reels/_captions and reels/_outro when they exist.
 7. If HeyGen or the download fails twice, publish the same script as a faceless reel (Jessa voice) the normal way, and say so in log.md and the Activity row. Never post late by more than 2 hours for the face.
 
 ## Covers (one template per series, Rishi 30 Nov 2026)
@@ -73,3 +73,6 @@ Per reel: reach, skip rate, hold ratio, shares per 1,000 reach, saves per 1,000,
 - Profile: bio that names the series, and pins (best Why India Looks Like This, best Before You Sign, a real-face intro).
 - Two collabs a month with adjacent creators (architecture, city history, civil engineering pages), from 1,000 followers.
 - From 1,000 followers: Trial Reels to test hooks; Meta AI Hindi dubbing on the top English reels.
+
+## AI disclosure (Rishi, 30 Nov 23:14)
+No on-screen AI badges on any reel ("AI-assisted voice and avatar", "AI visualisation"). Disclosure stays where platforms ask for it: YouTube uploads set containsSyntheticMedia (scripts/social_ops.py does this), and every caption ends its source line with "AI-assisted video." Ask Rishi before removing that caption line too.
