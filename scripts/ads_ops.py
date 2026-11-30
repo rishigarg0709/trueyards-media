@@ -1137,6 +1137,33 @@ def op_region_report(req):
     return {"rows": rows, "error": err(r) if "error" in r else None}
 OPS["region_report"] = op_region_report
 
+def op_targeting_report(req):
+    """Read-only (30 Nov 2026, targeting audit): every ad set of the FIT campaigns with its live targeting, goal and
+    placements, plus spend and chats split by region, age, gender and placement. {"preset": "last_14d"}."""
+    pre = req.get("preset", "last_14d")
+    camps = [c for c in [find_campaign(), find_campaign_named(CFG.get("warm_campaign_name") or "")] if c]
+    out = {"campaigns": []}
+    for c in camps:
+        sets = _list(f"{c['id']}/adsets", "id,name,status,effective_status,daily_budget,optimization_goal,destination_type,billing_event,bid_strategy,targeting,promoted_object", 50)
+        for st in sets:
+            t = st.get("targeting") or {}
+            st["targeting"] = {k: t.get(k) for k in ("geo_locations", "excluded_geo_locations", "age_min", "age_max", "genders", "locales",
+                                 "flexible_spec", "exclusions", "custom_audiences", "excluded_custom_audiences", "publisher_platforms",
+                                 "facebook_positions", "instagram_positions", "messenger_positions", "audience_network_positions",
+                                 "device_platforms", "targeting_automation", "targeting_relaxation_types") if t.get(k) is not None}
+        cut = {}
+        for b in ("region", "age", "gender", "publisher_platform,platform_position"):
+            r = call(f"{c['id']}/insights", {"level": "adset", "date_preset": pre, "breakdowns": b, "limit": 500, "fields": "adset_name,spend,impressions,actions"})
+            rows = []
+            for row in r.get("data", []):
+                sp = float(row.get("spend", 0)); ch = conversations(row)
+                rows.append({"adset": row.get("adset_name"), **{k: row.get(k) for k in b.split(",")}, "spend": round(sp), "chats": ch,
+                             "per_chat": round(sp / ch) if ch else None, "impressions": int(row.get("impressions", 0))})
+            rows.sort(key=lambda x: -x["spend"]); cut[b] = rows if "error" not in r else err(r)
+        out["campaigns"].append({"name": c.get("name"), "id": c.get("id"), "adsets": sets, "breakdowns": cut})
+    return out
+OPS["targeting_report"] = op_targeting_report
+
 def op_insights(req):
     """{"preset": "last_14d", "level": "ad", "campaigns": "fit+warm"}: read-only reach, engagement and video watch by ad (aggregates only)."""
     def act(row, key, types=None):
