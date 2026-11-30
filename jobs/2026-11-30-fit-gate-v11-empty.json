@@ -1,0 +1,14 @@
+[
+ {
+  "kind": "image",
+  "name": "fitweb-gate-v11-empty",
+  "model": "gemini-3-pro-image",
+  "aspect": "16:9",
+  "size": "4K",
+  "keep_size": true,
+  "inputs": [
+   "jobs/refs/fit-gate/v10A-1920.jpg"
+  ],
+  "prompt": "Edit this image and keep everything else exactly the same: the camera, framing, scale-model style, all buildings, the gate, guard cabin, barrier, canopy and its lettering, both logos, roads, lane markings, trees, grass, flags, workers, forklifts, pallets and the soft warm light. Remove every vehicle that is on the roads: the container truck and the tipper truck in the gate lanes, every car on the main road, the small white car under the canopy, and the white container truck parked beside the warehouse on the right. Leave the two trucks parked at the factory loading docks on the left exactly as they are. Fill the removed areas with clean matching asphalt, lane markings and paving, so the gate lanes, the tree-lined road, the cross road and the main road are completely empty. The roller shutter dock on the right warehouse stays open with warm light and an empty dock apron. No other change, no new text, no watermark."
+ }
+]
