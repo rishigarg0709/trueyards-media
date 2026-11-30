@@ -8,8 +8,8 @@ const fs = require('fs'), path = require('path'), os = require('os');
 const { chromium } = require(process.env.PW || '/opt/npm-tools/node_modules/playwright');
 const SERIES = {
   why:  { name: "Why India Looks Like This", color: '#28C39D', ink: '#06120E', slot: 'Every evening · 6 pm', tint: 'rgba(6,10,12,' },
-  sign: { name: 'Before You Sign',          color: '#FFB547', ink: '#1A1003', slot: 'Every morning · 8:30 am', tint: 'rgba(12,9,5,' },
-  maps: { name: "India's Hidden Maps",      color: '#EFE2C4', ink: '#1B160C', slot: 'Every afternoon · 1:30 pm', tint: 'rgba(10,9,7,' },
+  sign: { name: 'Before You Sign',          color: '#FFD23F', ink: '#1A1400', slot: 'Every morning · 8:30 am', tint: 'rgba(12,9,5,' },
+  maps: { name: "India's Hidden Maps",      color: '#FF4B3E', ink: '#FFFFFF', slot: 'Every afternoon · 1:30 pm', tint: 'rgba(10,9,7,' },
 };
 (async () => {
   const [specF, out] = process.argv.slice(2);
@@ -29,13 +29,13 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0b0f14}
 .top{position:absolute;left:84px;top:288px;display:flex;align-items:center;gap:14px;color:#fff;font:34px IDX;letter-spacing:-.02em}
 .top img{width:56px;height:56px;border-radius:13px}.top b{color:#28C39D;font-weight:normal}
 .tag{position:absolute;left:84px;top:378px;display:flex;align-items:stretch;border-radius:14px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.28)}
-.tag .n{background:${C.color};color:${C.ink};font:28px PM;letter-spacing:.12em;text-transform:uppercase;padding:15px 20px 12px}
-.tag .e{background:#0b0f14;color:${C.color};font:28px PM;letter-spacing:.06em;padding:15px 18px 12px}
-h1{position:absolute;left:80px;width:920px;bottom:${1920 - 1530}px;color:#fff;font:112px/1.07 IDB;letter-spacing:-.022em;text-shadow:0 6px 30px rgba(0,0,0,.35)}
-mark{background:${C.color};color:${C.ink};padding:0 .14em .02em;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.foot{position:absolute;left:84px;right:84px;top:1580px;display:flex;align-items:center;gap:22px}
+.tag .n{background:${C.color};color:${C.ink};font:33px PM;letter-spacing:.12em;text-transform:uppercase;padding:15px 20px 12px}
+.tag .e{background:#0b0f14;color:${C.color};font:33px PM;letter-spacing:.06em;padding:15px 18px 12px}
+h1{position:absolute;left:80px;width:930px;bottom:${1920 - 1540}px;color:#fff;font:132px/1.04 IDB;letter-spacing:-.022em;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+mark{white-space:nowrap;background:${C.color};color:${C.ink};padding:0 .14em .02em;border-radius:14px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.foot{position:absolute;left:84px;right:84px;top:1590px;display:flex;align-items:center;gap:22px}
 .foot .bar{width:120px;height:8px;border-radius:4px;background:${C.color}}
-.foot .tx{font:22px PM;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.82)}
+.foot .tx{font:27px PM;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.82)}
 </style></head><body><div class="bg"></div><div class="sh"></div>
 <div class="top"><img src="file://${R}/library/brand/trueyards-icon.png"><span>True<b>Yards</b></span></div>
 <div class="tag"><div class="n">${C.name}</div><div class="e">#${S.ep}</div></div>

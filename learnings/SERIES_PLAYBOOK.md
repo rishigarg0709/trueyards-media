@@ -46,7 +46,7 @@ Read brand/rishi/VOICE.md first (voice settings, HeyGen settings, D83 and D86 ru
 ## Covers (one template per series, Rishi 30 Nov 2026)
 
 Every reel cover is made with `node scripts/reel/series_cover.cjs <spec.json> <out.jpg>` (replaces scripts/reel/cover.cjs for series reels). Spec: `{"series":"sign"|"maps"|"why","ep":N,"image":"/abs/path-4k.jpg","focus":"50% 40%","title":"Short hook with one <mark>key word</mark>"}`. It writes the 4K master and `<out>-ig.jpg` for Instagram, Facebook and Threads.
-- Same layout every time: TrueYards logo, series label with the episode number, a 2 to 3 line title, the series' daily slot at the bottom. Colours: Before You Sign amber, India's Hidden Maps cream, Why India Looks Like This teal. Never change the colours, fonts or positions.
+- Same layout every time: TrueYards logo, series label with the episode number, a 2 to 4 line title, the series' daily slot at the bottom. Colours (Rishi, 30 Nov 22:09): Before You Sign yellow, India's Hidden Maps red, Why India Looks Like This teal. Never change the colours, fonts or positions.
 - Title: the hook, at most about 9 words, one `<mark>` on the number or key word. Use the reel's strongest real photo or hero image with clear sky or space at the top.
 - Look at the cover at full size and as a small grid tile (3:4 crop from y 240 to 1680) before publishing; if the script prints WARN, shorten the title.
 - Highlight covers for the profile: brand/profile/series/highlight-{start,sign,maps,why}.jpg.
