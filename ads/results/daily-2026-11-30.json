@@ -1,0 +1,284 @@
+{
+ "op": "daily",
+ "ran_at": "2026-11-30T04:37:36.485053Z",
+ "result": {
+  "date": "2026-11-30",
+  "dry_run": false,
+  "actions": [
+   "FIT W - Warm-up before WhatsApp: targeting 1 audience(s)",
+   "FIT R - Reminder after WhatsApp: targeting 8 audience(s)",
+   "FIT U - Unreachable on WhatsApp: targeting 1 audience(s)",
+   "Budget FIT R - Reminder after WhatsApp: INR 100 -> 50 (planner)",
+   "Budget FIT U - Unreachable on WhatsApp: INR 100 -> 50 (planner)",
+   "Moved INR 20/day from FIT R - Reminder after WhatsApp (INR n/a per result) to FIT P - Advantage+ prospecting, NCR and Haryana belts (INR 47 per result). Daily total unchanged."
+  ],
+  "flags": [
+   "U12 reel A1: factory ka address: 7-day frequency 3.2, creative fatigue, replace it this week",
+   "U10 reel Hinglish HQ: mil gaya: 7-day frequency 3.1, creative fatigue, replace it this week",
+   "2 fresh creatives due this week (FIT creative studio, HRERA top right), then an add_ads request."
+  ],
+  "campaign_status": "ACTIVE",
+  "spend_month_inr": 6811.21,
+  "spend_yesterday_inr": 1070.06,
+  "daily_budget_total_inr": 820.0,
+  "monthly_cap_inr": 42000,
+  "lead_data": "joined from the bot's lead records (per ad id)",
+  "lift": {
+   "wd": 191,
+   "wl": 5,
+   "cd": 207,
+   "cl": 5,
+   "waves": 2,
+   "lift": 1.03,
+   "rawLift": 1.08
+  },
+  "waves": 9,
+  "ads": [
+   {
+    "ad": "U10b reel Hinglish: mil gayi",
+    "status": "ACTIVE",
+    "spend_yday": 13.62,
+    "conv_yday": 0,
+    "spend_life": 17.66,
+    "conv_life": 0,
+    "cpc_life": null,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 2.833333,
+    "ctr_7d": 0.0
+   },
+   {
+    "ad": "U12 reel A1: factory ka address",
+    "status": "ACTIVE",
+    "spend_yday": 9.39,
+    "conv_yday": 0,
+    "spend_life": 12.38,
+    "conv_life": 0,
+    "cpc_life": null,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 3.166667,
+    "ctr_7d": 0.0
+   },
+   {
+    "ad": "U10 reel Hinglish HQ: mil gaya",
+    "status": "ACTIVE",
+    "spend_yday": 42.67,
+    "conv_yday": 0,
+    "spend_life": 68.02,
+    "conv_life": 0,
+    "cpc_life": null,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 3.057143,
+    "ctr_7d": 0.934579
+   },
+   {
+    "ad": "R12 reel A1: factory ka address",
+    "status": "ACTIVE",
+    "spend_yday": 25.33,
+    "conv_yday": 0,
+    "spend_life": 36.35,
+    "conv_life": 0,
+    "cpc_life": null,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 1.816667,
+    "ctr_7d": 0.0
+   },
+   {
+    "ad": "R10b reel Hinglish: mil gayi",
+    "status": "ACTIVE",
+    "spend_yday": 15.29,
+    "conv_yday": 0,
+    "spend_life": 35.99,
+    "conv_life": 0,
+    "cpc_life": null,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 1.652174,
+    "ctr_7d": 0.0
+   },
+   {
+    "ad": "R10 reel Hinglish HQ: mil gaya",
+    "status": "ACTIVE",
+    "spend_yday": 81.34,
+    "conv_yday": 1,
+    "spend_life": 116.06,
+    "conv_life": 1,
+    "cpc_life": 116,
+    "qualified": 0,
+    "visit_planned": 0,
+    "visit_done": 0,
+    "freq_7d": 2.145631,
+    "ctr_7d": 0.452489
+   },
+   {
+    "ad": "P10b reel Hinglish: mil gayi",
+    "status": "ACTIVE",
+    "spend_yday": 34.25,
+    "conv_yday": 1,
+    "spend_life": 74.69,
+    "conv_life": 1,
+    "cpc_life": 75,
+    "qualified": 0,
+    "visit_planned": 0,
+    "visit_done": 0,
+    "freq_7d": 1.478873,
+    "ctr_7d": 1.190476
+   },
+   {
+    "ad": "P8 reel voiceover Hinglish: mil gaya",
+    "status": "PAUSED",
+    "spend_yday": 0.0,
+    "conv_yday": 0,
+    "spend_life": 3.31,
+    "conv_life": 1,
+    "cpc_life": 3,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 0.0,
+    "ctr_7d": 0.0
+   },
+   {
+    "ad": "P10 reel Hinglish HQ: mil gaya",
+    "status": "ACTIVE",
+    "spend_yday": 21.24,
+    "conv_yday": 0,
+    "spend_life": 3481.42,
+    "conv_life": 43,
+    "cpc_life": 81,
+    "qualified": 28,
+    "visit_planned": 3,
+    "visit_done": 0,
+    "freq_7d": 1.889726,
+    "ctr_7d": 1.794128
+   },
+   {
+    "ad": "P9 reel 3 things: planned industrial plot",
+    "status": "PAUSED",
+    "spend_yday": 0.0,
+    "conv_yday": 0,
+    "spend_life": 0.84,
+    "conv_life": 1,
+    "cpc_life": 1,
+    "qualified": 0,
+    "visit_planned": 0,
+    "visit_done": 0,
+    "freq_7d": 0.0,
+    "ctr_7d": 0.0
+   },
+   {
+    "ad": "P12 reel A1: factory ka address",
+    "status": "ACTIVE",
+    "spend_yday": 826.93,
+    "conv_yday": 17,
+    "spend_life": 1670.28,
+    "conv_life": 41,
+    "cpc_life": 41,
+    "qualified": 8,
+    "visit_planned": 0,
+    "visit_done": 0,
+    "freq_7d": 1.737258,
+    "ctr_7d": 1.320229
+   },
+   {
+    "ad": "P11 reel 3 things HQ",
+    "status": "PAUSED",
+    "spend_yday": 0.0,
+    "conv_yday": 0,
+    "spend_life": 229.92,
+    "conv_life": 4,
+    "cpc_life": 57,
+    "qualified": 2,
+    "visit_planned": 0,
+    "visit_done": 0,
+    "freq_7d": 1.549206,
+    "ctr_7d": 0.717213
+   }
+  ],
+  "meta_cost_per_chat": 62,
+  "meta_ramp": "Meta ramp: INR 1020/day toward 1020 (at target)",
+  "plan": "planner 2026-11-28: Meta INR 1020/day (all tactics active)",
+  "tester": {
+   "U10b reel Hinglish: mil gayi": {
+    "spend": 18,
+    "results": 0,
+    "metric": "qualified",
+    "p_best": 0.355
+   },
+   "U12 reel A1: factory ka address": {
+    "spend": 12,
+    "results": 0,
+    "metric": "qualified",
+    "p_best": 0.351
+   },
+   "U10 reel Hinglish HQ: mil gaya": {
+    "spend": 68,
+    "results": 0,
+    "metric": "qualified",
+    "p_best": 0.293
+   },
+   "R12 reel A1: factory ka address": {
+    "spend": 36,
+    "results": 0,
+    "metric": "qualified",
+    "p_best": 0.368
+   },
+   "R10b reel Hinglish: mil gayi": {
+    "spend": 36,
+    "results": 0,
+    "metric": "qualified",
+    "p_best": 0.354
+   },
+   "R10 reel Hinglish HQ: mil gaya": {
+    "spend": 116,
+    "results": 0,
+    "metric": "qualified",
+    "p_best": 0.278
+   },
+   "P10b reel Hinglish: mil gayi": {
+    "spend": 75,
+    "results": 0,
+    "metric": "qualified",
+    "p_best": 0.035
+   },
+   "P10 reel Hinglish HQ: mil gaya": {
+    "spend": 3481,
+    "results": 28,
+    "metric": "qualified",
+    "p_best": 0.899
+   },
+   "P12 reel A1: factory ka address": {
+    "spend": 1670,
+    "results": 8,
+    "metric": "qualified",
+    "p_best": 0.067
+   },
+   "W10 reel Hinglish HQ: mil gaya": {
+    "spend": 0,
+    "results": 0,
+    "metric": "qualified",
+    "p_best": 0.34
+   },
+   "W12 reel A1: factory ka address": {
+    "spend": 0,
+    "results": 0,
+    "metric": "qualified",
+    "p_best": 0.32
+   },
+   "W10b reel Hinglish: mil gayi": {
+    "spend": 0,
+    "results": 0,
+    "metric": "qualified",
+    "p_best": 0.34
+   }
+  }
+ }
+}
