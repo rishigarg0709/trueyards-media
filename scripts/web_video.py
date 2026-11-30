@@ -63,7 +63,7 @@ def omni(t):
             "generation_config": {"video_config": {"task": "image_to_video"}},
             "response_format": {"type": "video", "aspect_ratio": t.get("aspect", "16:9"), "resolution": t.get("resolution", "720p")},
             "background": False, "store": False, "stream": False}
-    if t.get("uri"): body["response_format"]["delivery"] = "uri"
+    if t.get("uri"): body["response_format"]["delivery"] = "uri"; body["store"] = True
     j = call(f"{BASE}/interactions", body)
     for st in j.get("steps", []):
         if st.get("type") != "model_output": continue
