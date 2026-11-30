@@ -195,3 +195,19 @@ Active after this run: spread ad sets Balcony grill (ad 120255814288050547) and 
 | Dharavi #1, Gold or property | 62 to 70 h | 134 to 171 | 59 to 63% | | 0 | Dharavi YT 220 | Not candidates |
 | Lane carousels #3, #6 | | 12 to 14 | | | 0 | Threads p86, p56 | Reels only |
 | Forteasia project reel | | | | | | | Never boost |
+
+## 2026-11-30 (pull 05:28 UTC)
+Running (spread, since 30 Nov 02:02 IST, D82): refuge floor and wires. All-India TrueYards Follow paused (D60). Eligible = D61 lane reel, 24 h to 10 days old, skip under 45%.
+
+| Post | Age | Reach (organic) | Skip | Hold | Sends per 1,000 | Other platforms | Status |
+|---|---|---|---|---|---|---|---|
+| #10 side wall never painted (17920444323541872) | 14 h | 1,408 | 31.3% | 47.7% | 0 (2 saves) | YT 1,046 (p100), Threads p87, X p90 | Eligible from 30 Nov 20:34 IST; first pick for the 1 Dec rotation |
+| #4 Mumbai refuge floor (17954290689055853) | 63 h | 1,081 | 40.0% | 40.8% | 2.8 | YT 168, FB p72 | RUNNING since 30 Nov 02:02 (ad 120255870961970547); post 10 days old on 7 Dec |
+| #7 poles buried in wires (18184576609449897) | 39 h | 1,093 | 44.9% | 38.9% | 5.5 | X p92, YT 145 | RUNNING since 30 Nov 02:02 (ad 120255870962990547); closest to the 45% line, first to swap for side wall |
+| Every Indian balcony has an iron grill (18114493301598863) | 135 h | 879 | 38.4% | 52.5% | 1.1 | YT p41 | Ran 26 to 30 Nov; post 10 days old on 4 Dec |
+| Chandigarh no Sector 13 (18038784548709035) | 142 h | 1,049 | 38.9% | 21.0% | 1.0 | X p97 | Ran 26 to 30 Nov; post 10 days old on 4 Dec |
+| #8 Delhi homes never registered (18110440628193706) | 21 h | 138 | 47.5% | 20.4% | 0 | Threads 3 engagements | Not eligible (skip over 45%) |
+| #5 half-built towers (18130011136896642) | 45 h | 272 | 48.1% | 22.3% | 0 | | Not eligible (skip over 45%) |
+| Mumbai no-OC (17970572490219322) | 137 h | 158 | 41.8% | 27.5% | 25.3 | | Not a lane reel (D61) |
+| Lane carousels #3, #6, #9 | | 10 to 15 | | | 0 | Threads p82 to p85 | Reels only |
+| Forteasia project reel (18099738566652487) | | | | | | | Never boost (Forteasia) |
