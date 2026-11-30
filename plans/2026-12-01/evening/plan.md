@@ -1,6 +1,7 @@
 # 2026-12-01 evening: Why India Looks Like This #14
 
 > Organic chat, 30 Nov 23:15 (Rishi): the spoken last line is now exactly "Follow TrueYards for more such content about real estate." The next episode is NOT voiced; it shows only on the animated follow card. Apply learnings/SERIES_PLAYBOOK.md "Hook rules" if the hook below can be made stronger without changing the facts.
+> Rishi, 30 Nov 23:14: 100% English (drop any Hindi word such as "na"), and NO on-screen AI badges or "AI visualisation" labels; the caption source line ends with "AI-assisted video." only.
 
 > Batch check (nightly planner, 22:40 IST): the prep-2026-12-01 batch submit and the stock photo fetch were NOT yet confirmed (cloud-media and fetch-images runs still in progress after 6 minutes, no failure seen). Daytime run: first look for batches/pending/prep-2026-12-01.json, library/media/2026-12-01-evening-*.png and library/stock/d1201*; if the images are missing, generate them the normal way from the prompts in jobs/prep-2026-12-01.json, and fetch the photos in fetch/2026-12-01.txt.
 
