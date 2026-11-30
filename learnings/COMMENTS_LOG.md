@@ -18,3 +18,5 @@ Every handled comment: date | platform | comment id | gist | action | reply
 - 2026-11-28 | Threads | 18099398243657618 | @eauctionhunt: thanks for clarifying homes-first order, will watch the timeline | replied | "Thank you for reading so closely, glad it helped!"
 - 2026-11-29 12:22 UTC run: Instagram 0, Facebook 0, YouTube 0 new; Threads 1 new on Delhi colonies post (18183601972437109).
 - 2026-11-29 | Threads | 18076153844491709 | @eauctionhunt (Hinglish): only about 40,000 deeds for 1,731 colonies is slow, is there a time-bound scheme? | replied (reply 18041973575889780) | "Iske liye DDA ki PM-UDAY scheme chal rahi hai, latest status DDA ki official website par milta hai."
+- 2026-11-30 12:28 UTC run: Instagram 0, Facebook 0, YouTube 0 new; Threads 1 new on 13th floor post (18122803912785115).
+- 2026-11-30 | Threads | 17892396510689050 | @eauctionhunt: would live on 13 if cheaper, does the 13th floor discount show up in resale? | replied | "Good question! No official data tracks it, so recent sale prices in that tower are the best guide."
