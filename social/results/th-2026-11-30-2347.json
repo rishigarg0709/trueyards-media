@@ -1,0 +1,61 @@
+{
+ "op": "threads_comments",
+ "ran_at": "2026-11-30T18:46:29.784969Z",
+ "result": {
+  "username": "trueyards.in",
+  "comments": [
+   {
+    "id": "17892396510689050",
+    "is_reply_owned_by_me": false,
+    "text": "Honestly I'd happily live on 13 if the price is lower. Lift buttons skipping 13 never made sense to me. Does the discount on 13th floor flats actually show up in resale?",
+    "timestamp": "2026-11-30T12:15:49+0000",
+    "username": "eauctionhunt",
+    "replied_to": {
+     "id": "18122803912785115"
+    },
+    "post_id": "18122803912785115",
+    "post_text": "We kept noticing lifts in Indian towers that jump from 12 to 14. Turns out the 13th floor is right there, just renamed, ",
+    "permalink": "https://www.threads.com/@trueyards.in/post/DgW9HzlJVhP"
+   },
+   {
+    "id": "18063094901802044",
+    "is_reply_owned_by_me": true,
+    "text": "Good question! No official data tracks it, so recent sale prices in that tower are the best guide.",
+    "timestamp": "2026-11-30T12:35:08+0000",
+    "username": "trueyards.in",
+    "replied_to": {
+     "id": "17892396510689050"
+    },
+    "post_id": "18122803912785115",
+    "post_text": "We kept noticing lifts in Indian towers that jump from 12 to 14. Turns out the 13th floor is right there, just renamed, ",
+    "permalink": "https://www.threads.com/@trueyards.in/post/DgW9HzlJVhP"
+   },
+   {
+    "id": "18076153844491709",
+    "is_reply_owned_by_me": false,
+    "text": "1,731 colonies and only about 40,000 deeds issued is a slow pace. Papers ke bina loan aur resale dono mushkil ho jaate hain. Kya iske liye koi time-bound scheme chal rahi hai, kisi ko pata hai?",
+    "timestamp": "2026-11-29T12:06:28+0000",
+    "username": "eauctionhunt",
+    "replied_to": {
+     "id": "18183601972437109"
+    },
+    "post_id": "18183601972437109",
+    "post_text": "We looked up why so many pakka houses in Delhi still don't have proper papers. 1,731 colonies, about 40 lakh people, and",
+    "permalink": "https://www.threads.com/@trueyards.in/post/DgUaL3Dhpmc"
+   },
+   {
+    "id": "18041973575889780",
+    "is_reply_owned_by_me": true,
+    "text": "Iske liye DDA ki PM-UDAY scheme chal rahi hai, latest status DDA ki official website par milta hai.",
+    "timestamp": "2026-11-29T12:37:01+0000",
+    "username": "trueyards.in",
+    "replied_to": {
+     "id": "18076153844491709"
+    },
+    "post_id": "18183601972437109",
+    "post_text": "We looked up why so many pakka houses in Delhi still don't have proper papers. 1,731 colonies, about 40 lakh people, and",
+    "permalink": "https://www.threads.com/@trueyards.in/post/DgUaL3Dhpmc"
+   }
+  ]
+ }
+}
