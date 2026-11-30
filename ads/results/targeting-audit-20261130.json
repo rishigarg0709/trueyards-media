@@ -1,0 +1,1262 @@
+{
+ "op": "targeting_report",
+ "ran_at": "2026-11-30T11:38:14.617805Z",
+ "result": {
+  "campaigns": [
+   {
+    "name": "FIT CTWA Leads v2",
+    "id": "120255645738970547",
+    "adsets": [
+     {
+      "id": "120255647397480547",
+      "name": "FIT U - Unreachable on WhatsApp",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "daily_budget": "10000",
+      "optimization_goal": "CONVERSATIONS",
+      "destination_type": "WHATSAPP",
+      "billing_event": "IMPRESSIONS",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "targeting": {
+       "geo_locations": {
+        "countries": [
+         "IN"
+        ],
+        "location_types": [
+         "frequently_in",
+         "home",
+         "recent"
+        ]
+       },
+       "age_min": 25,
+       "age_max": 65,
+       "custom_audiences": [
+        {
+         "id": "120255688930030547",
+         "name": "FITU|unreachable"
+        }
+       ],
+       "excluded_custom_audiences": [
+        {
+         "id": "120255688929480547",
+         "name": "FIT exclude: not interested or opted out"
+        },
+        {
+         "id": "120255688929790547",
+         "name": "FIT exclude: visit planned or done"
+        }
+       ],
+       "publisher_platforms": [
+        "facebook",
+        "instagram"
+       ],
+       "targeting_automation": {
+        "advantage_audience": 0
+       }
+      },
+      "promoted_object": {
+       "page_id": "1161377287055094",
+       "smart_pse_enabled": false
+      }
+     },
+     {
+      "id": "120255647304890547",
+      "name": "FIT R - Reminder after WhatsApp",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "daily_budget": "10000",
+      "optimization_goal": "CONVERSATIONS",
+      "destination_type": "WHATSAPP",
+      "billing_event": "IMPRESSIONS",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "targeting": {
+       "geo_locations": {
+        "countries": [
+         "IN"
+        ],
+        "location_types": [
+         "frequently_in",
+         "home",
+         "recent"
+        ]
+       },
+       "age_min": 25,
+       "age_max": 65,
+       "custom_audiences": [
+        {
+         "id": "120255688927380547",
+         "name": "FITW|W.elec.lo|2026-11-22"
+        },
+        {
+         "id": "120255688928160547",
+         "name": "FITW|O.elec.lo|2026-11-23"
+        },
+        {
+         "id": "120255709712540547",
+         "name": "FITW|D.oth.mid|2026-11-24"
+        },
+        {
+         "id": "120255723985170547",
+         "name": "FITW|O.chem.lo|2026-11-25"
+        },
+        {
+         "id": "120255737212770547",
+         "name": "FITW|O.eng.lo|2026-11-26"
+        },
+        {
+         "id": "120255755504570547",
+         "name": "FITW|D.eng.lo|2026-11-27"
+        },
+        {
+         "id": "120255777173520547",
+         "name": "FITW|O.oth.mid|2026-11-28"
+        },
+        {
+         "id": "120255818798570547",
+         "name": "FITW|W.trd.lo|2026-11-30"
+        }
+       ],
+       "excluded_custom_audiences": [
+        {
+         "id": "120255688929480547",
+         "name": "FIT exclude: not interested or opted out"
+        },
+        {
+         "id": "120255688929790547",
+         "name": "FIT exclude: visit planned or done"
+        }
+       ],
+       "publisher_platforms": [
+        "facebook",
+        "instagram"
+       ],
+       "targeting_automation": {
+        "advantage_audience": 0
+       }
+      },
+      "promoted_object": {
+       "page_id": "1161377287055094",
+       "smart_pse_enabled": false
+      }
+     },
+     {
+      "id": "120255645739620547",
+      "name": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "daily_budget": "64000",
+      "optimization_goal": "CONVERSATIONS",
+      "destination_type": "WHATSAPP",
+      "billing_event": "IMPRESSIONS",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "targeting": {
+       "geo_locations": {
+        "cities": [
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1017312",
+          "name": "Bahadurgarh",
+          "radius": 17,
+          "region": "Haryana",
+          "region_id": "1730"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1019700",
+          "name": "Bhiwani",
+          "radius": 20,
+          "region": "Haryana",
+          "region_id": "1730"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1021349",
+          "name": "Charkhi Dadri",
+          "radius": 17,
+          "region": "Haryana",
+          "region_id": "1730"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1024627",
+          "name": "Faridabad",
+          "radius": 20,
+          "region": "Haryana",
+          "region_id": "1730"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1025436",
+          "name": "Ghaziabad",
+          "radius": 17,
+          "region": "Uttar Pradesh",
+          "region_id": "1754"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1026298",
+          "name": "Gurgaon",
+          "radius": 25,
+          "region": "Maharashtra",
+          "region_id": "1735"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1027034",
+          "name": "Hisar",
+          "radius": 25,
+          "region": "Haryana",
+          "region_id": "1730"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1028177",
+          "name": "Jhajjar",
+          "radius": 17,
+          "region": "Haryana",
+          "region_id": "1730"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1028355",
+          "name": "Jind",
+          "radius": 20,
+          "region": "Haryana",
+          "region_id": "1730"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1038394",
+          "name": "Panipat",
+          "radius": 20,
+          "region": "Haryana",
+          "region_id": "1730"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1041296",
+          "name": "Rohtak",
+          "radius": 25,
+          "region": "Haryana",
+          "region_id": "1730"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "1044013",
+          "name": "Sonipat",
+          "radius": 20,
+          "region": "Haryana",
+          "region_id": "1730"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "2678292",
+          "name": "Noida",
+          "radius": 20,
+          "region": "Uttar Pradesh",
+          "region_id": "1754"
+         },
+         {
+          "country": "IN",
+          "distance_unit": "kilometer",
+          "key": "2727942",
+          "name": "New Delhi",
+          "radius": 30,
+          "region": "Delhi",
+          "region_id": "1728"
+         }
+        ],
+        "location_types": [
+         "frequently_in",
+         "home",
+         "recent"
+        ]
+       },
+       "age_min": 25,
+       "age_max": 65,
+       "flexible_spec": [
+        {
+         "interests": [
+          {
+           "id": "6002884511422",
+           "name": "Small business (business and finance)"
+          },
+          {
+           "id": "6002947589355",
+           "name": "Supply chain management (business and finance)"
+          },
+          {
+           "id": "6003012400881",
+           "name": "Factory (manufacturing)"
+          },
+          {
+           "id": "6003253278111",
+           "name": "Warehouse (industry)"
+          },
+          {
+           "id": "6003371567474",
+           "name": "Entrepreneurship (business and finance)"
+          },
+          {
+           "id": "6003374398954",
+           "name": "Manufacturing (industry)"
+          },
+          {
+           "id": "6003531058863",
+           "name": "Logistics (business and finance)"
+          },
+          {
+           "id": "6003698591713",
+           "name": "industrial engineering (engineering)"
+          }
+         ],
+         "behaviors": [
+          {
+           "id": "6002714898572",
+           "name": "Small business owners"
+          }
+         ]
+        }
+       ],
+       "excluded_custom_audiences": [
+        {
+         "id": "120255688929480547",
+         "name": "FIT exclude: not interested or opted out"
+        },
+        {
+         "id": "120255688929790547",
+         "name": "FIT exclude: visit planned or done"
+        }
+       ],
+       "publisher_platforms": [
+        "facebook",
+        "instagram"
+       ],
+       "targeting_automation": {
+        "advantage_audience": 1
+       }
+      },
+      "promoted_object": {
+       "page_id": "1161377287055094",
+       "smart_pse_enabled": false,
+       "whatsapp_phone_number": "919220607264"
+      }
+     }
+    ],
+    "breakdowns": {
+     "region": [
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "region": "Haryana",
+       "spend": 2603,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 23615
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "region": "Delhi",
+       "spend": 2452,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 10511
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Delhi",
+       "spend": 457,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 1177
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "region": "Uttar Pradesh",
+       "spend": 267,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 1079
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Haryana",
+       "spend": 229,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 831
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "region": "Haryana",
+       "spend": 203,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 677
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "region": "Delhi",
+       "spend": 190,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 242
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Uttar Pradesh",
+       "spend": 35,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 122
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Madhya Pradesh",
+       "spend": 8,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 25
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "region": "Odisha",
+       "spend": 6,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 2
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Himachal Pradesh",
+       "spend": 5,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 8
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Maharashtra",
+       "spend": 4,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 5
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "region": "Madhya Pradesh",
+       "spend": 4,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 19
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "region": "Punjab region",
+       "spend": 4,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 28
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "region": "Maharashtra",
+       "spend": 3,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 24
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Karnataka",
+       "spend": 3,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 2
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Telangana",
+       "spend": 3,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 21
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "region": "Maharashtra",
+       "spend": 3,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 34
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Punjab region",
+       "spend": 2,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 13
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Rajasthan",
+       "spend": 2,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 18
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Tamil Nadu",
+       "spend": 2,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 16
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "region": "Goa",
+       "spend": 1,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 4
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "region": "Karnataka",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 3
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "region": "Rajasthan",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 4
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "region": "Uttar Pradesh",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 3
+      }
+     ],
+     "age": [
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "age": "35-44",
+       "spend": 1514,
+       "chats": 27,
+       "per_chat": 56,
+       "impressions": 11218
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "age": "25-34",
+       "spend": 1341,
+       "chats": 26,
+       "per_chat": 52,
+       "impressions": 12269
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "age": "45-54",
+       "spend": 1233,
+       "chats": 21,
+       "per_chat": 59,
+       "impressions": 7030
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "age": "55-64",
+       "spend": 917,
+       "chats": 10,
+       "per_chat": 92,
+       "impressions": 3547
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "age": "25-34",
+       "spend": 408,
+       "chats": 1,
+       "per_chat": 408,
+       "impressions": 1208
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "age": "65+",
+       "spend": 320,
+       "chats": 5,
+       "per_chat": 64,
+       "impressions": 1164
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "age": "35-44",
+       "spend": 259,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 725
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "age": "25-34",
+       "spend": 203,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 485
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "age": "35-44",
+       "spend": 141,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 350
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "age": "45-54",
+       "spend": 54,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 234
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "age": "45-54",
+       "spend": 53,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 120
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "age": "55-64",
+       "spend": 29,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 73
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "age": "55-64",
+       "spend": 7,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 52
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "age": "65+",
+       "spend": 6,
+       "chats": 1,
+       "per_chat": 6,
+       "impressions": 5
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "age": "Unknown",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 1
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "age": "65+",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 2
+      }
+     ],
+     "gender": [
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "gender": "male",
+       "spend": 5050,
+       "chats": 86,
+       "per_chat": 59,
+       "impressions": 33505
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "gender": "male",
+       "spend": 701,
+       "chats": 1,
+       "per_chat": 701,
+       "impressions": 2080
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "gender": "male",
+       "spend": 406,
+       "chats": 1,
+       "per_chat": 406,
+       "impressions": 911
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "gender": "female",
+       "spend": 255,
+       "chats": 3,
+       "per_chat": 85,
+       "impressions": 1625
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "gender": "female",
+       "spend": 50,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 162
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "gender": "unknown",
+       "spend": 19,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 99
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "gender": "female",
+       "spend": 5,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 101
+      }
+     ],
+     "publisher_platform,platform_position": [
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "facebook",
+       "platform_position": "facebook_reels",
+       "spend": 2203,
+       "chats": 37,
+       "per_chat": 60,
+       "impressions": 14583
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "instagram",
+       "platform_position": "instagram_reels",
+       "spend": 1183,
+       "chats": 18,
+       "per_chat": 66,
+       "impressions": 10460
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "facebook",
+       "platform_position": "feed",
+       "spend": 898,
+       "chats": 13,
+       "per_chat": 69,
+       "impressions": 4625
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "instagram",
+       "platform_position": "feed",
+       "spend": 850,
+       "chats": 15,
+       "per_chat": 57,
+       "impressions": 4695
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "publisher_platform": "instagram",
+       "platform_position": "instagram_reels",
+       "spend": 196,
+       "chats": 1,
+       "per_chat": 196,
+       "impressions": 833
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "publisher_platform": "instagram",
+       "platform_position": "feed",
+       "spend": 187,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 593
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "feed",
+       "spend": 179,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 524
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "publisher_platform": "instagram",
+       "platform_position": "instagram_stories",
+       "spend": 126,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 132
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "feed",
+       "spend": 126,
+       "chats": 1,
+       "per_chat": 126,
+       "impressions": 335
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "publisher_platform": "instagram",
+       "platform_position": "feed",
+       "spend": 117,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 241
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "facebook",
+       "platform_position": "instream_video",
+       "spend": 111,
+       "chats": 6,
+       "per_chat": 18,
+       "impressions": 575
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "publisher_platform": "instagram",
+       "platform_position": "instagram_reels",
+       "spend": 83,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 242
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "facebook_reels",
+       "spend": 55,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 147
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "facebook_reels",
+       "spend": 50,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 104
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "instagram",
+       "platform_position": "instagram_stories",
+       "spend": 49,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 143
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "publisher_platform": "instagram",
+       "platform_position": "instagram_stories",
+       "spend": 35,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 88
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "facebook",
+       "platform_position": "facebook_stories",
+       "spend": 24,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 62
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "instream_video",
+       "spend": 5,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 9
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "facebook",
+       "platform_position": "facebook_profile_feed",
+       "spend": 3,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 24
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "facebook_stories",
+       "spend": 2,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 2
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "facebook",
+       "platform_position": "marketplace",
+       "spend": 1,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 16
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "facebook",
+       "platform_position": "search",
+       "spend": 1,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 5
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "instagram",
+       "platform_position": "instagram_explore_grid_home",
+       "spend": 1,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 40
+      },
+      {
+       "adset": "FIT U - Unreachable on WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "instream_video",
+       "spend": 1,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 2
+      },
+      {
+       "adset": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+       "publisher_platform": "unknown",
+       "platform_position": "unknown",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 1
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "facebook_notification",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 1
+      },
+      {
+       "adset": "FIT R - Reminder after WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "facebook_profile_feed",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 1
+      }
+     ]
+    }
+   },
+   {
+    "name": "FIT Warm v1",
+    "id": "120255647260270547",
+    "adsets": [
+     {
+      "id": "120255647446550547",
+      "name": "FIT W - Warm-up before WhatsApp",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "daily_budget": "30000",
+      "optimization_goal": "REACH",
+      "destination_type": "UNDEFINED",
+      "billing_event": "IMPRESSIONS",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "targeting": {
+       "geo_locations": {
+        "countries": [
+         "IN"
+        ],
+        "location_types": [
+         "home",
+         "recent"
+        ]
+       },
+       "age_min": 25,
+       "age_max": 65,
+       "custom_audiences": [
+        {
+         "id": "120255839297700547",
+         "name": "FITW|N.eng.mid|2026-12-01"
+        }
+       ],
+       "excluded_custom_audiences": [
+        {
+         "id": "120255688929480547",
+         "name": "FIT exclude: not interested or opted out"
+        },
+        {
+         "id": "120255688929790547",
+         "name": "FIT exclude: visit planned or done"
+        }
+       ],
+       "publisher_platforms": [
+        "facebook",
+        "instagram"
+       ],
+       "targeting_automation": {
+        "advantage_audience": 0
+       }
+      }
+     }
+    ],
+    "breakdowns": {
+     "region": [
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "region": "Delhi",
+       "spend": 86,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 241
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "region": "Haryana",
+       "spend": 7,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 39
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "region": "Uttar Pradesh",
+       "spend": 3,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 12
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "region": "Gujarat",
+       "spend": 1,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 2
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "region": "Rajasthan",
+       "spend": 1,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 2
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "region": "Bihar",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 1
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "region": "Chhattisgarh",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 1
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "region": "Maharashtra",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 1
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "region": "Punjab region",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 1
+      }
+     ],
+     "age": [
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "age": "35-44",
+       "spend": 37,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 97
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "age": "25-34",
+       "spend": 33,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 120
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "age": "45-54",
+       "spend": 17,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 63
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "age": "55-64",
+       "spend": 7,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 14
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "age": "65+",
+       "spend": 4,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 6
+      }
+     ],
+     "gender": [
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "gender": "male",
+       "spend": 89,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 276
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "gender": "female",
+       "spend": 9,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 24
+      }
+     ],
+     "publisher_platform,platform_position": [
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "feed",
+       "spend": 28,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 74
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "publisher_platform": "instagram",
+       "platform_position": "feed",
+       "spend": 28,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 77
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "facebook_reels",
+       "spend": 20,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 59
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "publisher_platform": "instagram",
+       "platform_position": "instagram_reels",
+       "spend": 10,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 59
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "publisher_platform": "instagram",
+       "platform_position": "instagram_stories",
+       "spend": 5,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 17
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "facebook_stories",
+       "spend": 4,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 5
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "instream_video",
+       "spend": 2,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 7
+      },
+      {
+       "adset": "FIT W - Warm-up before WhatsApp",
+       "publisher_platform": "facebook",
+       "platform_position": "marketplace",
+       "spend": 0,
+       "chats": 0,
+       "per_chat": null,
+       "impressions": 2
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
