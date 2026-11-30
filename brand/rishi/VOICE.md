@@ -22,3 +22,11 @@ Approved test script (about 27 s):
 - Never use this voice for anything Rishi did not approve, and never clone anyone else's voice.
 - His raw recordings stay out of this public repo (they are in his Mac Forteasia folder, creative/rishi-avatar).
 - If the accent or rhythm drifts again, the fix is a Professional Voice Clone (one slot on the Creator plan) from 30 to 60 minutes of his natural speech.
+
+## Avatar reels: rules and setup (Directive D86, Rishi 30 Nov 18:05, after the first pilot)
+- Never say his name ("I'm Rishi" is out). Light, natural Hinglish (a few words per reel: "Kabhi notice kiya?", "Toh ... kyun nahi?", "Matlab", "bas", "Achha laga? Follow karo TrueYards").
+- End with a short voiced outro asking to follow TrueYards (part of the same voice take), plus a "Follow @trueyards.in" pill on screen.
+- Face only for the intro, one middle line and the outro (about 15 to 20 s); visuals carry the rest. Cut those parts from the full voice take, join them with 0.6 s gaps into one audio file, render that once in HeyGen, then cut the render back into the reel at the same offsets (lag measured 0 on 30 Nov).
+- HeyGen (Pro plan, bought 30 Nov): Digital Twin "Rishi Garg", Mode Pro (Avatar 6 Pro), More expressive motion OFF, Voice Mirroring OFF, 1080p, watermark off. Custom motion: "Natural and relaxed, like explaining something interesting to a friend across the table. Warm, confident expression with a slight smile at the start and end. Natural conversational hand gestures on key points, smooth and unhurried, hands come to rest between them. Real eye contact with the camera, small natural head movements and nods. No exaggerated or fast movements. Mature and premium."
+- Voice: eleven_v4, stability 0.45, similarity 0.75; full take sped 1.05 to 1.08x.
+- Every frame carries the label "AI-assisted voice and avatar".
