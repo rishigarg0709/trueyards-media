@@ -1,0 +1,24 @@
+{
+ "speed": 1.08,
+ "vo_dur": 48.326531,
+ "parts": [
+  {
+   "name": "A",
+   "vo_start": 2.957,
+   "vo_end": 9.037,
+   "face_start": 0
+  },
+  {
+   "name": "B",
+   "vo_start": 11.401,
+   "vo_end": 14.593,
+   "face_start": 6.68
+  },
+  {
+   "name": "C",
+   "vo_start": 39.476,
+   "vo_end": 48.327,
+   "face_start": 10.471
+  }
+ ]
+}
