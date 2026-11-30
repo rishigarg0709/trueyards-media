@@ -1,0 +1,10 @@
+{
+ "op": "fb_photos",
+ "ran_at": "2026-11-30T12:18:26.919926Z",
+ "result": {
+  "post": {
+   "id": "1161377287055094_122160513315349925",
+   "post_supports_client_mutation_id": true
+  }
+ }
+}
