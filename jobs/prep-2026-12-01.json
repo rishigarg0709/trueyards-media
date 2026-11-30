@@ -1,0 +1,75 @@
+[
+ {
+  "kind": "batch_submit",
+  "name": "prep-2026-12-01",
+  "model": "gemini-3-pro-image",
+  "images": [
+   {
+    "name": "2026-12-01-midday-1",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Hyper-realistic aerial photograph looking down over the Mumbai island city from high above, shot as if real, the dense modern city faintly visible but sea water flooding back into the low middle of the island so seven separate islands of land stand apart again, shallow tidal creeks and mangrove marsh between them, believable scale and shadows, dramatic but clear, no buildings labelled. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-01-midday-2",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. An antique hand-drawn 18th century survey map of a group of seven small islands off the western coast of India, ink coastlines, hatched shallow sea, tidal creeks and marsh between the islands, a compass rose, decorative but with no lettering and no labels anywhere, laid flat on an old wooden desk under soft window light, wide framing. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-01-midday-3",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Late 18th century coastal scene in western India: hundreds of labourers carrying baskets of earth and stone at low tide, building a long earthen sea wall across a wide muddy creek mouth, wooden scaffolds, bullock carts, the open Arabian Sea on one side and flooded marsh on the other, wide establishing view, no faces in close-up. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-01-midday-4",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. High tide flooding low marshy flats between two small hilly islands on the western coast of India in the 1700s, coconut palm groves and a few thatched fishing huts standing in sea water, small wooden fishing boats, calm sea entering the land through a wide gap, wide view. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-01-midday-5",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. A long raised stone causeway in the 1840s crossing wide mangrove marshland to join two islands in western India, bullock carts and people on foot crossing in the distance, still water on both sides, early morning light, wide panoramic composition. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-01-evening-1",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Bright daylight in a typical Indian residential lane, low camera angle at road level: a tall, sharp, unpainted grey concrete speed breaker shaped like a steep block runs across the asphalt in the foreground, cracked edges, a small hatchback car with no visible number plate approaching slowly in soft focus, two-storey houses with balconies, a few parked scooters, clear sky, very well lit, crisp and clear, no people in close-up. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-01-evening-2",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Bright daylight on a clean Indian city street: a smooth, gently rounded speed hump across the full width of the road, freshly painted in neat alternate black and white stripes, a small warning sign post at the roadside with a plain blank face, trees and low buildings behind, the hump shape clearly readable from a low side angle, very well lit, no people. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-01-evening-3",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Close low side view at wheel height: the underside of a small family sedan scraping on top of a tall steep concrete speed breaker on an Indian street, front bumper just touching, a tiny puff of dust, no number plate visible, no people visible, bright daylight, sharp detail on the concrete edge. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-01-evening-4",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Clean side cross-section of an asphalt road on a white studio background showing a smooth circular speed hump profile rising gently and falling, the layered asphalt and base course cut away like a museum model, a small model car beside it for scale, soft even light, very clear shape, no labels and no numbers. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-01-evening-5",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Bright daylight on a busy main road in an Indian city: a large public city bus driving straight ahead in the centre lane, cars and autorickshaws around it, a flat smooth road surface with no humps, trees and shopfronts with no readable signs, crisp and clear, no people in close-up. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-01-evening-6",
+    "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. High angle view down a long straight Indian colony lane in bright daylight with five speed breakers of completely different shapes and heights one after another, some painted, some bare concrete, one a row of small bumps, houses on both sides, neat but lived in, no people, very well lit. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   }
+  ]
+ }
+]
