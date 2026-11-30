@@ -1,0 +1,14 @@
+[
+ {
+  "kind": "image",
+  "name": "fitweb-gate-v11-docked",
+  "model": "gemini-3-pro-image",
+  "aspect": "16:9",
+  "size": "4K",
+  "keep_size": true,
+  "inputs": [
+   "jobs/refs/fit-gate/v11-empty-2752.jpg"
+  ],
+  "prompt": "Edit this image and keep everything exactly the same: camera, framing, scale-model style, every building, the gate, barrier, canopy lettering, logos, all roads and lane markings, trees, grass, flags, workers, forklifts, pallets, the two trucks at the left factory docks, and the soft warm light. All roads stay empty. Make one addition only: one grey and white container truck (white cab, grey ribbed container, same style and size as the truck at the left factory dock) parked reversed into the open lit loading dock of the navy warehouse on the right, its container rear at the dock door and its white cab facing out toward the tree-lined road, standing on the paved dock apron. No other change, no new text, no watermark."
+ }
+]
