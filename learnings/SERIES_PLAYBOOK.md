@@ -25,12 +25,24 @@ Every reel run and the nightly planner read this first. It overrides older slot,
 
 ## Rules for every reel
 
-1. **First second wins** (skip rate is the deciding number; winners were under 45%, flops 55%+): open on the odd object or the anomaly with a 6 to 8 word question or stake in big text on frame 0 (D73). No logo, no intro, no "today we will".
+1. **First second wins, and the hook must be interesting (Rishi, 30 Nov 23:07: "It doesn't have a good hook"; he picked "30% of the flat you're buying doesn't exist" over "You paid for 1,200 sq ft. You can walk on 840")**: skip rate decides reach (winners under 45%, flops 55%+). Open on the odd object or the anomaly with a 6 to 8 word line in big text on frame 0 (D73). No logo, no intro, no "today we will". See "Hook rules" below.
 2. **Stakes, not definitions.** Never open with a term. Open with what it costs, hides or changes.
 3. **Make it sendable** (sends per reach is Instagram's top signal for non-followers; our shares are 0 to 6 per reel): every reel ends with ONE specific forward line, spoken and on screen, naming who to send it to. Example: "Send this to the friend who is buying a flat this year." Pick topics people would forward to family groups.
-4. **Future-value follow line after the payoff** (last 3 to 5 seconds, spoken and on screen): "One of these every evening. Tomorrow: why Indian houses have water tanks on the roof." Name tomorrow's episode (take it from tomorrow's plan or the queue). Never "like for part 2", never a follow ask at the start.
+4. **Voiced outro, exactly this (Rishi, 30 Nov 23:11):** "Follow TrueYards for more such content about real estate." Never voice the next episode or "one of these every morning". The next episode and the slot appear ONLY on the animated follow card (logo, Follow button tapped to "Following", "Every morning · 8:30 am", "Next: <topic>"). Never "like for part 2", never a follow ask at the start.
 5. Length 40 to 47 s plus the outro. Visual change at least every 3 s.
 6. Facts from at least 2 reputable sources, shown on screen as a short source line. Rupees only. No advice, no project or developer names, no prices for specific projects.
+
+## Hook rules (every reel, every series)
+
+Write 5 hooks for every script, score them, use the best, and list the other 4 in plan.md. A hook is strong when it makes a claim that sounds impossible, alarming or personal, and the reel then proves it with a real number. Plain restatements of the topic ("You paid for 1,200 sq ft, you get 840", "Here is what carpet area means") are weak.
+Patterns that work (adapt, do not copy word for word):
+- **The missing part:** "30% of the flat you're buying doesn't exist."
+- **The impossible fact:** "This city has no Sector 13." / "This train runs over the road, on purpose."
+- **Money you lose without knowing:** "You'll pay ₹36 lakh for space you can't stand in." (show the maths on screen)
+- **The hidden rule behind something everyone sees:** "Every Delhi house stops at four floors. It's not a coincidence."
+- **Your document is lying:** "Your possession letter doesn't mean you can move in."
+- **The insider question:** "Ask your builder one question and watch the flat shrink."
+Rules: the hook claim must be true and provable in the reel (say "about" or "up to" when it rests on an average); the number, if any, goes on frame 0 in the series colour; the visual on frame 0 shows the claim (a plan with the missing third greyed out, the odd object); never name a builder, project or person; no clickbait the reel cannot back.
 
 ## Face reels (morning and evening): how to build them
 
