@@ -1,0 +1,55 @@
+# SERIES PLAYBOOK: three reels a day (Directive D88, Rishi, 30 Nov 2026)
+
+Every reel run and the nightly planner read this first. It overrides older slot, carousel and language rules where they conflict. Source: the 30 Nov deep research (growth themes and follow conversion) plus our own 20 to 30 Nov data.
+
+## Slots (publish times IST)
+
+| Slot | Publish | Face | Series | Promise (say it in the follow line) |
+|---|---|---|---|---|
+| morning | 08:30 | YES, Rishi's AI avatar | **Before You Sign #N** | One thing every Indian home buyer should check before signing |
+| midday | 13:30 | no (Jessa, Tara or George) | **India's Hidden Maps #N** | The forgotten story behind an Indian place, city or piece of land |
+| evening | 18:00 | YES, Rishi's AI avatar | **Why India Looks Like This #N** (flagship) | The hidden rule behind something you see every day |
+
+- No carousels (paused until 10,000 followers; they reach 10 to 21 accounts).
+- Number every episode. Continue the existing numbering of "Why India looks like this" (the 30 Nov metro reel was #13). "Before You Sign" and "India's Hidden Maps" start at #1. The series name and number appear on the first frame, the cover, caption line 1 and the closing line.
+- English, about 95% (a pinch of Hindi: one or two words per reel at most, never in the hook). Hinglish scripts are retired.
+- If a run finishes before its publish time, wait until the publish time, then publish.
+
+## What each series is
+
+**Before You Sign #N (morning, face).** Buyer protection: documents, rules and checks, never advice and never a named project or developer. Hook on the stake, not the term: "You paid for 1,200 sq ft. You can walk on 840." Insider angle: Rishi grew up in a developer family, but never claim inside knowledge of a named company. Topics: OC vs possession letter; checking RERA registration in 60 seconds; what super built-up adds; loading factor; carpet area under RERA; what a sale deed vs an agreement to sell means; mutation after purchase; daughters' equal coparcenary rights; lower stamp duty for women in some states; what an NRI needs a power of attorney for; why a builder-buyer agreement matters; what "freehold" vs "leasehold" means; encumbrance certificate. Add "general information, not legal advice" in the caption where it is a legal rule, with the state caveat.
+
+**India's Hidden Maps #N (midday, faceless).** Visual history and land stories WITH an anomaly or a mystery (a place with no puzzle flops: Ahmedabad pols 116, Dharavi 171). Topics: Chandigarh's missing Sector 13 (done, remix later); Bengaluru lakes that became bus stands and stadiums; why Connaught Place is a circle; why Lutyens' bungalows are protected; how Mumbai's mill lands became towers; why Gurugram floods; how Navi Mumbai was planned; why Kolkata still has trams; why every city has an MG Road. Maps, archival photos and before/after satellite views carry it.
+
+**Why India Looks Like This #N (evening, face, flagship).** Everyday-object mysteries with a property or urban rule as the answer (side walls 1,408 reach, wires 1,093, refuge floor 1,081, balcony grill 879). Cite the bylaw, code or plan on screen.
+
+## Rules for every reel
+
+1. **First second wins** (skip rate is the deciding number; winners were under 45%, flops 55%+): open on the odd object or the anomaly with a 6 to 8 word question or stake in big text on frame 0 (D73). No logo, no intro, no "today we will".
+2. **Stakes, not definitions.** Never open with a term. Open with what it costs, hides or changes.
+3. **Make it sendable** (sends per reach is Instagram's top signal for non-followers; our shares are 0 to 6 per reel): every reel ends with ONE specific forward line, spoken and on screen, naming who to send it to. Example: "Send this to the friend who is buying a flat this year." Pick topics people would forward to family groups.
+4. **Future-value follow line after the payoff** (last 3 to 5 seconds, spoken and on screen): "One of these every evening. Tomorrow: why Indian houses have water tanks on the roof." Name tomorrow's episode (take it from tomorrow's plan or the queue). Never "like for part 2", never a follow ask at the start.
+5. Length 40 to 47 s plus the outro. Visual change at least every 3 s.
+6. Facts from at least 2 reputable sources, shown on screen as a short source line. Rupees only. No advice, no project or developer names, no prices for specific projects.
+
+## Face reels (morning and evening): how to build them
+
+Read brand/rishi/VOICE.md first (voice settings, HeyGen settings, D83 and D86 rules).
+1. Script: mark each line `[FACE]`, `[SPLIT]` (visual on the top half, face on the bottom) or `[VISUAL]`. The first line is `[SPLIT]` (opening rule, Rishi 30 Nov). Keep switching between all three. Face time (FACE plus SPLIT) about 15 to 25 s; the follow line is `[FACE]` or `[SPLIT]`.
+2. Voice: one cloud voice job (jobs/*.json, kind "voice", voice_id JLgVelptv7yMGhTbvq2L, model eleven_v4, settings stability 0.45, similarity_boost 0.75, use_speaker_boost true), 2 takes; pick the one with the most natural pauses; speed it 1.03 to 1.08x to land in 40 to 47 s.
+3. Face audio: cut the FACE and SPLIT lines from the chosen take, join them with 0.6 s silences into one mp3, push it to drafts/<slug>/face-audio.mp3 in trueyards-media.
+4. HeyGen (connector): create_video_from_avatar with avatarId 9f9e0eef7b414086a8f5512bdb673183, audioUrl = the raw GitHub URL of face-audio.mp3, aspectRatio "9:16", resolution "1080p", engine {"type": "heygen-avatar-6"}, motionExpressiveness "less", motionPrompt from VOICE.md. Poll get_video until completed.
+5. Download: this container cannot reach HeyGen's file hosts. Push fetch/<date>-<slot>-avatar.txt with one line `<date>-<slot>-face <video_url>`; the fetch-images workflow saves it to library/avatar/<date>-<slot>-face.mp4. Pull and check its length matches the face audio (lag check: cross-correlate the audio; it was 0 on 30 Nov).
+6. Edit: follow drafts/avatar-pilot-2026-11-30/build2.py (three layouts, one caption system, captions at the seam on split, chest height on full face, centre on full visual; AI label "AI-assisted voice and avatar" on every frame). Captions and outro must be premium (D87); use the newest caption and outro templates in reels/_captions and reels/_outro when they exist.
+7. If HeyGen or the download fails twice, publish the same script as a faceless reel (Jessa voice) the normal way, and say so in log.md and the Activity row. Never post late by more than 2 hours for the face.
+
+## Measure (analytics run, every day)
+
+Per reel: reach, skip rate, hold ratio, shares per 1,000 reach, saves per 1,000, profile visits per 1,000, follows per 1,000 (headline), by series, by slot and face vs faceless. Targets in 8 weeks: shares at least 5 per 1,000 reach, follows 3 to 5 per 1,000 reach, skip under 30%. Sunday: drop the bottom third of topics, double the top third.
+
+## Weekly, needs Rishi (not automated)
+
+- One real-camera clip a week ("Site Diaries": 30 to 60 s on a site, phone video, no project names or signage) to anchor trust next to the avatar.
+- Profile: bio that names the series, and pins (best Why India Looks Like This, best Before You Sign, a real-face intro).
+- Two collabs a month with adjacent creators (architecture, city history, civil engineering pages), from 1,000 followers.
+- From 1,000 followers: Trial Reels to test hooks; Meta AI Hindi dubbing on the top English reels.
