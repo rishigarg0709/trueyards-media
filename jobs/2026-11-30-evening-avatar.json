@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-11-30-evening-rishi-vo-1",
+  "text": "This train runs over the road... on purpose. Have you noticed? Almost every metro in India stands on pillars, right in the middle of the road. One pillar... less than two metres wide. So why not just go underground? Money. In 2019, India's urban ministry priced it. About thirty-seven crore rupees a kilometre on pillars... and about a hundred and twenty-five crore underground. So one kilometre of tunnel... costs about the same as three and a half on pillars. And the median? That's space the city already has. That's how India went from two hundred and forty-eight kilometres of metro in 2014... to about eleven hundred and fifty-five today. So next time you're stuck under one... look up. I'm Rishi, from TrueYards.",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-11-30-evening-rishi-vo-2",
+  "text": "This train runs over the road... on purpose. Have you noticed? Almost every metro in India stands on pillars, right in the middle of the road. One pillar... less than two metres wide. So why not just go underground? Money. In 2019, India's urban ministry priced it. About thirty-seven crore rupees a kilometre on pillars... and about a hundred and twenty-five crore underground. So one kilometre of tunnel... costs about the same as three and a half on pillars. And the median? That's space the city already has. That's how India went from two hundred and forty-eight kilometres of metro in 2014... to about eleven hundred and fifty-five today. So next time you're stuck under one... look up. I'm Rishi, from TrueYards.",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "name": "2026-11-30-evening-1",
+  "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Low angle photograph from the road of a single tall concrete metro pier standing on the median of a busy Indian city arterial road, the elevated viaduct deck overhead running into the distance, cars, auto rickshaws and buses passing on both sides, bright clear midday sun, crisp shadows, the pier and deck clearly lit, no readable signs, no people in focus. photorealistic documentary photograph, bright clear daylight, crisp detail, cool clean blue-grey tones with a subtle cyan accent light, shot on a full-frame camera, no text labels, no logos, no watermarks",
+  "aspect": "9:16",
+  "size": "2K",
+  "kind": "image"
+ },
+ {
+  "name": "2026-11-30-evening-2",
+  "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Impossible but real cross-section view of an Indian city road cut open vertically: on top the busy road with cars and an elevated metro viaduct on a single pillar with a train crossing above, below the road surface layers of soil and rock and deep underneath a round metro tunnel with a train inside, both the viaduct and the tunnel clearly visible in one frame, bright daylight above, lit tunnel below. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels",
+  "aspect": "9:16",
+  "size": "2K",
+  "kind": "image"
+ },
+ {
+  "name": "2026-11-30-evening-5",
+  "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. An elevated metro viaduct on a line of identical single pillars curving gently down the middle of a long straight Indian city road into the soft morning haze, aerial three-quarter view from above, a metro train on the track, trees and buildings on both sides, bright soft daylight. photorealistic documentary photograph, bright clear daylight, crisp detail, cool clean blue-grey tones with a subtle cyan accent light, shot on a full-frame camera, no text labels, no logos, no watermarks",
+  "aspect": "9:16",
+  "size": "2K",
+  "kind": "image"
+ }
+]
