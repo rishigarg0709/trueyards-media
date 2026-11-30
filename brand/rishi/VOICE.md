@@ -30,3 +30,9 @@ Approved test script (about 27 s):
 - HeyGen (Pro plan, bought 30 Nov): Digital Twin "Rishi Garg", Mode Pro (Avatar 6 Pro), More expressive motion OFF, Voice Mirroring OFF, 1080p, watermark off. Custom motion: "Natural and relaxed, like explaining something interesting to a friend across the table. Warm, confident expression with a slight smile at the start and end. Natural conversational hand gestures on key points, smooth and unhurried, hands come to rest between them. Real eye contact with the camera, small natural head movements and nods. No exaggerated or fast movements. Mature and premium."
 - Voice: eleven_v4, stability 0.45, similarity 0.75; full take sped 1.05 to 1.08x.
 - Every frame carries the label "AI-assisted voice and avatar".
+
+## Edit format for avatar reels (Rishi, 30 Nov 18:49, after studying Vaibhav Sisinty's reels)
+- Language from the next reel: about 95% English, 5% Hindi (a pinch only, one or two words per reel).
+- Three layouts that keep switching: full face; full visual; split (visual on the top half, face on the bottom half, face frame cropped from row ~470). Split is the default while he speaks over a visual.
+- ONE caption system: constant spoken captions (Inter Display ExtraBold 54, white on a soft dark pill), with the key fact or figure shown big (Inter Display Black 112, number on a cyan block) as part of the same caption. No separate headline blocks. Caption position: centre (960) on full visuals, just above the seam on split, chest height (1420) on full face.
+- Reference build: drafts/avatar-pilot-2026-11-30/build2.py style (local), first reel "metros on pillars" 30 Nov.
