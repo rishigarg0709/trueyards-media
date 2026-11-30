@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-30 07:59",
+ "checked_at": "2026-11-30 10:06",
  "checks": [
   {
    "id": "gemini",
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "low",
-   "left": 1458,
+   "left": 1299,
    "burn_per_day": 1320,
-   "runway_days": 1.1,
-   "detail": "About INR 1458 left, spending about INR 1320 a day"
+   "runway_days": 1.0,
+   "detail": "About INR 1299 left, spending about INR 1320 a day"
   },
   {
    "id": "whatsapp",
@@ -33,10 +33,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "check",
-   "left": -2024,
+   "left": -2168,
    "burn_per_day": 760,
-   "runway_days": -2.7,
-   "detail": "Estimate is INR -2024, below zero while sends still go through: enter the real balance in the inbox app"
+   "runway_days": -2.9,
+   "detail": "Estimate is INR -2168, below zero while sends still go through: enter the real balance in the inbox app"
   },
   {
    "id": "elevenlabs",
@@ -57,10 +57,10 @@
    "link": "https://console.apify.com/billing",
    "action": "Upgrade the Apify plan or skip the comment mining in the weekly scan until the month resets",
    "status": "ok",
-   "left": 5.0,
+   "left": 4.78,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "USD 0.00 used of USD 5.00 this month"
+   "detail": "USD 0.22 used of USD 5.00 this month"
   },
   {
    "id": "cloudflare",
