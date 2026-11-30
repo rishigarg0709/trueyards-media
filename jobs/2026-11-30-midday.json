@@ -1,0 +1,57 @@
+[
+ {
+  "kind": "image",
+  "name": "2026-11-30-midday-1",
+  "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Inside a bright, clean, modern passenger lift in an Indian residential high-rise: a tall brushed stainless steel button panel fills the middle of the frame, two neat vertical columns of round blank metal push buttons with thin glowing white rings, absolutely no digits or markings on any button, a small blank display window above, soft even ceiling light reflecting on the steel, mirror-like steel walls at the edges. Bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, photorealistic, shot on a full-frame camera, natural lens, no text, no numbers, no logos, no watermarks, no people visible."
+ },
+ {
+  "kind": "image",
+  "name": "2026-11-30-midday-2",
+  "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Hyper-realistic photograph of a tall modern Indian residential apartment tower of about 30 floors against a clear blue sky, white and light grey facade with balconies, one single floor band in the exact middle of the tower glows a bright teal colour as if lit from inside, every other floor normal, believable scale and shadows, looks like a real news photo, green society landscaping at the base. Bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, photorealistic, shot on a full-frame camera, natural lens, no text, no numbers, no logos, no watermarks, no people visible."
+ },
+ {
+  "kind": "image",
+  "name": "2026-11-30-midday-3",
+  "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Still life on a bright white sales office table near a window: an architectural floor plan sheet of an apartment, a round antique brass vastu compass, a bunch of apartment keys with blank white paper tags, a simple calculator and a pen, soft daylight from the side, top-down three-quarter angle, clean premium real estate office mood. Bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, photorealistic, shot on a full-frame camera, natural lens, no text, no numbers, no logos, no watermarks, no people visible."
+ },
+ {
+  "kind": "image",
+  "name": "2026-11-30-midday-4",
+  "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. Photoreal architectural section model of a tall residential apartment tower standing on a white plinth in a bright studio, the front is cut away so all the stacked floors, slabs, flats and the central lift core are visible like a dollhouse, white and light wood materials with small teal accents, clean studio light, high detail. Bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, photorealistic, shot on a full-frame camera, natural lens, no text, no numbers, no logos, no watermarks, no people visible."
+ },
+ {
+  "kind": "image",
+  "name": "2026-11-30-midday-5",
+  "prompt": "Vertical 9:16, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker for the logo, wide framing so 2 to 3 crops can be cut. A clean, bright fire escape staircase landing in a new Indian residential tower: smooth grey concrete stairs going up, a bright red steel handrail, white painted walls, and on the wall facing the stairs a blank rectangular white signboard with a thin red border and nothing written on it, even daylight from a window, very tidy. Bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, photorealistic, shot on a full-frame camera, natural lens, no text, no numbers, no logos, no watermarks, no people visible."
+ },
+ {
+  "kind": "voice",
+  "name": "2026-11-30-midday-vo-1",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "text": "Lift mein 12... phir seedha 14. Floor 13 kahan gaya?\n[short pause] Gayab? Nahi. Floor wahi hai... bas uska number badal diya.\nAnarock ne Business Standard ko bataya: developers 4 aur 13 skip karte hain... aur 8, 11, 17 jaise lucky numbers bechte hain.\nKyun? Tier-1 cities mein aadhe se zyada luxury buyers numerology ya vastu dekhte hain.\nMatlab... aapka 14th floor asal mein 13th ho sakta hai.\nPar fire code kehta hai: har landing par floor ka number saaf likha ho. Vancouver ne toh skipping hi band kar di... firefighters confuse ho rahe the.\nToh ghar ki bahas: 13 se darr... ya sasta deal?\nSend this to the uncle who'd never buy on floor 13.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-11-30-midday-vo-2",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "text": "Lift mein 12... phir seedha 14. Floor 13 kahan gaya?\n[short pause] Gayab? Nahi. Floor wahi hai... bas uska number badal diya.\nAnarock ne Business Standard ko bataya: developers 4 aur 13 skip karte hain... aur 8, 11, 17 jaise lucky numbers bechte hain.\nKyun? Tier-1 cities mein aadhe se zyada luxury buyers numerology ya vastu dekhte hain.\nMatlab... aapka 14th floor asal mein 13th ho sakta hai.\nPar fire code kehta hai: har landing par floor ka number saaf likha ho. Vancouver ne toh skipping hi band kar di... firefighters confuse ho rahe the.\nToh ghar ki bahas: 13 se darr... ya sasta deal?\nSend this to the uncle who'd never buy on floor 13.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "usage",
+  "name": "el-usage"
+ }
+]
