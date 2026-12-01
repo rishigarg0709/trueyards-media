@@ -9,76 +9,81 @@ Every reel and carousel run reads this file before choosing a topic, hook and st
 - Compare each post with the account's rolling median, not with absolute numbers. Call something a pattern only when it holds across at least 3 posts.
 
 ## Current findings
-Data: learnings/data/2026-11-30-media.csv, -account.csv, -facebook.csv, -cross.csv, -platforms.csv (pull 05:28 UTC 30 Nov; 44 TrueYards posts on Instagram, Forteasia reel excluded). Refuge floor and wires are the growth ads since 30 Nov 02:02 IST (follow_spread, D82); Balcony grill and Chandigarh ran 26 Nov 17:17 to 30 Nov 02:02. Boosted posts' Instagram insights stay organic only; ad numbers live in BOOST_LOG.md. Reels return no follows or profile visits per post, so follows per 1,000 reach is measured at account level.
-- Followers: IG 451 (+4 in 24 h, new high), FB page 8 (+1), YouTube 11 subscribers (+3, best day), Threads 13 (+0), X not returned. Progress to 100,000: 0.45%.
-- Follows per 1,000 reach (account): 28 Nov IG reach 12,921 for +5 new (0.39 per 1,000); 29 Nov 9,978 reach (the daily new-follower series lags and shows 0); by follower count +4 in the last 24 h.
-- BEST REEL EVER on the first 3 seconds: #10 side wall never painted (29 Nov evening, English, Jessa, look F, 42.0 s, myth bust, big hook text on frame 0, silent card, X19 control): 1,408 reach in 14.4 h (about 8 times the other reels' median), skip 31.3% (best of 39 reels; Steel rods 35.1% was the record), hold 47.7%, 2 saves, 0 sends so far. Also the top Short ever: 1,046 YouTube views in 15 h (p100), Threads 42 (p87), X 14 (p90). Reach breakout; sends under 1%, so not a full playbook breakout yet.
-- THREE ENGLISH LANE BREAKOUTS IN A ROW, all Jessa, evening, 42 to 47 s, an everyday wall, floor or pole plus the reason: side wall 1,408 (14 h), wires 1,093 (39 h, skip 44.9%, hold 38.9%, 5.5 sends per 1,000), refuge floor 1,081 (63 h, final soon, skip 40.0%, hold 40.8%, 2.8 sends per 1,000).
-- Hinglish midday stays far behind: #8 Delhi homes never registered 138 reach at 21 h (skip 47.5%, hold 20.4%, 0 sends), #5 half-built 272 at 45 h (48.1%), #2 black tops 186 final (54.9%).
-- Duds (final): Gold or property 135 reach, skip 62.3%; Dharavi 171, 59.1%, hold 10.6%; pols 116, 83.8%.
-- Lane carousels on IG: #9 red oxide 10 reach at 17 h, #6 Civil Lines 15, #3 shop downstairs 13, 0 profile visits and 0 follows on all. 3 of 7 judged so far (D61 says judge after 7); on Threads they do far better (red oxide p82, shop downstairs p85).
-- Best post of the last 7 days by follows per 1,000 reach: not measurable per post (no reel follows from Instagram; the lane carousels show 0 follows). By skip, hold and reach it is side wall (skip 31.3%, hold 47.7%, 1,408 reach in 14 h).
-- Best on another platform (last 7 days): side wall on YouTube, 1,046 views in 15 h (p100) on the day the channel gained 3 subscribers; Ahmedabad pols on Facebook 260 plays (p95).
-- Trials: none left to move (D54 ended trials).
+Data: learnings/data/2026-12-01-media.csv, -account.csv, -facebook.csv, -cross.csv, -platforms.csv, -series.csv (pull 05:30 UTC 1 Dec; 45 TrueYards posts on Instagram, Forteasia reel excluded). Refuge floor and wires are the growth ads since 30 Nov 02:02 IST (follow_spread, D82). Boosted posts' Instagram insights stay organic only; ad numbers live in BOOST_LOG.md. Reels return no follows or profile visits per post, so follows per 1,000 reach is measured at account level only.
+- Followers: IG 450 (-1 in 24 h, first drop since 28 Nov), FB page 9 (+1), YouTube 15 subscribers (+4, best day ever), Threads 13 (+0), X not returned. Progress to 100,000: 0.45%.
+- Follows per 1,000 reach (account): 29 Nov 11,301 reach for +3 new (0.27 per 1,000); 30 Nov 7,307 reach for 0 new (0.00). Target is 3 to 5 per 1,000: we are about 10 times short. Reach is not the bottleneck; turning viewers into followers is.
+- FIRST AVATAR REEL (#13 metro pillars, 30 Nov 19:47 IST, Rishi's AI twin, light Hinglish, 48.8 s, look E): 611 reach in 15.7 h, skip 30.2% (best opening ever by 0.4 points over side wall), hold 41.7%, 0 sends so far. YouTube 774 views and 20 likes in 15 h (p97, best engagement per view of the top Shorts), Facebook 163 plays (p77, engagement p95). Reach breakout; sends under 1%. Early sign that the face does not cost the first 3 s (1 reel).
+- Before You Sign #1 (avatar, 57.4 s, English): 103 reach at 2.3 h, skip 50.9%, hold 30.0%. Too early to judge; 57 s is over the 48 s line (L24).
+- #11 no floor 13 (30 Nov midday, Hinglish Tara, X19 shares, voiced outro): 1,000 reach in 21 h, skip 41.9%, hold 27.1%, 0 sends. The best Hinglish midday reel by far (others 142 to 273), so an everyday object lifts any language; still 0 sends, like every X19 shares reel.
+- Side wall (#10) is near final: 1,452 reach at 38 h (plateaued since 14 h, 1,408), skip 30.6%, hold 48.2%, 2 saves, 0 sends. YouTube now 1,241 views (p100).
+- Shares are the weak link everywhere: across the 9 Why India Looks Like This reels 1.49 per 1,000 reach (target 5+), carried by wires (5.5 per 1,000) and refuge floor (2.8). Side wall, floor 13 and metro pillars, the three biggest openings of the week, have 0 sends between them on 3,063 reach.
+- Best post of the last 7 days by follows per 1,000 reach: not measurable per post. By opening and hold: metro pillars (skip 30.2%, hold 41.7%, 0 sends per 1,000) at 16 h; among judged reels, side wall (skip 30.6%, hold 48.2%, 0 sends).
+- Best on another platform (last 7 days): side wall on YouTube, 1,241 views (p100); metro pillars on YouTube, 774 views with 20 likes (p97), the 30 Nov day the channel gained 4 subscribers.
+- Lane carousels are over (D88): mumty 7 reach on IG, 6 on Threads; the 6 lane carousels reached 7 to 17 accounts each on IG.
+
+### Series view (D88, learnings/data/2026-12-01-series.csv; follows and profile visits per reel are not returned)
+| Series | Reels | Reach | Median skip | Median hold | Shares per 1,000 | Saves per 1,000 |
+|---|---|---|---|---|---|---|
+| Before You Sign (avatar, morning) | 1 (2 h old) | 103 | 50.9% | 30.0% | 0 | 0 |
+| India's Hidden Maps (faceless, midday) | 0 (first one 1 Dec 13:30) | | | | | |
+| Why India Looks Like This (flagship) | 9 | 6,022 | 44.9% | 27.1% | 1.49 | 1.49 |
+| Reels before the lane (16 to 25 Nov) | 24 | 10,794 | 56.4% | 19.4% | 1.11 | 2.78 |
+Avatar 2 reels, 714 reach, median skip 40.5%, hold 35.9%, 0 shares; faceless 32 reels, median skip 52.3%, hold 21.0%, 1.30 shares per 1,000. Targets (shares 5+, follows 3 to 5, skip under 30%): no series meets any yet; metro pillars and side wall are within 1 point of the skip target. The D88 send and follow lines start with Before You Sign #1; first read on 2 Dec, judged at 72 h.
 
 ### Hook tournament standings (IG reels at least 24 h old, organic; ranked by skip because per-post follows are not returned)
 | Archetype | Posts | Reach | Median skip | Median hold | Sends per 1,000 |
 |---|---|---|---|---|---|
-| 24 Why does X look like this (now incl. half-built, wires) | 7 | 4,406 | 48.1% | 22.3% | 2.3 |
-| 1 Contradiction | 15 | 8,236 | 50.2% | 21.6% | 1.3 |
-| 23 Scale awe (Steinway) | 1 | 147 | 55.9% | 18.5% | 0 |
-| 10 Visual shock (Jakarta) | 1 | 210 | 56.9% | 16.1% | 0 |
-| 14 Story cold open (Jaipur) | 1 | 134 | 64.0% | 16.5% | 0 |
-| 16 Versus (Flat or plot) | 1 | 125 | 73.6% | 19.4% | 0 |
-| 2 Number slam (home loan, Mumbai rent) | 2 | 159 | 82.1% | 16.0% | 0 |
-Not yet counted (under 24 h): side wall (24, 31.3% at 14 h), Delhi colonies (24, 47.5% at 21 h). Archetype 24 is back in front by 2.1 points and leads on sends; with side wall it will lead by more. Still: every reel under 45% skip is an everyday object in English (rods 35.1%, side wall 31.3%, grills 38.4%, Chandigarh 38.9%, refuge floor 40.0%, wires 44.9%), so the object and the language decide more than the hook shape. Kill rule (D61): number slam dropped (2 reels above 60%); Versus has 1.
+| 24 Why does X look like this (incl. side wall, Delhi colonies) | 9 | 6,014 | 47.9% | 22.5% | 1.7 |
+| 1 Contradiction | 15 | 8,251 | 50.2% | 21.6% | 1.3 |
+| 23 Scale awe, 10 Visual shock, 14 Story cold open, 16 Versus | 1 each | 125 to 210 | 55.9 to 73.6% | 16 to 19% | 0 |
+| 2 Number slam | 2 | 159 | 82.1% | 16.0% | 0 |
+Not yet counted (under 24 h): floor 13 (contradiction, 41.9%), metro pillars (contradiction, 30.2%), Before You Sign #1 (stake claim, 50.9%). Every reel under 45% skip is an everyday object or building feature; the object decides more than the hook shape.
 
 ### Story types (early sign unless marked)
-- A building or street feature every urban Indian sees, plus the rule or reason behind it: Steel rods 1,693, Delhi 1,601, side wall 1,408 (14 h), Noida 1,367, Bengaluru 1,198, wires 1,093, refuge floor 1,081, Chandigarh 1,049, Balcony grill 879 (L17, Signal, now 9 reels).
-- Myth bust on that feature ("ran out of money? mostly not"): side wall, the first one, is the best opening ever. Early sign, 1 reel.
-- Famous place whose story people already know (Dharavi 171, skip 59.1%): underperforms inside the lane.
-- Real case with a loss people fear: Mumbai no-OC 158 reach, 25 sends per 1,000 (best send rate); half-built towers 272, 0 sends; Delhi colonies 138 at 21 h, 0 sends (both Hinglish).
-- Family-argument money topics (X19 shares): Flat or plot 125, Gold or property 135, black tops 186, half-built 272, Delhi colonies 138: 0 sends on all 5.
-- Regional heritage or small-place curiosity: pols 116, Shani 112, Kerala 105, Jaipur 134 on IG (they travel on Facebook).
+- A building or street feature every urban Indian sees, plus the rule or reason behind it: Steel rods 1,695, Delhi 1,601, side wall 1,452, Noida 1,369, Bengaluru 1,202, wires 1,100, refuge floor 1,085, Chandigarh 1,049, floor 13 1,000 (21 h), Balcony grill 881, metro pillars 611 (16 h) (L17, Signal, now 11 reels).
+- Myth bust on that feature: side wall, best hold ever (48.2%). Early sign, 1 reel.
+- Famous place whose story people already know (Dharavi 172, skip 58.8%): underperforms.
+- Real case with a loss people fear: Mumbai no-OC 159 reach, 25 sends per 1,000 (best send rate); half-built 273, Delhi colonies 142, both 0 sends.
+- Family-argument money topics (X19 shares): 6 reels, 0 sends on 1,862 reach (now incl. floor 13).
 
-### Language, voice and slot (D61 point 4, test to 3 Dec)
-English evening (Jessa): refuge floor 1,081, wires 1,093, side wall 1,408 (3,582 reach, median skip 40.0%, hold 40.8%, 2.5 sends per 1,000). Hinglish midday (Tara): black tops 186, half-built 272, Delhi colonies 138 (596 reach, median skip 48.1%, hold 20.4%, 0 sends). 3 reels a side: 6 times the reach and twice the hold for English; the Hinglish side has only 596 reach, so still an early sign by the bar, but the gap is far over 2x (D42). Language, voice (Jessa vs Tara) and slot (evening vs midday) still move together.
+### Language, voice and slot (D61 point 4): CLOSED 1 Dec
+English evening (Jessa) 3 reels 3,637 reach, median skip 40.0%, hold 40.8%, 2.5 sends per 1,000; Hinglish midday (Tara) 4 reels 1,601 reach, median skip 48.0%, hold 21.6%, 0 sends. English wins (Signal, confounded with voice and slot). Rishi retired Hinglish on 30 Nov 23:14 (D89, 100% English), so the rule stands.
 
-### Looks (the look test X3 closed 25 Nov with no look effect)
-Winners came in looks A (refuge), E (wires), F (side wall), T (Balcony) and B (Chandigarh): the look still does not decide.
+### Looks
+Winners came in looks A, E, F, T and B: the look does not decide (X3 closed 25 Nov).
 
 ## Platform fit (compare within a platform only)
-- YouTube Shorts: side wall 1,046 in 15 h (p100, the best Short ever), Noida 744, Steel rods 692, Aangan 563, Steinway 464, Hong Kong 449, Jakarta 226, Dharavi 224, refuge floor 168, wires 145, Chandigarh 117, Balcony 105, black tops 83, Delhi colonies 79, half-built 67. Subscribers 11 (+3 on the side wall day). New: a lane myth bust can win YouTube too, not only engineering and scale stories. Rules: YouTube title is the plain question plus the surprising answer or the scale number; keep one engineering or scale story a week as a YouTube-first cross-post (D61 governs the IG reel); judge by subscribers (D30).
-- Facebook: Steel rods 781, Kerala 285, pols 260 (p95), Bengaluru 239, Burj 233, Steinway 217, Dharavi 212, Chandigarh 96, refuge floor 80, Balcony 52, side wall 42 in 15 h (p64), half-built 23, wires 19, Delhi colonies 16, lane carousels 0 to 2. Place and heritage stories with a year travel on Facebook; the IG lane winners do not. Rule for reel runs: Facebook text names the place and the year in line one and asks a memory question.
-- Threads: stamp duty carousel 175, Kerala 105, cost-of-flat carousel 104 (p95), side wall 42 (p87), shop downstairs carousel 19 (p85), red oxide carousel 18 (p82), black tops 18, half-built 13, refuge floor 11, Delhi colonies 8 (3 engagements, best engagement per view of the week). Text-led carousels and lists win Threads. Rule stays: Threads text leads with the number and the place in line one; carousels go to Threads as a numbered text list. Followers 13.
-- X: Bengaluru 27 (p100), Chandigarh 25 (p97), Steinway 18, wires 17 (p92), side wall 14 (p90), Balcony 14, Carpet 13, refuge floor 11, pols 11. A famous Indian place or a street object plus a puzzle in line one does best on X; no follows.
-- Underperformed on IG but top 20% elsewhere: Ahmedabad pols (IG 116; FB p95), Steinway (IG 147; YT p85, X p95), cost-of-flat carousel (IG 21; Threads p95), shop downstairs and red oxide carousels (IG 13 and 10; Threads p85 and p82), black tops (IG 186; Threads p82). Reverse (IG top, weak elsewhere): wires (IG 1,093; FB p49, Threads p31), refuge floor (IG 1,081; FB p72), Balcony grill (IG 879; YT p41, Threads p26).
-- Same everywhere: Steel rods top on IG, FB and YouTube; side wall top 20% on IG, YouTube, Threads and X in its first 15 h.
+- YouTube Shorts: side wall 1,241 (p100), metro pillars 774 in 15 h (p97, 20 likes, the best like rate of any big Short), Noida 744, Steel rods 692, Aangan 563, Steinway 464, Hong Kong 449, Dharavi 239, half-built 201, refuge floor 186, floor 13 105 (21 h). Subscribers 15 (+4 on the metro pillars day, +3 on the side wall day). Rules: YouTube title is the plain question plus the surprising answer or scale number; lane myth busts, infrastructure and scale stories win; the avatar did not hurt on YouTube (early sign). Judge by subscribers (D30).
+- Facebook: pols 260 (p95), Dharavi 212, metro pillars 163 in 16 h (p77, engagement p95), Chandigarh 96, refuge floor 80, side wall 43, floor 13 19, Before You Sign #1 8 at 2 h. Place and heritage stories with a year travel on Facebook; the first avatar reel did too. Rule: Facebook text names the place and the year in line one and asks a memory question; India's Hidden Maps should fit Facebook best (early sign to test).
+- Threads: side wall 42 (p88), lane carousels 13 to 20, reels 3 to 18; floor 13 had 3 engagements on 3 views. Text-led lists still win Threads; with carousels stopped (D88), Threads text for each reel leads with the number and place in line one and lists the 3 facts as a numbered list.
+- X: Chandigarh 25 (p98), wires 17 (p93), Balcony 14, side wall 14, metro pillars 8, floor 13 2. A famous Indian place or street object plus a puzzle in line one does best; no follows.
+- Underperformed on IG but top 20% elsewhere: Ahmedabad pols (IG 117; FB p95), Steinway (IG 147; YT and X top 20%), lane carousels (IG 7 to 17; Threads p81 to p86). Reverse (IG top, weak elsewhere): wires and refuge floor (weak on Threads and FB), floor 13 (IG 1,000; YT p37, X p40).
+- Same everywhere: side wall top on IG, YouTube, Threads and X; metro pillars top 20% on IG, YouTube and Facebook engagement.
 
 ## Do more
-- English lane reels on a wall, floor, pole or other feature every urban Indian has seen, with the rule or reason that explains it, told as a myth bust where possible (side wall 1,408 in 14 h and 31.3% skip, wires 1,093, refuge floor 1,081). Until the language test ends (3 Dec), give the midday Hinglish reel an equally strong everyday object so the test compares language and not topic.
-- 40 to 47 s cuts (Proven, X18, L24); side wall at 42.0 s holds 47.7%.
-- Big hook text on frame 0 over the moving shot (D73): wires 44.9%, Delhi colonies 47.5%, side wall 31.3%, median 44.9% against about 50% for the 10 lane reels that delayed the text. Early sign, 3 reels.
-- Silent 1.5 s follow card at the end (X15 closed, L25): it keeps the reel short and the silent side held and sent better.
-- For YouTube: lane myth busts and one engineering or scale story a week. For Facebook: place and heritage stories with a year. For Threads: every carousel as a numbered text list.
+- Lane reels (Why India Looks Like This) on a wall, floor, pole or other feature every urban Indian has seen, with the rule or reason that explains it, told as a myth bust where possible (side wall skip 30.6%, hold 48.2%; metro pillars 30.2%; floor 13 41.9% even in Hinglish). Signal, 11 reels.
+- Keep the avatar in the evening flagship: its first reel has the best opening ever and the best YouTube like rate (early sign, 1 reel judged).
+- Give every reel a reason to send it: a concrete person to send it to AND a fact that person needs (wires and refuge floor, the only lane reels with sends, both carried a safety or cost fact a neighbour would want). The send line alone did not work in X19.
+- 40 to 47 s cuts (Proven, L24): side wall 42 s, metro pillars 48.8 s. Before You Sign #1 ran 57.4 s: trim the morning series to 45 s.
+- Big hook text on frame 0 (D73): every reel since 28 Nov evening; median skip of those 6 reels 43.4% against about 50% before. Early sign moving to Signal.
+- For YouTube: myth busts, infrastructure and scale. For Facebook: place stories with a year (Hidden Maps). For Threads: the 3 facts as a numbered list.
 
 ## Do less
-- X19 "shares" framing (family or society argument plus a send-to line): 0 sends on all 5 reels (Flat or plot, Gold, black tops, half-built, Delhi colonies) against 9 sends on the last 3 control reels (refuge floor 3, wires 6, side wall 0 so far). Signal (L23).
-- The voiced like-and-follow outro (X15): no follow gain, 6 s longer, and the voiced side held less (median 17.0% vs 19.4%) and sent less (0.8 vs 4.5 per 1,000).
-- Famous landmarks whose story people already know as lane reels (Dharavi 171 reach, hold 10.6%).
-- Reels over 48 s (Proven, L24).
+- X19 "shares" framing (family argument plus a send-to line): 0 sends on all 6 reels (1,862 reach) against 9 sends on 5 control reels. CLOSED, Signal (L23).
+- The voiced like-and-follow outro beyond the exact D89 line: no follow gain in X15 (L25).
+- Famous landmarks whose story people already know as lane reels (Dharavi 172 reach, hold 11.1%).
+- Reels over 48 s (Proven, L24): Before You Sign #1 is 57.4 s.
 - Text cards, label bars or a bare number as the first frame (median skip 80%).
-- Judging growth ads on cheap profile visits (L12): 635 paid visits on 29 Nov for INR 225 (INR 0.35 each) but only about 3 net new followers in 24 h.
+- Judging growth ads on cheap profile visits (L12): about 215 paid visits on 30 Nov for about INR 122 and the account lost 1 follower in 24 h.
 
 ## Running experiments
-- Hook tournament (X1): archetype 24 7 reels, 4,406 reach, median skip 48.1%, hold 22.3%, 2.3 sends per 1,000; contradiction 15 reels, 8,236 reach, 50.2%, 21.6%, 1.3. Archetype 24 back ahead by 2.1 points; side wall (31.3%) and Delhi colonies join on 1 Dec. Review 14 Dec.
-- Language (D61 point 4, 27 Nov to 3 Dec): English 3 reels 3,582 reach, median skip 40.0%, hold 40.8% against Hinglish 3 reels 596 reach, 48.1%, 20.4%. Gap far over 2x; confounded with voice and slot. Early sign for English (Hinglish side under 3,000 reach).
-- Shares (X19, D56): shares 5 reels, 0 sends, 856 reach; control 5 reels (pols, Dharavi, refuge floor, wires, side wall), 9 sends, 3,869 reach. Bar is 4 per side at 72 h, reached 1 Dec. Signal (L23) that the framing costs viewers and sends.
-- Follow outro (X15, D49): CLOSED 30 Nov. Voiced 8 reels median hold 17.0%, skip 51.7%, 0.8 sends per 1,000 (3,983 reach); silent 7 reels median hold 19.4%, skip 55.9%, 4.5 sends per 1,000 (2,902 reach). Follows per day do not separate them. Verdict: voiced outro brings no extra follows; silent card is the default (L25, Signal).
-- Big text on frame 0 (D73, from 28 Nov evening): 3 reels, median skip 44.9% against about 50% before. Early sign.
-- Grid not trial (D54, 23 to 30 Nov): CLOSED; the topic decides, not the grid (L20 stays Signal). Every reel stays on the grid.
-- Growth ads (spread on lane reels under 45% skip, D61, D82): rotated 30 Nov 02:02 IST to refuge floor and wires. 29 Nov INR 225.20 on Balcony grill and Chandigarh for 635 profile visits; last 24 h about INR 171 for +4 gross, about +3 net (about INR 57 per net follower). Next: side wall is eligible from 30 Nov 20:34 IST and is the best lane reel; the 1 Dec run swaps it in for the weaker of the two.
-- Remixes queued (14-day rule): Delhi, Noida, Steel rods (from 2 Dec), Kerala (from 4 Dec), Bengaluru (from 6 Dec), Steinway (from 7 Dec, YouTube-first), Chandigarh, Mumbai no-OC and Balcony grill (from 8 Dec), refuge floor (from 11 Dec), wires (from 12 Dec), side wall (from 13 Dec). Under D61 only the India lane remixes run as IG reels.
+- Series (D88, from 1 Dec): Before You Sign vs India's Hidden Maps vs Why India Looks Like This, and avatar vs faceless, on follows (account level) and shares per 1,000 reach, skip and hold. First read 2 Dec; a verdict needs 8 reels and about 3,000 reach per arm (about 8 days).
+- Hook tournament (X1): archetype 24 9 reels, 6,014 reach, median skip 47.9%; contradiction 15 reels, 8,251 reach, 50.2%. Floor 13 and metro pillars join contradiction on 2 Dec. Review 14 Dec.
+- Big text on frame 0 (D73): 6 reels from 28 Nov evening, median skip 43.4% against about 50% before. Moving to Signal once Before You Sign #1 and the first Hidden Maps count.
+- Language (D61 point 4): CLOSED, English (see above; D89 made it a rule).
+- Shares (X19, D56): CLOSED 1 Dec at 6 vs 5 reels: 0 sends against 9. Signal (L23).
+- Growth ads (spread, D82): refuge floor and wires since 30 Nov 02:02 IST. 30 Nov about INR 122 of 200 (new ad sets started slowly) for about 215 profile visits; IG -1 in 24 h. Next rotation 2 Dec, when the ads reach 2 days: side wall (eligible now, best eligible reel) and metro pillars (eligible from 20:47 IST today) are next. Prepaid Meta funds are down to about INR 153 (N64), so all ads stop within hours unless topped up.
+- Remixes queued (14-day rule): Steel rods, Delhi, Noida (from 2 Dec), Kerala (4 Dec), Bengaluru (6 Dec), Steinway (7 Dec, YouTube-first), Chandigarh, Mumbai no-OC, Balcony grill (8 Dec), refuge floor (11 Dec), wires (12 Dec), side wall (13 Dec), floor 13 and metro pillars (from 14 Dec, added today).
 
 ## History
 - 2026-11-16: file created.
@@ -97,3 +102,4 @@ Winners came in looks A (refuge), E (wires), F (side wall), T (Balcony) and B (C
 - 2026-11-28 (Rishi, Directive D73): test X14 compared text cards with motion openings that had NO text until 1.5 s, so it proved that a plain text card loses viewers, not that text on frame 0 does. From 28 Nov evening every reel carries its hook as big text on frame 0 over the moving picture. Judge on skip rate against the 10 lane reels of 23 to 28 Nov that delayed the text (median about 50%).
 - 2026-11-29: two lane breakouts in a row, both English Jessa evening reels of 44 to 47 s on a street feature with its reason (refuge floor 1,073 reach, skip 40.1%, 2.8 sends per 1,000; wires 1,083 in 14.5 h, skip 44.7%, 5.5 sends per 1,000, the first reel with big hook text on frame 0), while the two Hinglish midday reels sit at 184 and 248; X18 closed Proven (35 to 45 s hold 27.9% vs 17.1%, L24); archetype 24 fell behind contradiction again once black tops counted, so the object decides; X19 shares reels 0 sends in 4 vs 9 sends on the last 2 controls; IG 447 (+4), YT 8 (+1); growth spread kept on Balcony grill and Chandigarh (INR 179.72 on 28 Nov), rotation to refuge floor needs follow_spread (NeedsRishi).
 - 2026-11-30: the side wall reel (#10, an English myth bust on a bare brick wall every Indian has seen, 42 s, big hook text on frame 0) has the best opening ever (skip 31.3%, hold 47.7%, 1,408 reach in 14 h) and is also the best YouTube Short ever (1,046 views in 15 h), the third English lane breakout in a row while the three Hinglish midday reels sit at 138 to 272; archetype 24 leads the hook tournament again (48.1% vs 50.2%); X15 closed: the voiced outro adds no follows and holds and sends less, so the silent card is the default (L25); X19 shares reels 0 sends in 5; IG 451 (+4, new high), FB 8 (+1), YT 11 (+3); the spread was rotated to refuge floor and wires at 02:02 IST (D82), side wall is next from 20:34 IST.
+- 2026-12-01: the first avatar reel (#13 metro pillars) has the best opening ever (skip 30.2%, hold 41.7%, 611 reach in 16 h) and the best YouTube like rate (774 views, 20 likes) on the day the channel gained 4 subscribers; floor 13 reached 1,000 in 21 h, the best Hinglish reel, so the everyday object decides; the three biggest openings of the week have 0 sends, so shares (1.49 per 1,000 vs a target of 5) are now the bottleneck; IG 450 (-1) on about INR 122 of spread spend on 30 Nov (under INR 170: the 02:02 rotation restarted delivery); X19 and the language test closed; prepaid Meta funds about INR 153 (N64 open); spread kept on refuge floor and wires until they reach 2 days, side wall and metro pillars next.

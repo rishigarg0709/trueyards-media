@@ -211,3 +211,18 @@ Running (spread, since 30 Nov 02:02 IST, D82): refuge floor and wires. All-India
 | Mumbai no-OC (17970572490219322) | 137 h | 158 | 41.8% | 27.5% | 25.3 | | Not a lane reel (D61) |
 | Lane carousels #3, #6, #9 | | 10 to 15 | | | 0 | Threads p82 to p85 | Reels only |
 | Forteasia project reel (18099738566652487) | | | | | | | Never boost (Forteasia) |
+
+## 2026-12-01 (pull 05:30 UTC)
+Running (spread, D82): refuge floor and wires since 30 Nov 02:02 IST. Kept today (ads 1.4 days old; rotation at 2 days). Funds about INR 153 (blocked, N64).
+
+| Post | Age | Reach (organic) | Skip | Hold | Sends per 1,000 | Other platforms | Status |
+|---|---|---|---|---|---|---|---|
+| #13 metro pillars, avatar (18103787078094327) | 16 h | 611 | 30.2% | 41.7% | 0 | YT 774 (p97, 20 likes), FB 163 (p77) | Eligible from 20:47 IST 1 Dec. Rank 1 or 2 on 2 Dec |
+| #10 side wall (17920444323541872) | 38 h | 1,452 | 30.6% | 48.2% | 0 | YT 1,241 (p100), Threads 42 (p88), X 14 (p91) | ELIGIBLE, rank 1 now. In on the 2 Dec rotation |
+| #11 no floor 13 (18158384272551325) | 21 h | 1,000 | 41.9% | 27.1% | 0 | YT 105 (p37), FB 19 | Eligible from 13:35 IST 1 Dec. Rank 4 (weaker hold, Hinglish) |
+| #4 refuge floor (17954290689055853) | 87 h | 1,085 | 40.0% | 40.8% | 2.8 | YT 186, FB 80 | RUNNING since 30 Nov 02:02. Out on 2 Dec for side wall |
+| #7 wires (18184576609449897) | 63 h | 1,100 | 44.9% | 38.7% | 5.5 | X 17 (p93), YT 201 | RUNNING since 30 Nov 02:02. Best sends; out on 2 Dec unless metro pillars slips |
+| Before You Sign #1 (18144184780719940) | 2 h | 103 | 50.9% | 30.0% | 0 | YT 30 | Eligible from 08:30 IST 2 Dec if skip falls under 45% |
+| #8 Delhi colonies, #5 half-built | 45 h, 69 h | 142, 273 | 47.9%, 48.1% | | 0 | | Not eligible (skip 45%+) |
+| Carousels | | 7 to 17 | | | | | Not boosted (reels only) |
+| Forteasia project reel | | | | | | | Never boost |

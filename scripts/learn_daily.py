@@ -56,6 +56,10 @@ M = {
  "17880307479565603": dict(key="2026-11-15-carousel", title="Warehousing record (Vestian)", fmt="carousel", hook="2 number slam", story="news", look="tc", geo="India"),
  "18100287476670109": dict(key="2026-11-14-papers", title="Six papers before a plot", fmt="carousel", hook="4 stakes", story="rules", look="tb", geo="India"),
  "18106043462027996": dict(key="2026-11-14-carpet", title="1,200 sq ft flat really 800", fmt="carousel", hook="1 contradiction", story="rules", look="", geo="India"),
+ "18158384272551325": dict(key="2026-11-30-midday", title="Why India looks like this #11 no floor 13", fmt="reel", hook="1 contradiction (big text frame 0, D73)", story="weird / hidden in plain sight", look="T TrueYards Brand", voice="Tara", shot="impossible-real AI tower", geo="India", length_s=44.0, slot="midday", trial="no", followcard="voiced outro (X15)", send="the uncle who refused floor 13", lang="Hinglish", series="Why India Looks Like This", face="faceless"),
+ "18138765950508031": dict(key="2026-11-30-carousel", title="Why India looks like this #12 mumty carousel", fmt="carousel", hook="24 why does X look like this", story="rules behind a rooftop shape", look="Terrace light", geo="India", series="Why India Looks Like This"),
+ "18103787078094327": dict(key="2026-11-30-evening", title="Why India looks like this #13 metro pillars (avatar pilot)", fmt="reel", hook="1 contradiction (big text frame 0)", story="infrastructure feature + cost rule", look="E Blueprint", voice="TY Rishi (avatar)", shot="avatar split + photoreal AI metro", geo="India", length_s=48.8, slot="evening", trial="no", followcard="voiced outro (Hinglish)", send="", lang="light Hinglish", series="Why India Looks Like This", face="avatar"),
+ "18144184780719940": dict(key="2026-12-01-morning", title="Before You Sign #1 30% of your flat doesn't exist", fmt="reel", hook="2 number slam / stake claim (D89)", story="buyer check (money maths)", look="T TrueYards Brand", voice="TY Rishi (avatar)", shot="avatar + AI visual", geo="India", length_s=57.4, slot="morning", trial="no", followcard="voiced outro + animated card (D89)", send="anyone buying a flat", lang="English", series="Before You Sign", face="avatar"),
 }
 boosted = {}
 for a in boost.get("ads", {}).get("data", []):
@@ -75,7 +79,7 @@ for m in ins["instagram_media"]:
         boosted="yes" if m["id"] in boosted else "no", exclude="yes" if meta.get("exclude") else "no", trial=meta.get("trial", ""),
         title=meta["title"], format=meta.get("fmt"), hook=meta.get("hook", ""), story_type=meta.get("story", ""), look=meta.get("look", ""),
         voice=meta.get("voice", ""), opening_shot=meta.get("shot", ""), geo=meta.get("geo", ""), language=meta.get("lang", "English"), length_s=L or "",
-        slot=meta.get("slot", ""), follow_card=meta.get("followcard", ""), send_test=meta.get("send", ""),
+        series=meta.get("series", "Why India Looks Like This" if "Why India looks like this" in meta.get("title","") else "pre-series"), face=meta.get("face", "faceless" if meta.get("fmt")=="reel" else ""), slot=meta.get("slot", ""), follow_card=meta.get("followcard", ""), send_test=meta.get("send", ""),
         reach=reach, views=i.get("views"), likes=i.get("likes"), comments=i.get("comments"), shares=i.get("shares"), saves=i.get("saved"),
         follows=fol if fol is not None else "", profile_visits=pv if pv is not None else "",
         follows_per_1k_reach=round(1000 * fol / reach, 2) if fol is not None and reach else "",

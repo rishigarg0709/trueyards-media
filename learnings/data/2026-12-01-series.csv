@@ -1,0 +1,13 @@
+view,group,posts,posts_final_72h,reach,median_reach,median_skip,median_hold,shares_per_1k,saves_per_1k,profile_visits_per_1k,follows_per_1k,vs_target
+series,Before You Sign,1,0,103,103,50.9,30.0,0.0,0.0,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
+series,India's Hidden Maps,0,0,0,,,,,,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
+series,Why India Looks Like This,9,3,6022,611,44.9,27.1,1.49,1.49,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
+series,pre-series,24,24,10794,161,56.4,19.4,1.11,2.78,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
+slot,morning,1,0,103,103,50.9,30.0,0.0,0.0,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
+slot,midday,14,11,7128,164,49.4,20.8,0.84,1.96,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
+slot,evening,17,14,9366,264,55.9,21.9,1.17,2.67,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
+slot,afternoon,2,2,322,161,51.0,22.3,12.42,0.0,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
+face,avatar,2,0,714,357,40.5,35.9,0.0,0.0,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
+face,faceless,32,27,16205,180,52.3,21.0,1.3,2.41,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
+era,reels from 1 Dec (D88 send + follow lines),1,0,103,103,50.9,30.0,0.0,0.0,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
+era,reels 26 to 30 Nov (before D88),10,4,6157,442,46.4,24.8,1.46,1.46,not returned for reels,not returned for reels (account level only),"shares>=5, follows 3-5, skip<30%"
