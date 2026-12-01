@@ -1,0 +1,35 @@
+{
+ "op": "threads_comments",
+ "ran_at": "2026-12-01T12:38:43.173870Z",
+ "result": {
+  "username": "trueyards.in",
+  "comments": [
+   {
+    "id": "17892396510689050",
+    "is_reply_owned_by_me": false,
+    "text": "Honestly I'd happily live on 13 if the price is lower. Lift buttons skipping 13 never made sense to me. Does the discount on 13th floor flats actually show up in resale?",
+    "timestamp": "2026-11-30T12:15:49+0000",
+    "username": "eauctionhunt",
+    "replied_to": {
+     "id": "18122803912785115"
+    },
+    "post_id": "18122803912785115",
+    "post_text": "We kept noticing lifts in Indian towers that jump from 12 to 14. Turns out the 13th floor is right there, just renamed, ",
+    "permalink": "https://www.threads.com/@trueyards.in/post/DgW9HzlJVhP"
+   },
+   {
+    "id": "18063094901802044",
+    "is_reply_owned_by_me": true,
+    "text": "Good question! No official data tracks it, so recent sale prices in that tower are the best guide.",
+    "timestamp": "2026-11-30T12:35:08+0000",
+    "username": "trueyards.in",
+    "replied_to": {
+     "id": "17892396510689050"
+    },
+    "post_id": "18122803912785115",
+    "post_text": "We kept noticing lifts in Indian towers that jump from 12 to 14. Turns out the 13th floor is right there, just renamed, ",
+    "permalink": "https://www.threads.com/@trueyards.in/post/DgW9HzlJVhP"
+   }
+  ]
+ }
+}
