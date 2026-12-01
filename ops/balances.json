@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01 17:27",
+ "checked_at": "2026-12-01 17:37",
  "checks": [
   {
    "id": "gemini",
@@ -33,10 +33,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "check",
-   "left": -3202,
+   "left": -3203,
    "burn_per_day": 760,
    "runway_days": -4.2,
-   "detail": "Estimate is INR -3202, below zero while sends still go through: enter the real balance in the inbox app"
+   "detail": "Estimate is INR -3203, below zero while sends still go through: enter the real balance in the inbox app"
   },
   {
    "id": "elevenlabs",
