@@ -1,0 +1,44 @@
+{
+ "meta/requests/2026-12-01-evening-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-why-india-14/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-why-india-14/cover-ig.jpg",
+  "caption": "Why India Looks Like This #14: your car isn't the problem. That speed breaker is.\nIndia's road code, IRC:99-2018 from the Indian Roads Congress, describes a speed hump as a smooth, rounded curve about 10 cm high and 3 to 4 m wide, so a car can roll over at 20 to 30 km/h. It warns that humps higher than 10 cm may damage vehicles, asks for clear marking (usually black and white stripes) and does not recommend speed breakers on bus routes.\nSo that tall, sharp, unpainted lump outside your gate is not what the code describes.\nSend this to the friend who scrapes his car on every speed breaker.\nFollow TrueYards for more such content about real estate. Tomorrow: why every Indian roof carries a black water tank.\nSource: IRC:99-2018, Indian Roads Congress. General information, not legal or engineering advice. AI-assisted video.\n#speedbreaker #indianroads #roadsafety #whyindialookslikethis #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-01-evening-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-why-india-14/reel.mp4",
+  "description": "Why India Looks Like This #14: your car isn't the problem. That speed breaker is.\nThe Indian Roads Congress code IRC:99-2018 describes a smooth, rounded hump about 10 cm high and 3 to 4 m wide. It warns that higher humps may damage vehicles, asks for clear black and white marking, and does not recommend speed breakers on bus routes.\nShare this with a friend who scrapes his car on every speed breaker.\nSource: IRC:99-2018, Indian Roads Congress. General information. AI-assisted video."
+ },
+ "social/requests/2026-12-01-evening-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-why-india-14/reel-yt.mp4",
+  "title": "Your car isn't the problem, that speed breaker is | Why India Looks Like This #14",
+  "description": "Why do some Indian speed breakers feel like hitting a wall? India's road code, IRC:99-2018 from the Indian Roads Congress, describes a smooth, rounded hump about 10 cm high and 3 to 4 m wide, built so a car rolls over at 20 to 30 km/h. The code warns that humps higher than 10 cm may damage vehicles, asks for clear marking (usually black and white stripes) and does not recommend speed breakers on bus routes.\n\nFollow TrueYards for more such content about real estate. Next on Why India Looks Like This: why every Indian roof carries a black water tank.\n\nSource: IRC:99-2018, Indian Roads Congress. General information, not legal or engineering advice. AI-assisted video.\nProperty explained in simple words: https://trueyards.in",
+  "tags": [
+   "why india looks like this",
+   "speed breaker",
+   "indian roads",
+   "irc",
+   "road safety"
+  ],
+  "privacy": "public"
+ },
+ "social/requests/2026-12-01-evening-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-why-india-14/reel.mp4",
+  "text": "Your car isn't the problem. That speed breaker is. India's road code (IRC:99-2018) describes a smooth hump about 10 cm high and 3 to 4 m wide, painted, and not on bus routes. The tall sharp ones aren't what the code describes. (AI-assisted video) #indianroads"
+ },
+ "social/requests/2026-12-01-evening-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-why-india-14/reel-x.mp4",
+  "text": "Your car isn't the problem. That speed breaker is. IRC:99-2018 describes a smooth, painted hump about 10 cm high and 3 to 4 m wide, and warns higher ones may damage vehicles. Why India Looks Like This #14 (AI-assisted video)"
+ },
+ "social/requests/2026-12-01-evening-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-why-india-14/reel.mp4",
+  "title": "Why India Looks Like This #14: speed breakers and the road code",
+  "text": "Why India Looks Like This #14: speed breakers and the road code.\nIRC:99-2018 (Indian Roads Congress) describes traffic-calming humps as smooth circular profiles about 10 cm high and 3 to 4 m wide for crossing speeds of 20 to 30 km/h, warns that higher humps may damage vehicles, requires clear marking and does not recommend them on bus routes. Much of what we drive over in Indian cities does not match that description.\nSource: IRC:99-2018. General information, not engineering advice. AI-assisted video.\nWhich street near you has the worst one?"
+ }
+}
