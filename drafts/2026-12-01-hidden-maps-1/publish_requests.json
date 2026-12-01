@@ -1,0 +1,44 @@
+{
+ "meta/requests/2026-12-01-midday-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-hidden-maps-1/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-hidden-maps-1/cover-ig.jpg",
+  "caption": "India's Hidden Maps #1: Mumbai was 7 islands. Where's the sea?\nColaba, Old Woman's Island, Bombay, Mazagaon, Parel, Worli and Mahim were separate islands, with creeks and marsh between them that flooded at every high tide.\nIn 1782 Governor William Hornby began a sea wall across the Great Breach at Worli, against his own company's wishes. The Hornby Vellard was done by 1784, the flats behind it slowly became land, and by 1845 causeways had joined all seven into one.\nSend this to the friend who thinks Mumbai was always one city.\nFollow TrueYards for more such content about real estate. A new India's Hidden Maps every afternoon at 1:30 pm.\nSources: Hornby Vellard records, TIFR Bombay history, Seven Islands of Bombay. Photos: Unsplash. AI-assisted video.\n#mumbai #mumbaihistory #bombay #cityplanning #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-01-midday-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-hidden-maps-1/reel.mp4",
+  "description": "Mumbai, 1661: this was not one city but seven separate islands. If you live in Mumbai today, there is a good chance your home stands where the sea once came in.\nColaba, Old Woman's Island, Bombay, Mazagaon, Parel, Worli and Mahim were cut apart by creeks and marsh that flooded at every high tide. The worst gap was the Great Breach at Worli.\nIn 1782 Governor William Hornby started a sea wall to close it, even though his own company had not agreed. The Hornby Vellard was finished by 1784, the low land behind it slowly dried out, and by 1845 causeways had joined all seven islands into one.\nDid your family know Mumbai was once seven islands?\nSources: Hornby Vellard records, TIFR Bombay history. Photos: Unsplash. AI-assisted video."
+ },
+ "social/requests/2026-12-01-midday-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-hidden-maps-1/reel-yt.mp4",
+  "title": "Mumbai was 7 islands: how a sea wall made one city | India's Hidden Maps #1",
+  "description": "How did seven islands become Mumbai? Colaba, Old Woman's Island, Bombay, Mazagaon, Parel, Worli and Mahim were separate, split by creeks and tidal marsh. The Hornby Vellard sea wall (1782 to 1784) closed the Great Breach at Worli, the flats behind it became land, and causeways joined all seven by 1845.\n\nFollow TrueYards for more such content about real estate. A new India's Hidden Maps every afternoon. Next: why Connaught Place is a perfect circle.\n\nAI-assisted video. Education only.\nProperty explained in simple words: https://trueyards.in\nSources: Hornby Vellard records; TIFR Bombay history (theory.tifr.res.in/bombay); Seven Islands of Bombay. Photos: Unsplash.",
+  "tags": [
+   "mumbai history",
+   "seven islands of bombay",
+   "hornby vellard",
+   "mumbai",
+   "land reclamation"
+  ],
+  "privacy": "public"
+ },
+ "social/requests/2026-12-01-midday-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-hidden-maps-1/reel.mp4",
+  "text": "We keep forgetting that Mumbai was never one island. Until 1784 the sea flooded in through a gap at Worli every high tide, and it took a wall the governor built against his own company's orders to stop it. By 1845 seven islands were one city.\nWas that wall the best planning decision Mumbai ever made, or the start of building on land that was never meant to be dry? (AI-assisted video) #mumbai"
+ },
+ "social/requests/2026-12-01-midday-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-hidden-maps-1/reel-x.mp4",
+  "text": "Mumbai was seven islands until a sea wall at Worli, the Hornby Vellard, was finished in 1784. The flats behind it dried into land and causeways joined all seven by 1845. India's Hidden Maps #1 (AI-assisted video)"
+ },
+ "social/requests/2026-12-01-midday-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-01-hidden-maps-1/reel.mp4",
+  "title": "India's Hidden Maps #1: how seven islands became Mumbai",
+  "text": "Much of Mumbai's most valuable land did not exist 250 years ago.\nThe city began as seven islands separated by tidal creeks and marsh. The Hornby Vellard (1782 to 1784) sealed the Great Breach at Worli; the flats behind it were drained and causeways linked all seven islands by 1845.\nFor anyone buying or lending in the city, it is a reminder that low-lying made land shapes drainage, flooding and what can be built where.\nSources: Hornby Vellard records; TIFR Bombay history. AI-assisted video. Education only.\nDoes the history of a plot's land ever come up in your due diligence?"
+ }
+}
