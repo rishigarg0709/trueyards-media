@@ -1,0 +1,112 @@
+{
+ "op": "spend_statement",
+ "ran_at": "2026-12-01T10:32:03.011195Z",
+ "result": {
+  "account": {
+   "name": "TrueYards Ads",
+   "currency": "INR",
+   "amount_spent": "1355884",
+   "balance": "35327",
+   "spend_cap": "1355933",
+   "account_status": 1,
+   "created_time": "2026-11-16T15:51:49+0530"
+  },
+  "funding_type": 20,
+  "rows": [
+   {
+    "month": "2026-11",
+    "campaign": "TrueYards Boost",
+    "spend": 47.14,
+    "impressions": 2929,
+    "reach": 2893,
+    "clicks": 5,
+    "chats": 0
+   },
+   {
+    "month": "2026-11",
+    "campaign": "FIT CTWA Leads v2",
+    "spend": 7332.33,
+    "impressions": 44736,
+    "reach": 15783,
+    "clicks": 576,
+    "chats": 100
+   },
+   {
+    "month": "2026-11",
+    "campaign": "FIT Warm v1",
+    "spend": 116.29,
+    "impressions": 349,
+    "reach": 205,
+    "clicks": 2,
+    "chats": 0
+   },
+   {
+    "month": "2026-11",
+    "campaign": "FV Jind SCO CTWA",
+    "spend": 1306.32,
+    "impressions": 20978,
+    "reach": 6756,
+    "clicks": 391,
+    "chats": 41
+   },
+   {
+    "month": "2026-11",
+    "campaign": "TrueYards Follow",
+    "spend": 1424.13,
+    "impressions": 53361,
+    "reach": 44467,
+    "clicks": 2095,
+    "chats": 1
+   },
+   {
+    "month": "2026-11",
+    "campaign": "TrueYards Follow - spread",
+    "spend": 1848.19,
+    "impressions": 54130,
+    "reach": 42660,
+    "clicks": 2770,
+    "chats": 0
+   },
+   {
+    "month": "2026-11",
+    "campaign": "FIT Business Meet 29 Nov",
+    "spend": 1134.89,
+    "impressions": 4771,
+    "reach": 2624,
+    "clicks": 47,
+    "chats": 0
+   },
+   {
+    "month": "2026-12",
+    "campaign": "FIT CTWA Leads v2",
+    "spend": 272.02,
+    "impressions": 1438,
+    "reach": 1049,
+    "clicks": 20,
+    "chats": 6
+   },
+   {
+    "month": "2026-12",
+    "campaign": "FIT Warm v1",
+    "spend": 4.32,
+    "impressions": 12,
+    "reach": 11,
+    "clicks": 0,
+    "chats": 0
+   },
+   {
+    "month": "2026-12",
+    "campaign": "TrueYards Follow - spread",
+    "spend": 73.7,
+    "impressions": 2772,
+    "reach": 2612,
+    "clicks": 119,
+    "chats": 0
+   }
+  ],
+  "transactions": {
+   "error": "(#100) Tried accessing nonexisting field (transactions)"
+  },
+  "activities": []
+ }
+}
