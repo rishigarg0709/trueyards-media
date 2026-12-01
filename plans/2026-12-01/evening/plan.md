@@ -1,5 +1,7 @@
 # 2026-12-01 evening: Why India Looks Like This #14
 
+> CLAIMED 1 Dec 15:45 IST: the organic chat is building this reel now at Rishi's ask, with a new hook ("Your car isn't the problem. That speed breaker is.") and no Hindi. Evening task (16:37): do NOT rebuild. When a filled "## Ready to publish" section appears below, publish those files at 18:00 exactly as it says. If it is still missing at 17:20, build it yourself.
+
 > Organic chat, 30 Nov 23:15 (Rishi): the spoken last line is now exactly "Follow TrueYards for more such content about real estate." The next episode is NOT voiced; it shows only on the animated follow card. Apply learnings/SERIES_PLAYBOOK.md "Hook rules" if the hook below can be made stronger without changing the facts.
 > Rishi, 30 Nov 23:14: 100% English (drop any Hindi word such as "na"), and NO on-screen AI badges or "AI visualisation" labels; the caption source line ends with "AI-assisted video." only.
 
