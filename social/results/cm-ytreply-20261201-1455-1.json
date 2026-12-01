@@ -1,0 +1,26 @@
+{
+ "op": "yt_reply",
+ "ran_at": "2026-12-01T09:44:16.626618Z",
+ "result": {
+  "kind": "youtube#comment",
+  "etag": "Y-eGItrPObgIN8XgzkO5PSJEMV8",
+  "id": "UgzODqHnHcFXSBmV2WZ4AaABAg.Ads5rRGNEzwAdsBo3wRa9h",
+  "snippet": {
+   "channelId": "UCWUQbt9Rh5Wpgbm3Am7r3tA",
+   "textDisplay": "Thank you, really glad you found it useful!",
+   "textOriginal": "Thank you, really glad you found it useful!",
+   "parentId": "UgzODqHnHcFXSBmV2WZ4AaABAg",
+   "authorDisplayName": "@trueyards_in",
+   "authorProfileImageUrl": "https://yt3.ggpht.com/cxITRsNYQAjilqFoFay4GWM2LNNZcWDNQkYYQAORYseKs3umH2xbH_RA4m9BxNIg0wskzfmFHYQ=s48-c-k-c0x00ffffff-no-rj",
+   "authorChannelUrl": "http://www.youtube.com/@trueyards_in",
+   "authorChannelId": {
+    "value": "UCWUQbt9Rh5Wpgbm3Am7r3tA"
+   },
+   "canRate": true,
+   "viewerRating": "none",
+   "likeCount": 0,
+   "publishedAt": "2026-12-01T09:44:16Z",
+   "updatedAt": "2026-12-01T09:44:16Z"
+  }
+ }
+}
