@@ -1,0 +1,34 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-01-midday-vo-1",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "text": "Mumbai was seven islands. So where did the sea go? [pause] Colaba. Old Woman's Island. Bombay. Mazagaon. Parel. Worli. Mahim. In 1661, they went to England as part of a royal wedding dowry. Between the islands: creeks and marsh, that flooded at every high tide. The worst gap was the Great Breach, at Worli. In 1782, Governor William Hornby started a wall to seal it... against his own company's wishes. By 1784, the Hornby Vellard was done. The sea stopped coming in, and the flats behind it slowly became land. By 1845, seven islands had become one. Mumbai didn't just grow on land. [pause] It grew by making land. Send this to the friend who thinks Mumbai was always one city. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-01-midday-vo-2",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "text": "Mumbai was seven islands. So where did the sea go? [pause] Colaba. Old Woman's Island. Bombay. Mazagaon. Parel. Worli. Mahim. In 1661, they went to England as part of a royal wedding dowry. Between the islands: creeks and marsh, that flooded at every high tide. The worst gap was the Great Breach, at Worli. In 1782, Governor William Hornby started a wall to seal it... against his own company's wishes. By 1784, the Hornby Vellard was done. The sea stopped coming in, and the flats behind it slowly became land. By 1845, seven islands had become one. Mumbai didn't just grow on land. [pause] It grew by making land. Send this to the friend who thinks Mumbai was always one city. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "music",
+  "name": "2026-12-01-midday-beat",
+  "prompt": "Cinematic documentary instrumental at exactly 96 BPM in 4/4: felt piano motif, low cellos and double basses, a subtle ticking clock percussion and soft taiko pulse, mysterious historical archive mood building to a warm reveal, starts immediately with the full beat, strong clear downbeats, no vocals",
+  "ms": 52000
+ }
+]
