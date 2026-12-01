@@ -1,0 +1,21 @@
+{
+ "op": "add_video_ads",
+ "ran_at": "2026-12-01T09:05:31.317465Z",
+ "result": {
+  "status_used": "ACTIVE",
+  "ads": {
+   "P13 walkthrough full 96s": {
+    "ad": {
+     "id": "120255897201590547"
+    },
+    "creative_id": "1423853263155371",
+    "video_id": "1148883104163846",
+    "creative_notes": {
+     "welcome": "ice_breakers",
+     "opt_outs": true
+    },
+    "earlier_errors": []
+   }
+  }
+ }
+}
