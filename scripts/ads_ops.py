@@ -997,8 +997,17 @@ def upload_video(path, wait_s=300):
         time.sleep(10)
     return vid  # still processing; Meta accepts the creative once it is ready
 
+def find_video(name):
+    """A video already in the ad account's media library (uploaded by hand, e.g. too big for the repo), matched by title."""
+    want = re.sub(r"\s+", " ", name).strip().lower()
+    for v in call(f"{ACT}/advideos", {"fields": "id,title,status,length", "limit": 100}).get("data", []):
+        t = re.sub(r"\s+", " ", v.get("title") or "").strip().lower()
+        if t and (t == want or t.startswith(want) or want.startswith(t)):
+            return v["id"]
+    raise RuntimeError(f"no video titled {name!r} in the ad account media library")
+
 def make_video_ad(page_id, adset_id, ad, status):
-    vid = upload_video(ad["video"])
+    vid = ad.get("video_id") or (find_video(ad["video_name"]) if ad.get("video_name") else upload_video(ad["video"]))
     thumb = upload_image(ad["thumb"])
     vd = {"video_id": vid, "image_hash": thumb, "message": ad["text"], "title": ad["headline"],
           "call_to_action": {"type": "WHATSAPP_MESSAGE", "value": {"app_destination": "WHATSAPP"}}}
