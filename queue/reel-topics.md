@@ -152,4 +152,5 @@ Re-ranked 2026-11-23 by the learning run: Bengaluru lake trial broke out (1,126 
 - [ ] new | weird | Why towers come up along an expressway before the road is finished (land pooling, sector plans, licences issued ahead of roads; Dwarka Expressway as the case; verify HUDA or DTCP dates) | "Why are the towers ready before the road is?" | hook 7 direct question | send: anyone in Gurgaon | no buy or sell advice, no project names promoted, check every map label | from scan 2026-11-30
 - [ ] new | history | Why Indian homes keep gold in a steel almirah, not a bank (stridhan, the 1994 CBDT seizure guideline of 500 g, 250 g, 100 g, why families trust a locker at home) | "How much gold can you keep at home? The rule is from 1994." | hook 1 contradiction | send: your mom | carousel or Threads first: D61 says no rules explainers as standalone reels | verify CBDT instruction 1916 of 1994 | from scan 2026-11-30
 
+- [x] 2026-12-01 Before You Sign #1: super built-up vs carpet area (loading), morning slot, avatar
 - [ ] Before You Sign #2: OC vs possession letter (named in the #1 follow line; plan for 2 Dec morning, face slot)
