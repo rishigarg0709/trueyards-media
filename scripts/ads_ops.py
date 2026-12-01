@@ -1234,6 +1234,39 @@ def op_insights(req):
     return {"preset": req.get("preset", "last_14d"), "rows": out}
 OPS["insights"] = op_insights
 
+def op_spend_statement(req):
+    """1 Dec 2026 (cos), read only: every rupee spent on the ad account, by month and campaign, plus account totals and
+    the funding activity Meta exposes. No card or bank numbers are returned."""
+    acct = call(ACT, {"fields": "name,currency,amount_spent,balance,spend_cap,account_status,created_time,funding_source_details{type,display_string}"})
+    fs = acct.get("funding_source_details") or {}
+    out = {"account": {k: acct.get(k) for k in ("name", "currency", "amount_spent", "balance", "spend_cap", "account_status", "created_time")},
+           "funding_type": fs.get("type")}
+    rows, after = [], None
+    while True:
+        q = {"level": "campaign", "date_preset": "maximum", "time_increment": "monthly", "limit": 500,
+             "fields": "campaign_name,spend,impressions,reach,clicks,actions,date_start,date_stop"}
+        if after: q["after"] = after
+        r = call(f"{ACT}/insights", q)
+        if "error" in r:
+            out["insights_error"] = err(r); break
+        for x in r.get("data", []):
+            chats = sum(float(a.get("value", 0)) for a in x.get("actions", []) if a.get("action_type") == "onsite_conversion.messaging_conversation_started_7d")
+            rows.append({"month": x.get("date_start", "")[:7], "campaign": x.get("campaign_name"), "spend": round(float(x.get("spend", 0) or 0), 2),
+                         "impressions": int(float(x.get("impressions", 0) or 0)), "reach": int(float(x.get("reach", 0) or 0)),
+                         "clicks": int(float(x.get("clicks", 0) or 0)), "chats": int(chats)})
+        after = ((r.get("paging") or {}).get("cursors") or {}).get("after") if (r.get("paging") or {}).get("next") else None
+        if not after: break
+    out["rows"] = rows
+    tx = call(f"{ACT}/transactions", {"limit": 200, "fields": "time,amount,status,charge_type,payment_option,billing_start_time,billing_end_time,tx_type"})
+    out["transactions"] = tx.get("data") if "error" not in tx else {"error": err(tx)}
+    act_r = call(f"{ACT}/activities", {"limit": 200, "fields": "event_time,event_type,extra_data,translated_event_type", "category": "ACCOUNT"})
+    if "error" not in act_r:
+        out["activities"] = [a for a in act_r.get("data", []) if any(w in (a.get("event_type") or "") for w in ("fund", "payment", "billing", "prepay", "spend_cap"))]
+    else:
+        out["activities"] = {"error": err(act_r)}
+    return out
+OPS["spend_statement"] = op_spend_statement
+
 def op_retarget_adset(req):
     """{"adset_key": "P"}: rebuild that ad set's targeting (cities, ages, interests) from config/ads.json and apply it."""
     camp = find_campaign()
