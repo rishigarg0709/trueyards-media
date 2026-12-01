@@ -1,0 +1,18 @@
+{
+ "op": "yt_comments",
+ "ran_at": "2026-12-01T09:33:46.196781Z",
+ "result": {
+  "comments": [
+   {
+    "comment_id": "UgzODqHnHcFXSBmV2WZ4AaABAg",
+    "video_id": "1LW-8TYr_aY",
+    "author": "@strapdon_durit275",
+    "text": "useful",
+    "likes": 0,
+    "published": "2026-12-01T08:52:18Z",
+    "is_ours": false,
+    "we_replied": false
+   }
+  ]
+ }
+}
