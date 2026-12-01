@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01 01:01",
+ "checked_at": "2026-12-01 06:06",
  "checks": [
   {
    "id": "gemini",
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "low",
-   "left": 407,
+   "left": 375,
    "burn_per_day": 1340,
    "runway_days": 0.3,
-   "detail": "About INR 407 left, spending about INR 1340 a day"
+   "detail": "About INR 375 left, spending about INR 1340 a day"
   },
   {
    "id": "whatsapp",
@@ -33,10 +33,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "check",
-   "left": -2765,
+   "left": -2766,
    "burn_per_day": 760,
    "runway_days": -3.6,
-   "detail": "Estimate is INR -2765, below zero while sends still go through: enter the real balance in the inbox app"
+   "detail": "Estimate is INR -2766, below zero while sends still go through: enter the real balance in the inbox app"
   },
   {
    "id": "elevenlabs",
@@ -68,11 +68,11 @@
    "unit": "neurons per day",
    "link": "https://dash.cloudflare.com",
    "action": "Nothing to pay: it resets at 05:30 IST. Upgrade to Workers Paid only if the backup is needed every day",
-   "status": "out",
+   "status": "ok",
    "left": null,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "Today's free allowance is used up; resets 05:30 IST"
+   "detail": "Free allowance available"
   }
  ],
  "alerted": {
