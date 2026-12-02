@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "image",
+  "name": "dlf-th2-credit",
+  "prompt": "Editorial magazine-cover style composite for a premium Indian business documentary YouTube thumbnail. Warm off-white paper background with subtle paper grain. In the lower right two-thirds: two hands in crisp black-and-white photographic style reaching toward each other, one weathered farmer's hand handing over an old yellowed land sale deed tied with red string, the other hand in a dark suit sleeve handing back a small torn handwritten IOU slip. Behind the hands a large solid bright red circle, and inside the red circle a black-and-white silhouette of modern glass skyscrapers. Thin grey line-art details: a faint survey grid and two short horizontal rules. The top 38% of the frame is plain off-white paper, empty, for a headline. Grayscale photo collage with exactly one bold red accent, very crisp, high contrast, professional, no text, no letters, no logos, no faces.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-th2-tear",
+  "prompt": "Playful paper-cutout collage photographed from directly above on a clean plain white background, in the style of a Bloomberg Originals thumbnail. A printed paper map of north India lies flat on the right half of the frame; on its right side a cluster of shiny modern glass skyscrapers bursts upward through a jagged tear in the paper, ripped paper edges curling up and casting soft realistic shadows, small paper fragments flying. On the upper part of the map a bright red rubber-stamp circle mark with no lettering. Saturated colours, crisp studio light, tactile paper texture. The left 45% of the frame is plain white and empty. No text, no letters, no logos, no people.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-th2-gamble",
+  "prompt": "Photoreal high-end composite for a YouTube business documentary thumbnail. On the right half: a towering stack of casino poker chips standing on a dark green felt table, each chip made of a slice of golden farmland soil with tiny wheat crops on its edge, the stack rising and turning into a gleaming glass skyscraper at the top, a few chips toppling. Dramatic single warm spotlight from above, deep black background, red and gold highlights, cinematic, very sharp. The left 45% of the frame is dark and empty for a headline. No text, no letters, no logos, no people, no hands.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ }
+]
