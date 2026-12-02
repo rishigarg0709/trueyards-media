@@ -38,6 +38,7 @@ Studied frame by frame on 2 Dec: Bloomberg Originals Weekly Docs (New Zealand ex
 - Evidence: quotes appear on a real-looking page with a highlight sweep, word for word, source line at the foot.
 - No burned-in captions (none of the three channels burn them in for long-form); upload an SRT.
 - Film grain, slight vignette and a soft tilt-shift on the tabletop shots; loudness -14 LUFS; music bed under the voice.
+- Rishi, 2 Dec 17:30: thumbnails rendered from our own three.js blocks are "AI slop". Thumbnails are ONLY Gemini 3 Pro hero images at full resolution (4K copy), one photo-real metaphor object, 2 to 3 huge words, one highlight block, checked at phone size. Note the creative notebook already says he did not like the three.js 3D test shot (creative/CREATIVE_TRAINING.md): read it before any visual work.
 - Thumbnails: one photo-real metaphor object (Think School's snake around an IndiGo plane), huge condensed text of 2 to 4 words, a highlight block on one word; never stock photos with text on top.
 
 ## Thumbnails (studied from Bloomberg Originals Weekly Docs, 2 Dec)
