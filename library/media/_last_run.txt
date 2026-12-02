@@ -1,6 +1,9 @@
-2026-12-02 02:14 UTC
-2026-12-02-morning-1 [image]: image ok
-2026-12-02-morning-2 [image]: image ok
-2026-12-02-morning-3 [image]: image ok
-2026-12-02-morning-4 [image]: image ok
-2026-12-02-morning-5 [image]: image ok
+2026-12-02 07:00 UTC
+2026-12-02-midday-1 [image]: image ok
+2026-12-02-midday-2 [image]: image ok
+2026-12-02-midday-3 [image]: image ok
+2026-12-02-midday-4 [image]: image ok
+2026-12-02-midday-5 [image]: image ok
+2026-12-02-midday-6 [image]: image ok
+2026-12-02-midday-vo-1 [voice]: voice ok
+2026-12-02-midday-vo-2 [voice]: voice ok
