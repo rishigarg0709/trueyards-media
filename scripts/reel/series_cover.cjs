@@ -9,9 +9,9 @@ const { chromium } = require(process.env.PW || '/opt/npm-tools/node_modules/play
 const SERIES = {
   why:  { name: "Why India Looks Like This", color: '#28C39D', ink: '#06120E', slot: 'Every evening · 6 pm', tint: 'rgba(6,10,12,' },
   sign: { name: 'Before You Sign',          color: '#FFD23F', ink: '#1A1400', slot: 'Mon and Thu · 8:30 am', tint: 'rgba(12,9,5,' },
-  news: { name: 'Property News',            color: '#3D8BFF', ink: '#FFFFFF', slot: 'Tue and Fri · 8:30 am', tint: 'rgba(5,8,14,' },
-  tested: { name: 'We Tested It',           color: '#B07CFF', ink: '#FFFFFF', slot: 'Every Saturday · 8:30 am', tint: 'rgba(9,6,14,' },
-  built: { name: 'How They Built It',       color: '#FF9A3D', ink: '#1A0E00', slot: 'Wed and Sun · 8:30 am', tint: 'rgba(14,9,4,' },
+  news: { name: 'Property News',            color: '#FFD23F', ink: '#1A1400', slot: 'Tue and Fri · 8:30 am', tint: 'rgba(5,8,14,' },
+  tested: { name: 'We Tested It',           color: '#FFD23F', ink: '#1A1400', slot: 'Every Saturday · 8:30 am', tint: 'rgba(9,6,14,' },
+  built: { name: 'How They Built It',       color: '#FFD23F', ink: '#1A1400', slot: 'Wed and Sun · 8:30 am', tint: 'rgba(14,9,4,' },
   maps: { name: "India's Hidden Maps",      color: '#FF4B3E', ink: '#FFFFFF', slot: 'Every afternoon · 1:30 pm', tint: 'rgba(10,9,7,' },
 };
 (async () => {

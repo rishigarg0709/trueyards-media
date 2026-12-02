@@ -21,10 +21,10 @@ Why: Before You Sign reels reach 5 to 10 times fewer people than curiosity reels
 
 | Day | Series | Cover key |
 |---|---|---|
-| Mon, Thu | Before You Sign #N | sign (yellow) |
-| Tue, Fri | Property News #N | news (blue) |
-| Wed, Sun | How They Built It #N | built (orange) |
-| Sat | We Tested It #N | tested (purple) |
+| Mon, Thu | Before You Sign #N | sign |
+| Tue, Fri | Property News #N | news |
+| Wed, Sun | How They Built It #N | built |
+| Sat | We Tested It #N | tested |
 
 - **Before You Sign: story-first opening.** Open on what happened to a buyer, never on the rule or a warning. "This family got their keys. Six months later the power was cut." The check is the payoff in the second half. Use composite buyers ("a family in Noida"), never a real private person's name, and say "a common case" when it is a composite.
 - **Property News #N.** One real story from the last 7 days and what it means for the viewer's money (EMI, rent, price, stamp duty, a road or airport opening). At least 2 reputable sources from the same week, the date on screen, no forecasts presented as fact, no named private project or developer selling now. Politically neutral: what changed and what it costs, never who is to blame. If no story clears the bar, the planner picks a How They Built It topic instead.
@@ -74,7 +74,7 @@ Read brand/rishi/VOICE.md first (voice settings, HeyGen settings, D83 and D86 ru
 ## Covers (one template per series, Rishi 30 Nov 2026)
 
 Every reel cover is made with `node scripts/reel/series_cover.cjs <spec.json> <out.jpg>` (replaces scripts/reel/cover.cjs for series reels). Spec: `{"series":"sign"|"maps"|"why","ep":N,"image":"/abs/path-4k.jpg","focus":"50% 40%","title":"Short hook with one <mark>key word</mark>"}`. It writes the 4K master and `<out>-ig.jpg` for Instagram, Facebook and Threads.
-- Same layout every time: TrueYards logo, series label with the episode number, a 2 to 4 line title, the series' daily slot at the bottom. Colours (Rishi, 30 Nov 22:09): Before You Sign yellow, India's Hidden Maps red, Why India Looks Like This teal; added 2 Dec for the morning test (D95): Property News blue #3D8BFF, How They Built It orange #FF9A3D, We Tested It purple #B07CFF. Never change the colours, fonts or positions.
+- Same layout every time: TrueYards logo, series label with the episode number, a 2 to 4 line title, the series' daily slot at the bottom. Colours (Rishi, 30 Nov 22:09): Before You Sign yellow, India's Hidden Maps red, Why India Looks Like This teal; every morning series is yellow #FFD23F (Rishi, 2 Dec 14:45: "keep all yellow"), so Property News, How They Built It and We Tested It use the same yellow as Before You Sign; only the series name on the label changes. Never change the colours, fonts or positions.
 - Title: the hook, at most about 9 words, one `<mark>` on the number or key word. Use the reel's strongest real photo or hero image with clear sky or space at the top.
 - Look at the cover at full size and as a small grid tile (3:4 crop from y 240 to 1680) before publishing; if the script prints WARN, shorten the title.
 - Highlight covers for the profile: brand/profile/series/highlight-{start,sign,maps,why}.jpg.
