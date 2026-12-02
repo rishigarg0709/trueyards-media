@@ -1,0 +1,302 @@
+[
+ {
+  "kind": "voice",
+  "name": "dlf-s10",
+  "text": "Fast forward to today. D L F is still India's largest listed real estate company. In 2025, the Hurun India Real Estate list valued it at about two lakh crore rupees, the most valuable real estate company in the country.\nRemember the offices it built for G E, and the companies that followed? D L F kept them. Today its rental business owns about forty-five million square feet of offices and shopping malls, and earns more than six thousand crore rupees in rent every year.\nAnd it is still building. A new business district called Downtown Gurugram is rising, and more than seventeen million square feet of new offices and malls are under construction.",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "dlf-s11",
+  "text": "But the real signature is at the very top. On Golf Course Road stands The Camellias. D L F first sold its apartments in 2014 at about twenty-two thousand five hundred rupees per square foot.\nIn December 2024, a penthouse there was registered for one hundred and ninety crore rupees. One of the biggest apartment deals India has ever seen.\nRight across from it, D L F launched The Dahlias. By September 2025, it had sold two hundred and twenty-one apartments there for nearly sixteen thousand crore rupees. That is about seventy-two crore rupees per home.\nAnd near the Dwarka Expressway, its Privana North project, worth about eleven thousand crore rupees, sold out in a single week in June 2025.\nGurgaon's farmland, once bought on credit, is now home to some of the most expensive apartments in India.",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "dlf-s12",
+  "text": "If this story changed how you see Gurugram, hit like, and subscribe to TrueYards so you don't miss the next one. And share it with the friend who still thinks Gurugram was always a city. See you in the next story.",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-cavalry1950s",
+  "prompt": "An Indian Army armoured cavalry regiment parade in the 1950s: rows of Sherman tanks with soldiers in black berets standing in the turrets, seen from behind and the side, dusty parade ground, faded film look. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-familyphoto",
+  "prompt": "An old framed sepia family wedding photograph from the 1950s standing on a wooden mantel beside a brass lamp, the faces soft and out of focus, warm evening light. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-motors1970",
+  "prompt": "Electric motors and copper coil windings on a cluttered 1970s Indian workshop bench, tools, oil stains, a single lamp, gloomy and dusty. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-ledger1974",
+  "prompt": "An old company accounts ledger open on a desk in 1974 with columns of handwritten figures and many entries marked in red ink, a mechanical adding machine and a tea glass, dim light. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-pen1975",
+  "prompt": "Extreme close-up of a man's hand pulling a fountain pen away from the empty signature line of a typed form, ink drop on the nib, 1975, desk lamp light, tension. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-landmap1980",
+  "prompt": "A large hand-drawn village land map (shajra) spread on a desk with plot boundaries in ink, colored pins and string marking parcels, a magnifying glass, 1980s, warm light. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-wary1975",
+  "prompt": "A 1970s Haryana village lane: a group of villagers in dhotis seen from behind watching a white Ambassador car arrive in a cloud of dust, wary mood, afternoon sun, faded film look. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-handshake1980s",
+  "prompt": "Close-up of two men shaking hands beside a parked 1980s jeep on a rural highway, only hands and white kurta sleeves visible, hazy golden light. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-roadside1980s",
+  "prompt": "An empty two-lane rural highway in 1980s Haryana stretching to the horizon between wheat fields and kikar trees, a white milestone at the roadside, heat haze, faded film look. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-jeepbonnet",
+  "prompt": "Close-up of the open bonnet of a broken-down 1980s Indian jeep on a dusty roadside with steam rising from the engine, a cloth and a water can on the fender. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-jeepdoor",
+  "prompt": "A 1980s open-top jeep parked on a rural roadside, seen from behind, a passenger in a white kurta seated, only shoulder and sleeve visible, out of focus, dust and sunlight. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-carstops",
+  "prompt": "A white 1980s Ambassador car pulling over onto the dusty shoulder behind a stranded jeep on a rural highway, seen from a distance, golden hour. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-acquisition",
+  "prompt": "A 1970s Indian village notice board covered with official land acquisition notices, villagers in turbans seen from behind reading them, harsh noon light, the notice text unreadable. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-hrysecretariat",
+  "prompt": "A brutalist concrete government secretariat building in 1980s north India under a hazy sky, a few scooters and an Ambassador car parked outside, faded film look. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-calendar",
+  "prompt": "A dusty government office wall with old paper calendars for 1983, 1984, 1985 and 1986 hanging one over another, a ceiling fan shadow, sense of years passing; the calendar numbers soft and not readable. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-crt1997",
+  "prompt": "Close-up of a 1997 beige CRT computer monitor glowing in a dark open-plan back office at night, a telephone headset hanging on it, rows of monitors fading into the background. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-boardroom1990s",
+  "prompt": "A 1990s corporate boardroom with a long polished table, leather chairs, glasses of water, a projector screen, and a view of an empty flat landscape through tinted windows, no people. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-prospectus",
+  "prompt": "Stacks of thick printed IPO prospectus documents on a regulator's desk with a magnifying glass and yellow sticky tabs, cold office light, 2014, the text unreadable. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-redacted",
+  "prompt": "Pages of a typed report with several lines blacked out under a desk lamp, a pen and reading glasses, investigative mood, the text unreadable. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-fieldtowers",
+  "prompt": "A golden wheat field at dusk in the foreground with a cluster of gleaming modern residential towers rising behind it, warm sky, documentary realism. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-notes1975",
+  "prompt": "Close-up of a bundle of 1970s Indian rupee notes tied with string resting on a woven charpai, an old leather pouch beside it, afternoon light. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-lockedgate",
+  "prompt": "An old iron gate with a heavy padlock and chain closing off an empty plot of land in 1950s Delhi, a dusty lane and a peepal tree, faded film look. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-colonydone",
+  "prompt": "A newly finished 1949 Delhi housing colony street: families arriving with tin trunks and bundles on a tonga, fresh whitewashed houses, children, seen from behind, faded film look. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-soil",
+  "prompt": "Close-up of a weathered farmer's hands holding a mound of dry Haryana soil above a ploughed field, low golden sun. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-tradingscreens",
+  "prompt": "A dark trading room with wall-to-wall screens of green rising stock charts and tickers glowing, 2007, a silhouette of a trader from behind, numbers unreadable. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-tickercrowd",
+  "prompt": "A crowd of people seen from behind looking up at a giant electronic stock ticker board outside a stock exchange building in Mumbai, 2007, evening, numbers unreadable. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-floodcrack",
+  "prompt": "A cracked, waterlogged road in Gurugram after rain reflecting tall glass towers in the puddles, grey sky. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-statemap",
+  "prompt": "A large printed map of India on a desk with red pins on several cities and highways drawn in marker, a ruler and a coffee cup, overhead daylight, the labels unreadable. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-penthouse",
+  "prompt": "A breathtaking ultra-luxury penthouse living room at dusk with floor-to-ceiling glass, a private terrace with a pool, a golf course and city lights visible far below, marble floors, designer furniture, no people. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-luxtowers",
+  "prompt": "Elegant ultra-luxury residential towers with deep glass balconies beside a lush green golf course at golden hour, Gurugram style, aerial perspective, no logos. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-mallinterior",
+  "prompt": "A grand modern Indian shopping mall atrium with glass roof, escalators and luxury storefronts, shoppers blurred, bright and premium, storefront names unreadable. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-downtown",
+  "prompt": "A huge new office district under construction at dusk with several glass towers topped by tower cranes, floodlights, a highway in front, Gurugram style, epic wide shot. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-soldout",
+  "prompt": "A sales gallery table with a large architectural model of luxury towers under spotlights and a rack of signed booking forms, an empty chair, celebratory mood, the text unreadable. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ }
+]
