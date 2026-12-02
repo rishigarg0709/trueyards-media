@@ -1,0 +1,44 @@
+{
+ "meta/requests/2026-12-02-midday-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-02-hidden-maps-2/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-02-hidden-maps-2/cover-ig.jpg",
+  "caption": "India's Hidden Maps #2: This circle was a jackal jungle.\nConnaught Place was once ranked the world's 9th costliest office address (CBRE, 2019): about ₹10,000 per sq ft a year, approx.\nA hundred years ago this was a ridge of thorny kikar trees with jackals, where Old Delhi came to hunt partridge. Three villages, Madhoganj, Jaisinghpura and Raja ka Bazaar, were cleared and their people moved to Karol Bagh.\nThe strangest part: New Delhi Railway Station was first planned right inside the circle. The idea was rejected and the station went to Paharganj. Building began in 1929, modelled on the Royal Crescent in Bath, and was done by 1933.\nSend this to the friend who thinks CP was always a market.\nFollow TrueYards for more such content about real estate. A new India's Hidden Maps every afternoon at 1:30 pm.\nSources: CBRE Global Prime Office Occupancy Costs 2019, The Tribune, Wikipedia. Photos: Unsplash. AI-assisted video.\n#connaughtplace #delhihistory #newdelhi #cityplanning #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-02-midday-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-02-hidden-maps-2/reel.mp4",
+  "description": "Before it was Connaught Place, this patch of New Delhi was a rocky ridge covered in thorny kikar trees, with jackals and wild pigs. People from Old Delhi rode out here to hunt partridge.\nTo build the new capital's market, three villages (Madhoganj, Jaisinghpura and Raja ka Bazaar) were cleared and their families moved to Karol Bagh. The government even wanted New Delhi Railway Station in the middle of the circle; that plan was rejected and the station was built at Paharganj instead.\nWork began in 1929 and the circle, modelled on the Royal Crescent in Bath, was finished by 1933. By 2019 CBRE ranked it the world's 9th costliest office location, about ₹10,000 per sq ft a year (approx.).\nWhat is your oldest memory of CP?\nSources: CBRE 2019, The Tribune, Wikipedia. Photos: Unsplash. AI-assisted video."
+ },
+ "social/requests/2026-12-02-midday-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-02-hidden-maps-2/reel-yt.mp4",
+  "title": "Connaught Place was a jackal jungle (and almost a railway station) | India's Hidden Maps #2",
+  "description": "Why is Connaught Place a circle, and what stood there before? A ridge of kikar trees with jackals, three villages that were moved to Karol Bagh, and a first plan that put New Delhi Railway Station inside the circle (rejected; it went to Paharganj). Built 1929 to 1933 by architect Robert Tor Russell, modelled on the Royal Crescent in Bath. In 2019 CBRE ranked CP the world's 9th costliest office location, about ₹10,000 per sq ft a year (approx.).\n\nFollow TrueYards for more such content about real estate. A new India's Hidden Maps every afternoon. Next: the lake Hyderabad was built around.\n\nAI-assisted video. Education only.\nProperty explained in simple words: https://trueyards.in\nSources: CBRE Global Prime Office Occupancy Costs 2019; The Tribune (So who built CP? It wasn't Lutyens, 2015); Wikipedia, Connaught Place. Photos: Unsplash.",
+  "tags": [
+   "connaught place",
+   "delhi history",
+   "new delhi",
+   "cp delhi",
+   "city planning"
+  ],
+  "privacy": "public"
+ },
+ "social/requests/2026-12-02-midday-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-02-hidden-maps-2/reel.mp4",
+  "text": "Hard to picture now, but Connaught Place was a thorny ridge full of jackals a hundred years ago. And the first plan put New Delhi Railway Station right in the middle of the circle. Someone said no, the station went to Paharganj, and we got the market instead.\nGood call, or would a station in the centre have made more sense for Delhi? (AI-assisted video) #delhi"
+ },
+ "social/requests/2026-12-02-midday-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-02-hidden-maps-2/reel-x.mp4",
+  "text": "Connaught Place was first planned with New Delhi Railway Station inside the circle. Rejected; the station went to Paharganj. The land itself was a kikar ridge with jackals. India's Hidden Maps #2 (AI-assisted video)"
+ },
+ "social/requests/2026-12-02-midday-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-02-hidden-maps-2/reel.mp4",
+  "title": "India's Hidden Maps #2: how a jackal ridge became Connaught Place",
+  "text": "One of India's most expensive office addresses started as a scrubland ridge.\nConnaught Place was built 1929 to 1933 on land cleared of kikar forest and three villages; an early plan even placed New Delhi Railway Station inside the circle before it went to Paharganj. In 2019 CBRE ranked CP the world's 9th costliest office location, about ₹10,000 per sq ft a year (approx.).\nFor investors it is a reminder that planning decisions made a century ago still set today's values.\nSources: CBRE 2019; The Tribune; Wikipedia. AI-assisted video. Education only.\nWhich planning decision do you think shaped your city's prices the most?"
+ }
+}
