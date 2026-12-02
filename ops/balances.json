@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02 23:43",
+ "checked_at": "2026-12-03 00:06",
  "checks": [
   {
    "id": "gemini",
@@ -12,7 +12,7 @@
    "burn_per_day": 300,
    "runway_days": 4.0,
    "detail": "Google refuses every image: prepaid credits are depleted (HTTP 402)",
-   "spent_today": 542
+   "spent_today": 0
   },
   {
    "id": "meta",
@@ -21,22 +21,21 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 14427,
-   "burn_per_day": 920,
-   "runway_days": 15.7,
-   "detail": "About INR 14427 left, spending about INR 920 a day"
+   "left": 14399,
+   "burn_per_day": 848,
+   "runway_days": 17.0,
+   "detail": "About INR 14399 left, spending about INR 848 a day"
   },
   {
    "id": "whatsapp",
-   "name": "WhatsApp wallet (autopilot, broadcasts, alerts)",
-   "unit": "INR",
-   "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
-   "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
-   "status": "ok",
-   "left": 11764,
-   "burn_per_day": 550,
-   "runway_days": 21.4,
-   "detail": "About INR 11764 left at INR 550 a day"
+   "name": "whatsapp",
+   "status": "check",
+   "left": null,
+   "burn_per_day": null,
+   "runway_days": null,
+   "detail": "check failed: TimeoutError",
+   "action": "",
+   "link": ""
   },
   {
    "id": "elevenlabs",
