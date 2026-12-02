@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02 15:09",
+ "checked_at": "2026-12-02 15:48",
  "checks": [
   {
    "id": "gemini",
@@ -33,10 +33,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "ok",
-   "left": 12100,
+   "left": 12019,
    "burn_per_day": 550,
-   "runway_days": 22.0,
-   "detail": "About INR 12100 left at INR 550 a day"
+   "runway_days": 21.9,
+   "detail": "About INR 12019 left at INR 550 a day"
   },
   {
    "id": "elevenlabs",
@@ -45,10 +45,10 @@
    "link": "https://elevenlabs.io/app/subscription",
    "action": "Buy extra credits or upgrade the ElevenLabs plan, or wait for the monthly reset",
    "status": "ok",
-   "left": 65024,
+   "left": 62427,
    "burn_per_day": 5000,
-   "runway_days": 13.0,
-   "detail": "65,024 credits left, resets 2026-12-16 11:59 IST"
+   "runway_days": 12.5,
+   "detail": "62,427 credits left, resets 2026-12-16 11:59 IST"
   },
   {
    "id": "apify",
