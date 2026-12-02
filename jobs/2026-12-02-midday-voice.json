@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-02-midday-vo-1",
+  "voice_id": "yj30vwTGJxSHezdAGsv9",
+  "model": "eleven_v3",
+  "text": "This perfect circle in Delhi was a jungle full of jackals. [short pause] Today it's Connaught Place... once ranked the world's ninth costliest office address. About ten thousand rupees a square foot, every year. A hundred years ago, this ridge was thorny kikar trees, where Old Delhi came to hunt partridge. Three villages stood in the way. Madhoganj, Jaisinghpura and Raja ka Bazaar were cleared, and their people moved to Karol Bagh. Then the plan got stranger. New Delhi Railway Station was meant to sit right in the middle of this circle. [short pause] It was rejected... and the station went to Paharganj. Building began in 1929, modelled on a curved terrace in Bath, England, and it was done by 1933. So your favourite market was almost a railway station. Send this to the friend who thinks C P was always a market. [short pause] Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-02-midday-vo-2",
+  "voice_id": "yj30vwTGJxSHezdAGsv9",
+  "model": "eleven_v3",
+  "text": "This perfect circle in Delhi was a jungle full of jackals. [short pause] Today it's Connaught Place... once ranked the world's ninth costliest office address. About ten thousand rupees a square foot, every year. A hundred years ago, this ridge was thorny kikar trees, where Old Delhi came to hunt partridge. Three villages stood in the way. Madhoganj, Jaisinghpura and Raja ka Bazaar were cleared, and their people moved to Karol Bagh. Then the plan got stranger. New Delhi Railway Station was meant to sit right in the middle of this circle. [short pause] It was rejected... and the station went to Paharganj. Building began in 1929, modelled on a curved terrace in Bath, England, and it was done by 1933. So your favourite market was almost a railway station. Send this to the friend who thinks C P was always a market. [short pause] Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ }
+]
