@@ -2,30 +2,6 @@
  "by": "Organic chat (cs.render)",
  "queries": [
   {
-   "q": "luxury penthouse interior",
-   "n": 3,
-   "prefix": "dlf-v5-penthouse",
-   "min_width": 1920,
-   "min_duration": 4,
-   "max_duration": 60
-  },
-  {
-   "q": "luxury apartment living room",
-   "n": 3,
-   "prefix": "dlf-v5-luxapt",
-   "min_width": 1920,
-   "min_duration": 4,
-   "max_duration": 60
-  },
-  {
-   "q": "golf course aerial",
-   "n": 3,
-   "prefix": "dlf-v5-golf",
-   "min_width": 1920,
-   "min_duration": 4,
-   "max_duration": 60
-  },
-  {
    "q": "infinity pool skyscraper",
    "n": 2,
    "prefix": "dlf-v5-pool",

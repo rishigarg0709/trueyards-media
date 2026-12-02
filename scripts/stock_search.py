@@ -78,6 +78,7 @@ def run_request(path):
             sz = pick_size(h, q.get("min_width", 1920))
             if not sz:
                 continue
+            os.makedirs(OUT, exist_ok=True)  # a sparse pull after a push can remove the folder
             fn = f"{OUT}/{prefix}-{len(saved) + 1}.mp4"
             if sz[1].get("size", 0) > 60e6:
                 continue
@@ -95,7 +96,7 @@ def run_request(path):
         print(f"{q['q']}: {len(hits)} found, {len(saved)} saved")
         push(f"stock-search: {q['q']}")
         res["queries"].append({"q": q["q"], "found": len(hits), "saved": saved})
-    os.makedirs("stock/results", exist_ok=True)
+    os.makedirs("stock/results", exist_ok=True); os.makedirs("stock/requests", exist_ok=True)
     json.dump(res, open(f"stock/results/{name}.json", "w"), indent=1)
     os.remove(path)
     push(f"stock-search results {name}")
