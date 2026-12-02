@@ -1,0 +1,26 @@
+{
+ "op": "yt_reply",
+ "ran_at": "2026-12-02T16:36:14.595723Z",
+ "result": {
+  "kind": "youtube#comment",
+  "etag": "JL6iDI6QQNSY64lgAkZtGoV_duY",
+  "id": "Ugym0YQvXjyiepdVI7t4AaABAg.AdvNw8j9rLaAdvVkHmAl0B",
+  "snippet": {
+   "channelId": "UCWUQbt9Rh5Wpgbm3Am7r3tA",
+   "textDisplay": "Ha, true, short buildings can still catch fire; the 4-floor limit only skips the fire NOC.",
+   "textOriginal": "Ha, true, short buildings can still catch fire; the 4-floor limit only skips the fire NOC.",
+   "parentId": "Ugym0YQvXjyiepdVI7t4AaABAg",
+   "authorDisplayName": "@trueyards_in",
+   "authorProfileImageUrl": "https://yt3.ggpht.com/cxITRsNYQAjilqFoFay4GWM2LNNZcWDNQkYYQAORYseKs3umH2xbH_RA4m9BxNIg0wskzfmFHYQ=s48-c-k-c0x00ffffff-no-rj",
+   "authorChannelUrl": "http://www.youtube.com/@trueyards_in",
+   "authorChannelId": {
+    "value": "UCWUQbt9Rh5Wpgbm3Am7r3tA"
+   },
+   "canRate": true,
+   "viewerRating": "none",
+   "likeCount": 0,
+   "publishedAt": "2026-12-02T16:36:14Z",
+   "updatedAt": "2026-12-02T16:36:14Z"
+  }
+ }
+}
