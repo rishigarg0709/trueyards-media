@@ -1,0 +1,229 @@
+{
+ "by": "Organic chat (cs.render)",
+ "queries": [
+  {
+   "q": "gurgaon aerial",
+   "n": 5,
+   "prefix": "dlf-px-gurgaon-aerial",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "gurgaon city",
+   "n": 5,
+   "prefix": "dlf-px-gurgaon",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "cyber city gurgaon",
+   "n": 4,
+   "prefix": "dlf-px-cybercity",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "delhi traffic",
+   "n": 4,
+   "prefix": "dlf-px-delhi-traffic",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "delhi aerial",
+   "n": 4,
+   "prefix": "dlf-px-delhi-aerial",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "new delhi",
+   "n": 4,
+   "prefix": "dlf-px-delhi",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "india highway",
+   "n": 4,
+   "prefix": "dlf-px-highway",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "indian village",
+   "n": 5,
+   "prefix": "dlf-px-village",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "india farm field",
+   "n": 5,
+   "prefix": "dlf-px-farm",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "wheat field india",
+   "n": 3,
+   "prefix": "dlf-px-wheat",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "tractor india",
+   "n": 3,
+   "prefix": "dlf-px-tractor",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "farmer india",
+   "n": 4,
+   "prefix": "dlf-px-farmer",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "construction site india",
+   "n": 4,
+   "prefix": "dlf-px-constr",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "tower crane construction",
+   "n": 3,
+   "prefix": "dlf-px-crane",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "skyscraper construction timelapse",
+   "n": 3,
+   "prefix": "dlf-px-constr-tl",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "office workers india",
+   "n": 4,
+   "prefix": "dlf-px-office",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "call center",
+   "n": 3,
+   "prefix": "dlf-px-callcentre",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "stock market screen",
+   "n": 3,
+   "prefix": "dlf-px-stocks",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "monsoon rain india street",
+   "n": 4,
+   "prefix": "dlf-px-monsoon",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "flooded street",
+   "n": 3,
+   "prefix": "dlf-px-flood",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "delhi metro",
+   "n": 4,
+   "prefix": "dlf-px-metro",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "old delhi",
+   "n": 4,
+   "prefix": "dlf-px-olddelhi",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "indian rupee notes",
+   "n": 3,
+   "prefix": "dlf-px-rupee",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "signing documents",
+   "n": 3,
+   "prefix": "dlf-px-signing",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "city night aerial india",
+   "n": 4,
+   "prefix": "dlf-px-night",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "glass building india",
+   "n": 4,
+   "prefix": "dlf-px-glass",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "dusty road india",
+   "n": 3,
+   "prefix": "dlf-px-dustroad",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "bullock cart india",
+   "n": 3,
+   "prefix": "dlf-px-cart",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  }
+ ]
+}

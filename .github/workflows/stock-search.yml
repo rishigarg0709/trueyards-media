@@ -1,0 +1,32 @@
+name: stock-search
+# Cloud stock-video search and download through the Pixabay API (Rishi, 2 Dec 2026: everything in the cloud).
+# Push stock/requests/<name>.json; clips land in library/stockvideo and the list with credits in stock/results/<name>.json.
+# Needs the PIXABAY_KEY repository secret (NeedsRishi N92). The key is never printed.
+on:
+  push:
+    paths: ["stock/requests/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: stock-search
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            stock
+      - name: Use the latest main
+        run: git pull --rebase -q origin main || true
+      - name: Search and download
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: python3 scripts/stock_search.py
+      - name: Commit results
+        run: |
+          git config user.name "trueyards-bot"; git config user.email "bot@users.noreply.github.com"
+          git add --sparse -A stock library/stockvideo
+          git commit -m "stock-search results" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push && exit 0; sleep $((i*5)); done; exit 1
