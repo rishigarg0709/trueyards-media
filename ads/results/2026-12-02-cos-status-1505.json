@@ -1,0 +1,202 @@
+{
+ "op": "status",
+ "ran_at": "2026-12-02T09:36:44.736167Z",
+ "result": {
+  "config": {
+   "budget_approved": true,
+   "launch_approved": true,
+   "daily_cap_inr": 600,
+   "monthly_cap_inr": 18000
+  },
+  "account": {
+   "name": "TrueYards Ads",
+   "account_status": 1,
+   "currency": "INR",
+   "amount_spent": "1355933",
+   "balance": "0",
+   "spend_cap": "2627120",
+   "disable_reason": 0,
+   "id": "act_1101758352688996"
+  },
+  "campaign": {
+   "id": "120255645738970547",
+   "name": "FIT CTWA Leads v2",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE",
+   "spend_cap": "4200000",
+   "created_time": "2026-11-17T22:47:55+0530"
+  },
+  "adsets": [
+   {
+    "id": "120255647397480547",
+    "name": "FIT U - Unreachable on WhatsApp",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "daily_budget": "10000"
+   },
+   {
+    "id": "120255647304890547",
+    "name": "FIT R - Reminder after WhatsApp",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "daily_budget": "10000"
+   },
+   {
+    "id": "120255645739620547",
+    "name": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "daily_budget": "20000"
+   }
+  ],
+  "ads": [
+   {
+    "id": "120255850252610547",
+    "name": "U12 reel A1: factory ka address",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255647397480547",
+    "created_time": "2026-11-28T16:50:37+0530"
+   },
+   {
+    "id": "120255850239650547",
+    "name": "U10b reel Hinglish: mil gayi",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255647397480547",
+    "created_time": "2026-11-28T16:50:07+0530"
+   },
+   {
+    "id": "120255850237420547",
+    "name": "U10 reel Hinglish HQ: mil gaya",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255647397480547",
+    "created_time": "2026-11-28T16:49:38+0530"
+   },
+   {
+    "id": "120255850233720547",
+    "name": "R10b reel Hinglish: mil gayi",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255647304890547",
+    "created_time": "2026-11-28T16:48:38+0530"
+   },
+   {
+    "id": "120255850231580547",
+    "name": "R10 reel Hinglish HQ: mil gaya",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255647304890547",
+    "created_time": "2026-11-28T16:48:10+0530"
+   },
+   {
+    "id": "120255850235560547",
+    "name": "R12 reel A1: factory ka address",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255647304890547",
+    "created_time": "2026-11-28T16:49:07+0530"
+   },
+   {
+    "id": "120255897201590547",
+    "name": "P13 walkthrough full 96s",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255645739620547",
+    "created_time": "2026-12-01T14:35:29+0530"
+   },
+   {
+    "id": "120255850191060547",
+    "name": "P10b reel Hinglish: mil gayi",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255645739620547",
+    "created_time": "2026-11-28T16:45:50+0530"
+   },
+   {
+    "id": "120255647744560547",
+    "name": "P11 reel 3 things HQ",
+    "status": "PAUSED",
+    "effective_status": "PAUSED",
+    "adset_id": "120255645739620547",
+    "created_time": "2026-11-18T01:18:33+0530"
+   },
+   {
+    "id": "120255646885790547",
+    "name": "P8 reel voiceover Hinglish: mil gaya",
+    "status": "PAUSED",
+    "effective_status": "PAUSED",
+    "adset_id": "120255645739620547",
+    "created_time": "2026-11-18T00:18:25+0530"
+   },
+   {
+    "id": "120255646891470547",
+    "name": "P9 reel 3 things: planned industrial plot",
+    "status": "PAUSED",
+    "effective_status": "PAUSED",
+    "adset_id": "120255645739620547",
+    "created_time": "2026-11-18T00:19:08+0530"
+   },
+   {
+    "id": "120255647736550547",
+    "name": "P10 reel Hinglish HQ: mil gaya",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255645739620547",
+    "created_time": "2026-11-18T01:17:53+0530"
+   },
+   {
+    "id": "120255828357900547",
+    "name": "P12 reel A1: factory ka address",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255645739620547",
+    "created_time": "2026-11-27T09:44:32+0530"
+   }
+  ],
+  "spend_today_inr": 0.0,
+  "spend_month_inr": 272.02,
+  "warm_campaign": {
+   "id": "120255647260270547",
+   "name": "FIT Warm v1",
+   "status": "ACTIVE",
+   "effective_status": "ACTIVE"
+  },
+  "warm_adsets": [
+   {
+    "id": "120255647446550547",
+    "name": "FIT W - Warm-up before WhatsApp",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "daily_budget": "30000"
+   }
+  ],
+  "warm_ads": [
+   {
+    "id": "120255850225490547",
+    "name": "W12 reel A1: factory ka address",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255647446550547",
+    "created_time": "2026-11-28T16:47:38+0530"
+   },
+   {
+    "id": "120255850213870547",
+    "name": "W10b reel Hinglish: mil gayi",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255647446550547",
+    "created_time": "2026-11-28T16:46:55+0530"
+   },
+   {
+    "id": "120255850200080547",
+    "name": "W10 reel Hinglish HQ: mil gaya",
+    "status": "ACTIVE",
+    "effective_status": "ACTIVE",
+    "adset_id": "120255647446550547",
+    "created_time": "2026-11-28T16:46:27+0530"
+   }
+  ]
+ }
+}
