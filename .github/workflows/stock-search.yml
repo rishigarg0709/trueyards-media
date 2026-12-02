@@ -23,10 +23,6 @@ jobs:
       - name: Search and download
         env:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
-        run: python3 scripts/stock_search.py
-      - name: Commit results
         run: |
           git config user.name "trueyards-bot"; git config user.email "bot@users.noreply.github.com"
-          git add --sparse -A stock library/stockvideo
-          git commit -m "stock-search results" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push && exit 0; sleep $((i*5)); done; exit 1
+          python3 scripts/stock_search.py

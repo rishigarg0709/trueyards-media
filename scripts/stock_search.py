@@ -42,9 +42,23 @@ def pick_size(hit, min_w):
     for k in ("large", "medium"):
         v = hit.get("videos", {}).get(k) or {}
         if v.get("url") and v.get("width", 0) >= min_w and v.get("width", 0) >= v.get("height", 1):
-            if not best or v["width"] > best[1]["width"]:
+            if not best or v["width"] < best[1]["width"]:  # the smallest size that is still full HD: 4K files are too big to push
                 best = (k, v)
     return best
+
+
+def push(msg):
+    """Commit and push after every query: one huge push of 100+ clips was refused by GitHub (HTTP 500)."""
+    if os.environ.get("NO_PUSH"):
+        return
+    os.system('git add --sparse -A library/stockvideo stock >/dev/null 2>&1')
+    if os.system('git diff --cached --quiet') == 0:
+        return
+    os.system(f'git commit -q -m "{msg}"')
+    for i in range(5):
+        if os.system('git pull --rebase -q origin main && git push -q') == 0:
+            return
+        time.sleep(5 * (i + 1))
 
 
 def run_request(path):
@@ -65,8 +79,12 @@ def run_request(path):
             if not sz:
                 continue
             fn = f"{OUT}/{prefix}-{len(saved) + 1}.mp4"
+            if sz[1].get("size", 0) > 60e6:
+                continue
             try:
                 data = get(sz[1]["url"], timeout=300)
+                if len(data) > 60e6:
+                    continue
                 open(fn, "wb").write(data)
             except Exception as e:
                 print(f"  download failed for id {h.get('id')}: {str(e)[:80]}")
@@ -75,10 +93,12 @@ def run_request(path):
                           "tags": h.get("tags"), "duration": d, "width": sz[1]["width"], "height": sz[1]["height"],
                           "bytes": len(data), "thumb": (h.get("videos", {}).get("tiny") or {}).get("thumbnail", "")})
         print(f"{q['q']}: {len(hits)} found, {len(saved)} saved")
+        push(f"stock-search: {q['q']}")
         res["queries"].append({"q": q["q"], "found": len(hits), "saved": saved})
     os.makedirs("stock/results", exist_ok=True)
     json.dump(res, open(f"stock/results/{name}.json", "w"), indent=1)
     os.remove(path)
+    push(f"stock-search results {name}")
 
 
 def main():
