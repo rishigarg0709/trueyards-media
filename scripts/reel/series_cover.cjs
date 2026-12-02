@@ -1,6 +1,6 @@
 // Series reel cover (Directive D88, Rishi 30 Nov 2026: one cover template per series so the grid reads as three shows).
 // usage: node series_cover.cjs <spec.json> <out.jpg>
-// spec: {"series":"why"|"sign"|"maps", "ep":14, "image":"/abs/path.jpg", "focus":"50% 40%",
+// spec: {"series":"why"|"sign"|"maps"|"news"|"tested"|"built", "ep":14, "image":"/abs/path.jpg", "focus":"50% 40%",
 //        "title":"Why do metros run<br>on <mark>pillars</mark>?"}
 // Output: <out> at 2160x3840 (4K master, YouTube) and <out>-ig.jpg at 1440x2560 (Instagram, Facebook, Threads).
 // Everything that matters sits inside the 3:4 grid crop (y 240 to 1680 of 1920) so profile tiles line up.
@@ -8,13 +8,16 @@ const fs = require('fs'), path = require('path'), os = require('os');
 const { chromium } = require(process.env.PW || '/opt/npm-tools/node_modules/playwright');
 const SERIES = {
   why:  { name: "Why India Looks Like This", color: '#28C39D', ink: '#06120E', slot: 'Every evening · 6 pm', tint: 'rgba(6,10,12,' },
-  sign: { name: 'Before You Sign',          color: '#FFD23F', ink: '#1A1400', slot: 'Every morning · 8:30 am', tint: 'rgba(12,9,5,' },
+  sign: { name: 'Before You Sign',          color: '#FFD23F', ink: '#1A1400', slot: 'Mon and Thu · 8:30 am', tint: 'rgba(12,9,5,' },
+  news: { name: 'Property News',            color: '#3D8BFF', ink: '#FFFFFF', slot: 'Tue and Fri · 8:30 am', tint: 'rgba(5,8,14,' },
+  tested: { name: 'We Tested It',           color: '#B07CFF', ink: '#FFFFFF', slot: 'Every Saturday · 8:30 am', tint: 'rgba(9,6,14,' },
+  built: { name: 'How They Built It',       color: '#FF9A3D', ink: '#1A0E00', slot: 'Wed and Sun · 8:30 am', tint: 'rgba(14,9,4,' },
   maps: { name: "India's Hidden Maps",      color: '#FF4B3E', ink: '#FFFFFF', slot: 'Every afternoon · 1:30 pm', tint: 'rgba(10,9,7,' },
 };
 (async () => {
   const [specF, out] = process.argv.slice(2);
   const S = JSON.parse(fs.readFileSync(specF));
-  const C = SERIES[S.series]; if (!C) throw new Error('series must be why, sign or maps');
+  const C = SERIES[S.series]; if (!C) throw new Error('series must be why, sign, maps, news, tested or built');
   const R = path.resolve(__dirname, '../..'), F = path.join(__dirname, 'fonts');
   const t = C.tint;
   const html = `<!doctype html><html><head><meta charset="utf-8"><style>

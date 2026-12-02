@@ -6,7 +6,7 @@ Every reel run and the nightly planner read this first. It overrides older slot,
 
 | Slot | Publish | Face | Series | Promise (say it in the follow line) |
 |---|---|---|---|---|
-| morning | 08:30 | YES, Rishi's AI avatar | **Before You Sign #N** | One thing every Indian home buyer should check before signing |
+| morning | 08:30 | YES, Rishi's AI avatar | **Rotation (D95, from 3 Dec):** Mon and Thu **Before You Sign #N**; Tue and Fri **Property News #N**; Wed and Sun **How They Built It #N**; Sat **We Tested It #N** | See "Morning rotation" below |
 | midday | 13:30 | no (Jessa, Tara or George) | **India's Hidden Maps #N** | The forgotten story behind an Indian place, city or piece of land |
 | evening | 18:00 | YES, Rishi's AI avatar | **Why India Looks Like This #N** (flagship) | The hidden rule behind something you see every day |
 
@@ -15,9 +15,25 @@ Every reel run and the nightly planner read this first. It overrides older slot,
 - 100% English (Rishi, 30 Nov 23:14): no Hindi words at all, in the voice, captions or on screen. Hinglish scripts are retired.
 - If a run finishes before its publish time, wait until the publish time, then publish.
 
+## Morning rotation (Rishi, 2 Dec 14:38 to 14:41, Directive D95; 2-week test 3 to 16 Dec)
+
+Why: Before You Sign reels reach 5 to 10 times fewer people than curiosity reels (177 and 79 reach against 1,000 to 1,585) because they only matter to people buying right now, though they have the best share rate. Rishi: do NOT put Why India Looks Like This or Hidden Maps in the morning slot; test news, founder stories and experiments instead. All morning reels stay avatar reels (same build steps). After 16 Dec the analytics run compares the four by reach, skip, shares and follows per 1,000, and the winner gets more mornings.
+
+| Day | Series | Cover key |
+|---|---|---|
+| Mon, Thu | Before You Sign #N | sign (yellow) |
+| Tue, Fri | Property News #N | news (blue) |
+| Wed, Sun | How They Built It #N | built (orange) |
+| Sat | We Tested It #N | tested (purple) |
+
+- **Before You Sign: story-first opening.** Open on what happened to a buyer, never on the rule or a warning. "This family got their keys. Six months later the power was cut." The check is the payoff in the second half. Use composite buyers ("a family in Noida"), never a real private person's name, and say "a common case" when it is a composite.
+- **Property News #N.** One real story from the last 7 days and what it means for the viewer's money (EMI, rent, price, stamp duty, a road or airport opening). At least 2 reputable sources from the same week, the date on screen, no forecasts presented as fact, no named private project or developer selling now. Politically neutral: what changed and what it costs, never who is to blame. If no story clears the bar, the planner picks a How They Built It topic instead.
+- **How They Built It #N.** How an Indian property company or city builder started, the big bet and the turning point, ending on one lesson. Exception to the no-developer-names rule (D95): founders and company history may be named, history only, never current projects, prices or buy angles; facts only from books, court records, filings and reputable news; no invented quotes or scenes. Mix successes with rise-and-fall stories (about 1 in 3), and on collapses state only what courts and regulators have recorded. Topics: how KP Singh turned farmland into Gurugram; how Mumbai's mill lands became towers (people behind it); how a family firm built Bengaluru's tech parks; rise and fall of a developer whose buyers waited a decade (from court and NCLT records).
+- **We Tested It #N.** Our own numbers on a question people argue about: rent vs EMI in 10 Noida sectors; what ₹1 crore buys in 8 cities; every hidden cost of a ₹75 lakh flat; how much carpet area 5 brochures really give. Show the method on screen in one line and the sources in the caption; round honestly and say "about".
+
 ## What each series is
 
-**Before You Sign #N (morning, face).** Buyer protection: documents, rules and checks, never advice and never a named project or developer. Hook on the stake, not the term: "You paid for 1,200 sq ft. You can walk on 840." Insider angle: Rishi grew up in a developer family, but never claim inside knowledge of a named company. Topics: OC vs possession letter; checking RERA registration in 60 seconds; what super built-up adds; loading factor; carpet area under RERA; what a sale deed vs an agreement to sell means; mutation after purchase; daughters' equal coparcenary rights; lower stamp duty for women in some states; what an NRI needs a power of attorney for; why a builder-buyer agreement matters; what "freehold" vs "leasehold" means; encumbrance certificate. Add "general information, not legal advice" in the caption where it is a legal rule, with the state caveat.
+**Before You Sign #N (Mon and Thu mornings, face).** Buyer protection: documents, rules and checks, never advice and never a named project or developer. Hook on the stake, not the term: "You paid for 1,200 sq ft. You can walk on 840." Insider angle: Rishi grew up in a developer family, but never claim inside knowledge of a named company. Topics: OC vs possession letter; checking RERA registration in 60 seconds; what super built-up adds; loading factor; carpet area under RERA; what a sale deed vs an agreement to sell means; mutation after purchase; daughters' equal coparcenary rights; lower stamp duty for women in some states; what an NRI needs a power of attorney for; why a builder-buyer agreement matters; what "freehold" vs "leasehold" means; encumbrance certificate. Add "general information, not legal advice" in the caption where it is a legal rule, with the state caveat.
 
 **India's Hidden Maps #N (midday, faceless).** Visual history and land stories WITH an anomaly or a mystery (a place with no puzzle flops: Ahmedabad pols 116, Dharavi 171). Topics: Chandigarh's missing Sector 13 (done, remix later); Bengaluru lakes that became bus stands and stadiums; why Connaught Place is a circle; why Lutyens' bungalows are protected; how Mumbai's mill lands became towers; why Gurugram floods; how Navi Mumbai was planned; why Kolkata still has trams; why every city has an MG Road. Maps, archival photos and before/after satellite views carry it.
 
@@ -58,7 +74,7 @@ Read brand/rishi/VOICE.md first (voice settings, HeyGen settings, D83 and D86 ru
 ## Covers (one template per series, Rishi 30 Nov 2026)
 
 Every reel cover is made with `node scripts/reel/series_cover.cjs <spec.json> <out.jpg>` (replaces scripts/reel/cover.cjs for series reels). Spec: `{"series":"sign"|"maps"|"why","ep":N,"image":"/abs/path-4k.jpg","focus":"50% 40%","title":"Short hook with one <mark>key word</mark>"}`. It writes the 4K master and `<out>-ig.jpg` for Instagram, Facebook and Threads.
-- Same layout every time: TrueYards logo, series label with the episode number, a 2 to 4 line title, the series' daily slot at the bottom. Colours (Rishi, 30 Nov 22:09): Before You Sign yellow, India's Hidden Maps red, Why India Looks Like This teal. Never change the colours, fonts or positions.
+- Same layout every time: TrueYards logo, series label with the episode number, a 2 to 4 line title, the series' daily slot at the bottom. Colours (Rishi, 30 Nov 22:09): Before You Sign yellow, India's Hidden Maps red, Why India Looks Like This teal; added 2 Dec for the morning test (D95): Property News blue #3D8BFF, How They Built It orange #FF9A3D, We Tested It purple #B07CFF. Never change the colours, fonts or positions.
 - Title: the hook, at most about 9 words, one `<mark>` on the number or key word. Use the reel's strongest real photo or hero image with clear sky or space at the top.
 - Look at the cover at full size and as a small grid tile (3:4 crop from y 240 to 1680) before publishing; if the script prints WARN, shorten the title.
 - Highlight covers for the profile: brand/profile/series/highlight-{start,sign,maps,why}.jpg.
