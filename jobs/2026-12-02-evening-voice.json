@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-02-evening-rishi-1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Almost every new house on a Delhi street stops at four floors. And it's not a coincidence. Look closely. Parking at the bottom. Then four floors of homes. Street after street. The reason is one number. Seventeen and a half metres. In Delhi, a house with stilt parking can rise to seventeen and a half metres... without a fire department N O C. Build one floor higher, and the rules change. Now you need fire clearance, fire safety systems, more cost, and more paperwork. So builders stop right at the line. Four floors. Every time. This year, ThePrint reported that more than ninety-five percent of Delhi's residential buildings fall under this limit... and skip the fire check. And after fires killed eighteen people in just over a month, Delhi started rethinking it. Send this to the friend buying a builder floor in Delhi. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-02-evening-rishi-2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Almost every new house on a Delhi street stops at four floors. And it's not a coincidence. Look closely. Parking at the bottom. Then four floors of homes. Street after street. The reason is one number. Seventeen and a half metres. In Delhi, a house with stilt parking can rise to seventeen and a half metres... without a fire department N O C. Build one floor higher, and the rules change. Now you need fire clearance, fire safety systems, more cost, and more paperwork. So builders stop right at the line. Four floors. Every time. This year, ThePrint reported that more than ninety-five percent of Delhi's residential buildings fall under this limit... and skip the fire check. And after fires killed eighteen people in just over a month, Delhi started rethinking it. Send this to the friend buying a builder floor in Delhi. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ }
+]
