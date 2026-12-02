@@ -1,0 +1,15 @@
+{
+ "op": "set_budget",
+ "ran_at": "2026-12-02T09:17:52.096061Z",
+ "result": {
+  "result": {
+   "success": true
+  },
+  "now": {
+   "id": "120255661706190547",
+   "name": "TrueYards Follow",
+   "status": "PAUSED",
+   "daily_budget": "10000"
+  }
+ }
+}
