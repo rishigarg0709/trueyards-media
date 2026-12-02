@@ -1,0 +1,37 @@
+[
+ {
+  "kind": "image",
+  "name": "2026-12-02-morning-1",
+  "prompt": "Photorealistic, bright natural daylight, documentary editorial photo, crisp detail, vertical 9:16, no text, no logos, no readable writing, no faces, close-up of a hand holding a shiny new brass key set with a plain tag in front of the open white front door of a brand-new empty Indian apartment, sunlit living room with fresh paint and polished vitrified tiles behind, warm optimistic mood, shallow depth of field",
+  "aspect": "9:16",
+  "size": "2K"
+ },
+ {
+  "kind": "image",
+  "name": "2026-12-02-morning-2",
+  "prompt": "Photorealistic, bright natural daylight, documentary editorial photo, crisp detail, vertical 9:16, no text, no logos, no readable writing, no faces, a builder's possession letter on official letterhead lying on a wooden table beside a bunch of new flat keys and a pen, the paper text blurred and unreadable, soft window light, top-down slightly angled view",
+  "aspect": "9:16",
+  "size": "2K"
+ },
+ {
+  "kind": "image",
+  "name": "2026-12-02-morning-3",
+  "prompt": "Photorealistic, bright natural daylight, documentary editorial photo, crisp detail, vertical 9:16, no text, no logos, no readable writing, no faces, a newly completed Indian residential high-rise tower seen from the ground on a clear blue morning, fresh paint, a red fire hydrant and fire-exit staircase visible at the base, clean landscaped entrance, no signage",
+  "aspect": "9:16",
+  "size": "2K"
+ },
+ {
+  "kind": "image",
+  "name": "2026-12-02-morning-4",
+  "prompt": "Photorealistic, bright natural daylight, documentary editorial photo, crisp detail, vertical 9:16, no text, no logos, no readable writing, no faces, an empty dignified Indian courtroom style interior with tall wooden panelling, a wooden judge's bench and a gavel resting on a sound block in the foreground, warm light from high windows, no people",
+  "aspect": "9:16",
+  "size": "2K"
+ },
+ {
+  "kind": "image",
+  "name": "2026-12-02-morning-5",
+  "prompt": "Photorealistic, bright natural daylight, documentary editorial photo, crisp detail, vertical 9:16, no text, no logos, no readable writing, no faces, a hand holding a pen hovering over a thick stack of property handover papers with a blank signature line, one sheet stamped with an official round seal, a document folder and flat keys beside it, bright desk, the text blurred and unreadable",
+  "aspect": "9:16",
+  "size": "2K"
+ }
+]
