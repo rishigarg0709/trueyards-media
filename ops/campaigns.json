@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02 20:53",
+ "at": "2026-12-02 20:56",
  "rows": [
   {
    "id": "120255645738970547",
@@ -8,9 +8,9 @@
    "objective": "OUTCOME_LEADS",
    "created": "2026-11-17",
    "budget_day_inr": 600,
-   "spend_inr": 7985,
-   "spend_today_inr": 381,
-   "impressions": 48581,
+   "spend_inr": 7993,
+   "spend_today_inr": 389,
+   "impressions": 48601,
    "reach": 17092,
    "clicks": 225,
    "chats": 111,
