@@ -43,7 +43,7 @@ Approved test script (about 27 s):
 - Never render the full voice track: only the face parts (D86). Never publish anything with his face or voice unless the directives in force allow it (D83).
 
 ## Update, Rishi 30 Nov 23:07 to 23:14
-- No on-screen AI badges ("AI-assisted voice and avatar", "AI visualisation"); disclosure is the caption line "AI-assisted video." and YouTube's synthetic-media flag. This replaces the "every frame keeps the AI-assisted label" part of D83/D86/D87.
+- No on-screen AI badges ("AI-assisted voice and avatar", "AI visualisation"); no AI line in any caption or post text either (Rishi, 2 Dec 16:33: "remove it from everywhere"); the only disclosure left is YouTube's synthetic-media setting. This replaces the "every frame keeps the AI-assisted label" part of D83/D86/D87.
 - Scripts are 100% English from 2 Dec (no Hindi words, replaces the 95/5 rule).
 - Voiced outro, exactly: "Follow TrueYards for more such content about real estate." The next episode shows only on the animated follow card.
 - Hooks: 5 options per script, the strongest one (see learnings/SERIES_PLAYBOOK.md "Hook rules").

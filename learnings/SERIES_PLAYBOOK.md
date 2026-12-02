@@ -91,4 +91,4 @@ Per reel: reach, skip rate, hold ratio, shares per 1,000 reach, saves per 1,000,
 - From 1,000 followers: Trial Reels to test hooks; Meta AI Hindi dubbing on the top English reels.
 
 ## AI disclosure (Rishi, 30 Nov 23:14)
-No on-screen AI badges on any reel ("AI-assisted voice and avatar", "AI visualisation"). Disclosure stays where platforms ask for it: YouTube uploads set containsSyntheticMedia (scripts/social_ops.py does this), and every caption ends its source line with "AI-assisted video." Ask Rishi before removing that caption line too.
+No on-screen AI badges on any reel ("AI-assisted voice and avatar", "AI visualisation"). No AI line in any caption, post text or description on any platform (Rishi, 2 Dec 16:33: "remove it from everywhere"): never write "AI-assisted video", "AI-assisted", "AI voice" or similar. The only disclosure left is the platform setting YouTube requires (containsSyntheticMedia, set by scripts/social_ops.py), which is not text we write.
