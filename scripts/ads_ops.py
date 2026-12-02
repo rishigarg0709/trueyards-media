@@ -1216,10 +1216,15 @@ def op_insights(req):
               "video_play_actions,video_thruplay_watched_actions,video_p25_watched_actions,video_p50_watched_actions,"
               "video_p75_watched_actions,video_p100_watched_actions,video_avg_time_watched_actions")
     for c in camps:
-        r = call(f"{c['id']}/insights", {"level": req.get("level", "ad"), "date_preset": req.get("preset", "last_14d"), "limit": 500, "fields": fields})
+        q = {"level": req.get("level", "ad"), "date_preset": req.get("preset", "last_14d"), "limit": 500, "fields": fields}
+        for k in ("time_increment", "breakdowns"):
+            if req.get(k):
+                q[k] = req[k]
+        r = call(f"{c['id']}/insights", q)
         for row in r.get("data", []):
             imp = float(row.get("impressions", 0) or 0); plays = act(row, "video_play_actions")
             out.append({"campaign": c.get("name"), "adset": row.get("adset_name"), "ad": row.get("ad_name"),
+                        "date": row.get("date_start"), "hour": row.get("hourly_stats_aggregated_by_advertiser_time_zone"),
                         "spend": round(float(row.get("spend", 0) or 0)), "impressions": int(imp), "reach": int(float(row.get("reach", 0) or 0)),
                         "frequency": round(float(row.get("frequency", 0) or 0), 2), "clicks": int(float(row.get("clicks", 0) or 0)),
                         "ctr": round(float(row.get("ctr", 0) or 0), 2), "cpm": round(float(row.get("cpm", 0) or 0)),
