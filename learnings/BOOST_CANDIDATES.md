@@ -226,3 +226,18 @@ Running (spread, D82): refuge floor and wires since 30 Nov 02:02 IST. Kept today
 | #8 Delhi colonies, #5 half-built | 45 h, 69 h | 142, 273 | 47.9%, 48.1% | | 0 | | Not eligible (skip 45%+) |
 | Carousels | | 7 to 17 | | | | | Not boosted (reels only) |
 | Forteasia project reel | | | | | | | Never boost |
+
+## 2026-12-02 (pull 05:26 UTC)
+Spread rotated today (D82) to metro pillars and side wall, replacing refuge floor and wires (their ads ran 2.1 days; better eligible reels exist). Prepaid Meta funds are INR 0 since 1 Dec (N64), so nothing delivers until a top-up. Eligible: TrueYards lane reels 24 h to 10 days old, skip under 45% (D61), never Forteasia or FIT.
+
+| Post | Age | Reach (organic) | Skip | Hold | Sends per 1,000 | Other platforms | Status |
+|---|---|---|---|---|---|---|---|
+| #13 metro pillars (18103787078094327) | 40 h | 1,168 | 29.3% | 49.3% | 0 | FB 607 (p98), YT 1,188 (p97) | SPREAD from 2 Dec |
+| #10 side wall (17920444323541872) | 62 h | 1,460 | 30.6% | 48.3% | 0 | YT 1,286 (p100), Threads 42 (p89) | SPREAD from 2 Dec |
+| #14 speed breaker (18103773365554314) | 17 h | 1,585 | 27.5% | 38.3% | 0 | YT 1,055 (p94), X 18 (p96) | Eligible from 18:00 IST 2 Dec; first in line for 3 Dec |
+| #11 no floor 13 (18158384272551325) | 45 h | 1,025 | 41.7% | 27.2% | 0 | YT 174 | Eligible, behind the three above |
+| #4 refuge floor (17954290689055853) | 111 h | 1,086 | 39.9% | 40.7% | 2.8 | weak on Threads and FB | Ad set paused 2 Dec (ran 30 Nov to 1 Dec) |
+| #7 wires (18184576609449897) | 87 h | 1,102 | 45.0% | 38.6% | 5.4 | X 17 (p91) | Ad set paused 2 Dec; at the 45% line |
+| Before You Sign #1 (18144184780719940) | 26 h | 177 | 48.9% | 28.9% | 22.6 | YT engagement p88 | Not eligible (skip over 45%), best send rate |
+| Hidden Maps #1 (17959700913279221) | 21 h | 702 | 46.6% | 23.7% | 0 | X 14 (p89) | Not eligible (skip over 45%) |
+| Before You Sign #2 (17918310243502114) | 2 h | 79 | 60.0% | 11.8% | 0 | | Not eligible (under 24 h, dud signal) |

@@ -9,81 +9,79 @@ Every reel and carousel run reads this file before choosing a topic, hook and st
 - Compare each post with the account's rolling median, not with absolute numbers. Call something a pattern only when it holds across at least 3 posts.
 
 ## Current findings
-Data: learnings/data/2026-12-01-media.csv, -account.csv, -facebook.csv, -cross.csv, -platforms.csv, -series.csv (pull 05:30 UTC 1 Dec; 45 TrueYards posts on Instagram, Forteasia reel excluded). Refuge floor and wires are the growth ads since 30 Nov 02:02 IST (follow_spread, D82). Boosted posts' Instagram insights stay organic only; ad numbers live in BOOST_LOG.md. Reels return no follows or profile visits per post, so follows per 1,000 reach is measured at account level only.
-- Followers: IG 450 (-1 in 24 h, first drop since 28 Nov), FB page 9 (+1), YouTube 15 subscribers (+4, best day ever), Threads 13 (+0), X not returned. Progress to 100,000: 0.45%.
-- Follows per 1,000 reach (account): 29 Nov 11,301 reach for +3 new (0.27 per 1,000); 30 Nov 7,307 reach for 0 new (0.00). Target is 3 to 5 per 1,000: we are about 10 times short. Reach is not the bottleneck; turning viewers into followers is.
-- FIRST AVATAR REEL (#13 metro pillars, 30 Nov 19:47 IST, Rishi's AI twin, light Hinglish, 48.8 s, look E): 611 reach in 15.7 h, skip 30.2% (best opening ever by 0.4 points over side wall), hold 41.7%, 0 sends so far. YouTube 774 views and 20 likes in 15 h (p97, best engagement per view of the top Shorts), Facebook 163 plays (p77, engagement p95). Reach breakout; sends under 1%. Early sign that the face does not cost the first 3 s (1 reel).
-- Before You Sign #1 (avatar, 57.4 s, English): 103 reach at 2.3 h, skip 50.9%, hold 30.0%. Too early to judge; 57 s is over the 48 s line (L24).
-- #11 no floor 13 (30 Nov midday, Hinglish Tara, X19 shares, voiced outro): 1,000 reach in 21 h, skip 41.9%, hold 27.1%, 0 sends. The best Hinglish midday reel by far (others 142 to 273), so an everyday object lifts any language; still 0 sends, like every X19 shares reel.
-- Side wall (#10) is near final: 1,452 reach at 38 h (plateaued since 14 h, 1,408), skip 30.6%, hold 48.2%, 2 saves, 0 sends. YouTube now 1,241 views (p100).
-- Shares are the weak link everywhere: across the 9 Why India Looks Like This reels 1.49 per 1,000 reach (target 5+), carried by wires (5.5 per 1,000) and refuge floor (2.8). Side wall, floor 13 and metro pillars, the three biggest openings of the week, have 0 sends between them on 3,063 reach.
-- Best post of the last 7 days by follows per 1,000 reach: not measurable per post. By opening and hold: metro pillars (skip 30.2%, hold 41.7%, 0 sends per 1,000) at 16 h; among judged reels, side wall (skip 30.6%, hold 48.2%, 0 sends).
-- Best on another platform (last 7 days): side wall on YouTube, 1,241 views (p100); metro pillars on YouTube, 774 views with 20 likes (p97), the 30 Nov day the channel gained 4 subscribers.
-- Lane carousels are over (D88): mumty 7 reach on IG, 6 on Threads; the 6 lane carousels reached 7 to 17 accounts each on IG.
+Data: learnings/data/2026-12-02-media.csv, -account.csv, -facebook.csv, -cross.csv, -platforms.csv, -series.csv (pull 05:26 UTC 2 Dec; 48 TrueYards posts on Instagram, Forteasia reel excluded). Growth ads stopped on 1 Dec when the prepaid Meta account ran dry (spend_cap equals amount_spent, INR 0 left), so the last 24 h are almost all organic. Boosted posts' Instagram insights stay organic only; ad numbers live in BOOST_LOG.md. Reels return no follows or profile visits per post, so follows per 1,000 reach is measured at account level only.
+- Followers: IG 452 (+2 in 24 h), FB page 9 (+0), YouTube 16 subscribers (+1), Threads 13 (+0), X not returned. Progress to 100,000: 0.45%.
+- Follows per 1,000 reach (account): 29 Nov 11,301 reach for +3 (0.27); 30 Nov 8,196 reach for +1 (0.12). Target 3 to 5 per 1,000: still more than 10 times short. Reach is fine; the profile does not turn viewers into followers (N89, the series bio and pins, is still open).
+- FIRST REEL UNDER THE 30% SKIP TARGET: Why India Looks Like This #14 speed breaker (avatar, English, 50.8 s, B Emerald Doc, personal-claim hook "Your car isn't the problem. That speed breaker is."): 1,585 reach in 17 h, skip 27.5%, hold 38.3%, 26 likes, 0 sends. YouTube 1,055 views (p94), X 18 (p96). Reach breakout.
+- Metro pillars #13 (avatar) near final at 40 h: 1,168 reach, skip 29.3%, hold 49.3% (best hold of any lane reel), 0 sends; Facebook 607 plays (p98), YouTube 1,188 views with 31 engagements (p97).
+- Before You Sign #1 (avatar, 57.4 s): only 177 reach at 26 h and skip 48.9%, but 4 sends = 22.6 per 1,000 reach, the best send rate since Mumbai no-OC (also a buyer-protection fact), and the best engagement per view on IG (p84) and YouTube (p88). A buyer check is what people forward; it just does not stop the scroll yet.
+- Before You Sign #2 (avatar, 48.4 s, "Got the keys? Your flat may not be legal."): 79 reach at 2.2 h, skip 60.0%: early dud signal on the opening (judge at 72 h).
+- India's Hidden Maps #1 (faceless, Tara, 51.8 s, "Mumbai was 7 islands. Where's the sea?"): 702 reach in 21 h, skip 46.6%, hold 23.7%, 1 save, 0 sends; X 14 (p89) but Facebook only 26 plays (p61), so the "Hidden Maps fits Facebook" guess is not holding on episode 1.
+- Shares are still the bottleneck: the three biggest openings of the week (speed breaker, metro pillars, side wall) have 0 sends on 4,213 reach. The only reels with sends carry a fact that protects money or safety (Before You Sign #1 4 sends, wires 6, refuge floor 3, Mumbai no-OC).
+- Best post of the last 7 days by follows per 1,000 reach: not measurable per post. By opening: speed breaker (skip 27.5%, 0 sends per 1,000). By sends: Before You Sign #1 (22.6 per 1,000, skip 48.9%).
+- Best on another platform (last 7 days): side wall on YouTube, 1,286 views (p100); metro pillars on Facebook, 607 plays (p98) and YouTube 1,188 (p97); speed breaker on YouTube 1,055 in 17 h (p94).
 
-### Series view (D88, learnings/data/2026-12-01-series.csv; follows and profile visits per reel are not returned)
+### Series view (D88, learnings/data/2026-12-02-series.csv; per-reel follows and profile visits are not returned)
 | Series | Reels | Reach | Median skip | Median hold | Shares per 1,000 | Saves per 1,000 |
 |---|---|---|---|---|---|---|
-| Before You Sign (avatar, morning) | 1 (2 h old) | 103 | 50.9% | 30.0% | 0 | 0 |
-| India's Hidden Maps (faceless, midday) | 0 (first one 1 Dec 13:30) | | | | | |
-| Why India Looks Like This (flagship) | 9 | 6,022 | 44.9% | 27.1% | 1.49 | 1.49 |
-| Reels before the lane (16 to 25 Nov) | 24 | 10,794 | 56.4% | 19.4% | 1.11 | 2.78 |
-Avatar 2 reels, 714 reach, median skip 40.5%, hold 35.9%, 0 shares; faceless 32 reels, median skip 52.3%, hold 21.0%, 1.30 shares per 1,000. Targets (shares 5+, follows 3 to 5, skip under 30%): no series meets any yet; metro pillars and side wall are within 1 point of the skip target. The D88 send and follow lines start with Before You Sign #1; first read on 2 Dec, judged at 72 h.
+| Before You Sign (avatar, morning) | 2 (both under 72 h) | 256 | 54.5% | 20.4% | 15.6 | 0 |
+| India's Hidden Maps (faceless, midday) | 1 (21 h) | 702 | 46.6% | 23.7% | 0 | 1.4 |
+| Why India Looks Like This (flagship, evening) | 10 (5 final) | 8,204 | 43.4% | 32.8% | 1.1 | 1.3 |
+| Reels before the lane (16 to 25 Nov) | 24 | 10,808 | 56.5% | 19.4% | 1.1 | 2.7 |
+Avatar 4 reels, 3,009 reach, median skip 39.1%, hold 33.6%, 1.33 shares per 1,000; faceless 33 reels, 52.0%, 21.1%, 1.24. Targets (shares 5+, follows 3 to 5 per 1,000, skip under 30%): speed breaker and metro pillars beat the skip target; Before You Sign beats the shares target; nothing meets the follow target. Send and follow lines (D88): the 4 reels since 1 Dec have 1.57 shares per 1,000 against 1.33 for the 10 reels of 26 to 30 Nov and the account gained +2 in 24 h: no clear lift yet (early sign, 4 reels).
 
 ### Hook tournament standings (IG reels at least 24 h old, organic; ranked by skip because per-post follows are not returned)
 | Archetype | Posts | Reach | Median skip | Median hold | Sends per 1,000 |
 |---|---|---|---|---|---|
-| 24 Why does X look like this (incl. side wall, Delhi colonies) | 9 | 6,014 | 47.9% | 22.5% | 1.7 |
-| 1 Contradiction | 15 | 8,251 | 50.2% | 21.6% | 1.3 |
-| 23 Scale awe, 10 Visual shock, 14 Story cold open, 16 Versus | 1 each | 125 to 210 | 55.9 to 73.6% | 16 to 19% | 0 |
-| 2 Number slam | 2 | 159 | 82.1% | 16.0% | 0 |
-Not yet counted (under 24 h): floor 13 (contradiction, 41.9%), metro pillars (contradiction, 30.2%), Before You Sign #1 (stake claim, 50.9%). Every reel under 45% skip is an everyday object or building feature; the object decides more than the hook shape.
+| 1 Contradiction (incl. floor 13, metro pillars) | 17 | 10,453 | 49.6% | 22.5% | 1.1 |
+| 24 Why does X look like this | 9 | 6,030 | 48.3% | 22.4% | 1.7 |
+| Stake claim / number (Before You Sign #1) | 1 | 177 | 48.9% | 28.9% | 22.6 |
+| Impossible fact / time jump (Hidden Maps #1) | 1 at 21 h | 702 | 46.6% | 23.7% | 0 |
+Not yet counted (under 24 h): speed breaker (personal claim, 27.5%), Before You Sign #2 (personal/alarming, 60.0% at 2 h). Every reel under 45% skip is an everyday object or building feature; the object decides more than the hook shape.
 
 ### Story types (early sign unless marked)
-- A building or street feature every urban Indian sees, plus the rule or reason behind it: Steel rods 1,695, Delhi 1,601, side wall 1,452, Noida 1,369, Bengaluru 1,202, wires 1,100, refuge floor 1,085, Chandigarh 1,049, floor 13 1,000 (21 h), Balcony grill 881, metro pillars 611 (16 h) (L17, Signal, now 11 reels).
-- Myth bust on that feature: side wall, best hold ever (48.2%). Early sign, 1 reel.
+- A building, street or road feature every urban Indian sees, plus the rule behind it: speed breaker 1,585 (17 h), Steel rods 1,695, Delhi 1,601, side wall 1,460, metro pillars 1,168, wires 1,102, refuge floor 1,086, floor 13 1,025, Balcony grill 883 (L17, Signal, now 13 reels).
+- Buyer check with a money or legal stake (Before You Sign, Mumbai no-OC): low reach (79 to 177) but the best send rates. Early sign, 3 reels.
+- City history map (Hidden Maps #1 Mumbai islands): 702 reach, skip 46.6%: middle of the pack. 1 reel.
 - Famous place whose story people already know (Dharavi 172, skip 58.8%): underperforms.
-- Real case with a loss people fear: Mumbai no-OC 159 reach, 25 sends per 1,000 (best send rate); half-built 273, Delhi colonies 142, both 0 sends.
-- Family-argument money topics (X19 shares): 6 reels, 0 sends on 1,862 reach (now incl. floor 13).
+- Family-argument money topics (X19): 0 sends on 1,887 reach. Closed (L23).
 
-### Language, voice and slot (D61 point 4): CLOSED 1 Dec
-English evening (Jessa) 3 reels 3,637 reach, median skip 40.0%, hold 40.8%, 2.5 sends per 1,000; Hinglish midday (Tara) 4 reels 1,601 reach, median skip 48.0%, hold 21.6%, 0 sends. English wins (Signal, confounded with voice and slot). Rishi retired Hinglish on 30 Nov 23:14 (D89, 100% English), so the rule stands.
+### Language, voice and slot: CLOSED 1 Dec (English, D89)
+Avatar in light English is the new best voice: 3 of the 4 avatar reels are under 42% skip (metro pillars 29.3%, speed breaker 27.5%), against a faceless median of 52%. The morning slot is the weak one (Before You Sign 177 and 79 reach), confounded with the topic type.
 
 ### Looks
-Winners came in looks A, E, F, T and B: the look does not decide (X3 closed 25 Nov).
+Winners came in looks A, B, E, F and T: the look does not decide (X3 closed 25 Nov).
 
 ## Platform fit (compare within a platform only)
-- YouTube Shorts: side wall 1,241 (p100), metro pillars 774 in 15 h (p97, 20 likes, the best like rate of any big Short), Noida 744, Steel rods 692, Aangan 563, Steinway 464, Hong Kong 449, Dharavi 239, half-built 201, refuge floor 186, floor 13 105 (21 h). Subscribers 15 (+4 on the metro pillars day, +3 on the side wall day). Rules: YouTube title is the plain question plus the surprising answer or scale number; lane myth busts, infrastructure and scale stories win; the avatar did not hurt on YouTube (early sign). Judge by subscribers (D30).
-- Facebook: pols 260 (p95), Dharavi 212, metro pillars 163 in 16 h (p77, engagement p95), Chandigarh 96, refuge floor 80, side wall 43, floor 13 19, Before You Sign #1 8 at 2 h. Place and heritage stories with a year travel on Facebook; the first avatar reel did too. Rule: Facebook text names the place and the year in line one and asks a memory question; India's Hidden Maps should fit Facebook best (early sign to test).
-- Threads: side wall 42 (p88), lane carousels 13 to 20, reels 3 to 18; floor 13 had 3 engagements on 3 views. Text-led lists still win Threads; with carousels stopped (D88), Threads text for each reel leads with the number and place in line one and lists the 3 facts as a numbered list.
-- X: Chandigarh 25 (p98), wires 17 (p93), Balcony 14, side wall 14, metro pillars 8, floor 13 2. A famous Indian place or street object plus a puzzle in line one does best; no follows.
-- Underperformed on IG but top 20% elsewhere: Ahmedabad pols (IG 117; FB p95), Steinway (IG 147; YT and X top 20%), lane carousels (IG 7 to 17; Threads p81 to p86). Reverse (IG top, weak elsewhere): wires and refuge floor (weak on Threads and FB), floor 13 (IG 1,000; YT p37, X p40).
-- Same everywhere: side wall top on IG, YouTube, Threads and X; metro pillars top 20% on IG, YouTube and Facebook engagement.
+- YouTube Shorts: side wall 1,286 (p100), metro pillars 1,188 (p97, 31 engagements), speed breaker 1,055 in 17 h (p94), Noida 745, Steel rods 695, Aangan 564, Steinway 464, Before You Sign #1 175 (engagement p88), Hidden Maps #1 122. Subscribers 16 (+1). Rule: YouTube title is the plain question plus the surprising answer or rule; road, building and infrastructure features with a rule win; the avatar does not hurt (3 of the top 3 since 29 Nov are lane reels, 2 with the avatar). Judge by subscribers (D30).
+- Facebook: metro pillars 607 (p98), pols 260, Jakarta 285, Dharavi 214; everything since 1 Dec under 30 plays (speed breaker shows 0, likely not yet counted). Facebook still rewards the avatar flagship and place stories with a year; Hidden Maps #1 did not travel there (26 plays). Rule stands: Facebook text names the place and year in line one and asks a memory question.
+- Threads: side wall 42 (p89), speed breaker 16 (p78), lane reels otherwise 0 to 18; Before You Sign 2 each. Rule: lead with the number and the place in line one, then the 3 facts as a numbered list.
+- X: speed breaker 18 (p96), wires 17, side wall 14, Hidden Maps #1 14 (p89), Before You Sign #2 9 (p67) in 2 h. Every X post sits at about p98 on engagement per view (almost no engagement anywhere), so judge X on views only.
+- Underperformed on IG but top 20% elsewhere: Before You Sign #1 (IG 177 reach, p61 views) has the top 20% engagement per view on IG and YouTube; Ahmedabad pols (FB p93). Reverse (IG top, weak elsewhere): floor 13 (IG p80; YT p61, X p43), refuge floor and wires (Threads and FB middling).
+- Same everywhere: side wall, metro pillars and speed breaker are top 20% on IG and YouTube.
 
 ## Do more
-- Lane reels (Why India Looks Like This) on a wall, floor, pole or other feature every urban Indian has seen, with the rule or reason that explains it, told as a myth bust where possible (side wall skip 30.6%, hold 48.2%; metro pillars 30.2%; floor 13 41.9% even in Hinglish). Signal, 11 reels.
-- Keep the avatar in the evening flagship: its first reel has the best opening ever and the best YouTube like rate (early sign, 1 reel judged).
-- Give every reel a reason to send it: a concrete person to send it to AND a fact that person needs (wires and refuge floor, the only lane reels with sends, both carried a safety or cost fact a neighbour would want). The send line alone did not work in X19.
-- 40 to 47 s cuts (Proven, L24): side wall 42 s, metro pillars 48.8 s. Before You Sign #1 ran 57.4 s: trim the morning series to 45 s.
-- Big hook text on frame 0 (D73): every reel since 28 Nov evening; median skip of those 6 reels 43.4% against about 50% before. Early sign moving to Signal.
-- For YouTube: myth busts, infrastructure and scale. For Facebook: place stories with a year (Hidden Maps). For Threads: the 3 facts as a numbered list.
+- Why India Looks Like This on a road, wall, floor, pole or building feature every urban Indian has seen, with the rule behind it, in the avatar's English (speed breaker skip 27.5%, metro pillars 29.3%, side wall 30.6%). Signal, 13 reels.
+- Put a money or safety fact a neighbour needs into every reel and name who to send it to: the only reels with sends (Before You Sign #1 22.6 per 1,000, wires, refuge floor, Mumbai no-OC) all had one; the big lane openings without one have 0 sends on 4,213 reach.
+- Before You Sign: keep the topic (it earns sends) but fix the opening with the lane's frame-0 rule: show the physical thing (the flat, the letter, the floor) big on frame 0 with a personal claim, and cut to 40 to 47 s (L24; #1 ran 57.4 s, skip 48.9%; #2 opened at 60%).
+- 40 to 47 s cuts (Proven, L24) and big hook text on frame 0 (D73; the 9 reels since 28 Nov evening have a median skip of 45.0%, the 6 lane reels among them 36.2%).
+- For YouTube: lane features and infrastructure. For Facebook: the avatar flagship and place stories with a year. For Threads: the 3 facts as a numbered list. For X: the puzzle in line one.
 
 ## Do less
-- X19 "shares" framing (family argument plus a send-to line): 0 sends on all 6 reels (1,862 reach) against 9 sends on 5 control reels. CLOSED, Signal (L23).
-- The voiced like-and-follow outro beyond the exact D89 line: no follow gain in X15 (L25).
+- Reels over 48 s (Proven, L24): Before You Sign #1 57.4 s and Hidden Maps #1 51.8 s both held under 30%.
+- Abstract legal or paper openings (Before You Sign #2 "your flat may not be legal" opened at 60% skip at 2 h; early sign).
+- X19 "shares" framing (family argument plus a send-to line): 0 sends on 6 reels. CLOSED, Signal (L23).
 - Famous landmarks whose story people already know as lane reels (Dharavi 172 reach, hold 11.1%).
-- Reels over 48 s (Proven, L24): Before You Sign #1 is 57.4 s.
 - Text cards, label bars or a bare number as the first frame (median skip 80%).
-- Judging growth ads on cheap profile visits (L12): about 215 paid visits on 30 Nov for about INR 122 and the account lost 1 follower in 24 h.
+- Judging growth ads on cheap profile visits (L12): about INR 3,390 since 18 Nov for about +29 net followers (about INR 115 each).
 
 ## Running experiments
-- Series (D88, from 1 Dec): Before You Sign vs India's Hidden Maps vs Why India Looks Like This, and avatar vs faceless, on follows (account level) and shares per 1,000 reach, skip and hold. First read 2 Dec; a verdict needs 8 reels and about 3,000 reach per arm (about 8 days).
-- Hook tournament (X1): archetype 24 9 reels, 6,014 reach, median skip 47.9%; contradiction 15 reels, 8,251 reach, 50.2%. Floor 13 and metro pillars join contradiction on 2 Dec. Review 14 Dec.
-- Big text on frame 0 (D73): 6 reels from 28 Nov evening, median skip 43.4% against about 50% before. Moving to Signal once Before You Sign #1 and the first Hidden Maps count.
-- Language (D61 point 4): CLOSED, English (see above; D89 made it a rule).
-- Shares (X19, D56): CLOSED 1 Dec at 6 vs 5 reels: 0 sends against 9. Signal (L23).
-- Growth ads (spread, D82): refuge floor and wires since 30 Nov 02:02 IST. 30 Nov about INR 122 of 200 (new ad sets started slowly) for about 215 profile visits; IG -1 in 24 h. Next rotation 2 Dec, when the ads reach 2 days: side wall (eligible now, best eligible reel) and metro pillars (eligible from 20:47 IST today) are next. Prepaid Meta funds are down to about INR 153 (N64), so all ads stop within hours unless topped up.
-- Remixes queued (14-day rule): Steel rods, Delhi, Noida (from 2 Dec), Kerala (4 Dec), Bengaluru (6 Dec), Steinway (7 Dec, YouTube-first), Chandigarh, Mumbai no-OC, Balcony grill (8 Dec), refuge floor (11 Dec), wires (12 Dec), side wall (13 Dec), floor 13 and metro pillars (from 14 Dec, added today).
+- Series (D88, from 1 Dec): Before You Sign vs India's Hidden Maps vs Why India Looks Like This, and avatar vs faceless, on follows (account level), shares per 1,000 reach, skip and hold. Day 2: Why India Looks Like This leads on reach and skip, Before You Sign on sends, Hidden Maps in between. A verdict needs 8 reels and about 3,000 reach per arm (about 8 days; Before You Sign needs more reach per reel to get there).
+- Avatar vs faceless (D83, D88): avatar 4 reels, 3,009 reach, median skip 39.1%, hold 33.6% vs faceless 52.0%, 21.1%. Early sign for the avatar; under 3,000 reach per arm since 30 Nov for faceless lane reels, so not yet Signal.
+- Hook tournament (X1): contradiction 17 reels, 10,453 reach, median skip 49.6%; archetype 24 9 reels, 6,030 reach, 48.3%. Speed breaker (personal claim) joins on 3 Dec. Review 14 Dec.
+- Big text on frame 0 (D73): 9 reels from 28 Nov evening (incl. 2 under 72 h), median skip 45.0% (lane reels 36.2%, Before You Sign 48.9 and 60.0%) against about 50% before. Early sign; the topic still decides more than the text.
+- Growth ads (spread, D82): rotated 2 Dec to metro pillars and side wall (best eligible, skip 29.3% and 30.6%), replacing refuge floor and wires. Nothing delivers until the prepaid Meta account is topped up (INR 0 left since 1 Dec, N64). Next candidate: speed breaker (skip 27.5%, eligible from 18:00 IST 2 Dec).
+- Remixes queued (14-day rule): Steel rods, Delhi, Noida (now), Kerala (4 Dec), Bengaluru (6 Dec), Steinway (7 Dec, YouTube-first), Chandigarh, Mumbai no-OC, Balcony grill (8 Dec), refuge floor (11 Dec), wires (12 Dec), side wall (13 Dec), floor 13 and metro pillars (14 Dec), speed breaker (15 Dec, added today).
 
 ## History
 - 2026-11-16: file created.
@@ -103,3 +101,4 @@ Winners came in looks A, E, F, T and B: the look does not decide (X3 closed 25 N
 - 2026-11-29: two lane breakouts in a row, both English Jessa evening reels of 44 to 47 s on a street feature with its reason (refuge floor 1,073 reach, skip 40.1%, 2.8 sends per 1,000; wires 1,083 in 14.5 h, skip 44.7%, 5.5 sends per 1,000, the first reel with big hook text on frame 0), while the two Hinglish midday reels sit at 184 and 248; X18 closed Proven (35 to 45 s hold 27.9% vs 17.1%, L24); archetype 24 fell behind contradiction again once black tops counted, so the object decides; X19 shares reels 0 sends in 4 vs 9 sends on the last 2 controls; IG 447 (+4), YT 8 (+1); growth spread kept on Balcony grill and Chandigarh (INR 179.72 on 28 Nov), rotation to refuge floor needs follow_spread (NeedsRishi).
 - 2026-11-30: the side wall reel (#10, an English myth bust on a bare brick wall every Indian has seen, 42 s, big hook text on frame 0) has the best opening ever (skip 31.3%, hold 47.7%, 1,408 reach in 14 h) and is also the best YouTube Short ever (1,046 views in 15 h), the third English lane breakout in a row while the three Hinglish midday reels sit at 138 to 272; archetype 24 leads the hook tournament again (48.1% vs 50.2%); X15 closed: the voiced outro adds no follows and holds and sends less, so the silent card is the default (L25); X19 shares reels 0 sends in 5; IG 451 (+4, new high), FB 8 (+1), YT 11 (+3); the spread was rotated to refuge floor and wires at 02:02 IST (D82), side wall is next from 20:34 IST.
 - 2026-12-01: the first avatar reel (#13 metro pillars) has the best opening ever (skip 30.2%, hold 41.7%, 611 reach in 16 h) and the best YouTube like rate (774 views, 20 likes) on the day the channel gained 4 subscribers; floor 13 reached 1,000 in 21 h, the best Hinglish reel, so the everyday object decides; the three biggest openings of the week have 0 sends, so shares (1.49 per 1,000 vs a target of 5) are now the bottleneck; IG 450 (-1) on about INR 122 of spread spend on 30 Nov (under INR 170: the 02:02 rotation restarted delivery); X19 and the language test closed; prepaid Meta funds about INR 153 (N64 open); spread kept on refuge floor and wires until they reach 2 days, side wall and metro pillars next.
+- 2026-12-02: speed breaker (#14, avatar, English, a road feature with its rule) is the first reel under the 30% skip target (27.5%, 1,585 reach in 17 h, YouTube 1,055) and metro pillars has the best lane hold (49.3%), so the avatar flagship now leads every opening metric; Before You Sign #1 has low reach (177) but the best send rate since Mumbai no-OC (22.6 per 1,000), so buyer checks earn sends but need a physical frame-0 opening and a 45 s cut (#2 opened at 60% skip); Hidden Maps #1 702 reach, skip 46.6%, weak on Facebook; IG 452 (+2), YT 16 (+1); growth ads stopped on 1 Dec at INR 73.70 when the prepaid Meta account hit INR 0 (N64), spread rotated to metro pillars and side wall so they run as soon as it is topped up.
