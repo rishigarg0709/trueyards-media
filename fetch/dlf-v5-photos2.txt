@@ -1,0 +1,6 @@
+dlf-w-dwarkaexp https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Dwarka_Expressway.jpg/1920px-Dwarka_Expressway.jpg
+dlf-w-belvedere https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Walkway_above_highway_near_Belvedere_Towers%2C_Phase_2%2C_Gurugram.jpg/1920px-Walkway_above_highway_near_Belvedere_Towers%2C_Phase_2%2C_Gurugram.jpg
+dlf-w-gbanner https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Gurgaon_Banner.jpg/1920px-Gurgaon_Banner.jpg
+dlf-w-gpanorama https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Gurgaon_Panorama.jpg/1920px-Gurgaon_Panorama.jpg
+dlf-w-gnight https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Gurgaon_night.JPG/1920px-Gurgaon_night.JPG
+dlf-w-gskyline https://upload.wikimedia.org/wikipedia/commons/3/32/Gurgaon_skyline.jpg
