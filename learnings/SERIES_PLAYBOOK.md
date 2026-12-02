@@ -29,7 +29,7 @@ Every reel run and the nightly planner read this first. It overrides older slot,
 2. **Stakes, not definitions.** Never open with a term. Open with what it costs, hides or changes.
 3. **Make it sendable** (sends per reach is Instagram's top signal for non-followers; our shares are 0 to 6 per reel): every reel ends with ONE specific forward line, spoken and on screen, naming who to send it to. Example: "Send this to the friend who is buying a flat this year." Pick topics people would forward to family groups.
 4. **Voiced outro, exactly this (Rishi, 30 Nov 23:11):** "Follow TrueYards for more such content about real estate." Never voice the next episode or "one of these every morning". The next episode and the slot appear ONLY on the animated follow card (logo, Follow button tapped to "Following", "Every morning · 8:30 am", "Next: <topic>"). Never "like for part 2", never a follow ask at the start.
-5. Length 40 to 47 s plus the outro. Visual change at least every 3 s. Real stock video (Pexels, Pixabay, Mixkit, Coverr; never AI video) may be used for 1 to 3 s cutaways when it makes the reel richer (Rishi, 2 Dec 14:12, D91); log the source in captions.md.
+5. Length 40 to 47 s plus the outro. Visual change at least every 3 s. Real stock video (Pexels, Pixabay, Mixkit, Coverr; never AI video) may be used for 1 to 3 s cutaways when it makes the reel richer (Rishi, 2 Dec 14:12, D94); log the source in captions.md.
 6. Facts from at least 2 reputable sources, shown on screen as a short source line. Rupees only. No advice, no project or developer names, no prices for specific projects.
 
 ## Hook rules (every reel, every series)
