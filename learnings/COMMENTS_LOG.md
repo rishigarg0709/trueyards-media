@@ -24,3 +24,5 @@ Every handled comment: date | platform | comment id | gist | action | reply
 - 2026-12-01 | YouTube | UgzODqHnHcFXSBmV2WZ4AaABAg | @strapdon_durit275: "useful" | replied | "Thank you, really glad you found it useful!"
 - 2026-12-02 11:32 UTC run: Instagram 0, Facebook 0, YouTube 0 new; Threads 1 new on Before You Sign #2 OC post (17969993130241630).
 - 2026-12-02 | Threads | 18130339423902051 | @eauctionhunt: is a copy of the OC enough or should it be checked with the municipal office? | replied (reply 18133535485869903) | "Good point! Get a copy, then verify it with your local municipal or development authority."
+- 2026-12-02 16:19 UTC run: Instagram 0, Facebook 0, Threads 0 new; YouTube 1 new on Why India #15 Delhi 4-floor reel (uLA-CfGO_QA).
+- 2026-12-02 | YouTube | Ugym0YQvXjyiepdVI7t4AaABAg | @jerryw1608 (sarcastic): "a building up to 4 floors never catches fire" | replied (reply Ugym0YQvXjyiepdVI7t4AaABAg.AdvNw8j9rLaAdvVkHmAl0B) | "Ha, true, short buildings can still catch fire; the 4-floor limit only skips the fire NOC."
