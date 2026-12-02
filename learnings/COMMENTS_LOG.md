@@ -22,3 +22,5 @@ Every handled comment: date | platform | comment id | gist | action | reply
 - 2026-11-30 | Threads | 17892396510689050 | @eauctionhunt: would live on 13 if cheaper, does the 13th floor discount show up in resale? | replied | "Good question! No official data tracks it, so recent sale prices in that tower are the best guide."
 - 2026-12-01 09:44 UTC run: Instagram 0, Facebook 0, Threads 0 new; YouTube 1 new on video 1LW-8TYr_aY.
 - 2026-12-01 | YouTube | UgzODqHnHcFXSBmV2WZ4AaABAg | @strapdon_durit275: "useful" | replied | "Thank you, really glad you found it useful!"
+- 2026-12-02 11:32 UTC run: Instagram 0, Facebook 0, YouTube 0 new; Threads 1 new on Before You Sign #2 OC post (17969993130241630).
+- 2026-12-02 | Threads | 18130339423902051 | @eauctionhunt: is a copy of the OC enough or should it be checked with the municipal office? | replied (reply 18133535485869903) | "Good point! Get a copy, then verify it with your local municipal or development authority."
