@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02 15:00",
+ "at": "2026-12-02 15:52",
  "rows": [
   {
    "id": "120255645738970547",
@@ -7,7 +7,7 @@
    "status": "active",
    "objective": "OUTCOME_LEADS",
    "created": "2026-11-17",
-   "budget_day_inr": 400,
+   "budget_day_inr": 600,
    "spend_inr": 7604,
    "spend_today_inr": 0,
    "impressions": 46235,
@@ -22,27 +22,12 @@
    "status": "active",
    "objective": "OUTCOME_AWARENESS",
    "created": "2026-11-18",
-   "budget_day_inr": 300,
+   "budget_day_inr": 100,
    "spend_inr": 121,
    "spend_today_inr": 0,
    "impressions": 362,
    "reach": 206,
    "clicks": 0,
-   "chats": 0,
-   "chats_today": 0
-  },
-  {
-   "id": "120255718171540547",
-   "name": "TrueYards Follow - spread",
-   "status": "active",
-   "objective": "OUTCOME_TRAFFIC",
-   "created": "2026-11-21",
-   "budget_day_inr": 200,
-   "spend_inr": 1922,
-   "spend_today_inr": 0,
-   "impressions": 56902,
-   "reach": 44162,
-   "clicks": 3078,
    "chats": 0,
    "chats_today": 0
   },
@@ -104,6 +89,21 @@
    "reach": 44467,
    "clicks": 2005,
    "chats": 1,
+   "chats_today": 0
+  },
+  {
+   "id": "120255718171540547",
+   "name": "TrueYards Follow - spread",
+   "status": "paused",
+   "objective": "OUTCOME_TRAFFIC",
+   "created": "2026-11-21",
+   "budget_day_inr": 0,
+   "spend_inr": 1922,
+   "spend_today_inr": 0,
+   "impressions": 56902,
+   "reach": 44162,
+   "clicks": 3078,
+   "chats": 0,
    "chats_today": 0
   }
  ]

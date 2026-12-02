@@ -1,5 +1,5 @@
 {
- "last_sha": "133be0ef7d56d79088f333c4b851f8cfa1deabd6",
+ "last_sha": "4275b167a3c99912c4be12333d9277f81dc180c7",
  "meta": {
   "campaign:120255720333370547": {
    "name": "FIT Business Meet 29 Nov",
@@ -9,7 +9,7 @@
   },
   "campaign:120255718171540547": {
    "name": "TrueYards Follow - spread",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "budget": "",
    "camp": ""
   },
@@ -45,13 +45,13 @@
   },
   "adset:120255914955660547": {
    "name": "TY reel 17920444323541872",
-   "status": "ACTIVE",
+   "status": "CAMPAIGN_PAUSED",
    "budget": "10000",
    "camp": "TrueYards Follow - spread"
   },
   "adset:120255914953320547": {
    "name": "TY reel 18103787078094327",
-   "status": "ACTIVE",
+   "status": "CAMPAIGN_PAUSED",
    "budget": "10000",
    "camp": "TrueYards Follow - spread"
   },
@@ -136,7 +136,7 @@
   "adset:120255647446550547": {
    "name": "FIT W - Warm-up before WhatsApp",
    "status": "ACTIVE",
-   "budget": "30000",
+   "budget": "10000",
    "camp": "FIT Warm v1"
   },
   "adset:120255647397480547": {
@@ -154,7 +154,7 @@
   "adset:120255645739620547": {
    "name": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
    "status": "ACTIVE",
-   "budget": "20000",
+   "budget": "40000",
    "camp": "FIT CTWA Leads v2"
   },
   "adset:120255620983010547": {
