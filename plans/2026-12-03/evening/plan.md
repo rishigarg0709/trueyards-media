@@ -1,5 +1,7 @@
 # 2026-12-03 evening: Why India Looks Like This #16
 
+> BATCH CHECK (nightly planner, 2 Dec 22:58 IST): prep-2026-12-03 (14 images) and the stock photo fetch were NOT confirmed after about 8 minutes (cloud-media and fetch-images runs for commit 51e1148 still in progress). Gemini prepaid credits are OUT (ops/BALANCES.md 22:25 IST: HTTP 402 on every image; NeedsRishi N93 open), so the batch submit will most likely be refused. Daytime run: first look for batches/pending/prep-2026-12-03*.json and library/media/2026-12-03-<slot>-*.png, and library/stock/d1203*; if the images are missing, generate them the normal way from the prompts in jobs/prep-2026-12-03.json only if Gemini works again; if it still returns 402, do not fall back silently (D5): say so in the Activity row and build from the real Unsplash photos in fetch/2026-12-03.txt, stock video cutaways (stock-search) and code-made graphics (maps, counters, cutaway diagrams).
+
 Planned by the nightly planner (2 Dec 2026, about 22:50 IST). Publish 18:00 IST. Face reel (TY Rishi avatar), build per learnings/SERIES_PLAYBOOK.md "Face reels" and brand/rishi/VOICE.md. D99 control: pure trivia, no buyer check.
 
 - Series and episode: **Why India Looks Like This #16** (2 Dec Delhi 4 floors was #15; its follow card and caption promised "the black water tank on every Indian roof")

@@ -1,5 +1,7 @@
 # 2026-12-03 midday: India's Hidden Maps #3
 
+> BATCH CHECK (nightly planner, 2 Dec 22:58 IST): prep-2026-12-03 (14 images) and the stock photo fetch were NOT confirmed after about 8 minutes (cloud-media and fetch-images runs for commit 51e1148 still in progress). Gemini prepaid credits are OUT (ops/BALANCES.md 22:25 IST: HTTP 402 on every image; NeedsRishi N93 open), so the batch submit will most likely be refused. Daytime run: first look for batches/pending/prep-2026-12-03*.json and library/media/2026-12-03-<slot>-*.png, and library/stock/d1203*; if the images are missing, generate them the normal way from the prompts in jobs/prep-2026-12-03.json only if Gemini works again; if it still returns 402, do not fall back silently (D5): say so in the Activity row and build from the real Unsplash photos in fetch/2026-12-03.txt, stock video cutaways (stock-search) and code-made graphics (maps, counters, cutaway diagrams).
+
 Planned by the nightly planner (2 Dec 2026, about 22:50 IST). Publish 13:30 IST. Faceless reel.
 
 - Series and episode: **India's Hidden Maps #3** (2 Dec Connaught Place was #2; its follow card promised "the lake Hyderabad was built around")
