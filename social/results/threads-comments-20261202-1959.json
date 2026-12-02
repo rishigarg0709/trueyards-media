@@ -1,0 +1,35 @@
+{
+ "op": "threads_comments",
+ "ran_at": "2026-12-02T14:50:21.728518Z",
+ "result": {
+  "username": "trueyards.in",
+  "comments": [
+   {
+    "id": "18130339423902051",
+    "is_reply_owned_by_me": false,
+    "text": "The OC vs possession letter distinction is something many buyers miss. Is it enough to ask for a copy of the OC, or should one also check it with the local municipal office?",
+    "timestamp": "2026-12-02T11:41:19+0000",
+    "username": "eauctionhunt",
+    "replied_to": {
+     "id": "17969993130241630"
+    },
+    "post_id": "17969993130241630",
+    "post_text": "Got the keys? Your flat may still not be legal to live in. The possession letter is just the builder saying come and tak",
+    "permalink": "https://www.threads.com/@trueyards.in/post/DgblQlpg9Mh"
+   },
+   {
+    "id": "18133535485869903",
+    "is_reply_owned_by_me": true,
+    "text": "Good point! Get a copy, then verify it with your local municipal or development authority.",
+    "timestamp": "2026-12-02T11:59:02+0000",
+    "username": "trueyards.in",
+    "replied_to": {
+     "id": "18130339423902051"
+    },
+    "post_id": "17969993130241630",
+    "post_text": "Got the keys? Your flat may still not be legal to live in. The possession letter is just the builder saying come and tak",
+    "permalink": "https://www.threads.com/@trueyards.in/post/DgblQlpg9Mh"
+   }
+  ]
+ }
+}
