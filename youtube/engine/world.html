@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IDB;src:url(InterDisplay-Black.otf)}
+@font-face{font-family:ISB;src:url(Inter-SemiBold.otf)}
+@font-face{font-family:Lora;src:url(Lora-Variable.ttf)}
+@font-face{font-family:Mono;src:url(IBMPlexMono-Bold.ttf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#111}
+#c{position:absolute;inset:0;width:1920px;height:1080px}
+#tilt{position:absolute;inset:0;pointer-events:none;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);
+ mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 70%,#000 100%);
+ -webkit-mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 70%,#000 100%)}
+#vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,rgba(0,0,0,0) 55%,rgba(0,0,0,.42) 100%)}
+#grain{position:absolute;inset:0;pointer-events:none;opacity:.07;mix-blend-mode:overlay}
+#ov{position:absolute;inset:0;pointer-events:none}
+.pill{position:absolute;transform:translate(-50%,-120%);font:600 30px ISB;color:#1b1a17;background:#fffaf0;padding:10px 20px;border-radius:10px;box-shadow:0 6px 22px rgba(0,0,0,.28);white-space:nowrap}
+.pill:after{content:"";position:absolute;left:50%;bottom:-12px;margin-left:-10px;border:10px solid transparent;border-top-color:#fffaf0;border-bottom:0}
+.tag{position:absolute;right:48px;top:40px;font:600 22px ISB;color:#fff;background:rgba(20,20,20,.55);padding:6px 14px;border-radius:6px;letter-spacing:.02em}
+/* 2D paper scenes */
+#paper{position:absolute;inset:0;display:none;background:#ece8df}
+#paper canvas{position:absolute;inset:0}
+</style></head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div id="tilt"></div><div id="vig"></div>
+<div id="paper"><canvas id="pc" width="1920" height="1080"></canvas></div>
+<canvas id="grain" width="960" height="540"></canvas>
+<div id="ov"></div>
+<script type="module">
+import * as THREE from './three.module.js';
+const W=1920,H=1080;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+let seed=11;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+await document.fonts.load('100px IDB');await document.fonts.load('100px ISB');await document.fonts.load('100px Lora');await document.fonts.load('100px Mono');
+
+/* ---------- textures ---------- */
+function noiseFill(g,w,h,base,amt,n=60000){g.fillStyle=base;g.fillRect(0,0,w,h);for(let i=0;i<n;i++){const v=(rnd()-.5)*amt;g.fillStyle=v>0?`rgba(255,255,255,${v})`:`rgba(60,40,20,${-v})`;g.fillRect(rnd()*w,rnd()*h,1+rnd()*2,1+rnd()*2)}}
+// wood desk
+const wc=document.createElement('canvas');wc.width=2048;wc.height=2048;{const g=wc.getContext('2d');
+ g.fillStyle='#5a3a24';g.fillRect(0,0,2048,2048);
+ for(let i=0;i<900;i++){const y=rnd()*2048,a=.03+rnd()*.08;g.strokeStyle=rnd()<.5?`rgba(30,15,6,${a})`:`rgba(150,100,60,${a})`;g.lineWidth=1+rnd()*5;g.beginPath();g.moveTo(0,y);
+  for(let x=0;x<=2048;x+=64){g.lineTo(x,y+Math.sin(x/300+i)*8+Math.sin(x/97+i*3)*3)}g.stroke()}
+ const gr=g.createLinearGradient(0,0,2048,0);gr.addColorStop(0,'rgba(0,0,0,.18)');gr.addColorStop(.5,'rgba(255,200,150,.05)');gr.addColorStop(1,'rgba(0,0,0,.18)');g.fillStyle=gr;g.fillRect(0,0,2048,2048)}
+// map
+const MW=3072,MH=2304;const mc=document.createElement('canvas');mc.width=MW;mc.height=MH;
+const P=(x,y)=>[x,y];
+const delhi=[P(1720,120),P(2380,90),P(2860,260),P(2960,700),P(2820,1060),P(2420,1180),P(2050,1080),P(1820,860),P(1700,520)];
+function drawMap(){const g=mc.getContext('2d');noiseFill(g,MW,MH,'#efe7d4',.10,140000);
+ // stains/age
+ for(let i=0;i<14;i++){const x=rnd()*MW,y=rnd()*MH,r=150+rnd()*420;const rg=g.createRadialGradient(x,y,0,x,y,r);rg.addColorStop(0,'rgba(170,130,70,.07)');rg.addColorStop(1,'rgba(170,130,70,0)');g.fillStyle=rg;g.fillRect(x-r,y-r,2*r,2*r)}
+ // faint grid
+ g.strokeStyle='rgba(90,70,40,.10)';g.lineWidth=2;for(let x=0;x<MW;x+=192){g.beginPath();g.moveTo(x,0);g.lineTo(x,MH);g.stroke()}for(let y=0;y<MH;y+=192){g.beginPath();g.moveTo(0,y);g.lineTo(MW,y);g.stroke()}
+ // aravalli ridge contours
+ for(let k=0;k<9;k++){g.strokeStyle=`rgba(130,95,55,${.16+k*.02})`;g.lineWidth=3;g.beginPath();for(let s=0;s<=1;s+=.01){const x=1700-s*1500+Math.sin(s*20+k)*40+k*28,y=640+s*1600+Math.cos(s*14+k)*30-k*20;s?g.lineTo(x,y):g.moveTo(x,y)}g.stroke()}
+ g.fillStyle='rgba(120,85,45,.55)';g.font='italic 600 46px Lora';g.save();g.translate(700,1900);g.rotate(-.95);g.fillText('A R A V A L L I   R I D G E',0,0);g.restore();
+ // yamuna
+ g.strokeStyle='rgba(90,130,150,.55)';g.lineWidth=26;g.lineCap='round';g.beginPath();for(let s=0;s<=1;s+=.01){const x=2990+Math.sin(s*7)*70-s*40,y=s*MH;s?g.lineTo(x,y):g.moveTo(x,y)}g.stroke();
+ g.save();g.translate(2930,1500);g.rotate(1.5);g.fillStyle='rgba(60,95,115,.8)';g.font='italic 600 44px Lora';g.fillText('Yamuna',0,0);g.restore();
+ // delhi
+ g.beginPath();delhi.forEach((p,i)=>i?g.lineTo(...p):g.moveTo(...p));g.closePath();g.fillStyle='rgba(185,160,120,.30)';g.fill();
+ g.save();g.clip();g.strokeStyle='rgba(110,80,50,.25)';g.lineWidth=3;for(let i=-3000;i<3000;i+=26){g.beginPath();g.moveTo(1600+i,0);g.lineTo(1600+i+1400,1400);g.stroke()}g.restore();
+ g.setLineDash([26,18]);g.strokeStyle='rgba(80,55,35,.75)';g.lineWidth=7;g.beginPath();delhi.forEach((p,i)=>i?g.lineTo(...p):g.moveTo(...p));g.closePath();g.stroke();g.setLineDash([]);
+ g.fillStyle='#3b2a1a';g.font='700 120px Lora';g.letterSpacing='18px';g.fillText('DELHI',2120,560);g.letterSpacing='0px';
+ g.font='italic 500 40px Lora';g.fillStyle='rgba(60,40,25,.85)';g.fillText('Union Territory',2190,630);
+ // gurgaon fields: parcel pattern
+ for(let i=0;i<520;i++){const x=600+rnd()*1500,y=1100+rnd()*1050;if((x-1300)**2/700**2+(y-1600)**2/480**2>1)continue;g.strokeStyle='rgba(110,120,60,.22)';g.lineWidth=2;g.save();g.translate(x,y);g.rotate(-.35+rnd()*.15);g.strokeRect(0,0,40+rnd()*70,30+rnd()*60);g.restore()}
+ g.fillStyle='#3b2a1a';g.font='700 92px Lora';g.letterSpacing='14px';g.fillText('GURGAON',880,1380);g.letterSpacing='0px';
+ g.font='italic 500 38px Lora';g.fillStyle='rgba(60,40,25,.85)';g.fillText('Haryana, mostly farmland',930,1440);
+ const vill=[['Sikanderpur',1560,1250],['Chakkarpur',1420,1690],['Nathupur',1700,1540],['Dundahera',1880,1300],['Gurgaon town',820,1880]];
+ vill.forEach(([n,x,y])=>{g.fillStyle='#4a3420';g.beginPath();g.arc(x,y,13,0,7);g.fill();g.font='600 36px Lora';g.fillText(n,x+24,y+12)});
+ // compass
+ g.save();g.translate(260,300);g.strokeStyle='#4a3420';g.lineWidth=4;g.beginPath();g.arc(0,0,110,0,7);g.stroke();g.beginPath();g.arc(0,0,92,0,7);g.stroke();
+ g.fillStyle='#4a3420';g.beginPath();g.moveTo(0,-150);g.lineTo(26,0);g.lineTo(0,150);g.lineTo(-26,0);g.closePath();g.fill();g.fillStyle='#efe7d4';g.beginPath();g.moveTo(0,-150);g.lineTo(-26,0);g.lineTo(0,0);g.closePath();g.fill();
+ g.fillStyle='#4a3420';g.font='700 54px Lora';g.fillText('N',-18,-170);g.restore();
+ // title block
+ g.strokeStyle='#4a3420';g.lineWidth=5;g.strokeRect(120,1880,620,330);g.lineWidth=2;g.strokeRect(136,1896,588,298);
+ g.fillStyle='#3b2a1a';g.font='700 56px Lora';g.fillText('GURGAON TEHSIL',170,1985);g.font='italic 500 40px Lora';g.fillText('Survey sheet, about 1985',170,2050);
+ g.font='500 32px Mono';g.fillStyle='rgba(60,40,25,.8)';g.fillText('ILLUSTRATION, NOT TO SCALE',170,2140);
+ // edge darkening
+ const eg=g.createRadialGradient(MW/2,MH/2,MH*.4,MW/2,MH/2,MH*.95);eg.addColorStop(0,'rgba(120,80,40,0)');eg.addColorStop(1,'rgba(120,80,40,.28)');g.fillStyle=eg;g.fillRect(0,0,MW,MH)}
+drawMap();
+// book page
+const QW=1400,QH=1900;const qc=document.createElement('canvas');qc.width=QW;qc.height=QH;
+const QUOTE='It was difficult to imagine anyone ever wanting to invest in a house or flats in the midst of a wilderness so far away from the heart of Delhi.';
+let qLines=[],qHL=null;
+function drawQuote(hl){const g=qc.getContext('2d');seed=77;noiseFill(g,QW,QH,'#f4efe3',.08,50000);
+ g.fillStyle='rgba(60,45,30,.55)';g.font='600 34px Lora';g.letterSpacing='8px';g.fillText('WHATEVER THE ODDS',120,150);g.letterSpacing='0px';g.fillText('47',QW-170,150);
+ g.fillStyle='rgba(40,30,20,.28)';g.font='500 46px Lora';const filler='The land around the villages was rocky and dry, and the only road to the capital was narrow. Few people had heard of the place, and fewer still could see why anyone would want to live there.';
+ // faint surrounding text lines (blurred, not readable: decorative)
+ g.filter='blur(3px)';wrap(g,filler+' '+filler,120,300,QW-240,74);g.filter='none';
+ g.font='500 66px Lora';g.fillStyle='#211a12';
+ const words=QUOTE.split(' ');let line='',y=760;qLines=[];const lines=[];for(const w of words){const t=line?line+' '+w:w;if(g.measureText(t).width>QW-240){lines.push(line);line=w}else line=t}lines.push(line);
+ // highlight 'in the midst of a wilderness'
+ lines.forEach((l,i)=>{const yy=y+i*104;const key='in the midst of a wilderness';
+   const parts=[];// locate across whole quote
+   qLines.push([l,120,yy])});
+ // highlight geometry: find words of key
+ if(hl>0){let cx=120,li=0;const target=['in','the','midst','of','a','wilderness'];const all=[];lines.forEach((l,i)=>{let x=120;l.split(' ').forEach(w=>{all.push({w,x,y:y+i*104,wd:g.measureText(w).width});x+=g.measureText(w+' ').width})});
+   let st=-1;for(let i=0;i<all.length-5;i++){if(target.every((t,k)=>all[i+k].w.replace(/[^a-z]/gi,'')==t)){st=i;break}}
+   const seg=all.slice(st,st+6);let total=seg.reduce((s,a)=>s+a.wd,0),done=hl*total;
+   g.fillStyle='rgba(255,206,64,.75)';for(const a of seg){const f=cl(done/a.wd);if(f<=0)break;g.fillRect(a.x-6,a.y-58,(a.wd+12)*f,80);done-=a.wd}}
+ g.fillStyle='#211a12';g.font='500 66px Lora';lines.forEach((l,i)=>g.fillText(l,120,y+i*104));
+ g.filter='blur(3px)';g.fillStyle='rgba(40,30,20,.28)';g.font='500 46px Lora';wrap(g,filler+' '+filler+' '+filler,120,1420,QW-240,74);g.filter='none';
+ g.fillStyle='rgba(60,45,30,.7)';g.font='600 34px Mono';g.fillText('KP SINGH, WHATEVER THE ODDS (2011)',120,QH-110)}
+function wrap(g,txt,x,y,mw,lh){let line='';for(const w of txt.split(' ')){const t=line?line+' '+w:w;if(g.measureText(t).width>mw){g.fillText(line,x,y);y+=lh;line=w}else line=t}g.fillText(line,x,y)}
+// deed texture
+const dc=document.createElement('canvas');dc.width=600;dc.height=820;{const g=dc.getContext('2d');seed=5;noiseFill(g,600,820,'#e9dcbc',.10,20000);
+ g.strokeStyle='rgba(120,40,30,.7)';g.lineWidth=6;g.strokeRect(30,30,540,760);g.fillStyle='#5a2418';g.font='700 54px Lora';g.textAlign='center';g.fillText('SALE DEED',300,130);
+ g.font='italic 500 28px Lora';g.fillText('Agricultural land',300,180);g.fillStyle='rgba(50,35,25,.35)';for(let i=0;i<14;i++)g.fillRect(80,240+i*34,440*(.6+rnd()*.4),8);
+ g.strokeStyle='rgba(30,60,130,.6)';g.lineWidth=4;g.beginPath();g.arc(430,690,62,0,7);g.stroke();g.font='600 20px Mono';g.fillStyle='rgba(30,60,130,.7)';g.fillText('REGD.',430,698)}
+// stamp
+const sc=document.createElement('canvas');sc.width=900;sc.height=420;{const g=sc.getContext('2d');g.strokeStyle='#c62a1f';g.fillStyle='#c62a1f';g.lineWidth=22;
+ g.beginPath();g.roundRect(24,24,852,372,40);g.stroke();g.lineWidth=8;g.beginPath();g.roundRect(56,56,788,308,26);g.stroke();
+ g.font='900 170px IDB';g.textAlign='center';g.fillText('BANNED',450,262);g.font='600 40px ISB';g.fillText('NO PRIVATE COLONIES',450,330);
+ g.globalCompositeOperation='destination-out';seed=9;for(let i=0;i<2600;i++){g.fillStyle=`rgba(0,0,0,${rnd()*.9})`;g.fillRect(rnd()*900,rnd()*420,2+rnd()*7,2+rnd()*5)}}
+// title card
+const tc=document.createElement('canvas');tc.width=2000;tc.height=1000;{const g=tc.getContext('2d');seed=3;noiseFill(g,2000,1000,'#f5f1e8',.06,40000);
+ g.fillStyle='#1d1b18';g.font='900 150px IDB';g.fillText('HOW DLF TURNED',110,330);g.fillText('FARMLAND INTO',110,490);
+ g.fillStyle='#FFD23F';g.fillRect(96,540,1260,190);g.fillStyle='#1d1b18';g.fillText('GURUGRAM',120,690);
+ g.font='600 44px ISB';g.fillStyle='rgba(30,28,25,.7)';g.fillText('A TRUEYARDS STORY',116,870);g.fillStyle='#28c39d';g.fillRect(110,900,90,10)}
+
+/* ---------- three scene ---------- */
+const renderer=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(W,H,false);renderer.setPixelRatio(1);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;
+renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x1a120c);scene.fog=new THREE.Fog(0x1a120c,9,22);
+const cam=new THREE.PerspectiveCamera(30,W/H,.05,100);
+scene.add(new THREE.HemisphereLight(0xfff1dc,0x3a2616,.55));
+const key=new THREE.DirectionalLight(0xffe2b8,2.6);key.position.set(-4,7,3);key.castShadow=true;key.shadow.mapSize.set(2048,2048);
+Object.assign(key.shadow.camera,{left:-7,right:7,top:7,bottom:-7,near:.5,far:30});key.shadow.bias=-.0004;key.shadow.radius=6;scene.add(key);
+const fill=new THREE.DirectionalLight(0x9fb6ff,.35);fill.position.set(5,4,-4);scene.add(fill);
+const tex=c=>{const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=16;return t};
+const wt=tex(wc);wt.wrapS=wt.wrapT=THREE.RepeatWrapping;wt.repeat.set(3,3);
+const desk=new THREE.Mesh(new THREE.PlaneGeometry(30,30),new THREE.MeshStandardMaterial({map:wt,roughness:.62,metalness:0}));desk.rotation.x=-Math.PI/2;desk.receiveShadow=true;scene.add(desk);
+// map sheet with slight paper curl
+const mg=new THREE.PlaneGeometry(4,3,80,60);{const p=mg.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i);p.setZ(i,.006*(1+Math.sin(x*2.1))+.02*Math.pow(Math.abs(x)/2,6)+.01*Math.pow(Math.abs(y)/1.5,6))}mg.computeVertexNormals()}
+const mapT=tex(mc);const map=new THREE.Mesh(mg,new THREE.MeshStandardMaterial({map:mapT,roughness:.9}));map.rotation.x=-Math.PI/2;map.position.y=.006;map.receiveShadow=true;map.castShadow=true;scene.add(map);
+const M=(px,py)=>new THREE.Vector3((px/MW-.5)*4,.02,(py/MH-.5)*3);
+// pencil + ruler props
+{const pen=new THREE.Mesh(new THREE.CylinderGeometry(.035,.035,1.5,6),new THREE.MeshStandardMaterial({color:0xe3b02b,roughness:.5}));pen.rotation.z=Math.PI/2;pen.rotation.y=.5;pen.position.set(2.55,.035,1.25);pen.castShadow=true;scene.add(pen);
+ const tip=new THREE.Mesh(new THREE.ConeGeometry(.035,.14,6),new THREE.MeshStandardMaterial({color:0xd8b48a}));tip.rotation.z=-Math.PI/2;tip.position.set(.82,0,0);pen.add(tip);
+ const rul=new THREE.Mesh(new THREE.BoxGeometry(2.4,.012,.22),new THREE.MeshStandardMaterial({color:0xcdb98f,roughness:.6}));rul.position.set(-.6,.012,1.78);rul.rotation.y=.06;rul.castShadow=true;rul.receiveShadow=true;scene.add(rul)}
+// plots (tiles): a rotated grid of field parcels with crop rows
+const fc=document.createElement('canvas');fc.width=128;fc.height=128;{const g=fc.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,128,128);g.fillStyle='rgba(0,0,0,.16)';for(let i=0;i<128;i+=11)g.fillRect(0,i,128,4)}
+const fT=new THREE.CanvasTexture(fc);
+seed=21;const plots=[];const plotMat=[];const cx0=1320,cy0=1600,ang=-.38;
+for(let gx=-9;gx<=9;gx++)for(let gy=-6;gy<=6;gy++){const lx=gx*70,ly=gy*62;const px=cx0+lx*Math.cos(ang)-ly*Math.sin(ang),py=cy0+lx*Math.sin(ang)+ly*Math.cos(ang);
+ if((px-1320)**2/640**2+(py-1600)**2/430**2>1||rnd()<.12)continue;
+ const m=new THREE.MeshStandardMaterial({color:0x7d9a45,roughness:.9,map:fT});
+ const b=new THREE.Mesh(new THREE.BoxGeometry(.082,.016,.072),m);const p=M(px,py);b.position.copy(p);b.position.y=.016;b.rotation.y=-ang;b.castShadow=true;b.receiveShadow=true;b.scale.setScalar(.001);scene.add(b);
+ const d=Math.hypot(px-1320,py-1600)/700;plots.push({b,d:d*.8+rnd()*.2,px,py});plotMat.push(m)}
+// road ribbon delhi -> gurgaon (NH-8)
+const roadPts=[M(2150,980),M(1950,1120),M(1720,1260),M(1500,1420),M(1250,1600),M(1000,1780),M(780,1960)];
+const curve=new THREE.CatmullRomCurve3(roadPts.map(v=>{v.y=.03;return v}));
+const roadGeo=new THREE.TubeGeometry(curve,300,.011,6,false);const road=new THREE.Mesh(roadGeo,new THREE.MeshStandardMaterial({color:0x3a3632,roughness:.6}));road.castShadow=true;scene.add(road);
+// deeds
+seed=33;const deeds=[];const dT=tex(dc);for(let i=0;i<7;i++){const m=new THREE.Mesh(new THREE.BoxGeometry(.42,.004,.574),[0,0,new THREE.MeshStandardMaterial({map:dT,roughness:.9}),0,0,0].map(x=>x||new THREE.MeshStandardMaterial({color:0xe9dcbc})));
+ m.castShadow=true;m.receiveShadow=true;const p=M(1000+rnd()*700,1350+rnd()*500);deeds.push({m,p,r:(rnd()-.5)*.9,d:i*.16});scene.add(m);m.visible=false}
+// stamp
+const stamp=new THREE.Mesh(new THREE.PlaneGeometry(1.25,.583),new THREE.MeshStandardMaterial({map:tex(sc),transparent:true,roughness:.8,polygonOffset:true,polygonOffsetFactor:-2}));stamp.rotation.x=-Math.PI/2;stamp.rotation.z=.12;
+stamp.position.copy(M(2330,640));stamp.position.y=.03;scene.add(stamp);stamp.visible=false;
+// towers
+seed=44;const towers=[];for(let i=0;i<34;i++){let px,py;do{px=1250+rnd()*600;py=1250+rnd()*450}while((px-1550)**2/300**2+(py-1470)**2/220**2>1);
+ const h=.08+Math.pow(rnd(),1.8)*.42,w=.05+rnd()*.045;const glass=rnd()<.45;
+ const m=new THREE.Mesh(new THREE.BoxGeometry(w,1,w*(.8+rnd()*.5)),new THREE.MeshStandardMaterial({color:glass?0x9fb7c4:0xf2ede2,roughness:glass?.25:.8,metalness:glass?.35:0}));
+ m.castShadow=true;m.receiveShadow=true;const p=M(px,py);m.position.set(p.x,0,p.z);towers.push({m,h,d:rnd()});m.scale.set(1,.001,1);scene.add(m)}
+// quote page
+const qT=tex(qc);const page=new THREE.Mesh(new THREE.PlaneGeometry(1.4,1.9,40,40),new THREE.MeshStandardMaterial({map:qT,roughness:.92}));
+{const p=page.geometry.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i);p.setZ(i,.03*Math.pow(Math.abs(x)/.7,3))}page.geometry.computeVertexNormals()}
+page.rotation.x=-Math.PI/2;page.rotation.z=.08;page.position.set(-3.3,.02,-.2);page.castShadow=true;page.receiveShadow=true;scene.add(page);
+// title card
+const tcard=new THREE.Mesh(new THREE.BoxGeometry(2.0,.01,1.0),[0,0,new THREE.MeshStandardMaterial({map:tex(tc),roughness:.9}),0,0,0].map(x=>x||new THREE.MeshStandardMaterial({color:0xf5f1e8})));
+tcard.castShadow=true;tcard.receiveShadow=true;tcard.position.set(.2,.06,1.55);tcard.rotation.y=-.04;scene.add(tcard);tcard.visible=false;
+
+/* ---------- 2D paper scene (Think School style) ---------- */
+const pc=document.getElementById('pc'),pg=pc.getContext('2d');const pbg=document.createElement('canvas');pbg.width=W;pbg.height=H;{const g=pbg.getContext('2d');seed=8;noiseFill(g,W,H,'#ebe7de',.09,90000)}
+function drawCounter(t){pg.drawImage(pbg,0,0);
+ const n=Math.round(3500*eo((t-.15)/1.5));pg.fillStyle='#1d1b18';pg.font='900 300px IDB';pg.textAlign='left';
+ const s=n.toLocaleString('en-IN');pg.fillText(s,150,430);const sw=pg.measureText('3,500').width;
+ pg.font='900 120px IDB';pg.fillStyle='rgba(29,27,24,'+cl((t-.3)/.4)+')';pg.fillText('ACRES',170+sw,430);
+ pg.font='600 40px ISB';pg.fillStyle='rgba(29,27,24,.6)';pg.fillText('Land DLF gathered in Gurgaon, by its founder’s account',156,510);
+ // bar
+ const a=cl((t-2.3)/.5);if(a>0){const x=156,y=640,w=1600,h=120;pg.globalAlpha=a;
+  pg.fillStyle='#cfc8b8';pg.beginPath();pg.roundRect(x,y,w,h,14);pg.fill();
+  const f=.55*eo((t-2.6)/1.2);pg.fillStyle='#d8342a';pg.beginPath();pg.roundRect(x,y,w*f,h,14);pg.fill();
+  pg.fillStyle='#fff';pg.font='900 56px IDB';if(f>.2)pg.fillText('ON CREDIT',x+36,y+80);
+  pg.fillStyle='#1d1b18';pg.font='900 56px IDB';const t2=cl((t-3.6)/.4);pg.globalAlpha=a*t2;pg.fillText('PAID',x+w-220,y+80);
+  pg.globalAlpha=cl((t-3.8)/.4);pg.font='900 76px IDB';pg.fillStyle='#d8342a';pg.fillText('MORE THAN HALF',x,y+250);
+  pg.globalAlpha=1}
+ pg.font='600 30px Mono';pg.fillStyle='rgba(29,27,24,.55)';pg.fillText('SOURCE  KP SINGH IN BUSINESS STANDARD, 22 MAR 2005',156,1010)}
+
+/* ---------- grain ---------- */
+const gc=document.getElementById('grain'),gg=gc.getContext('2d');const gi=gg.createImageData(960,540);
+function grain(f){let s=f*977+1;for(let i=0;i<gi.data.length;i+=4){s=(s*16807)%2147483647;const v=s&255;gi.data[i]=gi.data[i+1]=gi.data[i+2]=v;gi.data[i+3]=255}gg.putImageData(gi,0,0)}
+
+/* ---------- shots ---------- */
+const ov=document.getElementById('ov');
+function pill(text,v3,a){const v=v3.clone().project(cam);const el=document.createElement('div');el.className='pill';el.textContent=text;el.style.left=((v.x+1)/2*W)+'px';el.style.top=((1-v.y)/2*H)+'px';el.style.opacity=a;ov.appendChild(el)}
+function tag(t){const e=document.createElement('div');e.className='tag';e.textContent=t;ov.appendChild(e)}
+function look(p0,p1,t0,t1,u,f=eio){const k=f(u);cam.position.lerpVectors(p0,p1,k);const tt=new THREE.Vector3().lerpVectors(t0,t1,k);cam.lookAt(tt)}
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);
+function reset(){plots.forEach(p=>{p.b.scale.setScalar(.001);p.b.material.color.set(0x7d9a45)});roadGeo.setDrawRange(0,0);deeds.forEach(d=>d.m.visible=false);stamp.visible=false;
+ towers.forEach(o=>o.m.scale.set(1,.001,1));tcard.visible=false;drawQuote(0);qT.needsUpdate=true}
+const SHOTS={
+ fields:{dur:7.1,f(t){ // 7.8 -> 14.9 ; tiles at 3.1, dry 4.2, road 5.3
+   look(V(-.2,3.4,3.4),V(.6,2.3,2.4),V(-.3,0,.3),V(-.1,0,.25),t/7.1);
+   plots.forEach(p=>{const s=back((t-3.0-p.d*.8)/.35);p.b.scale.setScalar(Math.max(.001,s));
+     const dry=cl((t-4.2-p.d*.5)/.6);p.b.material.color.setRGB(...[0x7d/255,0x9a/255,0x45/255].map((c,i)=>c+([0xb8/255,0x9a/255,0x62/255][i]-c)*dry))});
+   const r=eio((t-5.2)/1.5);roadGeo.setDrawRange(0,Math.floor(roadGeo.index.count*r));
+   if(t>5.6)pill('Two-lane road to Delhi',curve.getPoint(.45).add(V(0,.05,0)),cl((t-5.6)/.3));
+   if(t>3.2&&t<5.2)pill(t<4.2?'Small plots':'Dry soil',M(1320,1500),cl((t-3.2)/.25)*cl((5.2-t)/.25));
+   tag('Illustration')}},
+ quote:{dur:4.1,f(t){drawQuote(eo((t-3.0)/.8));qT.needsUpdate=true;
+   look(V(-3.55,2.1,1.0),V(-3.3,1.55,.55),V(-3.35,0,-.25),V(-3.3,0,-.15),t/4.1)}},
+ deeds:{dur:2.3,f(t){plots.forEach(p=>{p.b.scale.setScalar(1);p.b.material.color.setRGB(.72,.6,.38)});roadGeo.setDrawRange(0,roadGeo.index.count);
+   look(V(.1,1.7,2.3),V(-.15,1.5,2.0),V(-.1,0,.55),V(-.1,0,.5),t/2.3);
+   deeds.forEach(d=>{const u=cl((t-.1-d.d)/.45);d.m.visible=u>0;d.m.position.set(d.p.x,.04+.9*(1-eo(u))+.003*deeds.indexOf(d),d.p.z);d.m.rotation.set((1-eo(u))*.6,d.r,(1-eo(u))*.3)});
+   if(t>1.2)pill('Paid later',M(1350,1500),cl((t-1.2)/.3));tag('Illustration')}},
+ banned:{dur:5.6,f(t){plots.forEach(p=>{p.b.scale.setScalar(1);p.b.material.color.setRGB(.72,.6,.38)});roadGeo.setDrawRange(0,roadGeo.index.count);
+   if(t<3.9)look(V(1.55,2.9,1.6),V(1.35,2.5,1.25),V(1.05,0,-.75),V(1.0,0,-.7),t/3.9);else look(V(1.35,2.5,1.25),V(-.1,1.9,2.6),V(1.0,0,-.7),V(.25,.1,.25),(t-3.9)/1.7);
+   const u=cl((t-2.35)/.18);stamp.visible=u>0;const s=1+(1-u)*.5;stamp.scale.set(s,s,1);stamp.position.y=.03+(1-u)*.4;
+   towers.forEach(o=>{const h=o.h*Math.max(.001,eo((t-4.0-o.d*.9)/.7));o.m.scale.set(1,Math.max(.001,h),1);o.m.position.y=h/2});
+   tag('Illustration')}},
+ title:{dur:4.2,f(t){plots.forEach(p=>{p.b.scale.setScalar(1);p.b.material.color.setRGB(.72,.6,.38)});roadGeo.setDrawRange(0,roadGeo.index.count);stamp.visible=true;stamp.scale.set(1,1,1);stamp.position.y=.03;
+   towers.forEach(o=>{o.m.scale.set(1,o.h,1);o.m.position.y=o.h/2});tcard.visible=true;const u=eo(t/.7);tcard.position.y=.06+(1-u)*.5;tcard.rotation.x=(1-u)*.3;
+   look(V(.4,3.0,3.9),V(.3,2.4,3.3),V(.2,0,.9),V(.2,0,1.1),t/4.2)}},
+ counter:{dur:5.1,paper:true,f(t){drawCounter(t)}}
+};
+window.setShot=(name,t,frame)=>{ov.innerHTML='';const s=SHOTS[name];reset();
+ document.getElementById('paper').style.display=s.paper?'block':'none';document.getElementById('tilt').style.display=s.paper?'none':'block';
+ s.f(t);if(!s.paper)renderer.render(scene,cam);grain(frame||0);return true};
+window.durs=Object.fromEntries(Object.entries(SHOTS).map(([k,v])=>[k,v.dur]));
+window.ready=true;
+</script></body></html>
