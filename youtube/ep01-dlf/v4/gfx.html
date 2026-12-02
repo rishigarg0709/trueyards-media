@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:SER;src:url(NotoSerifDispCondBlack.ttf)}
+@font-face{font-family:SER2;src:url(NotoSerifDispSemiCondXB.ttf)}
+@font-face{font-family:IDB;src:url(InterDisplay-Black.otf)}
+@font-face{font-family:IDX;src:url(InterDisplay-ExtraBold.otf)}
+@font-face{font-family:ISB;src:url(Inter-SemiBold.otf)}
+@font-face{font-family:MONO;src:url(IBMPlexMono-Bold.ttf)}
+:root{--ink:#161412;--red:#c8201f;--paper:#eee9df;--hl:#ffd23f;--teal:#28c39d}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:transparent}
+#root{position:absolute;inset:0;overflow:hidden}
+.paper{position:absolute;inset:0;background:var(--paper)}
+.paper:after{content:"";position:absolute;inset:0;background-image:url(paper.png);opacity:.55;mix-blend-mode:multiply}
+.abs{position:absolute}
+.eyebrow{font:600 26px ISB;letter-spacing:.32em;color:#5b554c;text-transform:uppercase}
+.src{font:700 22px MONO;letter-spacing:.06em;color:#6b645a;text-transform:uppercase}
+.ser{font-family:SER;line-height:.92;letter-spacing:-.005em}
+.chip{display:inline-block;font:800 30px IDX;letter-spacing:.04em;padding:10px 18px 9px;border-radius:6px}
+.tag{position:absolute;right:46px;top:38px;font:600 21px ISB;color:#fff;background:rgba(15,15,15,.55);padding:6px 13px;border-radius:6px;letter-spacing:.02em}
+.lower{position:absolute;left:70px;bottom:78px;display:flex;flex-direction:column;gap:8px}
+.lower .a{font:800 22px IDX;letter-spacing:.22em;color:#fff;opacity:.9;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.lower .b{font:900 54px IDB;color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.55);letter-spacing:-.01em}
+.lower .bar{width:64px;height:6px;background:var(--red)}
+</style></head><body><div id="root"></div>
+<script>
+const R=document.getElementById('root');
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const back=x=>{x=cl(x);const c1=1.5,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const h=(html)=>{R.innerHTML=html};
+const fade=(t,a,d=.35)=>cl((t-a)/d);
+// paper grain texture (made once)
+(function(){const c=document.createElement('canvas');c.width=c.height=512;const g=c.getContext('2d');let s=7;const r=()=>{s=(s*16807)%2147483647;return s/2147483647};
+ for(let i=0;i<40000;i++){const v=r();g.fillStyle=`rgba(${v>.5?255:70},${v>.5?250:55},${v>.5?240:40},${r()*.18})`;g.fillRect(r()*512,r()*512,1+r()*2,1+r()*2)}
+ const u=c.toDataURL();const st=document.createElement('style');st.textContent=`.paper:after{background-image:url(${u})}`;document.head.appendChild(st)})();
+
+const S={};
+// ---------- quote on a document ----------
+S.quote=(t,p)=>{const D=p.dur||5;const z=1+.035*eio(t/D);const hlp=eo((t-(p.hl_at||1.2))/.9);
+ const q=p.quote.replace(p.hl,`<span style="position:relative;white-space:nowrap"><span style="position:absolute;left:-6px;right:-6px;top:12%;bottom:4%;background:var(--hl);transform-origin:left;transform:scaleX(${hlp});z-index:-1;border-radius:3px"></span>${p.hl}</span>`);
+ h(`<div class="paper" style="background:#d9d2c4"></div>
+ <div class="abs" style="left:210px;top:${70+ (1-eo(t/.6))*40}px;width:1500px;height:940px;background:#f7f3ea;box-shadow:0 30px 80px rgba(40,30,15,.35);transform:scale(${z}) rotate(-.6deg);transform-origin:50% 60%;opacity:${fade(t,0,.4)}">
+  <div class="abs" style="left:110px;top:90px;right:110px"><div class="eyebrow" style="letter-spacing:.24em">${p.kicker||''}</div>
+   <div style="font:400 84px SER2;color:#1b1814;line-height:1.05;margin-top:22px">${p.title}</div>
+   <div style="height:3px;background:#1b1814;margin:34px 0 46px;width:140px"></div>
+   <div style="font:500 64px Georgia,serif;color:#25201a;line-height:1.4;position:relative;z-index:0">“${q}”</div></div>
+  <div class="src abs" style="left:110px;bottom:70px">SOURCE &nbsp;·&nbsp; ${p.src}</div></div>`)};
+// ---------- big number counter (Think School) ----------
+S.counter=(t,p)=>{const k=eo((t-.15)/(p.count||1.4));const val=p.to*k;const s=p.fmt?p.fmt(val):Math.round(val).toLocaleString('en-IN');
+ const bar=p.bar?`<div class="abs" style="left:150px;top:690px;width:1620px;opacity:${fade(t,p.bar_at||2)}">
+   <div style="height:120px;border-radius:14px;background:#cfc7b7;position:relative;overflow:hidden"><div style="position:absolute;left:0;top:0;bottom:0;width:${p.bar*100*eo((t-(p.bar_at||2)-.2)/1.1)}%;background:var(--red)"></div>
+   <div style="position:absolute;left:36px;top:30px;font:900 58px IDB;color:#fff">${p.bar_l||''}</div><div style="position:absolute;right:36px;top:30px;font:900 58px IDB;color:#1b1814;opacity:${fade(t,(p.bar_at||2)+1.2)}">${p.bar_r||''}</div></div>
+   <div style="margin-top:34px;font:900 80px IDB;color:var(--red);opacity:${fade(t,(p.bar_at||2)+1.4)}">${p.bar_note||''}</div></div>`:'';
+ h(`<div class="paper"></div><div class="eyebrow abs" style="left:156px;top:120px;opacity:${fade(t,0)}">${p.eyebrow||''}</div>
+ <div class="abs" style="left:150px;top:${p.bar?170:260}px;display:flex;align-items:baseline;gap:30px"><div style="font:900 ${p.size||330}px IDB;color:#161412;letter-spacing:-.03em;line-height:1">${p.pre||''}${s}</div>
+ <div style="font:900 130px IDB;color:#161412;opacity:${fade(t,.4)}">${p.unit||''}</div></div>
+ <div class="abs" style="left:156px;top:${p.bar?560:640}px;font:600 46px ISB;color:#4a443c;opacity:${fade(t,.6)}">${p.sub||''}</div>${bar}
+ <div class="src abs" style="left:156px;bottom:64px">SOURCE &nbsp;·&nbsp; ${p.src||''}</div>`)};
+// ---------- warm illustrated map of Delhi and Gurgaon ----------
+const DELHI="M980,150 L1290,120 L1450,230 L1500,470 L1420,640 L1230,700 L1060,650 L960,520 L930,330 Z";
+S.map=(t,p)=>{const st=p.state;const z=st=='gurgaon'?1+.25*eio(t/3):1+.04*eio(t/(p.dur||5));const ox=st=='gurgaon'?-260*eio(t/3):0,oy=st=='gurgaon'?-170*eio(t/3):0;
+ const pins=[["Krishna Nagar",1360,330,1],["Model Town",1140,215,0],["Rajouri Garden",1010,400,0],["South Extension",1230,520,0],["Greater Kailash",1290,600,0],["Hauz Khas",1140,600,1]];
+ let pinsH='';if(st=='colonies'){pins.forEach((q,i)=>{const a=back((t-.6-i*(p.step||.55))/.45);if(a<=0)return;pinsH+=`<g transform="translate(${q[1]},${q[2]}) scale(${a})"><circle r="15" fill="#c8201f" stroke="#fff" stroke-width="5"/></g><text x="${q[3]?q[1]-26:q[1]+26}" text-anchor="${q[3]?'end':'start'}" y="${q[2]+11}" style="font:800 30px IDX;fill:#1b1814;opacity:${cl(a)}">${q[0]}</text>`})}
+ const ban=st=='ban'?eo((t-(p.at||.8))/.5):0, stamp=st=='ban'?back((t-(p.at||.8)-.4)/.3):0;
+ const hy=(st=='haryana'||st=='gurgaon')?eo((t-.3)/.8):0;
+ h(`<div class="paper" style="background:#e9e2d2"></div>
+ <svg class="abs" width="1920" height="1080" viewBox="0 0 1920 1080" style="overflow:visible;transform:translate(${ox+120}px,${oy+90}px) scale(${z*.9});transform-origin:960px 540px">
+  <defs><pattern id="hat" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="18" height="18" fill="none"/><line x1="0" y1="0" x2="0" y2="18" stroke="#8a7a60" stroke-width="3" opacity=".35"/></pattern>
+  <filter id="sh"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-opacity=".22"/></filter></defs>
+  <rect x="-600" y="-500" width="3200" height="2200" fill="#e3d9c1"/>
+  <path d="M1610,-500 L1600,0 C1560,220 1640,420 1590,620 C1550,800 1620,950 1600,1700" stroke="#8fb2c0" stroke-width="26" fill="none" opacity=".85"/>
+  <text x="1625" y="820" transform="rotate(84 1625 820)" style="font:italic 600 30px Georgia;fill:#4f7686">Yamuna</text>
+  <path d="M-600,560 L0,480 L930,330 L960,520 L1060,650 L1230,700 L1420,640 L1520,700 L1530,1700 L-600,1700 Z" fill="${hy?`rgba(40,195,157,${.25*hy})`:'#e0d5bb'}" stroke="#b9a57f" stroke-width="2"/>
+  <path d="${DELHI}" fill="${st=='ban'?`rgb(${200-60*ban},${190-60*ban},${170-60*ban})`:'#d7c7a6'}" stroke="#5a4630" stroke-width="5" stroke-dasharray="${st=='border'?'0':'16 12'}" filter="url(#sh)"/>
+  <path d="${DELHI}" fill="url(#hat)"/>
+  <text x="${st=='colonies'?1040:1110}" y="${st=='colonies'?690:430}" opacity="${st=='colonies'?.0:1}" style="font:900 86px SER;fill:#2b2015;letter-spacing:6px">DELHI</text>
+  <text x="430" y="760" style="font:900 64px SER;fill:#2b2015;letter-spacing:5px;opacity:${st=='colonies'?.35:1}">HARYANA</text>
+  <g opacity="${(st=='haryana'||st=='gurgaon'||st=='border')?1:.55}"><circle cx="820" cy="800" r="${st=='gurgaon'?18:13}" fill="#161412"/><text x="845" y="812" style="font:800 40px IDX;fill:#161412">Gurgaon</text></g>
+  <path d="M1080,640 C1000,700 900,760 830,795" stroke="#3a332c" stroke-width="7" fill="none" stroke-dasharray="${st=='gurgaon'||st=='haryana'?'1200':'1200'}" stroke-dashoffset="${(st=='haryana'||st=='gurgaon')?1200*(1-eio((t-.8)/1.2)):1200}"/>
+  ${pinsH}
+  <g transform="translate(1210,420) rotate(-8) scale(${stamp>0?1+ (1-cl(stamp))*.6:0})" opacity="${cl(stamp)}"><rect x="-260" y="-80" width="520" height="160" rx="22" fill="none" stroke="#c8201f" stroke-width="14"/><text x="0" y="38" text-anchor="middle" style="font:900 112px IDB;fill:#c8201f">CLOSED</text></g>
+  ${st=='haryana'||st=='gurgaon'?`<g opacity="${fade(t,1.6)}"><rect x="560" y="860" width="560" height="70" rx="10" fill="#161412"/><text x="586" y="907" style="font:800 34px IDX;fill:#fff">Private colonies allowed, 1975</text></g>`:''}
+ </svg>
+ <div class="src abs" style="left:60px;bottom:40px">MAP NOT TO SCALE &nbsp;·&nbsp; ${p.src||'TRUEYARDS'}</div>
+ ${p.title?`<div class="abs" style="left:70px;top:60px"><div class="eyebrow">${p.eyebrow||''}</div><div class="ser" style="font-size:96px;color:#161412;margin-top:10px">${p.title}</div></div>`:''}`)};
+// ---------- population chart ----------
+S.chart=(t,p)=>{const d=[["1991",1.21],["2001",2.40],["2011",8.87]];const mx=9.5;let bars='';
+ d.forEach((q,i)=>{const k=eo((t-.4-i*.7)/.9);const hh=640*q[1]/mx*k;const x=420+i*430;
+  bars+=`<div class="abs" style="left:${x}px;bottom:190px;width:240px;height:${hh}px;background:${i==2?'var(--red)':'#2a2621'};border-radius:10px 10px 0 0"></div>
+  <div class="abs" style="left:${x}px;width:240px;text-align:center;bottom:${200+hh}px;font:900 64px IDB;color:${i==2?'var(--red)':'#161412'};opacity:${cl(k*1.5)}">${(q[1]*k).toFixed(1)}</div>
+  <div class="abs" style="left:${x}px;width:240px;text-align:center;bottom:130px;font:800 40px IDX;color:#4a443c">${q[0]}</div>`});
+ h(`<div class="paper"></div><div class="abs" style="left:150px;top:70px"><div class="eyebrow">Gurgaon city population</div><div class="ser" style="font-size:110px;color:#161412;margin-top:12px">ALMOST <span style="color:var(--red)">7X</span> IN 20 YEARS</div></div>
+ <div class="abs" style="left:300px;right:300px;bottom:189px;height:4px;background:#161412"></div>${bars}
+ <div class="abs" style="right:150px;top:380px;font:600 34px ISB;color:#4a443c;text-align:right">in lakh people</div>
+ <div class="src abs" style="left:156px;bottom:56px">SOURCE &nbsp;·&nbsp; CENSUS OF INDIA, VIA CITYPOPULATION.DE</div>`)};
+// ---------- loan loop ----------
+S.loop=(t,p)=>{const node=(x,y,l,s,a)=>`<div class="abs" style="left:${x-170}px;top:${y-110}px;width:340px;text-align:center;opacity:${cl(a)};transform:scale(${.8+.2*eo(a)})">
+  <div style="width:140px;height:140px;border-radius:70px;margin:0 auto;background:${s};display:flex;align-items:center;justify-content:center;font:900 54px IDB;color:#fff">${l[0]}</div><div style="font:800 38px IDX;color:#161412;margin-top:16px">${l[1]}</div></div>`;
+ const ar=(x1,y1,x2,y2,a,c,lab)=>{const L=Math.hypot(x2-x1,y2-y1),k=eio(a);return `<line x1="${x1}" y1="${y1}" x2="${x1+(x2-x1)*k}" y2="${y1+(y2-y1)*k}" stroke="${c}" stroke-width="10" stroke-linecap="round"/>${k>.95?`<polygon points="0,-18 34,0 0,18" fill="${c}" transform="translate(${x2},${y2}) rotate(${Math.atan2(y2-y1,x2-x1)*57.3})"/>`:''}<text x="${(x1+x2)/2}" y="${(y1+y2)/2-26}" text-anchor="middle" style="font:800 34px IDX;fill:${c};opacity:${cl((a-.6)/.3)}">${lab}</text>`};
+ h(`<div class="paper"></div><div class="abs" style="left:150px;top:64px"><div class="eyebrow">How the land was bought</div><div class="ser" style="font-size:104px;color:#161412;margin-top:12px">THE FARMERS BECAME THE <span style="color:var(--red)">BANK</span></div></div>
+ <svg class="abs" width="1920" height="1080">${ar(850,600,500,600,(t-.9)/.7,'#161412','pays ₹')}${ar(500,710,850,710,(t-2.0)/.7,'#c8201f','lends it back')}${ar(1070,650,1420,650,(t-3.1)/.7,'#161412','buys the next plot')}</svg>
+ ${node(380,650,['A','Farmer A'],'#6f8f3a',fade(t,.3))}${node(960,650,['D','DLF'],'#161412',fade(t,.6))}${node(1540,650,['B','Farmer B'],'#6f8f3a',fade(t,3.0))}
+ <div class="src abs" style="left:156px;bottom:56px">SOURCE &nbsp;·&nbsp; KP SINGH, BUSINESS STANDARD, 22 MAR 2005; HIS MEMOIR (2011)</div>`)};
+// ---------- fact card (our own, never a fake newspaper) ----------
+S.fact=(t,p)=>{const n=Math.floor(p.text.length*eo((t-.4)/(p.type||1.2)));
+ h(`<div class="paper" style="background:#1b1916"></div><div class="abs" style="left:240px;top:${210+(1-eo(t/.5))*30}px;width:1440px;background:#f6f2ea;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.45);padding:70px 90px 60px;opacity:${fade(t,0,.3)}">
+  <div style="display:flex;gap:18px;align-items:center"><span class="chip" style="background:var(--red);color:#fff">${p.year}</span><span class="eyebrow">${p.kicker||''}</span></div>
+  <div class="ser" style="font-size:96px;color:#161412;margin-top:34px;min-height:270px">${p.text.slice(0,n)}<span style="opacity:${n<p.text.length?1:0}">|</span></div>
+  <div style="height:2px;background:#cfc6b6;margin:30px 0 26px"></div><div class="src">SOURCE &nbsp;·&nbsp; ${p.src}</div></div>`)};
+// ---------- chapter / title over a hero image ----------
+S.chapter=(t,p)=>{const D=p.dur||3;const z=1.02+.06*eio(t/D);
+ h(`<div class="abs" style="inset:0;background:url(${p.img}) center/cover;transform:scale(${z});transform-origin:${p.origin||'60% 50%'}"></div>
+ <div class="abs" style="inset:0;background:linear-gradient(90deg,rgba(8,7,6,.86) 0%,rgba(8,7,6,.55) 45%,rgba(8,7,6,0) 75%)"></div>
+ <div class="abs" style="left:130px;top:${p.title2?300:360}px;opacity:${fade(t,.2,.5)};transform:translateY(${(1-eo((t-.2)/.6))*24}px)">
+  <div class="eyebrow" style="color:#e9e2d6">${p.kicker}</div><div style="width:90px;height:7px;background:var(--red);margin:26px 0 30px"></div>
+  <div class="ser" style="font-size:${p.size||150}px;color:#fff;max-width:1100px">${p.title}</div>${p.title2?`<div class="ser" style="font-size:${p.size||150}px;color:var(--hl);margin-top:6px">${p.title2}</div>`:''}</div>
+ ${p.tag?`<div class="tag">${p.tag}</div>`:''}`)};
+// ---------- overlays with alpha (render with omitBackground) ----------
+S.lower=(t,p)=>{const a=fade(t,.15,.4)*cl((p.dur-t)/.35);h(`<div class="lower" style="opacity:${a};transform:translateY(${(1-eo((t-.15)/.5))*18}px)"><div class="bar"></div><div class="a">${p.a||''}</div><div class="b">${p.b}</div></div>${p.tag?`<div class="tag">${p.tag}</div>`:''}`)};
+
+S.kinetic=(t,p)=>{const D=p.dur||3;const out=cl((D-t)/.35);let k=0;
+ const lines=p.text.split('|').map(l=>l.trim().split(' ').map(w=>{const hl=w.startsWith('*');const ww=w.replace(/\*/g,'');const a=eo((t-.15-(k++)*.11)/.45);
+   return `<span style="display:inline-block;margin-right:.24em;opacity:${a};transform:translateY(${(1-a)*38}px)">${hl?`<span style="position:relative;display:inline-block;padding:0 .12em"><span style="position:absolute;inset:4% -2% 2%;background:${p.color||'var(--red)'};transform-origin:left;transform:scaleX(${eo((t-.15-k*.11)/.4)})"></span><span style="position:relative">${ww}</span></span>`:ww}</span>`}).join(''));
+ h(`<div class="abs" style="inset:0;opacity:${out};background:radial-gradient(ellipse at 22% 70%,rgba(0,0,0,.62) 0%,rgba(0,0,0,.35) 45%,rgba(0,0,0,0) 75%)"></div>
+ <div class="abs" style="left:120px;right:200px;bottom:${p.bottom||170}px;opacity:${out}">
+  ${p.kicker?`<div class="eyebrow" style="color:#efe9de;margin-bottom:22px;opacity:${fade(t,.05)}">${p.kicker}</div>`:''}
+  ${lines.map(l=>`<div class="ser" style="font-size:${p.size||128}px;color:#fff;line-height:1.0;text-shadow:0 4px 30px rgba(0,0,0,.45)">${l}</div>`).join('')}</div>
+ ${p.tag?`<div class="tag">${p.tag}</div>`:''}`)};
+S.tagonly=(t,p)=>{h(`<div class="tag">${p.tag}</div>`)};
+S.end=(t,p)=>{h(`<div class="paper" style="background:#141311"></div><div class="abs" style="left:0;right:0;top:330px;text-align:center;opacity:${fade(t,.1)}">
+ <div class="eyebrow" style="color:#bdb5a8">TRUEYARDS</div><div class="ser" style="font-size:130px;color:#fff;margin-top:24px">FOLLOW THE RULES.</div><div class="ser" style="font-size:130px;color:var(--hl);margin-top:4px;opacity:${fade(t,.6)}">FOLLOW THE JOBS.</div>
+ <div style="font:600 34px ISB;color:#9f978a;margin-top:60px;opacity:${fade(t,1.2)}">Subscribe for the next story: which Indian city is next?</div></div>
+ <div class="abs" style="left:0;right:0;bottom:50px;text-align:center;font:600 22px ISB;color:#77706a">General information, not investment advice. Sources in the description.</div>`)};
+window.setScene=(n,t,p)=>{S[n](t,p);return true};window.ready=true;
+</script></body></html>
