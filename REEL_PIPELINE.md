@@ -23,7 +23,7 @@ Before anything else, read REEL_HOOKS_PLAYBOOK.md (the rules) and look at the re
 5. **Build.** `cp -r reels/2026-11-16-delhi-skyscrapers reels/<date>-<slug>`, replace `img/` with this reel's images, then:
    - `python3 scripts/reel/vo_align.py library/media/<vo>.mp3 library/media/<vo>.align.json reels/<dir>` (vo.wav + words.json)
    - `python3 scripts/reel/beats.py library/media/<beat>.mp3 <hook_word_time> reels/<dir>/beats.json`
-   - Rewrite the scenes in `reel.html`: keep the engine (helpers, `at()`, `T()`/`rv()` word reveals, block wipe, logo, fine print, ruler if useful, beat snapping `SN`) and write new `add(t, scene)` blocks for this story. Paste the new words.json into `const WS=` and beats into `const BEATS=`. Update `FINE` (sources, AI labels, photo credits) and the end card.
+   - Rewrite the scenes in `reel.html`: keep the engine (helpers, `at()`, `T()`/`rv()` word reveals, block wipe, logo, fine print, ruler if useful, beat snapping `SN`) and write new `add(t, scene)` blocks for this story. Paste the new words.json into `const WS=` and beats into `const BEATS=`. Update `FINE` (sources and photo credits; never any AI label, D100) and the end card.
    - Write `hits.json` (a boom on the hook's key word, whooshes on big cuts).
    - Stills check: `node scripts/reel/shot.cjs reels/<dir> stills 0 0.5 1.5 3 ...` and LOOK at every still at full size: frame-0 test, text readable on its worst frame, nothing behind the logo, safe zones (top 250 px, bottom 400 px clear of key text).
    - `python3 scripts/reel/mix.py reels/<dir> library/media/<beat>.mp3` then `scripts/reel/render.sh reels/<dir>`.

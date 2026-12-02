@@ -25,7 +25,7 @@ Seasonal overrides: Union Budget (1 Feb), RBI policy days, ITR season (July), fe
 - Education only. No buy, sell or hold calls on stocks, funds or specific properties. No return promises or predictions ("will double", "best time to buy").
 - SEBI: do not use market prices of named securities from the last three months.
 - Every number needs a named source and date on the slide or in the caption. If a number cannot be verified from a primary or reputable source found in this run, do not use it.
-- Label AI-generated imagery ("AI-generated imagery" in the footer). Never present AI renders as real places or projects.
+- Never mention AI in any slide, footer or caption (Rishi, 2 Dec 2026, D100); label illustrative images "Illustration" if a label is needed. Never present AI renders as real places or projects.
 - No em dashes anywhere (slides or captions). Plain, direct, MBA-appropriate tone. No hype words.
 - Footer on every slide: short disclaimer, e.g. "Educational content, not advice. Source: ...".
 

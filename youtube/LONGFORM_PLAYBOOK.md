@@ -14,7 +14,7 @@ Mix (three long videos a week once the kit is built; two a week in weeks 1 and 2
 Length 9 to 13 minutes. Cold open in 20 seconds: show the strange thing, ask the question, promise the answer. One long video can absorb two or three reel topics, and reels act as trailers for it.
 Titles: "Why [ordinary thing] looks like this", contradiction plus price ("The ₹X Crore Road Built in the Sea"), superlative with a familiar comparison ("Taller Than the Eiffel Tower"), "The hidden engineering of X". Thumbnails: one object, one red highlight, at most 3 words, never repeating the title; code-built maps and cutaway diagrams are the signature look. No AI stills of real landmarks as if they were photos: use real photos and stock video for real places; AI only for cutaways, diagrams and reconstructions, labelled "illustration".
 Naming: public projects, places, agencies and landmark buildings may be named; founders and companies in Property Empires as history and court record only; never private projects on sale, their prices or buy angles. Politically neutral.
-Narrator: Rishi is named as the narrator in the channel About and descriptions (Rishi, 2 Dec 14:47), with the line that narration uses his own voice clone. Reels still never say his name (D86).
+Narrator: Rishi is named as the narrator in the channel About and descriptions (Rishi, 2 Dec 14:47). Never say or write that the voice is cloned or that anything is AI (Rishi, 2 Dec 19:21, D100). Reels still never say his name (D86).
 Judge after 10 uploads on click-through rate and average view duration, then double down on the stronger cluster (everyday mysteries or tentpoles).
 
 First 10 uploads (Rishi approved 2 Dec 15:00; replaces the 14:54 list, which reused reel-sized topics: "are you mixing reels with long form"): long-form takes BIG stories with money, power and stakes, reels keep the quick curiosity topics. 1 How DLF Turned Farmland Into Gurugram; 2 Will Jewar Airport Make Noida the Next Gurugram?; 3 Inside India's ₹650 Crore Apartment: Who Buys These Homes?; 4 How 42,000 Families Lost Their Homes: The Amrapali Story; 5 India Is Building Cities From Nothing. Will Anyone Live There? (Amaravati, Dholera, GIFT City); 6 How Mumbai Land Became the Most Expensive in India; 7 The Rise and Fall of Unitech; 8 Why India Blew Up Two 30-Storey Towers (Supertech); 9 How India's Richest Builders Made Their Money; 10 Dubai Real Estate: Goldmine or Landmine for Indians? (Think School's Dubai video has 18 lakh views). Next after the 10: Which Indian City Is Next? The Data Behind India's Next Property Boom (education, no buy calls; Think School's top-5 cities video has 28 lakh). Every number checked with two sources first; 4, 7 and 8 from court and regulator records only, lawyer read before publishing.
@@ -60,11 +60,51 @@ Ours: same discipline, our own identity. One metaphor composite made with Gemini
 ## Packaging
 Claim titles under about 60 characters, keyword first. Thumbnails: one strong image plus 3 to 4 big words and a number in the series colour; test 3 variants with YouTube Test & Compare. Every related Short links to its long video (Related Video field). Playlists: Why India Is Built Like This, Megaprojects, Property Empires, and a search playlist for buyer guides.
 
-## Disclosure
-Description line: "Narration uses an AI clone of the creator's voice. Some images are AI-generated." Tick YouTube's altered or synthetic content box when a realistic AI image of a place is used. No on-screen AI badges (D89).
+## No AI mention anywhere (Rishi, 2 Dec 2026 19:21, Directive D100)
+Keep using the same tools (cloned voice, Gemini images, HeyGen, ElevenLabs music). Never MENTION AI in anything a viewer can see or hear: titles, descriptions, About page, pinned comments, community posts, on-screen text, end cards, fine print, captions or SRT files, thumbnails, Shorts text. No "AI-generated", "AI clone", "AI-assisted", "AI visualisation", "synthetic" or similar. On-screen tags stay neutral: "Illustration", "Representative footage", "Reconstruction".
+The one thing we still do is YouTube's own altered or synthetic content setting where YouTube requires it (a realistic image that could pass as a real photo of a real place or event). Easiest way to stay clear: never make photo-real AI images of real named places or events; keep AI images clearly illustrative. Cloning the creator's own voice does not need the setting (YouTube Help).
 
 ## Cost and time
 About INR 300 to 700 a video (Gemini images; voice and tools are inside existing plans). The organic chat does research, script, images, edit, thumbnail and upload; Rishi approves the script (about 15 minutes).
 
 ## First topics
 Superseded on 2 Dec 14:54: see "First 10 uploads" in the channel theme section above.
+
+## Algorithm guide and operating rules (Chief of Staff, 2 Dec 2026, from the deep research on YouTube long-form; Rishi asked for it to guide this chat)
+How YouTube decides (official, Todd Beaupre and Rene Ritchie, 2025 to Sept 2026):
+- Recommendations are pulled per viewer, not pushed per video. A new video goes to new viewers from the first hour, is judged on its own (not on the channel), and keeps being tested for weeks. A slow first day is not a verdict.
+- No single metric: clicks, watch time, likes, comments and satisfaction surveys together. Under 10% of subscribers click a typical upload, so growth comes from Browse (Home) and Suggested next to channels like Think School, B1M and Bloomberg Originals, plus Search for evergreen questions.
+- Upload frequency is not a ranking factor. Long-form is mostly watched on TV: thumbnails must read on a TV and on a phone.
+- From 24 Aug 2026 a public view counts from the first frame. Use "engaged views" for every ratio; never compare raw views before and after that date.
+- Test and Compare now tests titles too (up to 3), picks the winner on watch time share, and stops if you edit mid-test.
+- Hype (viewer boosts for small creators) opens to us at 500 subscribers.
+
+The real constraint is subscribers, not views: a normal rate is about 2 net subscribers per 1,000 engaged views (middle half 0.5 to 4.6). Monetisation for new applicants from 1 Feb 2027 needs 1,000 subscribers plus 8,000 long-form watch hours, so every script is built to convert.
+
+Rules from now (in addition to everything above):
+1. Length follows the story: usually 8 to 15 minutes, never padded. A tight 7-minute story is fine.
+2. Hook: show the title's promise or the strongest visual within 8 seconds; cold open done by 20 s; the chapter strip comes after the first payoff, not before it.
+3. Never one skeleton: vary the act count (3 to 6) and the opening type (scene, document, number, question) from the previous 2 videos. YouTube's July 2026 "Generic or Repetitive" policy targets templated, mass-produced videos.
+4. Mid-video subscribe line, 6 to 8 s, after the first big payoff (about 30 to 40% in), naming the next story: "TrueYards tells one big story a week about how India is built. Next: <next video>. Subscribe so you don't miss it." On YouTube say "Subscribe", not "Follow". The voiced close stays as it is.
+5. Recap at most 10 s; end on a hook into the next video in the same series.
+6. Series: group uploads into named series with playlists; end screen = next video in the series + subscribe + series playlist.
+7. Titles: keyword first for search topics (Jewar, Dubai), story first for browse topics. Charged words for stakes, never accusations.
+8. Thumbnails: the 3 Test and Compare variants must be different concepts (object vs map vs number), not colour versions. Up to 3 titles in the same test. Do not edit during a test.
+9. Named builders and collapses (Indian law, general information): attribute every allegation to a court, regulator or named report with its date on the evidence card; write "the Supreme Court found" or "homebuyers allege"; never "scam", "fraud", "looted", "exposed" unless quoting a court; separate accused from convicted; keep a source file; lawyer read before publishing (already the rule for 4, 7, 8; add 9). Delhi High Court has ordered takedowns of videos using words like "EXPOSED" and "extortion", and platforms must act within 3 hours of a court order.
+10. Shorts stay on this channel (separate systems, YouTube sees no harm). Make 2 to 3 trailer Shorts per long video that pose its question, Related Video link set. Never cut Shorts from third-party clips (Oct 2026 originality update).
+11. About page (two paragraphs, no AI mention): Rishi as narrator, how research is sourced from court, regulator and public records, fact-check policy, "education, not investment advice". Money-decision videos (Dubai, Jewar) say "analysis, not investment advice".
+12. Notifications always on. Description: first 2 lines restate the promise with the search phrase, then chapters, sources and image credits.
+
+Analytics routine (thresholds are working heuristics; after 5 videos compare with our own median):
+- 1 hour: only check it works (HD, SRT, chapters, end screen, Shorts links). Change nothing.
+- 24 hours: Intro (still watching at 30 s): under 55% log a hook failure, 65%+ log what worked. Ignore CTR under 1,000 impressions.
+- 48 to 72 hours: over 2,000 impressions, mostly Browse, CTR under 2.5% and Intro healthy means packaging; if no test runs, change the thumbnail concept first, then the title, 48 h apart. CTR 4%+ but average percentage viewed under 30% means the title over-promises: fix the title.
+- 7 days: average percentage viewed (goal 40%, 30% floor), subscribers per 1,000 engaged views (under 2 failed, 5+ make it a series priority), end screen and Related Video clicks, Test and Compare winner logged.
+- 28 days: still collecting impressions? leave it. Returning viewers rising across uploads is the goal. Add 5x outliers from "Other channels your audience watches" to the backlog.
+- After 10 uploads: rank by subscribers per 1,000 engaged views and average percentage viewed, not views. All weak on retention means the format; good retention but under about 1,000 impressions a video means topic or packaging.
+
+Topic method: keep 30 to 50 comparable channels; flag videos at 5x or more of their channel's median over the last 20 uploads; note the desire served (money, outrage, fear of missing out, curiosity); find our own angle; re-rank the backlog every 5 uploads.
+
+Realistic first 90 days (planning assumption, not a promise): most videos a few hundred to a few thousand views, maybe one past 10,000 to 50,000, subscribers in the low hundreds. Root risks in order: looking templated or giving no person or series to subscribe to; English-only in a Hindi-majority market; legal exposure on named builders.
+
+Waiting for Rishi (do not change until he says): 1 long video a week instead of 2 to 3 for the first 8 to 10 weeks; reorder uploads 2 to 10 into two series ("Collapse Files": Supertech, Amrapali, Unitech; "How India Builds": Jewar, new cities, Mumbai land, the ₹650 crore apartment), with Supertech second; a Hindi audio track in Rishi's cloned voice on every video; the Amrapali title "Lost Their Homes" (most buyers were left waiting, the Supreme Court ordered NBCC to finish the projects).

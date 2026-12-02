@@ -181,7 +181,7 @@ def endcard():
     d.rectangle([160, 560, 400, 572], fill=TEAL)
     d.text((160, 620), "NEXT", font=font(MONO, 36), fill=TEAL)
     d.text((160, 670), "Will Jewar Airport Make Noida the Next Gurugram?", font=font(XB, 54), fill=(255, 255, 255))
-    d.text((160, 860), "General information, not investment advice. Sources in the description. Illustrations are AI-generated.", font=font(SB, 28), fill=(150, 150, 150))
+    d.text((160, 860), "General information, not investment advice. Sources in the description.", font=font(SB, 28), fill=(150, 150, 150))
     im.save(f"{OUT}/endcard.png")
 
 def build_all():
