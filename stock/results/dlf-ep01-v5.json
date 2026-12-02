@@ -1,0 +1,337 @@
+{
+ "by": "Organic chat (cs.render)",
+ "at": "2026-12-02T16:37Z",
+ "source": "Pixabay (Pixabay Content License)",
+ "queries": [
+  {
+   "q": "infinity pool skyscraper",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/dlf-v5-pool-1.mp4",
+     "id": 40289,
+     "page": "https://pixabay.com/videos/id-40289/",
+     "author": "Peggy_Marco",
+     "tags": "pool, infinity pool, relax, woman, turquoise, vacations, happy, smiling, luxury holiday, swim, the pool area, asia, thailand, fun, fun activity, joy, summer time, dream life, beautiful view",
+     "duration": 39,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 28266922,
+     "thumb": "https://cdn.pixabay.com/video/2020/05/27/40289-425429031_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-pool-2.mp4",
+     "id": 107132,
+     "page": "https://pixabay.com/videos/id-107132/",
+     "author": "ChristianBodhi",
+     "tags": "ocean, waves, shore, coast, pool, splash, drops, spray, sea, meditation, spiritual, romantic, peace, infinity, beautiful, sunset",
+     "duration": 29,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 20690181,
+     "thumb": "https://cdn.pixabay.com/video/2022/02/08/107132-675298820_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "shopping mall interior",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/dlf-v5-mall-1.mp4",
+     "id": 1016,
+     "page": "https://pixabay.com/videos/id-1016/",
+     "author": "Coverr-Free-Footage",
+     "tags": "escalators, shopping center, mall, people, shopping, crowd, city, urban, shop, store, market, architecture, building, interior, blurred, bokeh",
+     "duration": 15,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 6047020,
+     "thumb": "https://cdn.pixabay.com/video/2015/10/16/1016-142621222_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-mall-2.mp4",
+     "id": 6387,
+     "page": "https://pixabay.com/videos/id-6387/",
+     "author": "Coverr-Free-Footage",
+     "tags": "people, commerce, shop, busy, mall, walking",
+     "duration": 14,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 7572120,
+     "thumb": "https://cdn.pixabay.com/video/2016/11/15/6387-191695740_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-mall-3.mp4",
+     "id": 12513,
+     "page": "https://pixabay.com/videos/id-12513/",
+     "author": "SaigonJoe",
+     "tags": "mall, shopping, people, timelapse, shopping mall, shop, shopper, customer",
+     "duration": 10,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 6410108,
+     "thumb": "https://cdn.pixabay.com/video/2017/10/19/12513-240358867_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "office lobby glass",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/dlf-v5-lobby-1.mp4",
+     "id": 2340,
+     "page": "https://pixabay.com/videos/id-2340/",
+     "author": "Life-Of-Vids",
+     "tags": "meeting, planning, marketing, business, team, people, office, teamwork, group, discussion, business meeting, group meeting, office meeting, team meeting, communication, corporate, talking, plan",
+     "duration": 44,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 13530046,
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2340-157269921_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-lobby-2.mp4",
+     "id": 3612,
+     "page": "https://pixabay.com/videos/id-3612/",
+     "author": "Coverr-Free-Footage",
+     "tags": "glass maker, glass blower, melting, making, molten, hot, glow, warm, glowing, material, heat, work, glass, blower, worker, temperature, fire, flame, tube",
+     "duration": 13,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 7536567,
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3612-172488334_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "skyscraper construction crane",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/dlf-v5-crane-1.mp4",
+     "id": 206315,
+     "page": "https://pixabay.com/videos/id-206315/",
+     "author": "fokus_media",
+     "tags": "construction crane, construction site, oostende, skyline, sea, skyscraper",
+     "duration": 19,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 22180448,
+     "thumb": "https://cdn.pixabay.com/video/2024/03/31/206315_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-crane-2.mp4",
+     "id": 35858,
+     "page": "https://pixabay.com/videos/id-35858/",
+     "author": "JamesAbela",
+     "tags": "cityscape, segambut, construction work, crane, building, malaysia, landscape, skyscraper, architecture, modern, morning, urban, condo, gentrification, rush hour traffic, road, street, kuala lumpur, car, buildings, infrastructure, city, traffic",
+     "duration": 10,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 6222839,
+     "thumb": "https://cdn.pixabay.com/video/2020/04/13/35858-409042285_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-crane-3.mp4",
+     "id": 199375,
+     "page": "https://pixabay.com/videos/id-199375/",
+     "author": "LadislavBur",
+     "tags": "construction, crane, building, aerial",
+     "duration": 26,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 38960608,
+     "thumb": "https://cdn.pixabay.com/video/2024/02/05/199375-910162314_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "modern office building india",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/dlf-v5-office-1.mp4",
+     "id": 214888,
+     "page": "https://pixabay.com/videos/id-214888/",
+     "author": "Tbabai",
+     "tags": "buildings, sky, skyscraper, barcelona, business, office building, architecture, city, modern, spain",
+     "duration": 21,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 26850613,
+     "thumb": "https://cdn.pixabay.com/video/2024/06/01/214888_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-office-2.mp4",
+     "id": 30450,
+     "page": "https://pixabay.com/videos/id-30450/",
+     "author": "Peggy_Marco",
+     "tags": "bangkok, skyscraper, river, architecture, building, skyline, city, office building, panorama, sky, modern",
+     "duration": 26,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 18247590,
+     "thumb": "https://cdn.pixabay.com/video/2019/12/22/30450-381526089_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-office-3.mp4",
+     "id": 2143,
+     "page": "https://pixabay.com/videos/id-2143/",
+     "author": "FindingFootage",
+     "tags": "sunrise, sun, city, silhouette, city line, landscape, skyline, cityscape, city silhouette, building, sky, urban, town, high, modern, clouds, tower, skyscraper, structure, exterior, office building exterior, outdoor",
+     "duration": 7,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 4147610,
+     "thumb": "https://cdn.pixabay.com/video/2016/02/13/2143-155246339_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "city skyline dusk india",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/dlf-v5-skyline-1.mp4",
+     "id": 80724,
+     "page": "https://pixabay.com/videos/id-80724/",
+     "author": "MagicTV",
+     "tags": "skyscrapers, sunset, skyline, clouds, sky, metropolis, asia, city, taiwan, live wallpaper",
+     "duration": 19,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 24277994,
+     "thumb": "https://cdn.pixabay.com/video/2021/07/08/80724-573496156_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-skyline-2.mp4",
+     "id": 31956,
+     "page": "https://pixabay.com/videos/id-31956/",
+     "author": "RicardoVallejos",
+     "tags": "dubai, skyline, architecture, skyscrapers, sky, downtown, emirates, clouds, uae, city, cityscape",
+     "duration": 16,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 13365047,
+     "thumb": "https://cdn.pixabay.com/video/2020/02/05/31956-389724705_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-skyline-3.mp4",
+     "id": 3134,
+     "page": "https://pixabay.com/videos/id-3134/",
+     "author": "Life-Of-Vids",
+     "tags": "city, night, lights, urban, cityscape, skyline, architecture, skyscraper, downtown, business, metropolitan, evening, america, dark, live wallpaper",
+     "duration": 54,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 24174498,
+     "thumb": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "expressway aerial",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/dlf-v5-expressway-1.mp4",
+     "id": 57993,
+     "page": "https://pixabay.com/videos/id-57993/",
+     "author": "mariancroitoru",
+     "tags": "road, highway, drive, car, alps, aerial, asphalt, aerial view, autumn, background, colorful, dolomites, fall, foliage, forest, hill, italy, journey, beautiful wallpaper, landscape",
+     "duration": 13,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 20159603,
+     "thumb": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-expressway-2.mp4",
+     "id": 248450,
+     "page": "https://pixabay.com/videos/id-248450/",
+     "author": "TungArt7",
+     "tags": "highway, transportation, traffic, interchange, above, speed, expressway, freeway, landscape, infrastructure, urban, street, vehicle, international, city, drive, motorway, cityscape, intersection, road, junction, overpass, cars, aerial",
+     "duration": 12,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 21744220,
+     "thumb": "https://cdn.pixabay.com/video/2024/12/24/248450_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-expressway-3.mp4",
+     "id": 62368,
+     "page": "https://pixabay.com/videos/id-62368/",
+     "author": "mariancroitoru",
+     "tags": "highway, freeway, aerial, architecture, background, bridge, building, car, city, cityscape, connection, beautiful wallpaper, construction, countryside, crossroad, driving, drone, environment, expressway, infrastructure",
+     "duration": 15,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 24275231,
+     "thumb": "https://cdn.pixabay.com/video/2021/01/19/62368-504238671_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "real estate model",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/dlf-v5-model-1.mp4",
+     "id": 198888,
+     "page": "https://pixabay.com/videos/id-198888/",
+     "author": "Roque_dg",
+     "tags": "business, real estate, home, department, attorney, legal, balance, sale, market",
+     "duration": 10,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 5963207,
+     "thumb": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-model-2.mp4",
+     "id": 110923,
+     "page": "https://pixabay.com/videos/id-110923/",
+     "author": "gammeholton84",
+     "tags": "commercial, district, downtown, real estate, skyscraper, tower, business, urban, architecture, building, city, cityscape, banking, corporate, corporation, development, dramatic, dusk, economy, engineering, estate",
+     "duration": 7,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 5270839,
+     "thumb": "https://cdn.pixabay.com/video/2022/03/16/110923-689949643_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "gurgaon",
+   "found": 3,
+   "saved": [
+    {
+     "file": "library/stockvideo/dlf-v5-gurgaon-1.mp4",
+     "id": 328675,
+     "page": "https://pixabay.com/videos/id-328675/",
+     "author": "InOldNews",
+     "tags": "bird, painted stork, stork, wetland, ramsar site, wildlife, national park, sultanpur national park, shiva, india, gurugram, gurgaon, haryana",
+     "duration": 17,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 14825434,
+     "thumb": "https://cdn.pixabay.com/video/2026/01/19/328675_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v5-gurgaon-2.mp4",
+     "id": 328676,
+     "page": "https://pixabay.com/videos/id-328676/",
+     "author": "InOldNews",
+     "tags": "bird, painted stork, stork, wetland, shiva, ramsar site, wildlife, national park, sultanpur national park, india, gurugram, gurgaon, haryana",
+     "duration": 16,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 25923936,
+     "thumb": "https://cdn.pixabay.com/video/2026/01/19/328676_tiny.jpg"
+    }
+   ]
+  }
+ ]
+}
