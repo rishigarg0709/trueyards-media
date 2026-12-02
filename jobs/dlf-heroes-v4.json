@@ -1,0 +1,42 @@
+[
+ {
+  "kind": "image",
+  "name": "dlf-h-plan1946",
+  "prompt": "A 1946 colonial-era Delhi government office: a man in a white kurta and Nehru waistcoat seen only from behind, bent over a large desk drawing a housing colony plan on a big sheet, a map of Delhi pinned on the wall, ceiling fan, warm window light, faded film look. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-uniform1960",
+  "prompt": "An Indian army cavalry officer's olive uniform jacket with medals and a black beret neatly folded on a wooden chair, beside it a leather civilian briefcase and a pair of polished shoes, early 1960s room, soft morning light, symbol of leaving the army for business. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-elders1975",
+  "prompt": "A 1970s Haryana village courtyard in afternoon sun: several elderly farmers in white dhotis and turbans sit on charpais under a neem tree talking with a visitor seen from behind wearing a dhoti and an old black army beret, hookah, buffalo in the background, faded film look, faces softly out of focus. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-filescorridor",
+  "prompt": "A long 1980s Indian government office corridor stacked floor to ceiling with tied cloth files, a clerk's empty desk with a rubber stamp and an old typewriter, dusty light from high windows, sense of endless delay. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-brochures",
+  "prompt": "Glossy modern Indian real estate brochures fanned out on a glass table with model tower renders on their covers, a pen and a calculator, soft daylight, shallow focus, the brochure text blurred and unreadable. Cinematic photoreal image, documentary film still, 16:9, rich natural colour grade, shallow depth of field, very sharp detail, period-accurate, no text, no readable letters, no logos, no recognisable real person, faces not visible or out of focus.",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image"
+ }
+]
