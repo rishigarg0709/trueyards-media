@@ -2,22 +2,22 @@
  "date": "2026-11-28",
  "status": "ok",
  "product": "FIT",
- "total": 1780,
- "wa_budget_inr": 760,
- "meta_budget_inr": 1020,
+ "total": 1150,
+ "wa_budget_inr": 550,
+ "meta_budget_inr": 600,
  "meta_tactics": {
-  "prospect_A": 620,
+  "prospect_A": 400,
   "prospect_B": 0,
-  "warm": 300,
+  "warm": 100,
   "remind": 50,
   "unreach": 50
  },
  "meta_shares": {
-  "prospect_A": 0.608,
+  "prospect_A": 0.667,
   "prospect_B": 0.0,
-  "warm": 0.294,
-  "remind": 0.049,
-  "unreach": 0.049
+  "warm": 0.167,
+  "remind": 0.083,
+  "unreach": 0.083
  },
  "warm": {
   "cellsPerDay": 1,
@@ -74,7 +74,8 @@
  "reasons": [
   "Rishi 28 Nov: INR 3,000/day incl GST (2,540 before GST). WhatsApp 760, Meta 1,020 (discovery 550, warm-up 300, R 85, U 85); Google Search 420 and YouTube 340 by the Google Ads agent.",
   "Chief of Staff 28 Nov 18:55: focus and google blocks added (D76, D77): Google Search 310 (category 225, brand 85) and YouTube 450 before GST.",
-  "Rishi 28 Nov 19:50: R and U cut to INR 50 a day each (INR 846 in 7 days for 1 chat, frequency 6 to 11); INR 70 moved to prospecting P."
+  "Rishi 28 Nov 19:50: R and U cut to INR 50 a day each (INR 846 in 7 days for 1 chat, frequency 6 to 11); INR 70 moved to prospecting P.",
+  "Rishi 2 Dec 15:30 ('ok, do it', D97 cap): FIT Meta 600 a day before GST: prospecting P 400, warm-up W 100, R 50, U 50 (replaces the D85 hold); WhatsApp autopilot 550; TrueYards Follow - spread stopped at his word 15:30."
  ],
  "focus": {
   "districts": [
