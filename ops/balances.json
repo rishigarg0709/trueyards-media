@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02 10:52",
+ "checked_at": "2026-12-02 11:21",
  "checks": [
   {
    "id": "gemini",
@@ -28,15 +28,14 @@
   },
   {
    "id": "whatsapp",
-   "name": "WhatsApp wallet (autopilot, broadcasts, alerts)",
-   "unit": "INR",
-   "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
-   "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
+   "name": "whatsapp",
    "status": "check",
-   "left": -3583,
-   "burn_per_day": 760,
-   "runway_days": -4.7,
-   "detail": "Estimate is INR -3583, below zero while sends still go through: enter the real balance in the inbox app"
+   "left": null,
+   "burn_per_day": null,
+   "runway_days": null,
+   "detail": "check failed: TimeoutError",
+   "action": "",
+   "link": ""
   },
   {
    "id": "elevenlabs",
@@ -68,11 +67,11 @@
    "unit": "neurons per day",
    "link": "https://dash.cloudflare.com",
    "action": "Nothing to pay: it resets at 05:30 IST. Upgrade to Workers Paid only if the backup is needed every day",
-   "status": "ok",
+   "status": "out",
    "left": null,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "Free allowance available"
+   "detail": "Today's free allowance is used up; resets 05:30 IST"
   }
  ],
  "alerted": {
