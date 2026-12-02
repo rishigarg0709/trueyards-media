@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02 18:49",
+ "checked_at": "2026-12-02 19:37",
  "checks": [
   {
    "id": "gemini",
@@ -7,12 +7,12 @@
    "unit": "INR",
    "link": "https://ai.studio/projects",
    "action": "Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets",
-   "status": "ok",
-   "left": 1395,
+   "status": "low",
+   "left": 1259,
    "burn_per_day": 300,
-   "runway_days": 4.7,
-   "detail": "About INR 1395 left of the INR 2000 top-up on 2026-11-29",
-   "spent_today": 350
+   "runway_days": 4.2,
+   "detail": "Spent about INR 486 on images today, above the INR 400 daily budget. About INR 1259 left of the INR 2000 top-up on 2026-11-29",
+   "spent_today": 486
   },
   {
    "id": "meta",
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 14717,
+   "left": 14645,
    "burn_per_day": 920,
-   "runway_days": 16.0,
-   "detail": "About INR 14717 left, spending about INR 920 a day"
+   "runway_days": 15.9,
+   "detail": "About INR 14645 left, spending about INR 920 a day"
   },
   {
    "id": "whatsapp",
@@ -33,10 +33,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "ok",
-   "left": 11932,
+   "left": 11931,
    "burn_per_day": 550,
    "runway_days": 21.7,
-   "detail": "About INR 11932 left at INR 550 a day"
+   "detail": "About INR 11931 left at INR 550 a day"
   },
   {
    "id": "elevenlabs",
@@ -75,5 +75,7 @@
    "detail": "Today's free allowance is used up; resets 05:30 IST"
   }
  ],
- "alerted": {}
+ "alerted": {
+  "gemini": "2026-12-02T14:07:51.872421+00:00"
+ }
 }
