@@ -1,6 +1,0 @@
-dlf-credit-0 https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&titles=File%3ACyber_City_View.jpg
-dlf-credit-1 https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&titles=File%3ACyber_city_Gurgaon.jpg
-dlf-credit-2 https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&titles=File%3ADLF_Cyber_Hub%2C_Gurgaon.jpg
-dlf-credit-3 https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&titles=File%3AA_refugee_train%2C_Punjab%2C_1947.jpg
-dlf-credit-4 https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&titles=File%3AEmergency_trains_crowded_with_desperate_refugees.jpg
-dlf-credit-5 https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&titles=File%3ABSE_-_Bombay_Stock_Exchange_Building.jpg
