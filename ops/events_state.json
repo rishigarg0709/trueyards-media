@@ -1,5 +1,5 @@
 {
- "last_sha": "289d70b5c1e8cb179a7eed7ea31e6977fc1e36d0",
+ "last_sha": "d1cf5f8dee3dc265d439e9d6fd9e95203d6b165e",
  "meta": {
   "campaign:120255720333370547": {
    "name": "FIT Business Meet 29 Nov",
@@ -43,15 +43,27 @@
    "budget": "20000",
    "camp": ""
   },
+  "adset:120255914955660547": {
+   "name": "TY reel 17920444323541872",
+   "status": "ACTIVE",
+   "budget": "10000",
+   "camp": "TrueYards Follow - spread"
+  },
+  "adset:120255914953320547": {
+   "name": "TY reel 18103787078094327",
+   "status": "ACTIVE",
+   "budget": "10000",
+   "camp": "TrueYards Follow - spread"
+  },
   "adset:120255870962330547": {
    "name": "TY reel 18184576609449897",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "budget": "10000",
    "camp": "TrueYards Follow - spread"
   },
   "adset:120255870961310547": {
    "name": "TY reel 17954290689055853",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "budget": "10000",
    "camp": "TrueYards Follow - spread"
   },
