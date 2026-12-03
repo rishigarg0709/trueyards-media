@@ -14,6 +14,8 @@ Watch the whole video with sound. Score honestly; most reels are average. Return
  "visual_quality": 0-10, "looks_generated": true or false, "generated_note": "", "payoff_clear": 0-10,
  "reason_to_follow": 0-10, "follow_note": "", "facts_to_check": [""], "biggest_problem": "",
  "fixes": ["concrete edit 1", "concrete edit 2", "concrete edit 3"], "verdict": "publish" or "fix"}
+The presenter avatar and the narration voice are fixed choices of the owner: never suggest replacing them, a real presenter or a different voice. Judge only whether specific moments are broken (lip-sync drift, frozen face, glitch) and give their timestamps.
+Fixes must be edits the team can make in this video: re-cut, shorter face segments, a different B-roll, bigger text, a stronger first line, a clearer follow reason.
 Verdict is "fix" if hook_0_2s < 6, text_readable < 6, or any frame looks broken (bad lip-sync, garbled text, glitches, frozen frames)."""
 LONG = """You are a senior YouTube documentary editor reviewing a TrueYards long-form video (Indian real estate stories, English).
 Watch it fully. Return ONLY JSON:
