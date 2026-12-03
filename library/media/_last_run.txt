@@ -1,3 +1,3 @@
-2026-12-03 14:39 UTC
-fit-gate-detail-a [image]: image ok
-fit-gate-detail-b [image]: image ok
+2026-12-03 15:01 UTC
+fit-gate-key000 [image]: image ok
+fit-gate-key192 [image]: image ok
