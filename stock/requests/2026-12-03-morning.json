@@ -1,0 +1,5 @@
+{"by": "Morning reel (bo.reel0)", "queries": [
+ {"q": "scan qr code phone", "n": 3, "prefix": "d1203m-px-qrscan", "min_width": 1920, "min_duration": 3, "max_duration": 40},
+ {"q": "mumbai traffic billboard", "n": 2, "prefix": "d1203m-px-mumbai-road", "min_width": 1920, "min_duration": 3, "max_duration": 40},
+ {"q": "signing contract pen", "n": 2, "prefix": "d1203m-px-sign", "min_width": 1920, "min_duration": 3, "max_duration": 40}
+]}
