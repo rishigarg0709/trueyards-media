@@ -1,0 +1,30 @@
+{
+ "hook_0_2s": 7,
+ "hook_note": "Strong intriguing statement.",
+ "text_readable": 7,
+ "text_note": "Large, clear, well-placed.",
+ "pacing": 6,
+ "pacing_note": "Moves well through the timeline.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "Barge sinking and lake construction images appear AI-generated.",
+ "payoff_clear": 6,
+ "reason_to_follow": 5,
+ "follow_note": "CTA mentions real estate, disconnected from historical story.",
+ "facts_to_check": [
+  "58-foot Buddha sank in Hussain Sagar in 1990",
+  "10 workers died",
+  "Lake built in 1562",
+  "Hyderabad founded in 1591"
+ ],
+ "biggest_problem": "Final CTA about real estate doesn't match the historical content.",
+ "fixes": [
+  "Align CTA with historical/infrastructure content",
+  "Replace AI barge image with real news clippings",
+  "Ensure AI historical images look more authentic"
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-hidden-maps-3/reel.mp4",
+ "_ran_at": "2026-12-03T11:52Z"
+}
