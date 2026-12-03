@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03 21:00",
+ "checked_at": "2026-12-03 21:18",
  "checks": [
   {
    "id": "gemini",
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 13575,
+   "left": 13558,
    "burn_per_day": 849,
    "runway_days": 16.0,
-   "detail": "About INR 13575 left, spending about INR 849 a day"
+   "detail": "About INR 13558 left, spending about INR 849 a day"
   },
   {
    "id": "whatsapp",
