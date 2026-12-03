@@ -1,0 +1,28 @@
+{
+ "op": "yt_comments",
+ "ran_at": "2026-12-03T14:20:24.711639Z",
+ "result": {
+  "comments": [
+   {
+    "comment_id": "Ugym0YQvXjyiepdVI7t4AaABAg",
+    "video_id": "uLA-CfGO_QA",
+    "author": "@jerryw1608",
+    "text": "Everyone knows that a building up to 4 floors never catch fire",
+    "likes": 0,
+    "published": "2026-12-02T15:27:57Z",
+    "is_ours": false,
+    "we_replied": true
+   },
+   {
+    "comment_id": "UgzODqHnHcFXSBmV2WZ4AaABAg",
+    "video_id": "1LW-8TYr_aY",
+    "author": "@strapdon_durit275",
+    "text": "useful",
+    "likes": 0,
+    "published": "2026-12-01T08:52:18Z",
+    "is_ours": false,
+    "we_replied": true
+   }
+  ]
+ }
+}
