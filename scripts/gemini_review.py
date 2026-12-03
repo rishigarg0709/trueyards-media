@@ -68,6 +68,7 @@ def review(t):
         txt = "".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"])
         try: out = json.loads(txt)
         except Exception: out = {"raw": txt}
+        if isinstance(out, list): out = out[0] if out and isinstance(out[0], dict) else {"items": out}  # Gemini sometimes wraps the object in a list
         out["_model"] = m; out["_video"] = v; return out
     return {"error": err}
 
@@ -75,6 +76,8 @@ if __name__ == "__main__":
     os.makedirs("review/results", exist_ok=True)
     for f in sorted(glob.glob("review/requests/*.json")):
         t = json.load(open(f)); name = t.get("name") or os.path.basename(f)[:-5]
+        done = f"review/results/{name}.json"
+        if os.path.exists(done) and "error" not in json.load(open(done)) and not t.get("rerun"): continue  # already reviewed
         try: out = review(t)
         except Exception as e: out = {"error": repr(e)[:400]}
         out["_ran_at"] = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())
