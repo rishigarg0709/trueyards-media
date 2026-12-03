@@ -73,18 +73,23 @@ def yt_set_thumb(tok, video_id, thumb_url, wait_s=600):
     return {"thumb_set": True, "processing": status, "waited_s": int(time.time() - t0)}
 
 def op_yt_video(req):
-    """Long-form upload. {video_url, title, description, tags?, privacy? (default unlisted), thumb_url?, captions_url?,
+    """Long-form upload. {video_url (or video_urls + sha256 for a big file in parts), title, description, tags?, privacy? (default unlisted), thumb_url?, captions_url?,
     captions_lang? (en), category? (27)}. The file is streamed from video_url (e.g. a GitHub release asset) to YouTube.
     YouTube's altered or synthetic content setting stays on (D98)."""
     tok, j = yt_token()
     if not tok: return {"auth_error": j}
     import tempfile
     fn = tempfile.mktemp(suffix=".mp4")
-    with urllib.request.urlopen(urllib.request.Request(req["video_url"], headers=UA), timeout=900) as r, open(fn, "wb") as f:
-        while True:
-            b = r.read(8 << 20)
-            if not b: break
-            f.write(b)
+    with open(fn, "wb") as f:
+        for u in (req.get("video_urls") or [req["video_url"]]):  # video_urls: parts of a big file, joined in order
+            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=900) as r:
+                while True:
+                    b = r.read(8 << 20)
+                    if not b: break
+                    f.write(b)
+    if req.get("sha256"):
+        h = hashlib.sha256(open(fn, "rb").read()).hexdigest()
+        if h != req["sha256"]: os.remove(fn); return {"error": "joined file checksum mismatch", "got": h}
     size = os.path.getsize(fn)
     meta = {"snippet": {"title": req["title"][:100], "description": req.get("description", "")[:4990], "tags": req.get("tags", []),
                         "categoryId": str(req.get("category", 27)), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
