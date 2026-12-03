@@ -1,0 +1,81 @@
+{
+ "op": "ig_profiles",
+ "ran_at": "2026-12-03T09:48:37.166353Z",
+ "result": {
+  "count": 6,
+  "profiles": [
+   {
+    "username": "inc42.media",
+    "fullName": "Inc42",
+    "followersCount": 233992,
+    "followsCount": 8,
+    "postsCount": 12953,
+    "biography": "The Authority On India's Startup Economy",
+    "verified": true,
+    "businessCategoryName": "Media/news company",
+    "externalUrl": "https://4-2.co/4e2uld3",
+    "highlightReelCount": null
+   },
+   {
+    "username": "magicbricks_official",
+    "fullName": "Magicbricks",
+    "followersCount": 283093,
+    "followsCount": 0,
+    "postsCount": 2494,
+    "biography": "#PataBadloLifeBadlo",
+    "verified": true,
+    "businessCategoryName": null,
+    "externalUrl": "https://rebrand.ly/magicinteriors",
+    "highlightReelCount": null
+   },
+   {
+    "username": "housingindia",
+    "fullName": "Housing.com",
+    "followersCount": 872829,
+    "followsCount": 3,
+    "postsCount": 2129,
+    "biography": "Life ke har upgrade ke liye milega ghar, sirf idhar\ud83d\udc46\n#HarHouseKeLiyeHousing",
+    "verified": true,
+    "businessCategoryName": "Product/service",
+    "externalUrl": "https://shorturl.at/VS6FO",
+    "highlightReelCount": null
+   },
+   {
+    "username": "99acresindia",
+    "fullName": "99acres.com",
+    "followersCount": 541380,
+    "followsCount": 0,
+    "postsCount": 607,
+    "biography": "99acres par search karo, sab milega!",
+    "verified": true,
+    "businessCategoryName": "Real Estate",
+    "externalUrl": "https://linktr.ee/99acresindia",
+    "highlightReelCount": null
+   },
+   {
+    "username": "nobroker",
+    "fullName": "NoBroker.com",
+    "followersCount": 403332,
+    "followsCount": 9,
+    "postsCount": 4071,
+    "biography": "The Only App for All Your Property Needs\ud83c\udfe1\ud83d\udcf1",
+    "verified": true,
+    "businessCategoryName": "Product/service",
+    "externalUrl": "http://nobroker.com/",
+    "highlightReelCount": null
+   },
+   {
+    "username": "square_yards",
+    "fullName": "Square  Yards",
+    "followersCount": 56115,
+    "followsCount": 35,
+    "postsCount": 4684,
+    "biography": "Real Estate Made Real Easy \u2b07\ufe0f",
+    "verified": true,
+    "businessCategoryName": "Product/service",
+    "externalUrl": "https://sy.sqweb.in/vfgnfnci",
+    "highlightReelCount": null
+   }
+  ]
+ }
+}
