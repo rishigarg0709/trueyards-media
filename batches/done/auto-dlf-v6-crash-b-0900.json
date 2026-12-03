@@ -75,5 +75,19 @@
    "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. A folded olive Indian army officer's uniform with a beret and a row of medals placed on a wooden table, beside it a plain white civilian kurta laid out ready to wear, an old steel trunk, morning window light, 1960s mood."
   }
  ],
- "fallback_after_utc": null
+ "fallback_after_utc": null,
+ "saved": [
+  "dlf-h-crashscreen",
+  "dlf-h-newspapers2008",
+  "dlf-h-emptysales",
+  "dlf-h-stalledsite",
+  "dlf-h-debtledger",
+  "dlf-h-forsale",
+  "dlf-h-signing2017",
+  "dlf-h-officesaved",
+  "dlf-h-title2",
+  "dlf-h-uniform"
+ ],
+ "missing": [],
+ "finished": "2026-12-03T09:25Z"
 }
