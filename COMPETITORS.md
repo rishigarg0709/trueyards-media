@@ -29,7 +29,22 @@ Read this before planning a week of reels or a long-form video. It sits next to 
 | knightfrankindia | 5.5K | 2.8K | 0.51 | City-by-city commercial market reel |
 | **trueyards.in** | **453** | **547** | **1.21** | Street wires explainer, 5.1K (9.4x) |
 
-Portal pages (magicbricks, 99acres, nobroker.in, housing.com, squareyards) and inc42 returned no data this run (the scraper was blocked). Retry next month.
+### Portals and Inc42 (rerun 3 Dec afternoon with the correct handles)
+
+| Page | Followers | Reels in 45 days | Median reel plays | Plays per 100 followers | Top reel |
+|---|---|---|---|---|---|
+| housingindia | 873K | 2 | 50K | 6 | Diwali brand film, 59K |
+| 99acresindia | 541K | 2 | 240K | 44 | Dussehra humour reel, 364K |
+| nobroker | 403K | 1 | 5K | 1 | NRI property management, 5K |
+| magicbricks_official | 283K | 17 | 65K | 23 | "Is Vrindavan the next real estate hotspot", 1.24M (19x) |
+| inc42.media | 234K | 2 | 28K | 12 | Rapido ban news explainer, 49K (mostly image news posts, about 13,000 posts total) |
+| square_yards | 56K | 15 | 3.4K | 6 | "Green View Scam" on park-facing flats, 201K (58x); "missing legal heir" inherited-property trap, 192K (56x) |
+
+What the portals teach us:
+- **Scam and legal-trap reels are the biggest organic wins in property.** Square Yards' usual reel gets 3.4K plays, but its two "trap" reels got about 200K each. That is exactly the Before You Sign lane.
+- **City and destination stories travel.** MagicBricks' Vrindavan reels (infrastructure plus spiritual tourism) got 1.24M and 526K. An NCR version: "Is Sonipat the next Gurugram?"-style city stories, told as education with no project names.
+- **NoBroker's 403K followers are not organic.** It posts almost nothing itself. Its reach comes from dozens of paid creator posts marked as collabs (5K to 343K plays each). Large follower counts with low reach usually mean ads and creator deals, not content.
+- **Housing and 99acres post only brand films and festival humour.** They are not competing for education. That lane is open.
 
 ## 2. Ten lessons
 
@@ -83,6 +98,7 @@ Before using any number in a reel, take it from the source report and check it a
 |---|---|---|
 | Hack list reel, 60 to 90 s | Labour Law Advisor | "3 RERA checks brokers won't show you", with screen recordings of the Haryana and UP RERA portals |
 | Famous case reel | financewithsharan | "Paid in full, still no flat": the Amrapali story as Before You Sign |
+| Trap reel | square_yards (58x median) | "The park-facing flat trap", "the legal heir who can stop your sale": one trap, one check, in 50 to 90 s |
 | News explainer within 48 h | B1M 235 E 42nd | Any NCR collapse, demolition, stalled project or court order in the news |
 | Scale comparison | B1M airport | "Jewar airport next to IGI, to scale" on a satellite map |
 | On-screen math | Zero1 | Rent vs buy in Gurugram, EMI vs rent, with numbers building on screen |
@@ -97,4 +113,4 @@ Every reel still follows D98 and D100 (no mention of how the visuals were made),
 3. Take each channel's top 2 outliers, pick the ones relevant to us, and push one `review/requests/<date>-comp-<name>.json` per video: `{"name":"comp-...","video":"https://www.youtube.com/watch?v=ID","mode":"competitor"}`.
 4. Update the tables above and add any new lesson. Note how TrueYards plays per follower moved.
 
-Handles that returned nothing this time (fix before the next run): YouTube @MohakMangal, @BloombergOriginals, @Finshots (wrong handles); Instagram portals (blocked).
+Correct Instagram handles: magicbricks_official, 99acresindia, housingindia, nobroker, square_yards, inc42.media. YouTube handles still to fix before the next run: @MohakMangal, @BloombergOriginals, @Finshots.
