@@ -53,12 +53,13 @@ def split(name, dur, off, top_img=None, top_clip=None, focus=(0.5, 0.5), z0=1.0,
 
 S = {s[0]: s for s in SEGS}
 def d(k): return round(S[k][3] - S[k][2], 3)
-C1 = 1.3
+C1 = 1.2
 segs = [
-    split("A", d("A"), FACEPLAN["A"], top_img=IMG["4"], focus=(0.5, 0.42)),
-    vis("B1", 2.4, IMG["t"], (0.5, 0.75), 1.0, 1.07),
-    vis("B2", round(d("B") - 2.4, 3), IMG["4"], (0.5, 0.5), 1.0, 1.08),
-    clip("C", d("C"), "gfx/clock.mp4"),
+    split("A", d("A"), FACEPLAN["A"], top_img=IMG["4"], focus=(0.5, 0.72)),
+    vis("B1", 2.0, IMG["4"], (0.5, 0.5), 1.0, 1.06),
+    vis("B2", round(d("B") - 2.0, 3), IMG["4"], (0.25, 0.85), 1.0, 1.08, zoom=1.4),
+    vis("C1", C1, IMG["3"], (0.5, 0.45), 1.0, 1.06),
+    clip("C2", round(d("C") - C1, 3), "gfx/clock.mp4"),
     face("D", d("D"), FACEPLAN["D"]),
     vis("E1", round(d("E") / 2, 3), IMG["1"], (0.5, 0.4), 1.0, 1.06),
     vis("E2", round(d("E") - round(d("E") / 2, 3), 3), IMG["1"], (0.5, 0.75), 1.08, 1.16, zoom=1.35),
@@ -66,7 +67,7 @@ segs = [
     vis("G1", round(d("G") / 2, 3), IMG["2"], (0.5, 0.5), 1.0, 1.06),
     vis("G2", round(d("G") - round(d("G") / 2, 3), 3), IMG["2"], (0.85, 0.55), 1.0, 1.08, zoom=1.5),
     face("H", d("H"), FACEPLAN["H"]),
-    split("I", d("I"), FACEPLAN["I"], top_img=IMG["4"], focus=(0.5, 0.85)),
+    split("I", d("I"), FACEPLAN["I"], top_img=IMG["4"], focus=(0.5, 0.45)),
     split("J", d("J"), FACEPLAN["J"], top_clip="gfx/follow.mp4"),
 ]
 open("seg/list.txt", "w").write("".join(f"file '{os.path.basename(s)}'\n" for s in segs))

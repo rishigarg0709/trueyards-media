@@ -30,7 +30,7 @@ def clock(W=1080,H=1920,dur=5.0,t4=1.0):
             s2="water on"; f2=font("Inter-SemiBold.otf",46); d.text((cx-d.textlength(s2,font=f2)/2,cy+60),s2,font=f2,fill=(170,185,205))
         if p>0.95:
             b=ease((t-t4-0.8)/0.4)
-            d.rounded_rectangle((140,1290,140+int(800*b),1400),22,fill=CYAN)
+            if b>0.05: d.rounded_rectangle((140,1290,140+int(800*b),1400),22,fill=CYAN)
             if b>0.9:
                 s="avg. 4 hours a day"; f3=font("InterDisplay-Black.otf",76); d.text(((W-d.textlength(s,font=f3))/2,1300),s,font=f3,fill=NAVY)
         d.text((80,1460),"Source: The Conversation via Scroll, Dec 2023; World Bank",font=font("Inter-SemiBold.otf",28),fill=(150,170,195))
@@ -38,5 +38,5 @@ def clock(W=1080,H=1920,dur=5.0,t4=1.0):
     write("clock",fr,int(dur*30),W,H)
 
 if __name__=="__main__":
-    m=json.load(open("gmeta.json")); clock(dur=m["clock"][0]+0.2,t4=max(0.3,m["clock"][1]-0.8))
+    m=json.load(open("gmeta.json")); clock(dur=m["clock"][0]-1.2+0.2,t4=max(0.3,m["clock"][1]-0.8-1.2))
     follow(series="Why India Looks Like This",slot="Every evening · 6 pm",nxt="#17: why drain pipes sit outside",dur=m["follow"][0]+0.3)
