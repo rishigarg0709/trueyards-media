@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03 09:48",
+ "checked_at": "2026-12-03 12:19",
  "checks": [
   {
    "id": "gemini",
@@ -7,12 +7,12 @@
    "unit": "INR",
    "link": "https://ai.studio/projects",
    "action": "Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets",
-   "status": "out",
-   "left": 0,
-   "burn_per_day": 300,
-   "runway_days": 4.0,
-   "detail": "Google refuses every image: prepaid credits are depleted (HTTP 402)",
-   "spent_today": 0
+   "status": "ok",
+   "left": 9604,
+   "burn_per_day": 321,
+   "runway_days": 30.0,
+   "detail": "About INR 9604 left of the INR 10000 top-up on 2026-12-03",
+   "spent_today": 396
   },
   {
    "id": "meta",
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 14097,
+   "left": 13967,
    "burn_per_day": 849,
-   "runway_days": 16.6,
-   "detail": "About INR 14097 left, spending about INR 849 a day"
+   "runway_days": 16.4,
+   "detail": "About INR 13967 left, spending about INR 849 a day"
   },
   {
    "id": "whatsapp",
@@ -33,10 +33,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "ok",
-   "left": 11733,
+   "left": 11683,
    "burn_per_day": 550,
-   "runway_days": 21.3,
-   "detail": "About INR 11733 left at INR 550 a day"
+   "runway_days": 21.2,
+   "detail": "About INR 11683 left at INR 550 a day"
   },
   {
    "id": "elevenlabs",
@@ -57,10 +57,10 @@
    "link": "https://console.apify.com/billing",
    "action": "Upgrade the Apify plan or skip the comment mining in the weekly scan until the month resets",
    "status": "ok",
-   "left": 4.78,
+   "left": 4.27,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "USD 0.22 used of USD 5.00 this month"
+   "detail": "USD 0.73 used of USD 5.00 this month"
   },
   {
    "id": "cloudflare",
@@ -75,8 +75,5 @@
    "detail": "Today's free allowance is used up; resets 05:30 IST"
   }
  ],
- "alerted": {
-  "gemini": "2026-12-02T17:41:31.415062+00:00",
-  "cloudflare": "2026-12-03T03:41:57.142039+00:00"
- }
+ "alerted": {}
 }
