@@ -1,2 +1,2 @@
-2026-12-03 17:24 UTC
-prep-2026-12-04: BATCH_STATE_RUNNING
+2026-12-03 17:59 UTC
+prep-2026-12-04: batch done, 14 saved, missing []

@@ -89,5 +89,23 @@
    "size": "2K"
   }
  ],
- "fallback_after_utc": null
+ "fallback_after_utc": null,
+ "saved": [
+  "2026-12-04-morning-1",
+  "2026-12-04-morning-2",
+  "2026-12-04-morning-3",
+  "2026-12-04-morning-4",
+  "2026-12-04-morning-5",
+  "2026-12-04-midday-1",
+  "2026-12-04-midday-2",
+  "2026-12-04-midday-3",
+  "2026-12-04-midday-4",
+  "2026-12-04-evening-1",
+  "2026-12-04-evening-2",
+  "2026-12-04-evening-3",
+  "2026-12-04-evening-4",
+  "2026-12-04-evening-5"
+ ],
+ "missing": [],
+ "finished": "2026-12-03T17:59Z"
 }
