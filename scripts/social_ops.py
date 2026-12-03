@@ -53,7 +53,7 @@ def op_yt_short(req):
         return out
     return {"upload_error": up}
 
-def yt_set_thumb(tok, video_id, thumb_url, wait_s=900):
+def yt_set_thumb(tok, video_id, thumb_url, wait_s=600):
     """Set a custom thumbnail (the reel cover). For a Short YouTube applies it only after processing has
     succeeded, so wait for that first (polls every 20 s, up to wait_s)."""
     H = {"Authorization": f"Bearer {tok}"}
