@@ -21,7 +21,7 @@ Do you remember the Buddha before it was raised, or the first time you saw it fr
 Sources: Britannica, The South First, The News Minute, Wikipedia. Photos: Unsplash.
 
 ## YouTube
-Why the Hussain Sagar Buddha sank in 1990 (and the lake is older than Hyderabad) | India's Hidden Maps #3
+Why Hussain Sagar's Buddha sank in 1990, and the lake older than Hyderabad | #3
 
 The 58-foot granite Buddha of Hussain Sagar tipped off its barge on 10 March 1990, killing ten workers, and lay on the lake bed for about two years before it was installed in 1992. The lake itself was built in 1562 for drinking water, about 30 years before Hyderabad was founded in 1591. Today it separates Hyderabad and Secunderabad, with Tank Bund along one side.
 
