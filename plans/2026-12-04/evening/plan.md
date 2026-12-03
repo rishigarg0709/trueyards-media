@@ -1,6 +1,8 @@
 # 2026-12-04 evening: Why India Looks Like This #17
 
-Planned by the nightly planner (3 Dec 2026, about 23:00 IST). Publish 18:00 IST. Face reel (TY Rishi avatar), the flagship and the D99 control (pure trivia). Build per learnings/SERIES_PLAYBOOK.md "Face reels" and brand/rishi/VOICE.md.
+> BATCH CHECK (nightly planner, 3 Dec 22:36 IST): prep-2026-12-04 (14 images, gemini-3-pro-image) and the photo fetch (fetch/2026-12-04.txt, 5 Unsplash photos) were NOT yet confirmed after about 6 minutes: the cloud-media and fetch-images runs for commit 0557f44 were still in progress (checkouts take 10 minutes or more, LIVE_STATUS 3 Dec 12:15). Gemini balance was LOW but funded (about INR 9,209, ops/BALANCES.md 21:30). Daytime run: first look for batches/pending/prep-2026-12-04*.json or batches/done, library/media/2026-12-04-<slot>-*.png and library/stock/d1204*; if the images are missing, generate them the normal way from the prompts in the jobs/prep-2026-12-04.json commit (git show 0557f44:jobs/prep-2026-12-04.json); if Gemini refuses (402), do not fall back silently (D5): say so in the Activity row and build from the real photos, stock cutaways and code-made graphics.
+
+Planned by the nightly planner (3 Dec 2026, about 22:30 IST). Publish 18:00 IST. Face reel (TY Rishi avatar), the flagship and the D99 control (pure trivia). Build per learnings/SERIES_PLAYBOOK.md "Face reels" and brand/rishi/VOICE.md.
 
 - Series and episode: **Why India Looks Like This #17** (3 Dec rooftop water tanks was #16)
 - Topic: why highway toll plazas sit far apart: the 60 km spacing rule (National Highways fee rules), the minister's March 2022 promise in the Lok Sabha, and the 20 km local concession. Queue item ranked 29 Nov (D61 lane).

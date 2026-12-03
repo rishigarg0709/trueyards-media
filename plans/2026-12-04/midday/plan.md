@@ -1,6 +1,8 @@
 # 2026-12-04 midday: India's Hidden Maps #4
 
-Planned by the nightly planner (3 Dec 2026, about 22:55 IST). Publish 13:30 IST. Faceless reel.
+> BATCH CHECK (nightly planner, 3 Dec 22:36 IST): prep-2026-12-04 (14 images, gemini-3-pro-image) and the photo fetch (fetch/2026-12-04.txt, 5 Unsplash photos) were NOT yet confirmed after about 6 minutes: the cloud-media and fetch-images runs for commit 0557f44 were still in progress (checkouts take 10 minutes or more, LIVE_STATUS 3 Dec 12:15). Gemini balance was LOW but funded (about INR 9,209, ops/BALANCES.md 21:30). Daytime run: first look for batches/pending/prep-2026-12-04*.json or batches/done, library/media/2026-12-04-<slot>-*.png and library/stock/d1204*; if the images are missing, generate them the normal way from the prompts in the jobs/prep-2026-12-04.json commit (git show 0557f44:jobs/prep-2026-12-04.json); if Gemini refuses (402), do not fall back silently (D5): say so in the Activity row and build from the real photos, stock cutaways and code-made graphics.
+
+Planned by the nightly planner (3 Dec 2026, about 22:25 IST). Publish 13:30 IST. Faceless reel.
 
 - Series and episode: **India's Hidden Maps #4** (3 Dec Hussain Sagar Buddha was #3)
 - Topic: Salt Lake (Bidhannagar), Kolkata: a town made by pumping Hooghly river silt into a salt marsh, from 1962. Promised on the #3 follow card ("Next: the Kolkata town that was a salt marsh"); queue item ranked 1 Dec.
