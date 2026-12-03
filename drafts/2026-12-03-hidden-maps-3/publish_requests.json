@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-03-midday-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-hidden-maps-3/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-hidden-maps-3/cover-ig.jpg",
+  "caption": "India's Hidden Maps #3: This lake swallowed a 58-foot Buddha.\nOn 10 March 1990 the giant granite Buddha meant for the middle of Hussain Sagar tipped off its barge and sank. Ten workers died, and the statue lay on the lake bed for about two years before it was lifted out and installed in 1992.\nThe stranger part: the lake is older than the city. It was built in 1562 to supply drinking water. Hyderabad was founded in 1591.\nSend this to every Hyderabadi who crosses Tank Bund.\nFollow TrueYards for more such content about real estate. A new India's Hidden Maps every afternoon at 1:30 pm. Next: the Kolkata town that was a salt marsh.\nSources: Britannica (Charminar, 1591); The South First (3 Jan 2025); The News Minute (2017); Wikipedia (Hussain Sagar). Photos: Unsplash.\n#hyderabad #hussainsagar #tankbund #indiashiddenmaps #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-03-midday-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-hidden-maps-3/reel.mp4",
+  "description": "Hussain Sagar, 1990: the tall white Buddha you see in the lake today once sank to the bottom of it.\nThe 58-foot granite statue was being carried across the lake on a barge on 10 March 1990 when it tipped over. Ten workers lost their lives. The Buddha stayed under the water for about two years and was only raised and installed in 1992.\nAnd the lake is older than Hyderabad itself. Ibrahim Quli Qutb Shah had it built in 1562 for drinking water, and the city was founded in 1591, almost 30 years later.\nDo you remember the Buddha before it was raised, or the first time you saw it from Tank Bund?\nSources: Britannica, The South First, The News Minute, Wikipedia. Photos: Unsplash."
+ },
+ "social/requests/2026-12-03-midday-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-hidden-maps-3/reel-yt.mp4",
+  "title": "Why Hussain Sagar's Buddha sank in 1990, and the lake older than Hyderabad | #3",
+  "description": "The 58-foot granite Buddha of Hussain Sagar tipped off its barge on 10 March 1990, killing ten workers, and lay on the lake bed for about two years before it was installed in 1992. The lake itself was built in 1562 for drinking water, about 30 years before Hyderabad was founded in 1591. Today it separates Hyderabad and Secunderabad, with Tank Bund along one side.\n\nFollow TrueYards for more such content about real estate. A new India's Hidden Maps every afternoon. Next: the Kolkata town that was a salt marsh.\n\nEducation only.\nProperty explained in simple words: https://trueyards.in\nSources: Britannica, Charminar; The South First, 3 Jan 2025; The News Minute, 2017; Wikipedia, Hussain Sagar and Buddha Statue of Hyderabad. Photos: Unsplash.",
+  "tags": [
+   "Hussain Sagar",
+   "Hyderabad history",
+   "Buddha statue Hyderabad",
+   "Tank Bund",
+   "India's Hidden Maps"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-hidden-maps-3/cover-ig.jpg"
+ },
+ "social/requests/2026-12-03-midday-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-hidden-maps-3/reel.mp4",
+  "text": "Most people in Hyderabad cross Tank Bund without knowing two things. The Buddha in the middle of the lake sat on the lake bed for two years after it sank in 1990. And the lake is about 30 years older than the city: 1562 against 1591.\nShould a city tell these stories on the spot, with a plaque on Tank Bund, or leave the lake as it is? #hyderabad"
+ },
+ "social/requests/2026-12-03-midday-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-hidden-maps-3/reel-x.mp4",
+  "text": "Hussain Sagar was built in 1562. Hyderabad was founded in 1591. The lake came first, and the 58-foot Buddha in its middle spent 1990 to 1992 on the lake bed after its barge tipped. Sources: Britannica, The South First."
+ },
+ "social/requests/2026-12-03-midday-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-hidden-maps-3/reel.mp4",
+  "title": "India's Hidden Maps #3: the lake that came before Hyderabad",
+  "text": "A city's oldest infrastructure often decides where everything else goes.\nHussain Sagar was built in 1562 as a drinking water reservoir; Hyderabad was founded beside it in 1591, and the lake still divides Hyderabad and Secunderabad today. In 1990 the 58-foot Buddha meant for its centre sank during installation and was raised only in 1992.\nFor anyone studying land and location, water bodies have shaped Indian city plans for centuries, and they still set which side of a city develops first.\nSources: Britannica; The South First; The News Minute; Wikipedia. Education only.\nWhich water body shaped the growth of your city?"
+ }
+}
