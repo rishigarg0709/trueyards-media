@@ -1,0 +1,29 @@
+{
+ "hook_0_2s": 8,
+ "hook_note": "Strong hook that immediately points out a specific, often overlooked detail in real estate ads and explains its importance.",
+ "text_readable": 9,
+ "text_note": "Captions are large, bold, and use contrasting colors for emphasis, making them very easy to read.",
+ "pacing": 8,
+ "pacing_note": "Fast-paced and informative, delivering facts quickly without unnecessary pauses.",
+ "visual_quality": 5,
+ "looks_generated": true,
+ "generated_note": "The speaker is clearly an AI avatar. The lip-sync is slightly off, and facial movements are stiff and unnatural, which can reduce viewer trust.",
+ "payoff_clear": 9,
+ "reason_to_follow": 8,
+ "follow_note": "Clear call to action to follow, accompanied by a specific tease for the next video's topic.",
+ "facts_to_check": [
+  "MahaRERA made QR codes compulsory on project ads starting August 1, 2023.",
+  "The fine for missing a QR code is up to ₹50,000 per ad.",
+  "628 projects were fined in 2024 for missing QR codes (Mumbai 312, Pune 250, Nagpur 66)."
+ ],
+ "biggest_problem": "The use of an AI avatar with unnatural lip-sync makes the video feel less authentic, which is detrimental for an educational brand trying to build trust.",
+ "fixes": [
+  "Replace the AI avatar with a real human speaker to build authenticity and trust.",
+  "If an AI avatar must be used, upgrade to a higher-quality model with better lip-sync and more natural facial expressions.",
+  "Ensure the voiceover sounds less synthetic and more conversational."
+ ],
+ "verdict": "fix",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-before-you-sign-3/reel.mp4",
+ "_ran_at": "2026-12-03T06:00Z"
+}
