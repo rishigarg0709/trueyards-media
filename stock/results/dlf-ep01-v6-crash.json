@@ -1,0 +1,67 @@
+{
+ "by": "Organic chat (cs.render)",
+ "at": "2026-12-03T08:33Z",
+ "source": "Pixabay (Pixabay Content License)",
+ "queries": [
+  {
+   "q": "singapore skyline",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/dlf-v6-singapore-1.mp4",
+     "id": 198477,
+     "page": "https://pixabay.com/videos/id-198477/",
+     "author": "MagicTV",
+     "tags": "ferris wheel, singapore, flyer, casino, asia, clouds, big city, skyline, building, skyscraper, architecture, night, lighting, sunset, cityscape, urban, metropolis, landmark, modern",
+     "duration": 11,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 20782421,
+     "thumb": "https://cdn.pixabay.com/video/2024/01/29/198477-907598465_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v6-singapore-2.mp4",
+     "id": 41746,
+     "page": "https://pixabay.com/videos/id-41746/",
+     "author": "babass75",
+     "tags": "scooter, road, streets, singapore, marina bay sands, architecture, city, asia, building, skyscraper, skyline, travel, reflection, water, tower, urban, landmark, modern, lights, night view, vibrant, office",
+     "duration": 43,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 30210727,
+     "thumb": "https://cdn.pixabay.com/video/2020/06/11/41746-430090714_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "stock market crash red",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/dlf-v6-crash-1.mp4",
+     "id": 33654,
+     "page": "https://pixabay.com/videos/id-33654/",
+     "author": "Frank_Rietsch",
+     "tags": "covid-19, coronavirus, corona, virus, pandemic, disease, sars-cov-2, mouth guard, stock exchange, economic crisis, financial crisis, quarantine, hygiene, world economy, stock market crash, black monday, wallpaper, beautiful wallpaper, earth, globe, world",
+     "duration": 10,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 3955749,
+     "thumb": "https://cdn.pixabay.com/video/2020/03/13/33654-397860916_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/dlf-v6-crash-2.mp4",
+     "id": 201766,
+     "page": "https://pixabay.com/videos/id-201766/",
+     "author": "JoshuaWoroniecki",
+     "tags": "ocean, sea, waves, crash, coast, coastline, seashore, beach, water, storm, sky, foam",
+     "duration": 18,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 29923813,
+     "thumb": "https://cdn.pixabay.com/video/2024/02/24/201766-916357972_tiny.jpg"
+    }
+   ]
+  }
+ ]
+}
