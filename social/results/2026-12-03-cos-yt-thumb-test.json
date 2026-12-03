@@ -1,0 +1,11 @@
+{
+ "op": "yt_thumb",
+ "ran_at": "2026-12-03T03:54:15.840865Z",
+ "result": {
+  "thumb_error": {
+   "error": "HTTP 403",
+   "body": "{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n        \"domain\": \"youtube.thumbnail\",\n        \"reason\": \"forbidden\",\n        \"location\": \"Authorization\",\n        \"locationType\": \"header\"\n      }\n    ]\n  }\n}\n"
+  },
+  "processing": "succeeded"
+ }
+}
