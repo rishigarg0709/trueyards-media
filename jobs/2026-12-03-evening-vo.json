@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-03-evening-rishi-1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Indian taps run dry about twenty hours a day. That's why almost every roof in India wears a black tank. On average, Indian water utilities supply water just four hours a day. So homes fill up while the water flows... and store it upstairs. Up high, gravity does the rest. But why black? Sunlight inside a tank helps algae grow. A dark, opaque tank blocks the light. The first Indian city with round-the-clock drinkable tap water? Puri... only in twenty twenty-one. Send this to the friend who still climbs up to clean that tank. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-03-evening-rishi-2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Indian taps run dry about twenty hours a day. That's why almost every roof in India wears a black tank. On average, Indian water utilities supply water just four hours a day. So homes fill up while the water flows... and store it upstairs. Up high, gravity does the rest. But why black? Sunlight inside a tank helps algae grow. A dark, opaque tank blocks the light. The first Indian city with round-the-clock drinkable tap water? Puri... only in twenty twenty-one. Send this to the friend who still climbs up to clean that tank. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ }
+]
