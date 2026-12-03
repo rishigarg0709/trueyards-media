@@ -1,0 +1,79 @@
+{
+ "batch": "batches/m9yppur97hwei9nt9e51m26n5x898o65ayq5",
+ "name": "auto-dlf-v6-crash-b-0900",
+ "model": "gemini-3-pro-image",
+ "submitted": "2026-12-03T09:01Z",
+ "images": [
+  {
+   "name": "dlf-h-crashscreen",
+   "aspect": "16:9",
+   "size": "2K",
+   "model": "gemini-3-pro-image",
+   "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. Close-up of a dark trading terminal screen in a 2008 Indian brokerage, a red stock chart line plunging steeply down, red numbers glowing, reflections of a worried trader's hand on the desk, shallow depth of field."
+  },
+  {
+   "name": "dlf-h-newspapers2008",
+   "aspect": "16:9",
+   "size": "2K",
+   "model": "gemini-3-pro-image",
+   "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. A stack of 2008 financial newspapers on a cafe table in Delhi, blurred huge black headlines about a global banking collapse, a cup of chai, morning light, the words unreadable."
+  },
+  {
+   "name": "dlf-h-emptysales",
+   "aspect": "16:9",
+   "size": "2K",
+   "model": "gemini-3-pro-image",
+   "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. An empty real estate sales office in Gurgaon in 2009, a large architectural scale model of towers under a glass case, rows of empty chairs, brochures stacked unused, dim afternoon light, sense of no customers."
+  },
+  {
+   "name": "dlf-h-stalledsite",
+   "aspect": "16:9",
+   "size": "2K",
+   "model": "gemini-3-pro-image",
+   "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. A half-built concrete residential tower in Gurgaon around 2009 with construction stopped, idle crane, rusting rebar, tarpaulin flapping, overcast sky, no workers, dusty empty site."
+  },
+  {
+   "name": "dlf-h-debtledger",
+   "aspect": "16:9",
+   "size": "2K",
+   "model": "gemini-3-pro-image",
+   "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. Close-up of a thick corporate loan file and bank statements on a boardroom table, red ink underlines, a calculator, a pen, tense mood, low warm light, nothing readable."
+  },
+  {
+   "name": "dlf-h-forsale",
+   "aspect": "16:9",
+   "size": "2K",
+   "model": "gemini-3-pro-image",
+   "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. A large plot of empty land at the edge of Gurgaon with a plain wooden board on stakes, the board blank, construction towers in the hazy distance, golden hour, dry grass."
+  },
+  {
+   "name": "dlf-h-signing2017",
+   "aspect": "16:9",
+   "size": "2K",
+   "model": "gemini-3-pro-image",
+   "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. Two pairs of hands in business suits signing a thick agreement document on a polished conference table, fountain pens, a glass of water, Singapore-style modern glass office in the soft background, no faces visible."
+  },
+  {
+   "name": "dlf-h-officesaved",
+   "aspect": "16:9",
+   "size": "2K",
+   "model": "gemini-3-pro-image",
+   "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. Wide dusk view of a cluster of modern glass office towers in Gurugram lit up from inside, busy road with light trails below, hopeful blue hour light, realistic Indian city, not Dubai, no spires."
+  },
+  {
+   "name": "dlf-h-title2",
+   "aspect": "16:9",
+   "size": "2K",
+   "model": "gemini-3-pro-image",
+   "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. Aerial photograph at golden hour: on the left half endless golden wheat fields of Haryana with a dirt track, on the right half the edge of a modern Indian city of ordinary glass office towers and apartment blocks like Gurugram, a highway separating them, realistic, hazy warm light, not Dubai, no futuristic spires. Keep the left 45 percent darker and calmer for title text."
+  },
+  {
+   "name": "dlf-h-uniform",
+   "aspect": "16:9",
+   "size": "2K",
+   "model": "gemini-3-pro-image",
+   "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. A folded olive Indian army officer's uniform with a beret and a row of medals placed on a wooden table, beside it a plain white civilian kurta laid out ready to wear, an old steel trunk, morning window light, 1960s mood."
+  }
+ ],
+ "fallback_after_utc": null
+}
