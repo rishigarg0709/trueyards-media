@@ -1,0 +1,20 @@
+[
+ {
+  "kind": "image",
+  "name": "dlf-th-engrave3",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "prompt": "YouTube thumbnail illustration, 16:9, FULL BLEED edge to edge with no paper border, no frame, no empty panel, vintage newspaper engraving and halftone print style with crosshatching, a bold radiating red and orange sunburst filling the whole background, rich contrast, no text, no letters, no logos, no real person, no faces. Composition across the whole frame: left, an Indian army officer's olive beret and cavalry sabre on an open old land map of Gurgaon; centre, a cluster of Gurugram glass office towers and a tall residential tower rising out of golden wheat fields with an old tractor; right, an elevated metro line curving in, a bull statue and a red stock chart arrow rising into the sky. The bottom third fades into deep navy blue shadow so text can sit over it, with the towers' reflections and wheat continuing into that shadow."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-th-engrave4",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "prompt": "YouTube thumbnail illustration, 16:9, FULL BLEED edge to edge with no paper border, no frame, no empty panel, vintage newspaper engraving and halftone print style with crosshatching, a bold radiating red and orange sunburst filling the whole background, rich contrast, no text, no letters, no logos, no real person, no faces. A huge golden wheat field in the foreground turning into a dense Gurugram skyline of glass towers in the middle, a farmer's bullock cart on the left and a luxury penthouse tower with lit windows on the right, a rupee coin glowing like a sun at the centre of the sunburst. The bottom third fades into deep navy blue shadow so text can sit over it."
+ }
+]
