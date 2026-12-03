@@ -1,0 +1,100 @@
+[
+ {
+  "kind": "voice",
+  "name": "dlf-s13",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  },
+  "text": "But the jackpot did not last. In January 2008, D L F's share price crossed twelve hundred rupees. Then the global financial crisis hit. Lehman Brothers collapsed, banks stopped lending, and home buyers stopped buying. By February 2009, D L F's shares had fallen to about a hundred and fifty rupees. Nearly nine of every ten rupees of its market value, gone in a year. And the debt kept growing. By the end of 2011, D L F owed more than twenty-two thousand crore rupees. For years, it sold land and side businesses just to keep paying it down. The rescue came from the family itself. In 2017, K P Singh and his family sold their entire stake in D L F's rental arm, the company that owns Cyber City, for eleven thousand nine hundred crore rupees, most of it to Singapore's sovereign wealth fund, G I C. That money went back into D L F to cut its debt. The family gave up a piece of the offices to save the company that built them."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-crashscreen",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. Close-up of a dark trading terminal screen in a 2008 Indian brokerage, a red stock chart line plunging steeply down, red numbers glowing, reflections of a worried trader's hand on the desk, shallow depth of field."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-newspapers2008",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. A stack of 2008 financial newspapers on a cafe table in Delhi, blurred huge black headlines about a global banking collapse, a cup of chai, morning light, the words unreadable."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-emptysales",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. An empty real estate sales office in Gurgaon in 2009, a large architectural scale model of towers under a glass case, rows of empty chairs, brochures stacked unused, dim afternoon light, sense of no customers."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-stalledsite",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. A half-built concrete residential tower in Gurgaon around 2009 with construction stopped, idle crane, rusting rebar, tarpaulin flapping, overcast sky, no workers, dusty empty site."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-debtledger",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. Close-up of a thick corporate loan file and bank statements on a boardroom table, red ink underlines, a calculator, a pen, tense mood, low warm light, nothing readable."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-forsale",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. A large plot of empty land at the edge of Gurgaon with a plain wooden board on stakes, the board blank, construction towers in the hazy distance, golden hour, dry grass."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-signing2017",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. Two pairs of hands in business suits signing a thick agreement document on a polished conference table, fountain pens, a glass of water, Singapore-style modern glass office in the soft background, no faces visible."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-officesaved",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. Wide dusk view of a cluster of modern glass office towers in Gurugram lit up from inside, busy road with light trails below, hopeful blue hour light, realistic Indian city, not Dubai, no spires."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-title2",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. Aerial photograph at golden hour: on the left half endless golden wheat fields of Haryana with a dirt track, on the right half the edge of a modern Indian city of ordinary glass office towers and apartment blocks like Gurugram, a highway separating them, realistic, hazy warm light, not Dubai, no futuristic spires. Keep the left 45 percent darker and calmer for title text."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-h-uniform",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "prompt": "Cinematic editorial photograph, documentary film still, photorealistic, natural light, 16:9, no text, no logos, no readable words, no watermark, no identifiable real person. A folded olive Indian army officer's uniform with a beret and a row of medals placed on a wooden table, beside it a plain white civilian kurta laid out ready to wear, an old steel trunk, morning window light, 1960s mood."
+ },
+ {
+  "kind": "music",
+  "name": "dlf-m12-crash",
+  "ms": 56000,
+  "prompt": "Tense documentary underscore about a stock market crash. Starts with an anxious ticking pulse and low strings, a falling motif, heavy drums hit as the market collapses, then sparse and bleak, and in the last fifteen seconds a slow hopeful turn with warm piano as a rescue arrives. No vocals."
+ }
+]
