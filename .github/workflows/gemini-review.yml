@@ -1,0 +1,29 @@
+name: gemini-review
+on:
+  push:
+    paths: ["review/requests/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: gemini-review
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            review
+          sparse-checkout-cone-mode: true
+      - name: Review videos with Gemini
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/gemini_review.py
+      - name: Commit results
+        run: |
+          git config user.name "trueyards-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A review
+          git commit -m "gemini-review results" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep $((i*5)); done; exit 1

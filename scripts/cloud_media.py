@@ -176,8 +176,18 @@ if len(sys.argv) > 1 and sys.argv[1] == "poll":
     batch_poll()
     open(f"{OUT}/_last_poll.txt", "w").write(time.strftime("%Y-%m-%d %H:%M UTC\n", time.gmtime()) + "\n".join(log))
     sys.exit(0)
+AUTO_BATCH_MIN = 3  # Rishi, 3 Dec 2026: half-price batch by default for 3+ images; "now": true on an image keeps it instant
+def auto_batch(tasks, stem):
+    """Image tasks without "now": true are sent as one half-price Gemini batch when there are AUTO_BATCH_MIN or more.
+    Same file names in library/media, usually 10 to 30 minutes later (saved by the batch-poll workflow)."""
+    slow = [t for t in tasks if t.get("kind") == "image" and not t.get("now")]
+    if len(slow) < AUTO_BATCH_MIN: return tasks
+    imgs = [{k: v for k, v in t.items() if k not in ("kind", "now")} for t in slow]
+    rest = [t for t in tasks if not (t.get("kind") == "image" and not t.get("now"))]
+    return rest + [{"kind": "batch_submit", "name": f"auto-{stem}-{time.strftime('%H%M', time.gmtime())}", "images": imgs}]
+
 for f in sorted(glob.glob("jobs/*.json")):
-    for t in json.load(open(f)):
+    for t in auto_batch(json.load(open(f)), os.path.basename(f)[:-5]):
         try: msg = KINDS[t["kind"]](t)
         except urllib.error.HTTPError as e: msg = f"HTTP {e.code}: {e.read()[:300]!r}"
         except Exception as e: msg = f"ERR {e!r}"[:300]
