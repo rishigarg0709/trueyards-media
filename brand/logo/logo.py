@@ -20,3 +20,11 @@ def put_logo(im,h=None,margin=None):
     base=im.convert('RGBA'); base.alpha_composite(pill,(m,m)); return base.convert('RGB')
 if __name__=='__main__':
     wordmark(400).save('ty-wordmark-hires.png')
+
+def put_logo_bare(im,h=None,margin=None):
+    """Small logo straight on the art (no badge): actual colours, a soft light glow so 'True' stays readable."""
+    from PIL import ImageFilter
+    W,H=im.size; h=h or int(H*0.05); m=margin or int(H*0.035)
+    wm=wordmark(h)
+    a=wm.split()[3]; glow=Image.new('RGBA',wm.size,(0,0,0,0)); glow.putalpha(a.filter(ImageFilter.GaussianBlur(h*0.05)).point(lambda v:int(v*0.6)))
+    base=im.convert('RGBA'); base.alpha_composite(glow,(m+max(2,h//28),m+max(2,h//28))); base.alpha_composite(wm,(m,m)); return base.convert('RGB')
