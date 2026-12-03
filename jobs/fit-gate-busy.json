@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "image",
+  "name": "fit-gate-busy-a",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "inputs": [
+   "jobs/refs/fit-gate/plate-v3.png",
+   "jobs/refs/fit-gate/style-paper.jpg"
+  ],
+  "prompt": "Image 1 is an architectural model of a township gate standing on white paper, with grey roads. Image 2 shows the linework style to add: a hand-drafted site plan drawn in thin dark ink on the paper around a model, with road outlines that have rounded corners, double kerb lines, dashed centre lines, parking bays drawn as short parallel strokes, and plot boundaries, some lines solid and some dashed. Keep image 1 exactly as it is: same camera, same gate, lettering and signs, same buildings, trees, hedges, shadows, and the same grey roads with their white lane dashes in exactly the same positions, so the result lines up with image 1 when overlaid. Make two changes only. First, make the factory yards busy: in the grey paved yard in front of the large warehouse on the left add three container trucks parked neatly, reversed up to the lit loading doors, two orange forklifts carrying pallets, stacks of wooden pallets and crates beside the doors, and several small workers in safety vests and helmets; in front of the warehouse on the right add one parked truck at its door, a forklift and pallet stacks. All of these stay inside the yards, off the roads, as small model pieces with soft shadows matching the existing light. Second, on the bare white paper areas (the empty plots beside the roads, beyond the buildings and beyond the main road) draw a believable drafted site plan in thin dark grey ink in the style of image 2: future internal roads with rounded corners and dashed centre lines, plot outlines with rounded kerbs, a few parking bays, as if the rest of the township is planned but not yet built. The lines look drafted and natural, not a regular grid, clearly visible but thin. The paper stays white. The main road, the gate road under the canopy and the junction stay completely empty: no vehicles on them, no arrows. No new text, no labels, no numbers."
+ },
+ {
+  "kind": "image",
+  "name": "fit-gate-busy-b",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "inputs": [
+   "jobs/refs/fit-gate/plate-v3.png",
+   "jobs/refs/fit-gate/style-paper.jpg"
+  ],
+  "prompt": "Image 1 is an architectural model of a township gate standing on white paper, with grey roads. Image 2 shows the linework style to add: a hand-drafted site plan drawn in thin dark ink on the paper around a model, with road outlines that have rounded corners, double kerb lines, dashed centre lines, parking bays drawn as short parallel strokes, and plot boundaries, some lines solid and some dashed. Keep image 1 exactly as it is: same camera, same gate, lettering and signs, same buildings, trees, hedges, shadows, and the same grey roads with their white lane dashes in exactly the same positions, so the result lines up with image 1 when overlaid. Make two changes only. First, make the factory yards busy: in the grey paved yard in front of the large warehouse on the left add three container trucks parked neatly, reversed up to the lit loading doors, two orange forklifts carrying pallets, stacks of wooden pallets and crates beside the doors, and several small workers in safety vests and helmets; in front of the warehouse on the right add one parked truck at its door, a forklift and pallet stacks. All of these stay inside the yards, off the roads, as small model pieces with soft shadows matching the existing light. Second, on the bare white paper areas (the empty plots beside the roads, beyond the buildings and beyond the main road) draw a believable drafted site plan in thin dark grey ink in the style of image 2: future internal roads with rounded corners and dashed centre lines, plot outlines with rounded kerbs, a few parking bays, as if the rest of the township is planned but not yet built. The lines look drafted and natural, not a regular grid, clearly visible but thin. The paper stays white. The main road, the gate road under the canopy and the junction stay completely empty: no vehicles on them, no arrows. No new text, no labels, no numbers."
+ }
+]
