@@ -1,0 +1,48 @@
+{
+ "by": "Organic chat (cs.render)",
+ "at": "2026-12-03T08:26Z",
+ "trims": [
+  {
+   "name": "dlf-v4-gurugram-3",
+   "id": 177973,
+   "width": 4096,
+   "ok": true,
+   "bytes": 7258438
+  },
+  {
+   "name": "dlf-px-farm-5",
+   "id": 305377,
+   "width": 3840,
+   "ok": true,
+   "bytes": 14362769
+  },
+  {
+   "name": "dlf-px-farm-2",
+   "id": 243809,
+   "width": 3840,
+   "ok": true,
+   "bytes": 8463073
+  },
+  {
+   "name": "dlf-v4-delhiaerial-1",
+   "id": 348015,
+   "width": 3840,
+   "ok": true,
+   "bytes": 11611288
+  },
+  {
+   "name": "dlf-px-tractor-1",
+   "id": 232561,
+   "width": 2560,
+   "ok": true,
+   "bytes": 17432540
+  },
+  {
+   "name": "dlf-px-farmer-4",
+   "id": 243809,
+   "width": 3840,
+   "ok": true,
+   "bytes": 13769801
+  }
+ ]
+}
