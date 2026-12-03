@@ -1,7 +1,6 @@
-2026-12-03 11:04 UTC
-2026-12-03-midday-vo-1 [voice]: voice ok
-2026-12-03-midday-vo-2 [voice]: voice ok
-2026-12-03-midday-1 [image]: image ok
-2026-12-03-midday-2 [image]: image ok
-2026-12-03-midday-3 [image]: image ok
-2026-12-03-midday-4 [image]: image ok
+2026-12-03 11:23 UTC
+2026-12-03-evening-rishi-1 [voice]: voice ok
+2026-12-03-evening-rishi-2 [voice]: voice ok
+2026-12-03-midday-hero [image]: image ok
+dlf-th-engrave1 [image]: image ok
+dlf-th-engrave2 [image]: image ok
