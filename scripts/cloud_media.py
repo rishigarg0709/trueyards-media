@@ -148,7 +148,8 @@ def batch_poll():
 
 def models(t):
     j = req("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", None, {"x-goog-api-key": GM}, method="GET")
-    rows = [m["name"] for m in j.get("models", []) if "image" in m["name"]]
+    flt = t.get("filter", "image")
+    rows = [m["name"] + "  " + ",".join(m.get("supportedGenerationMethods", [])) for m in j.get("models", []) if flt in m["name"]]
     open(f"{OUT}/{t['name']}.txt", "w").write("\n".join(rows)); return f"{len(rows)} image models"
 
 
