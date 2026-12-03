@@ -1,0 +1,28 @@
+{
+ "hook_0_2s": 7,
+ "hook_note": "Strong opening stat with relevant visuals.",
+ "text_readable": 7,
+ "text_note": "Large, centered, easy to read.",
+ "pacing": 6,
+ "pacing_note": "Moves quickly through facts.",
+ "visual_quality": 7,
+ "looks_generated": false,
+ "generated_note": "Standard 3D animation and footage.",
+ "payoff_clear": 7,
+ "reason_to_follow": 6,
+ "follow_note": "Clear CTA, though 'real estate' link is slightly weak.",
+ "facts_to_check": [
+  "Indian taps run dry 20 hours a day on average",
+  "Puri was the first city with 24/7 drinkable tap water in 2021"
+ ],
+ "biggest_problem": "The final CTA's mention of 'real estate' feels slightly disconnected from the infrastructure focus.",
+ "fixes": [
+  "Tie water infrastructure explicitly to real estate value",
+  "Add a short pause before the final CTA",
+  "Make the data source text slightly larger"
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-why-india-16/reel.mp4",
+ "_ran_at": "2026-12-03T12:31Z"
+}
