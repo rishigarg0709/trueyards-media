@@ -1,0 +1,26 @@
+{
+ "op": "yt_reply",
+ "ran_at": "2026-12-03T15:36:24.630314Z",
+ "result": {
+  "kind": "youtube#comment",
+  "etag": "jquQqRWA_b58oLQqcnYsP1gkCtg",
+  "id": "UgyDqz85zqIo4K8kB5B4AaABAg.Adxwt2ycQ_QAdxygvveOXU",
+  "snippet": {
+   "channelId": "UCWUQbt9Rh5Wpgbm3Am7r3tA",
+   "textDisplay": "Thanks for sharing! Four hours is just the average, so many areas get even less.",
+   "textOriginal": "Thanks for sharing! Four hours is just the average, so many areas get even less.",
+   "parentId": "UgyDqz85zqIo4K8kB5B4AaABAg",
+   "authorDisplayName": "@trueyards_in",
+   "authorProfileImageUrl": "https://yt3.ggpht.com/cxITRsNYQAjilqFoFay4GWM2LNNZcWDNQkYYQAORYseKs3umH2xbH_RA4m9BxNIg0wskzfmFHYQ=s48-c-k-c0x00ffffff-no-rj",
+   "authorChannelUrl": "http://www.youtube.com/@trueyards_in",
+   "authorChannelId": {
+    "value": "UCWUQbt9Rh5Wpgbm3Am7r3tA"
+   },
+   "canRate": true,
+   "viewerRating": "none",
+   "likeCount": 0,
+   "publishedAt": "2026-12-03T15:36:24Z",
+   "updatedAt": "2026-12-03T15:36:24Z"
+  }
+ }
+}
