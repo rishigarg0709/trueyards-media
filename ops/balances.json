@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03 16:50",
+ "checked_at": "2026-12-03 17:07",
  "checks": [
   {
    "id": "gemini",
@@ -8,11 +8,11 @@
    "link": "https://ai.studio/projects",
    "action": "Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets",
    "status": "low",
-   "left": 9458,
-   "burn_per_day": 342,
-   "runway_days": 27.7,
-   "detail": "Spent about INR 542 on images today, above the INR 400 daily budget. About INR 9458 left of the INR 10000 top-up on 2026-12-03",
-   "spent_today": 542
+   "left": 9424,
+   "burn_per_day": 346,
+   "runway_days": 27.2,
+   "detail": "Spent about INR 576 on images today, above the INR 400 daily budget. About INR 9424 left of the INR 10000 top-up on 2026-12-03",
+   "spent_today": 576
   },
   {
    "id": "meta",
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 13760,
+   "left": 13744,
    "burn_per_day": 849,
    "runway_days": 16.2,
-   "detail": "About INR 13760 left, spending about INR 849 a day"
+   "detail": "About INR 13744 left, spending about INR 849 a day"
   },
   {
    "id": "whatsapp",
@@ -33,10 +33,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "ok",
-   "left": 11631,
+   "left": 11628,
    "burn_per_day": 550,
    "runway_days": 21.1,
-   "detail": "About INR 11631 left at INR 550 a day"
+   "detail": "About INR 11628 left at INR 550 a day"
   },
   {
    "id": "elevenlabs",
@@ -45,10 +45,10 @@
    "link": "https://elevenlabs.io/app/subscription",
    "action": "Buy extra credits or upgrade the ElevenLabs plan, or wait for the monthly reset",
    "status": "ok",
-   "left": 34465,
+   "left": 32917,
    "burn_per_day": 5000,
-   "runway_days": 6.9,
-   "detail": "34,465 credits left, resets 2026-12-16 11:59 IST"
+   "runway_days": 6.6,
+   "detail": "32,917 credits left, resets 2026-12-16 11:59 IST"
   },
   {
    "id": "apify",
