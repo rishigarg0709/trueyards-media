@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "image",
+  "name": "fit-gate-grey-a",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "inputs": [
+   "library/media/fit-gate-paper-b.png"
+  ],
+  "prompt": "Keep this picture exactly as it is: same camera, same buildings, same gate with its lettering and both signs, same trees, hedges, figures, light and shadows, same paper-white ground, everything in the same position so the result lines up with the original when overlaid. Change only the road surfaces: every road, carriageway, junction and the warehouse yards that are bounded by the drawn kerb lines become a smooth matte light grey asphalt-coloured model surface, with the dashed lane dividers repainted white and the kerb edges kept as thin lines. The medians, footpaths, plots and all other ground stay paper white. Shadows still fall across the grey roads naturally. No arrows, no vehicles, no new text."
+ },
+ {
+  "kind": "image",
+  "name": "fit-gate-grey-b",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "inputs": [
+   "library/media/fit-gate-paper-b.png"
+  ],
+  "prompt": "Keep this picture exactly as it is: same camera, same buildings, same gate with its lettering and both signs, same trees, hedges, figures, light and shadows, same paper-white ground, everything in the same position so the result lines up with the original when overlaid. Change only the road surfaces: every road, carriageway, junction and the warehouse yards that are bounded by the drawn kerb lines become a smooth matte soft mid grey asphalt-coloured model surface, with the dashed lane dividers repainted white and the kerb edges kept as thin lines. The medians, footpaths, plots and all other ground stay paper white. Shadows still fall across the grey roads naturally. No arrows, no vehicles, no new text."
+ }
+]
