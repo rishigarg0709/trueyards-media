@@ -78,6 +78,46 @@ def op_yt_thumb(req):
     if not tok: return {"auth_error": j}
     return yt_set_thumb(tok, req["video_id"], req["thumb_url"], wait_s=int(req.get("wait_s", 900)))
 
+def _iso_dur(d):
+    import re
+    m = re.match(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d or "")
+    if not m: return 0
+    dd, h, mi, se = (int(x or 0) for x in m.groups()); return dd*86400 + h*3600 + mi*60 + se
+
+def op_yt_channels(req):
+    """{handles: ["@ThinkSchool", ...], n: 50}: recent uploads of public channels with views, length and outlier ratio
+    (views / channel median), for competitor research. Reads public data only."""
+    tok, j = yt_token()
+    if not tok: return {"auth_error": j}
+    H = {"Authorization": f"Bearer {tok}"}; out = {}
+    for h in req["handles"]:
+        c = http(f"https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics,contentDetails&forHandle={urllib.parse.quote(h.lstrip('@'))}", headers=H)
+        it = (c.get("items") or [None])[0] if isinstance(c, dict) else None
+        if not it: out[h] = {"error": c}; continue
+        up = it["contentDetails"]["relatedPlaylists"]["uploads"]; ids = []; tokp = ""
+        while len(ids) < int(req.get("n", 50)):
+            pl = http(f"https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=50&playlistId={up}" + (f"&pageToken={tokp}" if tokp else ""), headers=H)
+            ids += [x["contentDetails"]["videoId"] for x in pl.get("items", [])]
+            tokp = pl.get("nextPageToken")
+            if not tokp: break
+        vids = []
+        for i in range(0, len(ids), 50):
+            v = http(f"https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics,contentDetails&id={','.join(ids[i:i+50])}", headers=H)
+            for x in v.get("items", []):
+                st = x.get("statistics", {}); sec = _iso_dur(x["contentDetails"].get("duration"))
+                vids.append({"id": x["id"], "title": x["snippet"]["title"], "published": x["snippet"]["publishedAt"][:10],
+                             "views": int(st.get("viewCount", 0)), "likes": int(st.get("likeCount", 0) or 0), "comments": int(st.get("commentCount", 0) or 0),
+                             "seconds": sec, "short": sec <= 180})
+        def med(a):
+            a = sorted(a); return a[len(a)//2] if a else 0
+        for kind in (True, False):
+            m = med([x["views"] for x in vids if x["short"] == kind]) or 1
+            for x in vids:
+                if x["short"] == kind: x["x_median"] = round(x["views"] / m, 2)
+        out[h] = {"title": it["snippet"]["title"], "subs": int(it["statistics"].get("subscriberCount", 0)), "videos_total": int(it["statistics"].get("videoCount", 0)),
+                  "median_long": med([x["views"] for x in vids if not x["short"]]), "median_short": med([x["views"] for x in vids if x["short"]]), "videos": vids}
+    return out
+
 def op_yt_check(req):
     tok, j = yt_token()
     if not tok:
@@ -447,7 +487,7 @@ def op_yt_reply(req):
     return http("https://www.googleapis.com/youtube/v3/comments?part=snippet", {"snippet": {"parentId": req["parent_id"], "textOriginal": req["text"][:500]}},
                 {"Authorization": f"Bearer {tok}"})
 
-OPS = {"ig_scan": op_ig_scan, "yt_short": op_yt_short, "yt_thumb": op_yt_thumb, "yt_check": op_yt_check, "yt_stats": op_yt_stats,
+OPS = {"ig_scan": op_ig_scan, "yt_short": op_yt_short, "yt_thumb": op_yt_thumb, "yt_channels": op_yt_channels, "yt_check": op_yt_check, "yt_stats": op_yt_stats,
        "threads_post": op_threads_post, "threads_refresh": op_threads_refresh, "x_post": op_x_post, "li_post": op_li_post, "li_check": op_li_check,
        "threads_comments": op_threads_comments, "ig_comments": op_ig_comments, "threads_reply": op_threads_reply,
        "platform_stats": op_platform_stats, "yt_comments": op_yt_comments, "yt_reply": op_yt_reply}
