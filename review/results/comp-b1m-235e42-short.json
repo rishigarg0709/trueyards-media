@@ -1,0 +1,22 @@
+{
+ "topic": "Structural failure and buckling columns at a NYC skyscraper due to an office-to-residential conversion",
+ "length_s": 176,
+ "hook_words": "So everyone's asking me what happened at 235 East 42nd Street.",
+ "hook_visual": "Split screen showing severely buckled steel structural columns inside a construction site.",
+ "hook_type": "Curiosity gap and trending news response",
+ "cuts_per_10s": 3,
+ "on_screen_text": "235 EAST 42ND STREET, FLOORS APPEARING TO SAG, BUCKLED COLUMNS, FOUR FLOORS ADDED, 219 EAST 42ND STREET, 11 FLOORS ADDED, LEVEL 21, ONE WALL STREET, SIX NEW FLOORS, VOIDED SLABS",
+ "voice": "face and voiceover",
+ "story_shape": "The Disaster (Hook) -> The Context (Office to residential conversion) -> The Cause (Adding floors/weight) -> The Comparison (How another building did it safely) -> The Resolution (Temporary shoring and future delays)",
+ "payoff": "Explains that the original columns likely weren't strengthened enough to handle the weight of the newly added floors, and shows the temporary steel shoring currently keeping the building from collapsing.",
+ "series_or_follow_prompt": "None",
+ "why_it_works": "It demystifies a viral news story about a near-collapse using highly visual 3D graphics, clear color-coding, and a compelling comparison to a successful project, making complex structural engineering accessible to a general audience.",
+ "what_trueyards_can_copy": [
+  "Use 3D map animations (like Google Earth Studio) to show the exact locations, scale, and neighborhood context of real estate projects in Delhi NCR (e.g., Noida/Gurgaon high-rises).",
+  "Utilize color-coded, semi-transparent 3D overlays on building photos to explain structural changes, floor additions, or FAR (Floor Area Ratio) violations clearly without needing a presenter on screen.",
+  "Structure videos by comparing a failed or stalled local project (e.g., a delayed builder project) with a successful one to explain the underlying financial, legal, or structural reasons simply."
+ ],
+ "_model": "gemini-pro-latest",
+ "_video": "https://www.youtube.com/watch?v=kxb5Wz8aL3Q",
+ "_ran_at": "2026-12-03T06:27Z"
+}

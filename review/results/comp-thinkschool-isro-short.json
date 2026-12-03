@@ -1,0 +1,22 @@
+{
+ "topic": "Leaving a prestigious government job at ISRO to start a private space company before it was legal in India.",
+ "length_s": 54,
+ "hook_words": "You left your job at ISRO to launch a company when it was illegal to launch rockets in India. How does that make any sense?",
+ "hook_visual": "Podcast host asking a question with a bold, contrasting title card reading 'Left ISRO to Build an Illegal Company'.",
+ "hook_type": "Shocking contradiction / Curiosity",
+ "cuts_per_10s": 2,
+ "on_screen_text": "Dynamic, word-by-word subtitles with key terms (ISRO, Illegal, 400, $600M) highlighted in yellow, plus a static title card at the start.",
+ "voice": "face",
+ "story_shape": "High-stakes risk -> Persistence despite lack of policy -> Massive industry growth and payoff.",
+ "payoff": "The massive gamble worked; the government changed the policy in 2-3 years, and now $600M is invested in the private space sector.",
+ "series_or_follow_prompt": "None",
+ "why_it_works": "The hook presents a massive contradiction (prestigious job vs. illegal startup) that demands an explanation. The underdog narrative is compelling, and the b-roll of rockets adds visual excitement to a standard podcast format.",
+ "what_trueyards_can_copy": [
+  "Use 'illegal', 'loophole', or 'secret' framing for hooks: e.g., 'How developers legally bypass this Gurgaon zoning law' or 'The hidden loophole in Noida real estate'.",
+  "Since you are faceless, replace the podcast visual with high-quality, fast-paced drone shots of NCR properties right from the first second, paired with a strong, authoritative voiceover.",
+  "Adopt the exact subtitle style: animate text word-by-word and use bright yellow highlights for big numbers (crores, ROI) and key locations to keep viewers reading and engaged."
+ ],
+ "_model": "gemini-pro-latest",
+ "_video": "https://www.youtube.com/watch?v=PsQu8EYo14E",
+ "_ran_at": "2026-12-03T06:30Z"
+}

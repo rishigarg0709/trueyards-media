@@ -1,0 +1,22 @@
+{
+ "topic": "IRCTC and railway ticketing hacks",
+ "length_s": 94,
+ "hook_words": "Aaiye jaante hain IRCTC aur railway ticketing se jude hue kuch aise hacks jo wahi bata sakta hai jo railway se bahut lambe samay se juda ho.",
+ "hook_visual": "Podcast host speaking with a bold graphic overlay saying '3 IRCTC HACKS nobody tells you!!!'",
+ "hook_type": "Authority and Curiosity Gap",
+ "cuts_per_10s": 5,
+ "on_screen_text": "Dynamic captions, 3 IRCTC HACKS nobody tells you!!!, RLWL (Remote Location Waiting List), Tatkal Ticketing, Connecting Journey, TDR (Ticket Deposit Receipt), *Bonus Tip",
+ "voice": "face",
+ "story_shape": "Listicle (3 points + 1 bonus) with a Problem-Solution framework",
+ "payoff": "Actionable tips to secure confirmed train tickets and claim refunds for delayed trains.",
+ "series_or_follow_prompt": "Visual 'SHARE' button animation at the end.",
+ "why_it_works": "It leverages the authority of an expert guest, addresses a highly relatable pain point (waitlisted train tickets), and breaks down complex ticketing rules using clear visual aids like maps, screen recordings, and pop-culture B-roll.",
+ "what_trueyards_can_copy": [
+  "Use 3D map animations to explain property locations, upcoming expressways, or metro lines in Delhi NCR, similar to the train route map shown.",
+  "Incorporate screen recordings of official websites (like UP RERA, Haryana RERA, or banking portals) to visually guide viewers through property verification or home loan hacks.",
+  "Structure videos as 'Insider Secrets' listicles (e.g., '3 Gurgaon Property Hacks Brokers Hide') to create a strong curiosity gap that relies on information value rather than a host's face."
+ ],
+ "_model": "gemini-pro-latest",
+ "_video": "https://www.youtube.com/watch?v=txODrXHR-Nw",
+ "_ran_at": "2026-12-03T06:29Z"
+}

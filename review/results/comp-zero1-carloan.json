@@ -1,0 +1,22 @@
+{
+ "topic": "Financial comparison of leasing vs. buying a luxury car",
+ "length_s": 867,
+ "hook_words": "Hey, hey, hello. Yaar, can you come pick me up? Meri gaadi kharab ho gayi hai yaar.",
+ "hook_visual": "A man standing by a broken-down car with smoke coming from the hood, calling for a ride.",
+ "hook_type": "Narrative/Situational Hook",
+ "cuts_per_10s": 6,
+ "on_screen_text": "Leasing a Luxury Car, The Cost That Comes Along With Leasing, Do You Actually Own When You Lease?, Structure of Leasing a Car, Two Types of Lease, The Legal Clauses of Leasing a Car, The Math of Leasing vs Buying",
+ "voice": "face",
+ "story_shape": "Comedic narrative setup -> Deep dive into financial mechanics -> Comedic resolution",
+ "payoff": "A clear financial breakdown showing that leasing is often more expensive than buying unless specific tax benefits apply.",
+ "series_or_follow_prompt": "Subscribe animation appears on screen.",
+ "why_it_works": "It blends an entertaining, relatable storyline with high-quality visual aids (like the HUD Excel sheet) to explain a complex financial topic in an engaging way.",
+ "what_trueyards_can_copy": [
+  "Use high-quality, animated on-screen graphics (like the HUD concept) to visualize financial breakdowns (e.g., renting vs. buying a home) without needing a presenter on screen.",
+  "Structure explanations as a scenario or a 'what-if' situation to make dry financial data more relatable.",
+  "Break down complex topics into distinct, easy-to-follow chapters (e.g., Costs, Legal Clauses, Math) using clear title cards."
+ ],
+ "_model": "gemini-pro-latest",
+ "_video": "https://www.youtube.com/watch?v=yzqgyYqAz_0",
+ "_ran_at": "2026-12-03T06:31Z"
+}
