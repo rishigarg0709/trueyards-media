@@ -1,0 +1,509 @@
+{
+ "at": "2026-12-03 12:49",
+ "by": "Chief of Staff",
+ "results": [
+  {
+   "ok": true,
+   "op": "analytics",
+   "changes": false,
+   "result": {
+    "days": 3,
+    "since": "2026-11-30T18:30:00.000Z",
+    "until": "2026-12-03T18:30:00.000Z",
+    "from": "2026-12-01",
+    "to": "2026-12-03",
+    "kpis": {
+     "incoming": 300,
+     "botReplies": 690,
+     "agentReplies": 583,
+     "broadcastSent": 2396,
+     "chatsStarted": 133,
+     "callbacks": 7,
+     "agentRequests": 4,
+     "activeChats": 151,
+     "brochures": 6,
+     "taps": 94,
+     "contacts": 34095,
+     "newContacts": 1486,
+     "needsReply": 37,
+     "optedOut": 45
+    },
+    "daily": [
+     {
+      "date": "2026-12-01",
+      "in": 124,
+      "out": 1750,
+      "newChats": 63
+     },
+     {
+      "date": "2026-12-02",
+      "in": 148,
+      "out": 1502,
+      "newChats": 58
+     },
+     {
+      "date": "2026-12-03",
+      "in": 28,
+      "out": 417,
+      "newChats": 12
+     }
+    ],
+    "hours": [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     5,
+     6,
+     16,
+     23,
+     21,
+     39,
+     4,
+     38,
+     8,
+     24,
+     0,
+     22,
+     11,
+     14,
+     32,
+     24,
+     9,
+     1
+    ],
+    "sources": [
+     {
+      "label": "Autopilot",
+      "value": 1461
+     },
+     {
+      "label": "Meta ad (click to WhatsApp)",
+      "value": 16
+     },
+     {
+      "label": "Google Search",
+      "value": 6
+     },
+     {
+      "label": "WhatsApp (direct)",
+      "value": 3
+     }
+    ],
+    "taps": [
+     {
+      "label": "Check my subsidies",
+      "value": 12
+     },
+     {
+      "label": "Request Callback",
+      "value": 9
+     },
+     {
+      "label": "Explore Township",
+      "value": 7
+     },
+     {
+      "label": "Talk to our team",
+      "value": 6
+     },
+     {
+      "label": "Download Brochure",
+      "value": 5
+     },
+     {
+      "label": "Know More",
+      "value": 5
+     },
+     {
+      "label": "💬 Ask anything",
+      "value": 4
+     },
+     {
+      "label": "Morning (10-1)",
+      "value": 4
+     },
+     {
+      "label": "Factory / unit",
+      "value": 3
+     },
+     {
+      "label": "Know more",
+      "value": 3
+     },
+     {
+      "label": "Main menu",
+      "value": 3
+     },
+     {
+      "label": "Right now",
+      "value": 3
+     }
+    ],
+    "failures": [
+     {
+      "label": "Meta's limit on marketing messages to this person (131049)",
+      "value": 800
+     },
+     {
+      "label": "Number can't receive WhatsApp messages (131026)",
+      "value": 205
+     },
+     {
+      "label": "Meta test group (not delivered) (130472)",
+      "value": 32
+     }
+    ],
+    "projects": [
+     {
+      "name": "Forteasia Industrial Township",
+      "views": 36,
+      "brochures": 6
+     },
+     {
+      "name": "Forteasia Resort",
+      "views": 0,
+      "brochures": 0
+     },
+     {
+      "name": "Forteasia Silicon Valley",
+      "views": 0,
+      "brochures": 0
+     },
+     {
+      "name": "Forteasia Kingstreet",
+      "views": 0,
+      "brochures": 0
+     },
+     {
+      "name": "Forteasia Times Square",
+      "views": 0,
+      "brochures": 0
+     },
+     {
+      "name": "Forteasia The Grand",
+      "views": 0,
+      "brochures": 0
+     },
+     {
+      "name": "Forteasia Park View",
+      "views": 0,
+      "brochures": 0
+     },
+     {
+      "name": "Forteasia Mart",
+      "views": 0,
+      "brochures": 0
+     },
+     {
+      "name": "Forteasia Residency",
+      "views": 0,
+      "brochures": 0
+     },
+     {
+      "name": "Forteasia Flower Valley",
+      "views": 0,
+      "brochures": 0
+     }
+    ],
+    "sourceFunnel": [
+     {
+      "label": "Autopilot",
+      "chats": 96,
+      "engaged": 92,
+      "explored": 91,
+      "brochure": 90,
+      "call": 14
+     },
+     {
+      "label": "Meta ad (click to WhatsApp)",
+      "chats": 16,
+      "engaged": 16,
+      "explored": 15,
+      "brochure": 0,
+      "call": 4
+     },
+     {
+      "label": "Master DB",
+      "chats": 9,
+      "engaged": 9,
+      "explored": 9,
+      "brochure": 9,
+      "call": 1
+     },
+     {
+      "label": "Google Search",
+      "chats": 6,
+      "engaged": 6,
+      "explored": 6,
+      "brochure": 0,
+      "call": 0
+     },
+     {
+      "label": "WhatsApp (direct / page button)",
+      "chats": 3,
+      "engaged": 3,
+      "explored": 2,
+      "brochure": 1,
+      "call": 1
+     },
+     {
+      "label": "Google Maps (DataForSEO)",
+      "chats": 2,
+      "engaged": 2,
+      "explored": 2,
+      "brochure": 1,
+      "call": 1
+     },
+     {
+      "label": "Buyability index",
+      "chats": 1,
+      "engaged": 1,
+      "explored": 1,
+      "brochure": 1,
+      "call": 0
+     }
+    ],
+    "ads": [
+     {
+      "label": "Your factory's address in Rohtak",
+      "chats": 16,
+      "engaged": 16,
+      "explored": 15,
+      "brochure": 2,
+      "call": 5,
+      "type": "Ad",
+      "url": "https://www.instagram.com/p/DgOzE-aML3t/"
+     },
+     {
+      "label": "Rohtak mein industrial plot",
+      "chats": 1,
+      "engaged": 1,
+      "explored": 1,
+      "brochure": 0,
+      "call": 0,
+      "type": "Ad",
+      "url": "https://www.instagram.com/p/Df2t8ugMe3f/"
+     },
+     {
+      "label": "FIT walkthrough: Kalanaur, Rohtak",
+      "chats": 1,
+      "engaged": 1,
+      "explored": 1,
+      "brochure": 0,
+      "call": 0,
+      "type": "Ad",
+      "url": "https://fb.me/8S4I8zZMe"
+     }
+    ],
+    "funnel": {
+     "attempted": 2377,
+     "sent": 1349,
+     "delivered": 1315,
+     "read": 734,
+     "engaged": 30,
+     "replied": 16,
+     "tapped": 19,
+     "autoReplied": 83,
+     "explored": 102,
+     "brochure": 99,
+     "call": 6,
+     "optedOut": 0,
+     "failed": 1028
+    },
+    "broadcasts": [
+     {
+      "id": "C#2026-12-03T15:00:00.000Z#aw2f9cc0",
+      "name": "AP-W 03 Dec 20:30 · fit_industry_carousel",
+      "createdAt": "2026-12-03T02:01:32.897Z",
+      "total": 1,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-03T04:30:00.000Z#awd55593",
+      "name": "AP-W 03 Dec 10:00 · fit_industry",
+      "createdAt": "2026-12-03T02:01:32.886Z",
+      "total": 1,
+      "sent": 1,
+      "delivered": 1,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-03T02:45:00.000Z#awfdfcde",
+      "name": "AP-W 03 Dec 08:15 · fit_industry_carousel",
+      "createdAt": "2026-12-03T02:01:32.875Z",
+      "total": 1,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 1
+     },
+     {
+      "id": "C#2026-12-03T15:00:00.000Z#awf463d3",
+      "name": "AP-W 03 Dec 20:30 · fit_video_nudge",
+      "createdAt": "2026-12-03T02:01:32.859Z",
+      "total": 1,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-03T04:30:00.000Z#aw285c8a",
+      "name": "AP-W 03 Dec 10:00 · fit_subsidy_nudge",
+      "createdAt": "2026-12-03T02:01:32.848Z",
+      "total": 1,
+      "sent": 1,
+      "delivered": 1,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-03T08:00:00.000Z#awddbb96",
+      "name": "AP-W 03 Dec 13:30 · fit_subsidy_nudge",
+      "createdAt": "2026-12-03T02:01:32.838Z",
+      "total": 1,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-03T15:00:00.000Z#aw747e6c",
+      "name": "AP-W 03 Dec 20:30 · fit_fact_card · 08-plots",
+      "createdAt": "2026-12-03T02:01:32.828Z",
+      "total": 1,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-03T09:45:00.000Z#aw08ee25",
+      "name": "AP-W 03 Dec 15:15 · fit_subsidy_nudge",
+      "createdAt": "2026-12-03T02:01:32.819Z",
+      "total": 2,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-03T15:45:00.000Z#aw09f61a",
+      "name": "AP-W 03 Dec 21:15 · fit_fact_card · 08-plots",
+      "createdAt": "2026-12-03T02:01:32.810Z",
+      "total": 2,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-03T11:30:00.000Z#awaafb21",
+      "name": "AP-W 03 Dec 17:00 · fit_fact_card · 08-plots",
+      "createdAt": "2026-12-03T02:01:32.800Z",
+      "total": 2,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     }
+    ],
+    "today": {
+     "date": "2026-12-03",
+     "kpis": {
+      "incoming": 28,
+      "botReplies": 131,
+      "agentReplies": 93,
+      "broadcastSent": 193,
+      "chatsStarted": 12,
+      "callbacks": 1,
+      "agentRequests": 2,
+      "activeChats": 17,
+      "brochures": 1,
+      "taps": 15,
+      "contacts": 34095,
+      "newContacts": 73,
+      "needsReply": 37,
+      "optedOut": 45
+     },
+     "funnel": {
+      "attempted": 193,
+      "sent": 67,
+      "delivered": 66,
+      "read": 34,
+      "engaged": 2,
+      "replied": 0,
+      "tapped": 2,
+      "autoReplied": 4,
+      "explored": 1,
+      "brochure": 0,
+      "call": 1,
+      "optedOut": 0,
+      "failed": 126
+     }
+    }
+   },
+   "by": "Chief of Staff",
+   "at": "2026-12-03T07:19:31.496Z"
+  },
+  {
+   "ok": true,
+   "op": "perf",
+   "changes": false,
+   "result": {
+    "cfg": {
+     "warm": {
+      "on": true,
+      "leadDays": 4,
+      "cellsPerDay": 1,
+      "waveSize": 400,
+      "minFresh": 300,
+      "maxActive": 12,
+      "remindDays": 10
+     },
+     "audiences": {
+      "on": true
+     },
+     "capi": {
+      "on": false
+     },
+     "planIntake": {
+      "on": true
+     }
+    },
+    "last": {
+     "at": "2026-12-03T07:07:15.871Z",
+     "pk": "SET",
+     "sk": "PERF_LAST"
+    },
+    "env": {
+     "adsToken": true,
+     "capiDataset": false,
+     "perfKey": true,
+     "planUrl": true,
+     "waMin": 500,
+     "waMax": 1200
+    }
+   },
+   "by": "Chief of Staff",
+   "at": "2026-12-03T07:19:32.294Z"
+  }
+ ]
+}
