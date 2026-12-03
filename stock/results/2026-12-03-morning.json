@@ -1,0 +1,109 @@
+{
+ "by": "Morning reel (bo.reel0)",
+ "at": "2026-12-03T01:47Z",
+ "source": "Pixabay (Pixabay Content License)",
+ "queries": [
+  {
+   "q": "scan qr code phone",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/d1203m-px-qrscan-1.mp4",
+     "id": 202987,
+     "page": "https://pixabay.com/videos/id-202987/",
+     "author": "Natures_Embrace",
+     "tags": "phone, smartphone, mobile, portable, screen, digital, communication, texting, business, work",
+     "duration": 15,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 9345982,
+     "thumb": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/d1203m-px-qrscan-2.mp4",
+     "id": 4122,
+     "page": "https://pixabay.com/videos/id-4122/",
+     "author": "NeuroPixels",
+     "tags": "skull, cat scan, medical, anatomy, x-ray, human, head, brain, patient, examination, cranium, ct, scan, healthcare, body, exam, skeleton",
+     "duration": 3,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 1164984,
+     "thumb": "https://cdn.pixabay.com/video/2016/08/01/4122-177145595_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/d1203m-px-qrscan-3.mp4",
+     "id": 38084,
+     "page": "https://pixabay.com/videos/id-38084/",
+     "author": "mephala1980",
+     "tags": "woman, phone, smartphone, technology, mobile, telephone, cellphone, person, female, wireless, device, media, communication, people, holding, business",
+     "duration": 8,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 5375097,
+     "thumb": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "mumbai traffic billboard",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/d1203m-px-mumbai-road-1.mp4",
+     "id": 53902,
+     "page": "https://pixabay.com/videos/id-53902/",
+     "author": "xat-ch",
+     "tags": "traffic, city traffic, drone, transportation, crowd, driving, megalopolis, city, street, urban, car, sun, evening, sunset, schaffhausen, switzerland, live wallpaper",
+     "duration": 5,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 2985921,
+     "thumb": "https://cdn.pixabay.com/video/2020/10/31/53902-476396222_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/d1203m-px-mumbai-road-2.mp4",
+     "id": 22544,
+     "page": "https://pixabay.com/videos/id-22544/",
+     "author": "Motionwell",
+     "tags": "bridge, road, cars, traffic, sunset, clouds, water",
+     "duration": 15,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 19566545,
+     "thumb": "https://cdn.pixabay.com/video/2019/04/02/22544-328624736_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "signing contract pen",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/d1203m-px-sign-1.mp4",
+     "id": 4952,
+     "page": "https://pixabay.com/videos/id-4952/",
+     "author": "klimkin",
+     "tags": "book, write, pen, diary, letter, hands, girl, notebook",
+     "duration": 16,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 7575101,
+     "thumb": "https://cdn.pixabay.com/video/2016/09/05/4952-181538531_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/d1203m-px-sign-2.mp4",
+     "id": 198901,
+     "page": "https://pixabay.com/videos/id-198901/",
+     "author": "Roque_dg",
+     "tags": "attorney, law, judge, legal, entrepreneur, sign, warning, contract, agreement, firm, business",
+     "duration": 14,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 8303537,
+     "thumb": "https://cdn.pixabay.com/video/2024/02/02/198901-909564558_tiny.jpg"
+    }
+   ]
+  }
+ ]
+}
