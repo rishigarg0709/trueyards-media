@@ -1,0 +1,9 @@
+{
+ "op": "yt_thumb",
+ "ran_at": "2026-12-03T10:00:18.355768Z",
+ "result": {
+  "thumb_set": true,
+  "processing": "succeeded",
+  "waited_s": 4
+ }
+}
