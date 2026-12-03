@@ -5,11 +5,18 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# One run at a time, and each run starts from the newest main. Without this, runs that overlap each redo
+# the same pending jobs, collide on the same output files and all fail to commit (3 Dec 2026).
+concurrency:
+  group: cloud-media
+  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Generate
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
