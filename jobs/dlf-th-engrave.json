@@ -1,0 +1,20 @@
+[
+ {
+  "kind": "image",
+  "name": "dlf-th-engrave1",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "prompt": "YouTube thumbnail background illustration, 16:9, in a vintage newspaper engraving and halftone print style with crosshatching, a bold radiating red and orange sunburst behind everything, rich contrast, collage composition, no text, no letters, no logos, no real person, no faces. Centre: a cluster of modern Gurugram glass office towers and a tall residential tower drawn as a detailed engraving, rising out of a golden wheat field in the foreground with a 1970s tractor and a dirt road. Left: an old colonial-style government office building with columns and a rolled land deed with a wax seal. Right: a rising red stock chart line with candlesticks against a blue sky and a large rupee coin. Keep the bottom 30 percent calmer and darker for a text band."
+ },
+ {
+  "kind": "image",
+  "name": "dlf-th-engrave2",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "prompt": "YouTube thumbnail background illustration, 16:9, in a vintage newspaper engraving and halftone print style with crosshatching, a bold radiating red and orange sunburst behind everything, rich contrast, collage composition, no text, no letters, no logos, no real person, no faces. Centre-left: an Indian army officer's olive beret and cavalry sabre lying on an open land map of Gurgaon with plots marked, drawn as an engraving. Behind: Gurugram skyline of glass towers and a metro line, a stock exchange building with columns on the far left, a bull statue, a red stock ticker line in the sky. Right 35 percent kept simpler (sky and sunburst) so a presenter cutout can be placed there. Bottom 30 percent darker for a text band."
+ }
+]
