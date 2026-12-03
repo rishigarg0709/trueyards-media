@@ -61,9 +61,42 @@ def push(msg):
         time.sleep(5 * (i + 1))
 
 
+def run_trims(req, name):
+    """4K cut-downs: {"trims": [{"name", "id", "ss", "dur"}]} fetches each Pixabay clip by id at its largest size
+    (3840 wide where Pixabay has it), keeps only the part the edit uses, and saves library/stockvideo/4k/<name>.mp4.
+    Whole 4K files are too big for git; the cut-downs are a few MB each."""
+    import subprocess
+    os.makedirs(f"{OUT}/4k", exist_ok=True)
+    res = {"by": req.get("by", ""), "at": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()), "trims": []}
+    for i, t in enumerate(req["trims"]):
+        row = {"name": t["name"], "id": t["id"]}
+        try:
+            url = "https://pixabay.com/api/videos/?" + urllib.parse.urlencode({"key": KEY, "id": t["id"]})
+            hit = json.loads(get(url))["hits"][0]
+            vs = [v for v in hit.get("videos", {}).values() if v.get("url")]
+            v = max(vs, key=lambda v: v.get("width", 0))
+            row["width"] = v["width"]
+            open("/tmp/src.mp4", "wb").write(get(v["url"], timeout=300))
+            os.makedirs(f"{OUT}/4k", exist_ok=True)
+            out = f"{OUT}/4k/{t['name']}.mp4"
+            r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t["ss"]), "-t", str(t["dur"]), "-i", "/tmp/src.mp4", "-an",
+                                "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", out])
+            row["ok"] = r.returncode == 0 and os.path.exists(out)
+            row["bytes"] = os.path.getsize(out) if row["ok"] else 0
+        except Exception as e:
+            row["ok"] = False; row["error"] = (str(e).replace(KEY, "***") if KEY else str(e))[:160]
+        res["trims"].append(row); print(row)
+        if i % 6 == 5:
+            json.dump(res, open(f"stock/results/{name}.json", "w"), indent=1); push(f"stock 4k trims: {name} {i + 1}")
+    json.dump(res, open(f"stock/results/{name}.json", "w"), indent=1); push(f"stock 4k trims: {name} done")
+
+
 def run_request(path):
     req = json.load(open(path))
     name = os.path.splitext(os.path.basename(path))[0]
+    if req.get("trims"):
+        os.makedirs("stock/results", exist_ok=True)
+        run_trims(req, name); os.remove(path); push(f"stock 4k trims {name} request done"); return
     res = {"by": req.get("by", ""), "at": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()), "source": "Pixabay (Pixabay Content License)", "queries": []}
     for q in req.get("queries", []):
         n, prefix = int(q.get("n", 4)), q.get("prefix") or ("px-" + "".join(c for c in q["q"] if c.isalnum())[:24])
