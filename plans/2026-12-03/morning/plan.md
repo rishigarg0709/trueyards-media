@@ -88,3 +88,6 @@ SPLIT lines use a 1080x960 top-half crop; VISUAL lines use the full frame. QR co
 
 Stock video (optional, D94, 1 to 3 s): a phone scanning a QR code from Pexels or Pixabay via the stock-search workflow (request stock/requests/2026-12-03-morning.json, query "scan qr code phone"); log page URL and licence in captions.md. No stock video page was verified tonight.
 Fetch list: fetch/2026-12-03.txt (d1203s-byculla, d1203s-lowerparel, Unsplash licence, Zoshua Colah). No real people's photos, no logos, no project names.
+
+## Ready to publish (morning run, 3 Dec 07:40 IST)
+Built by the morning run: drafts/2026-12-03-before-you-sign-3 (reel.mp4 43.4 s 1440x2560, reel-yt.mp4, reel-x.mp4, cover-ig.jpg). Avatar: HeyGen video 06e22a59ba2c12fb72ac71cdce83ce18 (face audio 24.6 s, lag 0). Gemini was out (402), so no new images: the reel uses real Unsplash photos, two Pixabay cutaways and code-made graphics (generic ad, decorative non-scannable QR). Requests: drafts/2026-12-03-before-you-sign-3/publish_requests.json (push at 08:30 IST, once).
