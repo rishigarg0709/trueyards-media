@@ -1,0 +1,38 @@
+[
+ {
+  "kind": "image",
+  "name": "2026-12-03-evening-4",
+  "now": true,
+  "hero": true,
+  "aspect": "9:16",
+  "size": "2K",
+  "inputs": [
+   "library/stock/d1203e-roof-tanks.jpg"
+  ],
+  "prompt": "Keep this photograph exactly as it is: the same Indian rooftops, painted walls, trees, wires, the black and yellow plastic water tanks, light, perspective and grain. Change only: extend the frame to a tall vertical 9:16 composition, with more clear bright blue sky above and more sunlit flat rooftops of the same neighbourhood below, where a few more plain black cylindrical plastic water tanks stand on the roofs, exactly like the real ones. Bright midday daylight, clear and colourful, not dark. No text, no logos, no brand names on tanks, no people's faces."
+ },
+ {
+  "kind": "image",
+  "name": "2026-12-03-evening-1",
+  "now": true,
+  "aspect": "9:16",
+  "size": "2K",
+  "prompt": "Cutaway section of a typical three-storey Indian concrete house, front wall removed, deep navy blueprint background with fine white line work. A black cylindrical plastic water tank sits on the flat roof; a glowing cyan water line runs from the tank down through a vertical pipe to taps on every floor (kitchen sink, bathroom tap), water visibly flowing out of a tap on the ground floor. The tank is lit as the one bright subject. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels. Vertical 9:16 at 2K, main subject in the middle third, calmer empty area in the lower third, wide framing so 2 to 3 crops can be cut. No text, no numbers, no logos, no brand names, no people."
+ },
+ {
+  "kind": "image",
+  "name": "2026-12-03-evening-2",
+  "now": true,
+  "aspect": "9:16",
+  "size": "2K",
+  "prompt": "Side-by-side cross-section of two rooftop plastic water tanks standing on a concrete roof under strong sun, deep navy background. Left tank: translucent white plastic, sunbeams pass through its wall, the water inside is cloudy green with algae growing on the inner walls. Right tank: thick opaque black plastic, sunbeams stop at its wall and bounce off, the water inside is perfectly clear blue. Both tanks cut open to show the inside. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels. Vertical 9:16 at 2K, main subject in the middle third, calmer empty area in the lower third, wide framing so 2 to 3 crops can be cut. No text, no numbers, no logos, no brand names, no people."
+ },
+ {
+  "kind": "image",
+  "name": "2026-12-03-evening-3",
+  "now": true,
+  "aspect": "9:16",
+  "size": "2K",
+  "prompt": "A municipal water supply valve on an underground city water main, cut open to show the pipe interior, one valve wheel half open with a strong stream of clear water rushing through, next to empty dry pipe sections, deep navy blueprint background with faint white grid lines, one bright cyan rim light on the water. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels. Vertical 9:16 at 2K, main subject in the middle third, calmer empty area in the lower third, wide framing so 2 to 3 crops can be cut. No text, no numbers, no logos, no brand names, no people."
+ }
+]
