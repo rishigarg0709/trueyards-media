@@ -1,0 +1,213 @@
+{
+ "op": "ig_profiles",
+ "ran_at": "2026-12-03T06:25:29.850538Z",
+ "result": {
+  "count": 17,
+  "profiles": [
+   {
+    "username": "inc42",
+    "fullName": null,
+    "followersCount": null,
+    "followsCount": null,
+    "postsCount": null,
+    "biography": null,
+    "verified": null,
+    "businessCategoryName": null,
+    "externalUrl": null,
+    "highlightReelCount": null
+   },
+   {
+    "username": "99acres",
+    "fullName": "Acre",
+    "followersCount": 0,
+    "followsCount": 0,
+    "postsCount": 0,
+    "biography": "",
+    "verified": false,
+    "businessCategoryName": null,
+    "externalUrl": null,
+    "highlightReelCount": null
+   },
+   {
+    "username": "housing.com",
+    "fullName": null,
+    "followersCount": null,
+    "followsCount": null,
+    "postsCount": null,
+    "biography": null,
+    "verified": null,
+    "businessCategoryName": null,
+    "externalUrl": null,
+    "highlightReelCount": null
+   },
+   {
+    "username": "delhipropertiesexpert",
+    "fullName": null,
+    "followersCount": null,
+    "followsCount": null,
+    "postsCount": null,
+    "biography": null,
+    "verified": null,
+    "businessCategoryName": null,
+    "externalUrl": null,
+    "highlightReelCount": null
+   },
+   {
+    "username": "magicbricks",
+    "fullName": null,
+    "followersCount": null,
+    "followsCount": null,
+    "postsCount": null,
+    "biography": null,
+    "verified": null,
+    "businessCategoryName": null,
+    "externalUrl": null,
+    "highlightReelCount": null
+   },
+   {
+    "username": "squareyards",
+    "fullName": "squareyards",
+    "followersCount": 1,
+    "followsCount": 0,
+    "postsCount": 0,
+    "biography": "",
+    "verified": false,
+    "businessCategoryName": null,
+    "externalUrl": null,
+    "highlightReelCount": null
+   },
+   {
+    "username": "ca_rachanaranade",
+    "fullName": "CA Rachana Phadke Ranade",
+    "followersCount": 1229035,
+    "followsCount": 274,
+    "postsCount": 1129,
+    "biography": "Stock Market & Finance Educator \n\ud83c\udfaf 9.5M+ Strong Community \n\ud83d\udce7 For Collabs: brands@rachanaranade.com\n\u2b07\ufe0f Learn Before You Invest",
+    "verified": true,
+    "businessCategoryName": "Education",
+    "externalUrl": "https://linktr.ee/CARachanaRanade",
+    "highlightReelCount": null
+   },
+   {
+    "username": "nobroker.in",
+    "fullName": "",
+    "followersCount": 4,
+    "followsCount": 0,
+    "postsCount": 0,
+    "biography": "",
+    "verified": false,
+    "businessCategoryName": null,
+    "externalUrl": null,
+    "highlightReelCount": null
+   },
+   {
+    "username": "thinkschool",
+    "fullName": "Think School",
+    "followersCount": 1,
+    "followsCount": 14,
+    "postsCount": 26,
+    "biography": "",
+    "verified": false,
+    "businessCategoryName": null,
+    "externalUrl": null,
+    "highlightReelCount": null
+   },
+   {
+    "username": "forteasia_realty",
+    "fullName": "Forteasia Group",
+    "followersCount": 2291,
+    "followsCount": 0,
+    "postsCount": 295,
+    "biography": "Real Estate \nForteasia Group : Creating landmarks , building futures",
+    "verified": true,
+    "businessCategoryName": null,
+    "externalUrl": "https://forteasia.in/",
+    "highlightReelCount": null
+   },
+   {
+    "username": "pranjalkamra",
+    "fullName": "Pranjal Kamra",
+    "followersCount": 904530,
+    "followsCount": 15,
+    "postsCount": 756,
+    "biography": "Finology is the #FinancialFreedom Company.\n\ud83d\udc4910 minute Financial Planner\n\ud83d\udc49Easy Stock Screener\n\ud83d\udc4930 Stocks For long Term\nLinks are in Bio",
+    "verified": true,
+    "businessCategoryName": "Entrepreneur",
+    "externalUrl": "https://tinyurl.com/finologystocks",
+    "highlightReelCount": null
+   },
+   {
+    "username": "labourlawadvisor",
+    "fullName": "Labour Law Advisor",
+    "followersCount": 1305020,
+    "followsCount": 336,
+    "postsCount": 3585,
+    "biography": "Making India Jagruk \ud83c\uddee\ud83c\uddf3",
+    "verified": true,
+    "businessCategoryName": "Community",
+    "externalUrl": "https://fd.lla.in",
+    "highlightReelCount": null
+   },
+   {
+    "username": "knightfrankindia",
+    "fullName": "Knight Frank India",
+    "followersCount": 5452,
+    "followsCount": 19,
+    "postsCount": 1328,
+    "biography": "Your Partners in Property",
+    "verified": true,
+    "businessCategoryName": "Real Estate",
+    "externalUrl": "https://youtu.be/K_ov5LVfuIs",
+    "highlightReelCount": null
+   },
+   {
+    "username": "assetyogi",
+    "fullName": "Asset Yogi",
+    "followersCount": 202985,
+    "followsCount": 42,
+    "postsCount": 2045,
+    "biography": "Smart Finance\nInvesting \nBusiness\nWebinar\nZerodha Broking Ltd: SEBI Reg.no: INZ000031633|Cirifort Enterprises Pvt. Ltd. |NSE AP reg.no:AP2516002853",
+    "verified": false,
+    "businessCategoryName": "Education website",
+    "externalUrl": "https://webinar.assetyogi.com/",
+    "highlightReelCount": null
+   },
+   {
+    "username": "warikoo",
+    "fullName": "",
+    "followersCount": 26,
+    "followsCount": 8,
+    "postsCount": 0,
+    "biography": "",
+    "verified": false,
+    "businessCategoryName": null,
+    "externalUrl": null,
+    "highlightReelCount": null
+   },
+   {
+    "username": "financewithsharan",
+    "fullName": "Sharan Hegde",
+    "followersCount": 2932079,
+    "followsCount": 702,
+    "postsCount": 1290,
+    "biography": "Founder & CEO @onepercentclub\nSEBI Reg Name: One Centurion Ventures Pvt Ltd\nRA: INH000023968 | RIA: INA000018896\nGrow your money on auto-pilot \u2b07\ufe0f",
+    "verified": true,
+    "businessCategoryName": "Entrepreneur",
+    "externalUrl": "https://dl.onepc.io/2Hh8/fws-ig-bio",
+    "highlightReelCount": null
+   },
+   {
+    "username": "trueyards.in",
+    "fullName": "TrueYards",
+    "followersCount": 453,
+    "followsCount": 0,
+    "postsCount": 47,
+    "biography": "Real estate, explained in under a minute.\nThe rules, maps and fine print behind every home.\nNew stories daily.",
+    "verified": true,
+    "businessCategoryName": "Real Estate",
+    "externalUrl": "http://trueyards.in",
+    "highlightReelCount": null
+   }
+  ]
+ }
+}
