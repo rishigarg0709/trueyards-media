@@ -1,0 +1,44 @@
+{
+ "meta/requests/2026-12-03-morning-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-before-you-sign-3/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-before-you-sign-3/cover-ig.jpg",
+  "caption": "Before You Sign #3: This tiny square shows your builder's real deadline.\nSince 1 August 2023, every property ad in Maharashtra must carry a MahaRERA QR code next to the registration number. Scan it and you land on the project's official page: the registered completion date, the approvals and the complaints filed against the project.\nSkipping it can cost a developer up to ₹50,000, and in 2024 MahaRERA fined 628 projects for ads without the QR code or registration number. Outside Maharashtra, type the RERA number on your state's RERA website.\nBefore you pay a token, check that date against what you were told.\nSend this to the friend who is booking a flat this month.\nFollow TrueYards for more such content about real estate. Tomorrow: why some flats have no parking.\nGeneral information, not legal advice. Rules vary by state. Sources: MahaRERA order of 25 Jul 2023 (Free Press Journal, Housing.com); Housing.com, 8 Jul 2024.\n#beforeyousign #maharera #rera #homebuyers #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-03-morning-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-before-you-sign-3/reel.mp4",
+  "description": "Before You Sign #3: that small square in the corner of every property ad in Maharashtra is worth 30 seconds of your time.\nSince 1 August 2023, MahaRERA requires a QR code on every registered project's ads, in newspapers, on hoardings, on websites and on social media. It opens the project's official page, with the completion date the builder registered, the approvals and any complaints.\nDevelopers who skip it can be fined up to ₹50,000, and MahaRERA acted against 628 projects in 2024 for ads missing the QR code or the registration number.\nA simple habit for anyone in the family who is booking a flat: scan the code before paying a token and compare the registered date with what the sales team promised. In other states, search the RERA number on the state RERA website.\nShare this with someone in your family who is about to book a home.\nGeneral information, not legal advice. Rules vary by state. Sources: MahaRERA order of 25 Jul 2023 (reported by Free Press Journal and Housing.com); Housing.com, 8 Jul 2024."
+ },
+ "social/requests/2026-12-03-morning-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-before-you-sign-3/reel-yt.mp4",
+  "title": "This tiny square shows your builder's real deadline | Before You Sign #3",
+  "description": "Before You Sign #3: what the MahaRERA QR code on property ads shows, and the 30-second check to do before you pay a token.\n\nBy a MahaRERA order of 25 July 2023, every advertisement of a registered real estate project in Maharashtra must display a QR code along with the registration number from 1 August 2023, in print, outdoor, online and social media ads. Scanning it opens the project's page on the MahaRERA website: the registered completion date, approvals, and complaints against the project. Violations attract a penalty of ₹10,000 up to ₹50,000. In July 2024 MahaRERA reported action against 628 projects (Mumbai 312, Pune 250, Nagpur 66) for ads without the QR code or registration number.\n\nCheck: does the registered completion date match what the salesperson told you? Outside Maharashtra, search the project's RERA number on your state RERA website.\n\nFollow TrueYards for more such content about real estate. Next Before You Sign: why some flats have no parking.\n\nGeneral information, not legal advice. Rules vary by state.\nProperty explained in simple words: https://trueyards.in\nSources: MahaRERA order of 25 Jul 2023 (Free Press Journal, Housing.com, 27 Jul 2023); Housing.com, 8 Jul 2024.",
+  "tags": [
+   "maharera",
+   "rera qr code",
+   "before you sign",
+   "home buying",
+   "real estate"
+  ],
+  "privacy": "public"
+ },
+ "social/requests/2026-12-03-morning-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-before-you-sign-3/reel.mp4",
+  "text": "That tiny QR code in the corner of every Maharashtra property ad? It's compulsory since Aug 2023, and it opens the project's official RERA page with the completion date the builder actually registered. 628 projects got fined in 2024 for leaving it out. Has anyone here ever scanned one before booking? (General info, not legal advice) #rera"
+ },
+ "social/requests/2026-12-03-morning-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-before-you-sign-3/reel-x.mp4",
+  "text": "This tiny square shows your builder's real deadline. Every Maharashtra property ad must carry a MahaRERA QR code since Aug 2023; it opens the registered completion date. 628 projects were fined for skipping it. Before You Sign #3 (general info, not legal advice)"
+ },
+ "social/requests/2026-12-03-morning-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-03-before-you-sign-3/reel.mp4",
+  "title": "Before You Sign #3: the MahaRERA QR code on property ads",
+  "text": "Before You Sign #3: the 30-second check most buyers skip.\nSince 1 Aug 2023, MahaRERA requires a QR code on every registered project's advertisement. It links to the project's official page: registered completion date, approvals and complaints.\nWhy it matters for buyers and investors: the sales pitch and the registered timeline are not always the same, and the regulator has backed the rule with penalties of up to ₹50,000 (628 projects acted against in 2024).\nSources: MahaRERA order, 25 Jul 2023 (Free Press Journal, Housing.com); Housing.com, 8 Jul 2024. General information, not legal advice.\nDo you compare the registered completion date with the promised date before booking?"
+ }
+}
