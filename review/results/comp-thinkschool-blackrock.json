@@ -1,0 +1,22 @@
+{
+ "topic": "How BlackRock became the most powerful company in the world through financial engineering (CMOs, ETFs) and data (Aladdin).",
+ "length_s": 1208,
+ "hook_words": "Larry Fink, the guy running BlackRock, is really the president of the United States... BlackRock is the most powerful and according to US politicians, the most evil company in the world.",
+ "hook_visual": "Podcast clip of Patrick Bet-David making a bold claim, followed by a tweet from Bernie Sanders, then the host.",
+ "hook_type": "Bold claim / Controversy / Curiosity gap",
+ "cuts_per_10s": 3,
+ "on_screen_text": "Extensive use of animated text, charts, and diagrams to explain financial concepts.",
+ "voice": "face and voiceover",
+ "story_shape": "Hook -> Sponsor -> Origin Story (Larry Fink & CMOs) -> The Problem (2008 crash) -> The Solution/Pivot (Aladdin & ETFs) -> The Climax (Current power and controversy) -> Call to Action.",
+ "payoff": "Understanding the mechanics behind BlackRock's power (ETFs and Aladdin) and the implications for the average person.",
+ "series_or_follow_prompt": "Please subscribe to our channel for more such insightful political and business case studies.",
+ "why_it_works": "It simplifies complex financial instruments (CMOs, ETFs) using clear, step-by-step animated graphics and relatable analogies (e.g., a family paying a mortgage). It maintains engagement through a narrative of rise, fall, and rise again, framed around a controversial central figure/company.",
+ "what_trueyards_can_copy": [
+  "Use step-by-step animated graphics (like the green squares for bonds) to explain complex real estate financing or market trends.",
+  "Frame explainer videos as a narrative or history of a specific developer, neighborhood, or market crash to make it more engaging.",
+  "Use bold, slightly controversial hooks (e.g., 'The real reason property prices in Gurgaon are skyrocketing') to grab attention."
+ ],
+ "_model": "gemini-pro-latest",
+ "_video": "https://www.youtube.com/watch?v=tCMzkJxBM5c",
+ "_ran_at": "2026-12-03T06:34Z"
+}

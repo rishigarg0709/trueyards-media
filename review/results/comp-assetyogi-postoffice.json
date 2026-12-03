@@ -1,0 +1,22 @@
+{
+ "topic": "Post Office Monthly Income Schemes (MIS & SCSS) for Retirement",
+ "length_s": 492,
+ "hook_words": "Post office mein 10 se 11 alag alag schemes available hain aur zyada tar logon ka yahi sawal rehta hai ki kaunsi scheme mein paisa lagayein aakhir.",
+ "hook_visual": "Speaker standing in front of a red India Post office building, followed by an animation of a confused couple.",
+ "hook_type": "Problem identification / Relatable confusion",
+ "cuts_per_10s": 3,
+ "on_screen_text": "Extensive use of animated text, charts, and graphics to highlight key figures, scheme names, rules, and calculations.",
+ "voice": "face and voiceover",
+ "story_shape": "Problem -> Elimination of bad options -> Deep dive into 2 good options -> Synthesis (combining them for max benefit)",
+ "payoff": "A concrete example showing how a retired couple can combine SCSS and MIS to generate ₹52,100/month tax-free.",
+ "series_or_follow_prompt": "Prompts to join a free live webinar (mid-roll and end) and to subscribe/like/share at the end.",
+ "why_it_works": "It simplifies a complex, dry topic (government schemes) using clear visuals, a structured narrative, and a highly practical, actionable final example that delivers on the hook's promise.",
+ "what_trueyards_can_copy": [
+  "Use animated timelines and sliders to explain lock-in periods, payment schedules, and penalty structures visually without needing a face.",
+  "Create relatable 'case study' scenarios (e.g., a couple with a specific budget) to demonstrate how financial or property strategies work in practice with real numbers.",
+  "Structure videos by first briefly eliminating sub-optimal choices (like PPF for monthly income) before deep-diving into the recommended solutions to build authority and trust."
+ ],
+ "_model": "gemini-pro-latest",
+ "_video": "https://www.youtube.com/watch?v=3-iufZ8Oj98",
+ "_ran_at": "2026-12-03T06:32Z"
+}

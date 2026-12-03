@@ -1,0 +1,22 @@
+{
+ "topic": "Luxury real estate house tour",
+ "length_s": 149,
+ "hook_words": "Yaar maine aap logon ko bahut ghar dikhaye hain... but aaj na mujhe personally ek ghar kharidne ka mann hai.",
+ "hook_visual": "Woman walking towards the camera in a lush green park, gesturing enthusiastically before revealing the house.",
+ "hook_type": "Personal endorsement and curiosity",
+ "cuts_per_10s": 2,
+ "on_screen_text": "None",
+ "voice": "face",
+ "story_shape": "Hook -> Exterior reveal -> Sequential interior walkthrough (Living, Dining, Kitchen, Backyard, Bedrooms) -> Call to action",
+ "payoff": "A complete, satisfying walkthrough of a luxurious Spanish-themed duplex home.",
+ "series_or_follow_prompt": "Call to action at the end to take the number from below and contact them.",
+ "why_it_works": "The presenter's high energy and continuous movement keep the viewer engaged. The walk-and-talk format provides excellent spatial awareness, making the viewer feel like they are actually touring the house. The personal hook builds immediate intrigue.",
+ "what_trueyards_can_copy": [
+  "Use a strong, personal-sounding hook in the voiceover (e.g., 'After analyzing 50 properties in Delhi NCR, this one is my top pick to buy').",
+  "Film continuous, smooth gimbal walkthroughs to show how rooms connect, rather than just a slideshow of static wide shots.",
+  "Maintain a high-energy, conversational tone in the voiceover to replace the on-camera presenter's enthusiasm."
+ ],
+ "_model": "gemini-pro-latest",
+ "_video": "https://www.youtube.com/watch?v=W6YdOYglZFk",
+ "_ran_at": "2026-12-03T06:34Z"
+}

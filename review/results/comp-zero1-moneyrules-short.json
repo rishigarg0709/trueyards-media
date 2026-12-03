@@ -1,0 +1,22 @@
+{
+ "topic": "Personal finance habits and signs of good money management",
+ "length_s": 82,
+ "hook_words": "4 signs you're actually good with your money.",
+ "hook_visual": "A man speaking directly to the camera with large, bold text '4 SIGNS' and an image of a 500 Rupee note appearing on screen.",
+ "hook_type": "Listicle / Curiosity gap",
+ "cuts_per_10s": 2,
+ "on_screen_text": "Large dynamic text for the hook, sticky notes for the 4 main points, animated calculations for EMI and emergency funds, and a T-chart for assets vs. liabilities.",
+ "voice": "face",
+ "story_shape": "Listicle (4 distinct points explained sequentially)",
+ "payoff": "The final and most important sign is having a 6-month emergency fund, providing a concrete formula to calculate it.",
+ "series_or_follow_prompt": "Yes, an animated 'Subscribe' button appears early on, and a verbal 'follow for more' with a channel graphic at the end.",
+ "why_it_works": "The video uses a clear listicle format, making it easy to digest. It breaks down financial concepts with simple, highly visual on-screen math and relatable examples (like buying shoes vs. a laptop). The pacing is brisk, alternating between the speaker and engaging graphics.",
+ "what_trueyards_can_copy": [
+  "Adopt the 'sticky note on a desk' top-down visual style to introduce key real estate rules or financial concepts in Delhi NCR without needing a face.",
+  "Use simple, bold, animated on-screen math to explain property yields, EMI calculations, or down payment strategies, similar to the emergency fund calculation shown.",
+  "Utilize the visual T-chart (Assets vs. Liabilities) to compare different types of real estate investments or to explain good vs. bad debt in property buying."
+ ],
+ "_model": "gemini-pro-latest",
+ "_video": "https://www.youtube.com/watch?v=1EGyyCzwnMc",
+ "_ran_at": "2026-12-03T06:34Z"
+}

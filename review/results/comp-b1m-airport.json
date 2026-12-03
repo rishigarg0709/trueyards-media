@@ -1,0 +1,22 @@
+{
+ "topic": "Dubai's new mega-airport project, Al Maktoum International.",
+ "length_s": 998,
+ "hook_words": "How big can an airport be?",
+ "hook_visual": "A futuristic airport render with a plane taking off, transitioning to a satellite map comparing airport sizes.",
+ "hook_type": "Question and visual comparison",
+ "cuts_per_10s": 4,
+ "on_screen_text": "Airport names, sizes (km2), passenger capacities, costs, key features, sponsor information.",
+ "voice": "face and voiceover",
+ "story_shape": "Hook (size comparison) -> Project Introduction -> Context (Dubai's growth, current airport limits) -> Deep Dive (New airport features, technology, construction challenges) -> Conclusion/Sponsor.",
+ "payoff": "A comprehensive understanding of the scale, ambition, and engineering challenges behind the world's largest airport project.",
+ "series_or_follow_prompt": "Yes, at the end, asking viewers to subscribe to 'the definitive video channel for construction'.",
+ "why_it_works": "It takes a massive, complex infrastructure project and makes it digestible through relatable comparisons (e.g., Manhattan), high-quality animations, and a clear narrative structure that explains *why* the project is needed, not just *what* it is.",
+ "what_trueyards_can_copy": [
+  "Use satellite map overlays to compare the size of new Delhi NCR developments to familiar landmarks to instantly convey scale.",
+  "Utilize clean, animated on-screen text to highlight key figures (prices, square footage, ROI) rather than just saying them in the voiceover.",
+  "Structure videos to explain the 'why' behind a development (e.g., new infrastructure driving demand) before diving into the specific project details."
+ ],
+ "_model": "gemini-pro-latest",
+ "_video": "https://www.youtube.com/watch?v=ZnBIsRFtbsA",
+ "_ran_at": "2026-12-03T06:33Z"
+}
