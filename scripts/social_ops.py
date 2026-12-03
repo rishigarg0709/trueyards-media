@@ -33,7 +33,7 @@ def yt_token():
     return j.get("access_token"), j
 
 def op_yt_short(req):
-    """{video_url, title (<=100), description, tags?, privacy? public|unlisted|private}"""
+    """{video_url, title (<=100), description, tags?, privacy? public|unlisted|private, thumb_url? (raw URL of the reel cover, set after processing)}"""
     tok, j = yt_token()
     if not tok: return {"auth_error": j}
     vid = fetch(req["video_url"])
@@ -47,8 +47,36 @@ def op_yt_short(req):
     loc = res[0].get("Location")
     up = http(loc, vid, {"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"}, method="PUT", timeout=600)
     if "id" in up:
-        return {"video_id": up["id"], "url": f"https://youtube.com/shorts/{up['id']}", "privacy": up.get("status", {}).get("privacyStatus")}
+        out = {"video_id": up["id"], "url": f"https://youtube.com/shorts/{up['id']}", "privacy": up.get("status", {}).get("privacyStatus")}
+        if req.get("thumb_url"):
+            out["thumbnail"] = yt_set_thumb(tok, up["id"], req["thumb_url"])
+        return out
     return {"upload_error": up}
+
+def yt_set_thumb(tok, video_id, thumb_url, wait_s=900):
+    """Set a custom thumbnail (the reel cover). For a Short YouTube applies it only after processing has
+    succeeded, so wait for that first (polls every 20 s, up to wait_s)."""
+    H = {"Authorization": f"Bearer {tok}"}
+    t0, status = time.time(), None
+    while time.time() - t0 < wait_s:
+        v = http(f"https://www.googleapis.com/youtube/v3/videos?part=processingDetails,status&id={video_id}", headers=H)
+        it = (v.get("items") or [{}])[0] if isinstance(v, dict) else {}
+        status = (it.get("processingDetails") or {}).get("processingStatus") or (it.get("status") or {}).get("uploadStatus")
+        if status in ("succeeded", "processed"): break
+        if status in ("failed", "terminated", "rejected"): return {"thumb_error": f"processing {status}"}
+        time.sleep(20)
+    img = fetch(thumb_url)
+    mime = "image/png" if thumb_url.lower().endswith(".png") else "image/jpeg"
+    r = http(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={video_id}&uploadType=media", img,
+             {"Authorization": f"Bearer {tok}", "Content-Type": mime}, method="POST")
+    if isinstance(r, dict) and r.get("error"): return {"thumb_error": r, "processing": status}
+    return {"thumb_set": True, "processing": status, "waited_s": int(time.time() - t0)}
+
+def op_yt_thumb(req):
+    """{video_id, thumb_url}: set the cover as the custom thumbnail of an existing Short or video."""
+    tok, j = yt_token()
+    if not tok: return {"auth_error": j}
+    return yt_set_thumb(tok, req["video_id"], req["thumb_url"], wait_s=int(req.get("wait_s", 900)))
 
 def op_yt_check(req):
     tok, j = yt_token()
@@ -419,7 +447,7 @@ def op_yt_reply(req):
     return http("https://www.googleapis.com/youtube/v3/comments?part=snippet", {"snippet": {"parentId": req["parent_id"], "textOriginal": req["text"][:500]}},
                 {"Authorization": f"Bearer {tok}"})
 
-OPS = {"ig_scan": op_ig_scan, "yt_short": op_yt_short, "yt_check": op_yt_check, "yt_stats": op_yt_stats,
+OPS = {"ig_scan": op_ig_scan, "yt_short": op_yt_short, "yt_thumb": op_yt_thumb, "yt_check": op_yt_check, "yt_stats": op_yt_stats,
        "threads_post": op_threads_post, "threads_refresh": op_threads_refresh, "x_post": op_x_post, "li_post": op_li_post, "li_check": op_li_check,
        "threads_comments": op_threads_comments, "ig_comments": op_ig_comments, "threads_reply": op_threads_reply,
        "platform_stats": op_platform_stats, "yt_comments": op_yt_comments, "yt_reply": op_yt_reply}
