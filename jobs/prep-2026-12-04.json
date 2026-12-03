@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "batch_submit",
+  "name": "prep-2026-12-04",
+  "model": "gemini-3-pro-image",
+  "images": [
+   {
+    "name": "2026-12-04-morning-1",
+    "prompt": "Ground-floor stilt parking under a modern Indian apartment block, concrete columns in rows, a few hatchbacks and sedans parked between them, one clearly empty bay with fresh white painted lines in the foreground, bright morning light spilling in from the open sides, no people, no signboards. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-morning-2",
+    "prompt": "View from the entrance gate of a mid-rise Indian housing society, open paved driveway with cars parked along both sides, green trees, balconies above, bright clear morning, no people's faces, no signboards or names. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-morning-3",
+    "prompt": "An enclosed private garage in the ground floor of an Indian residential building: concrete roof and walls on three sides, open front with the rolling shutter raised, a small car inside, bright daylight on the driveway in front, no people, no text. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-morning-4",
+    "prompt": "Close-up of a printed property agreement lying on a light wooden desk with a pen, one paragraph highlighted with a teal highlighter, text blurred and unreadable, a set of flat keys beside it, soft bright window light. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-morning-5",
+    "prompt": "Top-down drone view of an open residential parking area with painted bays, some cars parked and several bays empty, generic painted bay numbers, bright midday sun, crisp shadows. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-midday-1",
+    "prompt": "1960s eastern India: a long steel dredging pipeline on wooden trestles crosses a vast flat salt marsh and pours a thick grey fan of river mud and water into shallow lakes, workers far away as tiny figures with no visible faces, bright high-key daylight, wide open sky. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-midday-2",
+    "prompt": "1960s: a river dredger vessel with a tall gantry working on a wide brown tropical river in eastern India, mud being lifted, a pipeline running from it toward the far bank, bright hazy daylight. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-midday-3",
+    "prompt": "1950s: a wide flat marsh east of a large Indian city, shallow salt lakes and fish ponds divided by thin bamboo fences, reeds, a small wooden boat, egrets, the faint low skyline of an old city on the far horizon, bright soft daylight. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-midday-4",
+    "prompt": "1960s town planner's drafting table seen from above: a large paper plan of a new town drawn as a neat grid of sectors with roads and round parks, laid over an older map showing marsh and water, set squares, a fountain pen and a desk lamp, all lettering unreadable. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-evening-1",
+    "prompt": "A large national highway toll plaza in India in bright daytime, a wide white canopy over eight lanes, cars and trucks queued in several lanes, booms raised in some lanes, clear sky, no readable signboards, no company names, no faces. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic documentary photograph, high contrast, cool desaturated shadows, bright overcast daylight, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-evening-2",
+    "prompt": "High aerial drone view of a straight four-lane Indian national highway running through flat green farmland to the horizon, one toll plaza canopy in the foreground and another tiny canopy far in the distance, bright daylight. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic documentary photograph, high contrast, cool desaturated shadows, bright overcast daylight, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-evening-3",
+    "prompt": "Driver's view through a car windscreen approaching a highway toll lane in daytime, a blank rectangular tag sticker on the inside of the glass, the boom barrier ahead, dashboard softly out of focus, no readable text. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic documentary photograph, high contrast, cool desaturated shadows, bright overcast daylight, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-evening-4",
+    "prompt": "A thick printed government rules booklet open on a desk, a steel ruler lying across the page, a highway map folded beside it, text unreadable, bright side light. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic documentary photograph, high contrast, cool desaturated shadows, bright overcast daylight, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-04-evening-5",
+    "prompt": "Rows of empty green benches curving in a grand generic parliamentary-style chamber with tall windows and wood panelling, no flags, no emblems, no people, bright daylight through the windows. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic documentary photograph, high contrast, cool desaturated shadows, bright overcast daylight, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   }
+  ]
+ }
+]
