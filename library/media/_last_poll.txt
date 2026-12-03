@@ -1,2 +1,2 @@
-2026-12-03 09:25 UTC
-auto-dlf-v6-crash-b-0900: batch done, 10 saved, missing []
+2026-12-03 17:24 UTC
+prep-2026-12-04: BATCH_STATE_RUNNING
