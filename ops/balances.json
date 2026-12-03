@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03 19:57",
+ "checked_at": "2026-12-03 20:08",
  "checks": [
   {
    "id": "gemini",
@@ -8,11 +8,11 @@
    "link": "https://ai.studio/projects",
    "action": "Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets",
    "status": "low",
-   "left": 9277,
-   "burn_per_day": 367,
-   "runway_days": 25.2,
-   "detail": "Spent about INR 723 on images today, above the INR 400 daily budget. About INR 9277 left of the INR 10000 top-up on 2026-12-03",
-   "spent_today": 723
+   "left": 9254,
+   "burn_per_day": 371,
+   "runway_days": 25.0,
+   "detail": "Spent about INR 746 on images today, above the INR 400 daily budget. About INR 9254 left of the INR 10000 top-up on 2026-12-03",
+   "spent_today": 746
   },
   {
    "id": "meta",
@@ -21,22 +21,21 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 13633,
+   "left": 13621,
    "burn_per_day": 849,
-   "runway_days": 16.1,
-   "detail": "About INR 13633 left, spending about INR 849 a day"
+   "runway_days": 16.0,
+   "detail": "About INR 13621 left, spending about INR 849 a day"
   },
   {
    "id": "whatsapp",
-   "name": "WhatsApp wallet (autopilot, broadcasts, alerts)",
-   "unit": "INR",
-   "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
-   "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
-   "status": "ok",
-   "left": 11602,
-   "burn_per_day": 550,
-   "runway_days": 21.1,
-   "detail": "About INR 11602 left at INR 550 a day"
+   "name": "whatsapp",
+   "status": "check",
+   "left": null,
+   "burn_per_day": null,
+   "runway_days": null,
+   "detail": "check failed: TimeoutError",
+   "action": "",
+   "link": ""
   },
   {
    "id": "elevenlabs",
