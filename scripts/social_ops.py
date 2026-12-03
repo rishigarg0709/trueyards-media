@@ -72,6 +72,43 @@ def yt_set_thumb(tok, video_id, thumb_url, wait_s=600):
     if isinstance(r, dict) and r.get("error"): return {"thumb_error": r, "processing": status}
     return {"thumb_set": True, "processing": status, "waited_s": int(time.time() - t0)}
 
+def op_yt_video(req):
+    """Long-form upload. {video_url, title, description, tags?, privacy? (default unlisted), thumb_url?, captions_url?,
+    captions_lang? (en), category? (27)}. The file is streamed from video_url (e.g. a GitHub release asset) to YouTube.
+    YouTube's altered or synthetic content setting stays on (D98)."""
+    tok, j = yt_token()
+    if not tok: return {"auth_error": j}
+    import tempfile
+    fn = tempfile.mktemp(suffix=".mp4")
+    with urllib.request.urlopen(urllib.request.Request(req["video_url"], headers=UA), timeout=900) as r, open(fn, "wb") as f:
+        while True:
+            b = r.read(8 << 20)
+            if not b: break
+            f.write(b)
+    size = os.path.getsize(fn)
+    meta = {"snippet": {"title": req["title"][:100], "description": req.get("description", "")[:4990], "tags": req.get("tags", []),
+                        "categoryId": str(req.get("category", 27)), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+            "status": {"privacyStatus": req.get("privacy", "unlisted"), "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+    hdr = {"Authorization": f"Bearer {tok}", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)}
+    res = http("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", meta, hdr, raw=True)
+    if isinstance(res, dict): return {"init_error": res}
+    loc = res[0].get("Location")
+    with open(fn, "rb") as f:
+        up = http(loc, f.read(), {"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"}, method="PUT", timeout=3600)
+    os.remove(fn)
+    if "id" not in up: return {"upload_error": up, "bytes": size}
+    vid = up["id"]; out = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": up.get("status", {}).get("privacyStatus"), "bytes": size}
+    if req.get("captions_url"):
+        srt = fetch(req["captions_url"]); bnd = "trueyards" + secrets.token_hex(8)
+        body = (f"--{bnd}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n" + json.dumps({"snippet": {"videoId": vid, "language": req.get("captions_lang", "en"), "name": "English"}}) +
+                f"\r\n--{bnd}\r\nContent-Type: application/octet-stream\r\n\r\n").encode() + srt + f"\r\n--{bnd}--\r\n".encode()
+        c = http("https://www.googleapis.com/upload/youtube/v3/captions?part=snippet&uploadType=multipart", body,
+                 {"Authorization": f"Bearer {tok}", "Content-Type": f"multipart/related; boundary={bnd}"}, method="POST")
+        out["captions"] = {"ok": True, "id": c.get("id")} if isinstance(c, dict) and c.get("id") else {"error": c}
+    if req.get("thumb_url"):
+        out["thumbnail"] = yt_set_thumb(tok, vid, req["thumb_url"], wait_s=int(req.get("wait_s", 1500)))
+    return out
+
 def op_yt_thumb(req):
     """{video_id, thumb_url}: set the cover as the custom thumbnail of an existing Short or video."""
     tok, j = yt_token()
@@ -495,7 +532,7 @@ def op_yt_reply(req):
     return http("https://www.googleapis.com/youtube/v3/comments?part=snippet", {"snippet": {"parentId": req["parent_id"], "textOriginal": req["text"][:500]}},
                 {"Authorization": f"Bearer {tok}"})
 
-OPS = {"ig_scan": op_ig_scan, "yt_short": op_yt_short, "yt_thumb": op_yt_thumb, "yt_channels": op_yt_channels, "ig_profiles": op_ig_profiles, "yt_check": op_yt_check, "yt_stats": op_yt_stats,
+OPS = {"ig_scan": op_ig_scan, "yt_short": op_yt_short, "yt_video": op_yt_video, "yt_thumb": op_yt_thumb, "yt_channels": op_yt_channels, "ig_profiles": op_ig_profiles, "yt_check": op_yt_check, "yt_stats": op_yt_stats,
        "threads_post": op_threads_post, "threads_refresh": op_threads_refresh, "x_post": op_x_post, "li_post": op_li_post, "li_check": op_li_check,
        "threads_comments": op_threads_comments, "ig_comments": op_ig_comments, "threads_reply": op_threads_reply,
        "platform_stats": op_platform_stats, "yt_comments": op_yt_comments, "yt_reply": op_yt_reply}
