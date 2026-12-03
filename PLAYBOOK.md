@@ -2,6 +2,8 @@
 
 Owner: Rishi Garg. Goal he set: 1 million organic followers on Instagram within a year. Page: instagram.com/trueyards.in (Instagram account id 17841429830946947, connected in Windsor.ai). Positioning: India's property and money, explained with data. Education only, not advice. Entirely organic. Not a Forteasia or Haryana promotion page: never post Forteasia projects, FIT, prices of specific projects or sales calls here.
 
+- Competitors and market gaps: read COMPETITORS.md (refreshed on the 1st of every month) before planning the week.
+
 ## What wins reach (researched Nov 2026)
 - Instagram ranks on watch time, likes per reach and sends per reach. Sends (DM shares) matter most for reaching non-followers. Design every post so a viewer thinks "I must send this to X".
 - Originality: only original content gets recommended. Build every chart and slide from primary data. Never repost or screenshot other creators or news graphics.

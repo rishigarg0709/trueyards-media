@@ -2,6 +2,8 @@
 
 Education only, rupees only, 100% English. Research basis: the 1 Dec 2026 deep research report and the 2 Dec channel-theme research in the organic chat.
 
+Competitor breakdowns (Think School, B1M, Zero1, Asset Yogi and others): ../COMPETITORS.md.
+
 ## Channel theme (Rishi, 2 Dec 2026 14:54, Directive D96 revised after the second deep research)
 **"Why India Is Built Like This": the hidden engineering, rules and money behind the buildings and cities 1.4 billion people live in.** Replaces the 14:41 theme "How money shapes where India lives" (Rishi did not like it). It is the long-form version of our best reels (speed breakers 1,585 reach, metro pillars 1,168, refuge floors 1,086, Chandigarh 1,049, balcony grills 883, against 79 to 275 for buyer-education reels). Evidence: Practical Engineering's long-form median is about 1.2M views on "why is this built like that" videos; The B1M gets 1.3M to 2.2M on Indian projects (Navi Mumbai airport 2.19M, Chenab bridge 1.57M, "Why India Doesn't Build Skyscrapers" 1.53M); no English Indian channel does researched, animated explainers on this.
 
