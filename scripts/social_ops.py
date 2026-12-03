@@ -242,6 +242,14 @@ def op_ig_scan(req):
         if r.get("caption") and not req.get("post_urls"): r["caption"] = r["caption"][:600]
     return {"count": len(rows), "posts": rows}
 
+def op_ig_profiles(req):
+    """{usernames:[...]} -> public profile numbers (followers, posts, bio, verified) for competitor research."""
+    inp = {"directUrls": [f"https://www.instagram.com/{u.strip('@')}/" for u in req["usernames"]], "resultsType": "details", "resultsLimit": 1}
+    j = http(f"https://api.apify.com/v2/acts/apify~instagram-scraper/run-sync-get-dataset-items?token={E('APIFY_TOKEN')}&timeout=280", inp, timeout=320)
+    if isinstance(j, dict): return {"error": j}
+    keep = ("username", "fullName", "followersCount", "followsCount", "postsCount", "biography", "verified", "businessCategoryName", "externalUrl", "highlightReelCount")
+    return {"count": len(j), "profiles": [{k: it.get(k) for k in keep} for it in j]}
+
 # ---------- LinkedIn company page (Community Management API) ----------
 LI_ORG = "urn:li:organization:128124088"
 def li_tok():
@@ -487,7 +495,7 @@ def op_yt_reply(req):
     return http("https://www.googleapis.com/youtube/v3/comments?part=snippet", {"snippet": {"parentId": req["parent_id"], "textOriginal": req["text"][:500]}},
                 {"Authorization": f"Bearer {tok}"})
 
-OPS = {"ig_scan": op_ig_scan, "yt_short": op_yt_short, "yt_thumb": op_yt_thumb, "yt_channels": op_yt_channels, "yt_check": op_yt_check, "yt_stats": op_yt_stats,
+OPS = {"ig_scan": op_ig_scan, "yt_short": op_yt_short, "yt_thumb": op_yt_thumb, "yt_channels": op_yt_channels, "ig_profiles": op_ig_profiles, "yt_check": op_yt_check, "yt_stats": op_yt_stats,
        "threads_post": op_threads_post, "threads_refresh": op_threads_refresh, "x_post": op_x_post, "li_post": op_li_post, "li_check": op_li_check,
        "threads_comments": op_threads_comments, "ig_comments": op_ig_comments, "threads_reply": op_threads_reply,
        "platform_stats": op_platform_stats, "yt_comments": op_yt_comments, "yt_reply": op_yt_reply}
