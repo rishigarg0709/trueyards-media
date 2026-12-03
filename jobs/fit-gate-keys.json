@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "image",
+  "name": "fit-gate-key000",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "inputs": [
+   "jobs/refs/fit-gate/key000.png"
+  ],
+  "prompt": "This is a detailed architectural scale model of an industrial township gate. Keep the whole picture exactly as it is: same camera, buildings, gate, lettering and signs, parked trucks and forklifts in the yards, trees, figures, roads, lane markings, drafted ink lines, light and shadows. Change only the vehicles that are on the grey roads (the main road at the bottom and the gate road passing under the canopy). They are currently plain block shapes. Replace each one with a finely detailed, realistic scale-model vehicle of the same kind, in exactly the same position, same size, same direction of travel and same colour, each with a soft shadow falling to the right like the trees: the red vehicles become red container trucks (red cab pulling a red ribbed shipping container trailer), the orange ones become orange tipper trucks, the small pale ones become white or silver hatchback cars and a white pickup, the dark one becomes a dark blue sedan, the white boxy one a white delivery van. Match the realism of the grey container trucks already parked at the warehouse. Do not add, remove or move any vehicle. Indian left-hand traffic: every vehicle keeps the heading it has now. No new text, no arrows."
+ },
+ {
+  "kind": "image",
+  "name": "fit-gate-key192",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "inputs": [
+   "jobs/refs/fit-gate/key192.png"
+  ],
+  "prompt": "This is a detailed architectural scale model of an industrial township gate. Keep the whole picture exactly as it is: same camera, buildings, gate, lettering and signs, parked trucks and forklifts in the yards, trees, figures, roads, lane markings, drafted ink lines, light and shadows. Change only the vehicles that are on the grey roads (the main road at the bottom and the gate road passing under the canopy). They are currently plain block shapes. Replace each one with a finely detailed, realistic scale-model vehicle of the same kind, in exactly the same position, same size, same direction of travel and same colour, each with a soft shadow falling to the right like the trees: the red vehicles become red container trucks (red cab pulling a red ribbed shipping container trailer), the orange ones become orange tipper trucks, the small pale ones become white or silver hatchback cars and a white pickup, the dark one becomes a dark blue sedan, the white boxy one a white delivery van. Match the realism of the grey container trucks already parked at the warehouse. Do not add, remove or move any vehicle. Indian left-hand traffic: every vehicle keeps the heading it has now. No new text, no arrows."
+ }
+]
