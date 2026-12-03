@@ -38,7 +38,7 @@ def masks(f):
             elif n.startswith('n2'): hull(N,d,p,False)
     k=np.ones((9,9),np.uint8); return cv2.dilate(A,k).astype(np.float32)/255, Bm.astype(np.float32)/255, N.astype(np.float32)/255
 def frame(f,src):
-    r=cv2.imread(os.path.join(src,f'f{f:04d}.png'),cv2.IMREAD_UNCHANGED).astype(np.float32)/255
+    p=os.path.join(src,f'f{f:04d}.png'); p=p if os.path.exists(p) else p[:-3]+'webp'; r=cv2.imread(p,cv2.IMREAD_UNCHANGED).astype(np.float32)/255
     pm=np.dstack([r[...,:3]*r[...,3:],r[...,3]])
     if pm.shape[1]!=W: pm=cv2.resize(pm,(W,H),interpolation=cv2.INTER_CUBIC)
     A,Bm,N=masks(f)

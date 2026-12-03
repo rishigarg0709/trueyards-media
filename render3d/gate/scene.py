@@ -1,10 +1,10 @@
 # Traffic choreography for the FIT gate hero. World metres: x along main road (+x = image right), y into the township, origin at the entry median nose.
 import numpy as np, math
-T=20.0; FPS=24; NF=int(T*FPS); M=0.078
-F1=lambda x:-11.8+M*x   # far carriageway, left lane (next to the gate kerb), traffic +x
-F2=lambda x:-16.1+M*x   # far carriageway, right (fast) lane
-N1=lambda x:-24.8+M*x   # near carriageway, fast lane (next to median), traffic -x
-N2=lambda x:-30.8+M*x   # near carriageway, left lane (closest to camera)
+T=20.0; FPS=24; NF=int(T*FPS); M=0.012; KY=0.015   # measured on a top-down rectification of the final plate
+F1=lambda x:-15.1+M*x   # far carriageway, left lane (next to the gate kerb), traffic +x
+F2=lambda x:-19.8+M*x   # far carriageway, right (fast) lane
+N1=lambda x:-27.9+M*x   # near carriageway, fast lane (next to median), traffic -x
+N2=lambda x:-32.8+M*x   # near carriageway, left lane (closest to camera)
 KIND={ # L,W,H, wheelbase, rear overhang
  'car':(4.4,1.8,1.45,2.6,0.9),'pickup':(5.3,1.9,1.8,3.2,1.1),'tipper':(8.0,2.5,3.1,4.6,1.7),
  'tractor':(5.9,2.5,3.2,3.7,0.8),'van':(5.6,2.0,2.5,3.4,1.0)}
@@ -39,11 +39,18 @@ class Path:
         for k,p in enumerate(s.P):
             if cond(p): return k*s.step
         return s.len
-XE_T=-6.4; XE_P=-12.3; XO=7.6
+XE_T=-6.05; XE_P=-11.9; XO=8.3      # lane centres at y=0; the gate road leans KY metres of x per metre of y
+GX=lambda x0,y: x0+KY*y
+def cross(x0,line):                   # where gate lane x0 meets a main-road line
+    y=line(x0)
+    for _ in range(4): y=line(GX(x0,y))
+    return (GX(x0,y),y)
+FD=lambda x:-17.3+M*x                 # the semi swings out towards the lane divider before its left turn, so the trailer clears the kerb corner
+cT=cross(XE_T,FD); cP=cross(XE_P,F1); cO=cross(XO,F1)
 PATHS={
- 'in_truck': Path([(-100,F1(-100)),(XE_T,F1(XE_T)),(XE_T,225)],[13.0]),
- 'in_pick':  Path([(-100,F1(-100)),(XE_P,F1(XE_P)),(XE_P,225)],[7.5]),
- 'out':      Path([(XO,225),(XO,F1(XO)),(95,F1(95))],[8.0]),
+ 'in_truck': Path([(-100,F1(-100)),(-62,F1(-62)),(-38,FD(-38)),cT,(GX(XE_T,225),225)],[60.0,60.0,13.0]),
+ 'in_pick':  Path([(-100,F1(-100)),cP,(GX(XE_P,225),225)],[7.5]),
+ 'out':      Path([(GX(XO,225),225),cO,(95,F1(95))],[8.5]),
  'far1':     Path([(-100,F1(-100)),(95,F1(95))]),
  'far2':     Path([(-100,F2(-100)),(95,F2(95))]),
  'near1':    Path([(60,N1(60)),(-80,N1(-80))]),
