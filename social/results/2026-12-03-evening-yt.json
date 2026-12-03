@@ -1,0 +1,14 @@
+{
+ "op": "yt_short",
+ "ran_at": "2026-12-03T12:57:51.682432Z",
+ "result": {
+  "video_id": "LiKnxLLHOoA",
+  "url": "https://youtube.com/shorts/LiKnxLLHOoA",
+  "privacy": "public",
+  "thumbnail": {
+   "thumb_set": true,
+   "processing": "succeeded",
+   "waited_s": 44
+  }
+ }
+}
