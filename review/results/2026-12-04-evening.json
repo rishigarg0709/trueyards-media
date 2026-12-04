@@ -1,0 +1,29 @@
+{
+ "hook_0_2s": 7,
+ "hook_note": "Strong, relatable hook for Indian drivers.",
+ "text_readable": 7,
+ "text_note": "Captions are large, well-placed, and easy to read.",
+ "pacing": 6,
+ "pacing_note": "Good rhythm, keeps attention with B-roll cuts.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "Avatar lip-sync is slightly stiff but no major glitches.",
+ "payoff_clear": 7,
+ "reason_to_follow": 6,
+ "follow_note": "Standard CTA, relevant to the niche.",
+ "facts_to_check": [
+  "NH Fee Rules 2008 require 60km between toll plazas",
+  "March 2022 Lok Sabha statement on shutting second tolls within 3 months",
+  "20km local concession rule"
+ ],
+ "biggest_problem": "Static framing of the avatar makes talking head segments slightly monotonous.",
+ "fixes": [
+  "Add subtle zoom-ins on the avatar to create movement",
+  "Highlight key numbers (60km, 3 months, 20km) with pop-up graphics",
+  "Shorten the CTA slightly to keep the ending punchy"
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-why-india-17/reel.mp4",
+ "_ran_at": "2026-12-04T11:53Z"
+}
