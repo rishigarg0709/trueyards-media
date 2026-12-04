@@ -1,0 +1,28 @@
+{
+ "hook_0_2s": 8,
+ "hook_note": "The hook is clear, direct, and sets up a useful listicle format for the target audience.",
+ "text_readable": 8,
+ "text_note": "Main subtitles are clear and well-placed. However, the checklist graphic on the right side is quite small and might be difficult to read on mobile screens.",
+ "pacing": 8,
+ "pacing_note": "The video moves at a good pace, efficiently covering the five points with relevant visual aids.",
+ "visual_quality": 8,
+ "looks_generated": true,
+ "generated_note": "The presenter is an AI avatar. The lip-sync and movements are acceptable with no major glitches observed.",
+ "payoff_clear": 8,
+ "reason_to_follow": 5,
+ "follow_note": "The video provides good initial value but ends with a hard sales pitch and a CTA to click a WhatsApp link, rather than giving a reason to follow the account for more content.",
+ "facts_to_check": [
+  "Verify the specific subsidy percentages mentioned (25% capital, 7% interest, 60% SGST, 75% stamp duty).",
+  "Verify the RERA registration numbers provided for the FIT project."
+ ],
+ "biggest_problem": "The checklist graphic is too small, and the ending is purely promotional without a CTA to follow the page.",
+ "fixes": [
+  "Enlarge the checklist graphic on the right side of the screen to ensure it is legible on mobile devices.",
+  "Add a brief 'Follow for more real estate tips' text or voiceover before transitioning into the specific project pitch.",
+  "Ensure the transition from general advice to the specific FIT project pitch feels a bit more seamless."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-fit-factory-files-1/reel-v3.mp4",
+ "_ran_at": "2026-12-04T18:45Z"
+}
