@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-04-midday-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-hidden-maps-4/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-hidden-maps-4/cover-ig.jpg",
+  "caption": "India's Hidden Maps #4: This IT hub was pumped out of a river.\nSalt Lake in Kolkata was once a marsh of salt lakes and fish ponds. Kolkata was crowded with refugees from East Pakistan and needed land, so on 16 April 1962 Chief Minister Bidhan Chandra Roy switched on a pipeline that pumped silt dredged from the Hooghly into the marsh. Yugoslav engineers filled it and planned the town.\nRoy died that July, and the town now carries his name: Bidhannagar. Its Sector V is eastern India's biggest IT hub. The salt lakes are gone; the East Kolkata Wetlands next door still survive.\nSend this to the friend who works in Sector Five.\nFollow TrueYards for more such content about real estate. A new India's Hidden Maps every afternoon at 1:30 pm. Next: the Chennai beach the sea did not make.\nSources: ORF (Snehashish Mitra); The Telegraph; Wikipedia, Bidhannagar; Govt of West Bengal, EKWMA. Photos: Unsplash (Debashis RC Biswas, Amlan Saha Kundu, Sourasish Karmakar).\n#kolkata #saltlake #bidhannagar #indiashiddenmaps #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-04-midday-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-hidden-maps-4/reel.mp4",
+  "description": "Before Salt Lake had offices, it had fish ponds.\nThe land east of Kolkata was a marsh of shallow salt lakes. After Partition the city was overflowing with refugees from East Pakistan, and there was nowhere left to build. On 16 April 1962, Dr Bidhan Chandra Roy switched on a pipeline that carried silt dredged from the Hooghly straight into the marsh. A Yugoslav firm did the dredging and planning, sector by sector through the 1960s.\nRoy died that July. In 1973 the township was renamed Bidhannagar after him, and Sector V grew into the biggest IT hub in eastern India.\nDid your family see Salt Lake before the towers came up?\nSources: ORF, The Telegraph, Wikipedia, Govt of West Bengal (EKWMA). Photos: Unsplash (Debashis RC Biswas, Amlan Saha Kundu, Sourasish Karmakar)."
+ },
+ "social/requests/2026-12-04-midday-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-hidden-maps-4/reel-yt.mp4",
+  "title": "How Kolkata's Salt Lake was pumped out of the Hooghly in 1962 | India's Hidden Maps #4",
+  "description": "Salt Lake (Bidhannagar), home to Sector V, eastern India's biggest IT hub, was a marsh of salt lakes and fish ponds east of Kolkata. From 16 April 1962 a pipeline pumped silt dredged from the Hooghly into the marsh to make new land for a city crowded with refugees from East Pakistan. Yugoslav engineers did the dredging and drew the town plan. Chief Minister Bidhan Chandra Roy, who switched the pipeline on, died that July; the town was renamed Bidhannagar in 1973. The East Kolkata Wetlands next door survive as a Ramsar site.\n\nFollow TrueYards for more such content about real estate. A new India's Hidden Maps every afternoon. Next: the Chennai beach the sea did not make.\n\nEducation only.\nProperty explained in simple words: https://trueyards.in\nSources: ORF, Snehashish Mitra, on Salt Lake township; The Telegraph, The lost lakes; Wikipedia, Bidhannagar; East Kolkata Wetlands Management Authority. Photos: Unsplash (Debashis RC Biswas, Amlan Saha Kundu, Sourasish Karmakar).",
+  "tags": [
+   "Salt Lake Kolkata",
+   "Bidhannagar",
+   "Kolkata history",
+   "Sector V",
+   "India's Hidden Maps"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-hidden-maps-4/cover-ig.jpg"
+ },
+ "social/requests/2026-12-04-midday-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-hidden-maps-4/reel.mp4",
+  "text": "Thousands of people commute to Sector V every day and walk on river mud. In 1962 a pipeline pumped Hooghly silt into a salt marsh east of Kolkata, and that is the land Salt Lake stands on. The salt lakes in the name are long gone.\nWould a city today be allowed to fill a wetland like that, or should the rest of the East Kolkata Wetlands stay untouched? #kolkata"
+ },
+ "social/requests/2026-12-04-midday-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-hidden-maps-4/reel-x.mp4",
+  "text": "Kolkata's Salt Lake was a marsh until 16 April 1962, when a pipeline started pumping silt from the Hooghly into it. The land it made now holds Sector V, eastern India's biggest IT hub. Sources: ORF, The Telegraph."
+ },
+ "social/requests/2026-12-04-midday-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-hidden-maps-4/reel.mp4",
+  "title": "India's Hidden Maps #4: the IT hub built on river silt",
+  "text": "Some of India's most valuable office land did not exist 65 years ago.\nSalt Lake in Kolkata was a marsh of salt lakes and fish ponds. From 16 April 1962, silt dredged from the Hooghly was pumped in to create a planned township for a city under refugee pressure; its Sector V is now eastern India's largest IT hub.\nFor buyers and investors, reclaimed land is a reminder to look at what a site was before it was built on: drainage, soil and the wetlands around it shape the long term value of a location.\nSources: ORF; The Telegraph; Wikipedia; Govt of West Bengal (EKWMA). Education only.\nWhich part of your city stands on land that used to be water?"
+ }
+}
