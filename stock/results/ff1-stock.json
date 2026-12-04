@@ -1,0 +1,181 @@
+{
+ "by": "Meta ads agent (pf.ads)",
+ "at": "2026-12-04T13:39Z",
+ "source": "Pixabay (Pixabay Content License)",
+ "queries": [
+  {
+   "q": "truck turning road",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ff1-truck-1.mp4",
+     "id": 143479,
+     "page": "https://pixabay.com/videos/id-143479/",
+     "author": "u_t230tq6rtc",
+     "tags": "road, cargo, trailer, truck",
+     "duration": 9,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 12012146,
+     "thumb": "https://cdn.pixabay.com/video/2022/12/18/143479-782374009_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ff1-truck-2.mp4",
+     "id": 53582,
+     "page": "https://pixabay.com/videos/id-53582/",
+     "author": "dlabiebrzy",
+     "tags": "highway, traffic, cars, road, transportation, truck, speed",
+     "duration": 40,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 28817332,
+     "thumb": "https://cdn.pixabay.com/video/2020/10/28/53582-475000650_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ff1-truck-3.mp4",
+     "id": 47516,
+     "page": "https://pixabay.com/videos/id-47516/",
+     "author": "LadislavBur",
+     "tags": "garbage truck, road, garbage, house, bins, recycle, plastic, waste, truck, environment",
+     "duration": 11,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 6494832,
+     "thumb": "https://cdn.pixabay.com/video/2020/08/18/47516-451623701_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "factory machines production",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ff1-factory-1.mp4",
+     "id": 12543,
+     "page": "https://pixabay.com/videos/id-12543/",
+     "author": "wastedgeneration",
+     "tags": "sparkles, industry, worker, industrial, metal, steel, equipment, production, technology, factory, manufacture, welding, sparks, machine, iron, manufacturing, light, machinery, work, tool, fire, engineering, bright, shiny, energy, plant, modern, heavy, mechanical, plasma, working, burn, arc, electric, automobile",
+     "duration": 17,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 11362385,
+     "thumb": "https://cdn.pixabay.com/video/2017/10/21/12543-239934681_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ff1-factory-2.mp4",
+     "id": 91377,
+     "page": "https://pixabay.com/videos/id-91377/",
+     "author": "AliceSilver",
+     "tags": "timber, wood, woodworking, workshop, tools, machine-tool, production workshop, production, factory",
+     "duration": 14,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 6579890,
+     "thumb": "https://cdn.pixabay.com/video/2021/10/08/91377-629589198_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ff1-factory-3.mp4",
+     "id": 18533,
+     "page": "https://pixabay.com/videos/id-18533/",
+     "author": "MarcosDaMata",
+     "tags": "machine laser, laser cut, technology, cut, machine, laser, plasma, industrial, factory, steel, metal, production, company",
+     "duration": 10,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 6167535,
+     "thumb": "https://cdn.pixabay.com/video/2018/10/02/18533-293472845_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "cnc machine sparks",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/ff1-cnc-1.mp4",
+     "id": 236711,
+     "page": "https://pixabay.com/videos/id-236711/",
+     "author": "Engin_Akyurt",
+     "tags": "fire, sparks, forest, beautiful wallpaper, night, dark, heat, glare, flame, camp, mountain, trip, holiday, spark, wood, coal, nature, background",
+     "duration": 32,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 26865397,
+     "thumb": "https://cdn.pixabay.com/video/2024/10/17/236711_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ff1-cnc-2.mp4",
+     "id": 8625,
+     "page": "https://pixabay.com/videos/id-8625/",
+     "author": "KlausHausmann",
+     "tags": "embers, glow, fire, heat, campfire, hot, money, heat wave, fireplace, wood fire, spark, chimney",
+     "duration": 22,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 12970719,
+     "thumb": "https://cdn.pixabay.com/video/2017/04/10/8625-212638612_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "trucks highway aerial",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/ff1-highway-1.mp4",
+     "id": 70856,
+     "page": "https://pixabay.com/videos/id-70856/",
+     "author": "mds524680",
+     "tags": "highway, road, car, transportation, vehicle, asphalt, aerial, view, drive, driving, fast, flight, flying, freeway, journey, transport, truck, worker, aerial view",
+     "duration": 12,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 16165713,
+     "thumb": "https://cdn.pixabay.com/video/2021/04/12/70856-536317045_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ff1-highway-2.mp4",
+     "id": 110598,
+     "page": "https://pixabay.com/videos/id-110598/",
+     "author": "Galaxy7894",
+     "tags": "drone, nature, aerial, travel, sky, water, road, aerial view, highway, footage, scenery, dramatic, jungle, cinema, navigation, paradise, flying, wildlife, professional, relax, skyscraper, truck, sunrise",
+     "duration": 8,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 10919985,
+     "thumb": "https://cdn.pixabay.com/video/2022/03/13/110598-689925299_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "warehouse loading truck",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/ff1-loading-1.mp4",
+     "id": 91523,
+     "page": "https://pixabay.com/videos/id-91523/",
+     "author": "Lecuoc78",
+     "tags": "temple, pagoda, warehouse, saigon, vietnam, buddhism",
+     "duration": 8,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 12517434,
+     "thumb": "https://cdn.pixabay.com/video/2021/10/10/91523-629213811_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ff1-loading-2.mp4",
+     "id": 47516,
+     "page": "https://pixabay.com/videos/id-47516/",
+     "author": "LadislavBur",
+     "tags": "garbage truck, road, garbage, house, bins, recycle, plastic, waste, truck, environment",
+     "duration": 11,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 6494832,
+     "thumb": "https://cdn.pixabay.com/video/2020/08/18/47516-451623701_tiny.jpg"
+    }
+   ]
+  }
+ ]
+}
