@@ -1,0 +1,38 @@
+[
+ {
+  "kind": "image",
+  "name": "fit-gate-k2-000",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "inputs": [
+   "jobs/refs/fit-gate/k2-000.png"
+  ],
+  "prompt": "This is a detailed architectural scale model of an industrial township gate. Keep the whole picture exactly as it is: same camera, buildings, gate, lettering and signs, the trucks and forklift parked in the warehouse yards, trees, figures, roads, lane markings, drafted ink lines, light and shadows. Change only the plain block-shaped vehicles that are on the grey roads (the main road across the bottom and the gate road passing under the canopy). Replace each block vehicle, one for one, with a finely detailed, photorealistic scale-model vehicle of the same kind, in exactly the same position, the same size, the same direction of travel and the same colour, with a soft shadow falling to the right like the tree shadows: orange blocks become orange tipper trucks, small pale blocks become white or silver hatchback cars, the pale block with an open back becomes a white pickup, dark blue blocks become dark blue sedans, tall white boxes become white delivery vans. Match the realism of the grey container trucks already parked at the warehouse doors. Strict rules: the number of vehicles on the roads must stay exactly the same; do not add any vehicle anywhere, on the roads, in the yards or on the white plots; do not remove, move or turn any vehicle; do not add container trucks on the roads. No new text, no arrows."
+ },
+ {
+  "kind": "image",
+  "name": "fit-gate-k2-192",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "inputs": [
+   "jobs/refs/fit-gate/k2-192.png"
+  ],
+  "prompt": "This is a detailed architectural scale model of an industrial township gate. Keep the whole picture exactly as it is: same camera, buildings, gate, lettering and signs, the trucks and forklift parked in the warehouse yards, trees, figures, roads, lane markings, drafted ink lines, light and shadows. Change only the plain block-shaped vehicles that are on the grey roads (the main road across the bottom and the gate road passing under the canopy). Replace each block vehicle, one for one, with a finely detailed, photorealistic scale-model vehicle of the same kind, in exactly the same position, the same size, the same direction of travel and the same colour, with a soft shadow falling to the right like the tree shadows: orange blocks become orange tipper trucks, small pale blocks become white or silver hatchback cars, the pale block with an open back becomes a white pickup, dark blue blocks become dark blue sedans, tall white boxes become white delivery vans. Match the realism of the grey container trucks already parked at the warehouse doors. Strict rules: the number of vehicles on the roads must stay exactly the same; do not add any vehicle anywhere, on the roads, in the yards or on the white plots; do not remove, move or turn any vehicle; do not add container trucks on the roads. No new text, no arrows."
+ },
+ {
+  "kind": "image",
+  "name": "fit-gate-k2-384",
+  "aspect": "16:9",
+  "size": "2K",
+  "model": "gemini-3-pro-image",
+  "now": true,
+  "inputs": [
+   "jobs/refs/fit-gate/k2-384.png"
+  ],
+  "prompt": "This is a detailed architectural scale model of an industrial township gate. Keep the whole picture exactly as it is: same camera, buildings, gate, lettering and signs, the trucks and forklift parked in the warehouse yards, trees, figures, roads, lane markings, drafted ink lines, light and shadows. Change only the plain block-shaped vehicles that are on the grey roads (the main road across the bottom and the gate road passing under the canopy). Replace each block vehicle, one for one, with a finely detailed, photorealistic scale-model vehicle of the same kind, in exactly the same position, the same size, the same direction of travel and the same colour, with a soft shadow falling to the right like the tree shadows: orange blocks become orange tipper trucks, small pale blocks become white or silver hatchback cars, the pale block with an open back becomes a white pickup, dark blue blocks become dark blue sedans, tall white boxes become white delivery vans. Match the realism of the grey container trucks already parked at the warehouse doors. Strict rules: the number of vehicles on the roads must stay exactly the same; do not add any vehicle anywhere, on the roads, in the yards or on the white plots; do not remove, move or turn any vehicle; do not add container trucks on the roads. No new text, no arrows."
+ }
+]
