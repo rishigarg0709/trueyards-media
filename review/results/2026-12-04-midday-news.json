@@ -1,0 +1,29 @@
+{
+ "hook_0_2s": 7,
+ "hook_note": "Directly addresses pain point.",
+ "text_readable": 7,
+ "text_note": "Large, clear text.",
+ "pacing": 6,
+ "pacing_note": "Good flow, quick presentation.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "House on coins and calendar appear AI-generated.",
+ "payoff_clear": 6,
+ "reason_to_follow": 5,
+ "follow_note": "Standard CTA.",
+ "facts_to_check": [
+  "RBI repo rate hike to 6%",
+  "October repo rate 5.5%",
+  "Inflation crossed 6% in October"
+ ],
+ "biggest_problem": "Static, AI-heavy visuals.",
+ "fixes": [
+  "Add dynamic transitions",
+  "Use real footage",
+  "Make CTA specific"
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-news-rbi-repo/reel.mp4",
+ "_ran_at": "2026-12-04T07:45Z"
+}
