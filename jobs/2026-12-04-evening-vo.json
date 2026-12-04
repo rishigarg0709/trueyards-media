@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-04-evening-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Two tolls within 60 kilometres? One shouldn't exist. Ever noticed toll plazas on a highway sit far apart? Tolls exist to pay back the cost of building the road. And the national highway fee rules say plazas should be about 60 kilometres apart. Closer is allowed only for reasons like land, traffic or location. In March 2022, the transport minister told the Lok Sabha: one plaza per 60 kilometres. Any second one, shut within three months. Live within 20 kilometres of a plaza? With address proof, you can apply for a local concession. Send this to the friend who drives through a toll every day. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-04-evening-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Two tolls within 60 kilometres? One shouldn't exist. Ever noticed toll plazas on a highway sit far apart? Tolls exist to pay back the cost of building the road. And the national highway fee rules say plazas should be about 60 kilometres apart. Closer is allowed only for reasons like land, traffic or location. In March 2022, the transport minister told the Lok Sabha: one plaza per 60 kilometres. Any second one, shut within three months. Live within 20 kilometres of a plaza? With address proof, you can apply for a local concession. Send this to the friend who drives through a toll every day. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ }
+]
