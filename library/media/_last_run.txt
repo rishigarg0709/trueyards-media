@@ -1,3 +1,2 @@
-2026-12-04 16:09 UTC
-ff1c-vo-1 [voice]: voice ok
-ff1c-vo-2 [voice]: voice ok
+2026-12-04 17:01 UTC
+prep-2026-12-05 [batch_submit]: batch submitted prep-2026-12-05: gemini-3-pro-image 5 images (batches/rs65yugqzhbrh1ujv2cum294jixbrquiwjlc)

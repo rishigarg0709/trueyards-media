@@ -1,0 +1,39 @@
+{
+ "batch": "batches/rs65yugqzhbrh1ujv2cum294jixbrquiwjlc",
+ "name": "prep-2026-12-05",
+ "model": "gemini-3-pro-image",
+ "submitted": "2026-12-04T17:01Z",
+ "images": [
+  {
+   "name": "2026-12-05-evening-1",
+   "prompt": "Facade of an ordinary Indian three-storey concrete house painted pale cream, one window in the middle with a plain horizontal concrete sunshade ledge (chajja) about 75 cm deep directly above it, harsh high midday summer sun from almost straight overhead so the ledge casts a sharp shadow covering the entire window and frame, a neem tree branch at the edge, bright and clearly lit, no people, no signs. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-05-evening-2",
+   "prompt": "The same kind of Indian concrete house window with a horizontal concrete chajja ledge above it, low warm winter afternoon sun slanting in under the ledge and lighting most of the glass and window frame golden, long soft shadows, clear blue winter sky, no people, no signs. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-05-evening-3",
+   "prompt": "Inside a simple Indian living room with a window on the far wall, a concrete sunshade ledge visible outside above the window, warm low winter sunlight streaming in and pooling on a red oxide floor and a cotton rug, calm and bright, no people. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-05-evening-4",
+   "prompt": "Heavy monsoon rain sheeting off the edge of a concrete sunshade ledge above a window of an Indian house, water falling in a curtain in front of the glass while the window stays dry, wet green leaves, grey bright monsoon sky, no people. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-05-evening-5",
+   "prompt": "A residential street of low-rise Indian houses in a city colony, every window capped by a horizontal concrete chajja ledge, mixed pastel facades, bright clear daylight, a parked scooter, no people facing camera, no readable signs. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  }
+ ],
+ "fallback_after_utc": null
+}
