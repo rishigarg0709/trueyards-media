@@ -1,0 +1,8 @@
+{
+ "op": "threads_delete",
+ "ran_at": "2026-12-04T09:03:36.751260Z",
+ "result": {
+  "error": "HTTP 403",
+  "body": "{\"error\":{\"message\":\"Application does not have permission for this action\",\"code\":10,\"type\":\"THApiException\",\"fbtrace_id\":\"AQxcu9FLFpW_MBsIAWznLcx\"}}"
+ }
+}
