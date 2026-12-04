@@ -537,10 +537,27 @@ def op_yt_reply(req):
     return http("https://www.googleapis.com/youtube/v3/comments?part=snippet", {"snippet": {"parentId": req["parent_id"], "textOriginal": req["text"][:500]}},
                 {"Authorization": f"Bearer {tok}"})
 
+# 4 Dec 2026 (cos): delete ops, used only when Rishi asks for a post to be removed.
+def op_yt_delete(req):
+    """{video_id} : delete one of the channel's own videos."""
+    tok, j = yt_token()
+    if not tok: return {"error": "no token"}
+    return http(f"https://www.googleapis.com/youtube/v3/videos?id={req['video_id']}", headers={"Authorization": f"Bearer {tok}"}, method="DELETE")
+
+def op_x_delete(req):
+    """{id} : delete one of the account's own posts."""
+    url = f"https://api.twitter.com/2/tweets/{req['id']}"
+    return http(url, headers={"Authorization": x_auth("DELETE", url)}, method="DELETE")
+
+def op_threads_delete(req):
+    """{id} : delete one of the account's own Threads posts."""
+    return http(f"https://graph.threads.net/v1.0/{req['id']}?access_token={E('THREADS_TOKEN')}", method="DELETE")
+
 OPS = {"ig_scan": op_ig_scan, "yt_short": op_yt_short, "yt_video": op_yt_video, "yt_thumb": op_yt_thumb, "yt_channels": op_yt_channels, "ig_profiles": op_ig_profiles, "yt_check": op_yt_check, "yt_stats": op_yt_stats,
        "threads_post": op_threads_post, "threads_refresh": op_threads_refresh, "x_post": op_x_post, "li_post": op_li_post, "li_check": op_li_check,
        "threads_comments": op_threads_comments, "ig_comments": op_ig_comments, "threads_reply": op_threads_reply,
-       "platform_stats": op_platform_stats, "yt_comments": op_yt_comments, "yt_reply": op_yt_reply}
+       "platform_stats": op_platform_stats, "yt_comments": op_yt_comments, "yt_reply": op_yt_reply,
+       "yt_delete": op_yt_delete, "x_delete": op_x_delete, "threads_delete": op_threads_delete}
 
 def scrub(o):
     s = json.dumps(o)

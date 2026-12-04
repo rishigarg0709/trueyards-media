@@ -381,6 +381,10 @@ def op_fb_delete(req):
     p = page()
     return call(req["post_id"], {}, "DELETE", token=p["access_token"])
 
+def op_ig_delete(req):
+    """{media_id} : delete one of the account's own Instagram posts (only when Rishi asked)."""
+    return call(req["media_id"], {}, "DELETE")
+
 def op_hide(req):
     """{comment_id} : hide spam or abuse on Instagram."""
     return call(req["comment_id"], {"hide": "true"}, "POST")
@@ -598,7 +602,7 @@ def op_follow_spread(req):
 OPS = {"test": op_test, "insights": op_insights, "boost_status": op_boost_status,
        "boost_setup": op_boost_setup, "boost_post": op_boost_post, "pause_ad": op_pause_ad, "pause_all": op_pause_all, "set_budget": op_set_budget, "ad_breakdown": op_ad_breakdown, "follow_setup": op_follow_setup, "follow_spread": op_follow_spread, "follow_warm": op_follow_warm,
        "ig_reel": op_ig_reel, "ig_carousel": op_ig_carousel, "ig_story": op_ig_story, "fb_reel": op_fb_reel, "fb_photos": op_fb_photos,
-       "comments": op_comments, "fb_posts": op_fb_posts, "fb_delete": op_fb_delete, "reply": op_reply, "hide": op_hide, "brand": op_brand}
+       "comments": op_comments, "fb_posts": op_fb_posts, "fb_delete": op_fb_delete, "ig_delete": op_ig_delete, "reply": op_reply, "hide": op_hide, "brand": op_brand}
 # Deliberately absent: any op that changes budget, billing or creates other campaigns.
 
 def main():
