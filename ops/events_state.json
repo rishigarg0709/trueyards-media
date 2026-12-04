@@ -1,5 +1,5 @@
 {
- "last_sha": "32f25b84428eb40c49b998f271f9a555a47bf429",
+ "last_sha": "7eb210b7f7f944211bf108d376375937fb90a18e",
  "meta": {
   "campaign:120255720333370547": {
    "name": "FIT Business Meet 29 Nov",
@@ -135,26 +135,26 @@
   },
   "adset:120255647446550547": {
    "name": "FIT W - Warm-up before WhatsApp",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "budget": "10000",
    "camp": "FIT Warm v1"
   },
   "adset:120255647397480547": {
    "name": "FIT U - Unreachable on WhatsApp",
    "status": "ACTIVE",
-   "budget": "10000",
+   "budget": "9600",
    "camp": "FIT CTWA Leads v2"
   },
   "adset:120255647304890547": {
    "name": "FIT R - Reminder after WhatsApp",
-   "status": "ACTIVE",
-   "budget": "10000",
+   "status": "PAUSED",
+   "budget": "9600",
    "camp": "FIT CTWA Leads v2"
   },
   "adset:120255645739620547": {
    "name": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
    "status": "ACTIVE",
-   "budget": "42000",
+   "budget": "55000",
    "camp": "FIT CTWA Leads v2"
   },
   "adset:120255620983010547": {
