@@ -1,6 +1,6 @@
 # 5 Dec morning slot (08:30): Property News #1, RBI repo rate. SET BY RISHI, DO NOT REPLACE.
 
-Rishi, 4 Dec 14:13 and 14:25 (Directive D107): the yellow Property News #1 reel that went out in the 4 Dec midday slot was removed from every platform, and it is to be posted again as the 5 Dec yellow morning reel at 08:30. Before You Sign #5 moves to 6 Dec, so the D99 split test runs one day longer (to 10 Dec).
+Rishi, 4 Dec 14:13 and 14:25 (Directive D109): the yellow Property News #1 reel that went out in the 4 Dec midday slot was removed from every platform, and it is to be posted again as the 5 Dec yellow morning reel at 08:30. Before You Sign #5 moves to 6 Dec, so the D99 split test runs one day longer (to 10 Dec).
 
 What the morning task does on 5 Dec, instead of building a new reel:
 1. Use the finished reel in `drafts/2026-12-04-news-rbi-repo/` (reel.mp4, reel-yt.mp4, reel-x.mp4, cover.jpg, cover-ig.jpg). The cover is already yellow, which is right for the morning slot (D106). Do not build Before You Sign #5 today and do not order images for it.
