@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-04-morning-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-before-you-sign-4/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-before-you-sign-4/cover-ig.jpg",
+  "caption": "Before You Sign #4: Your builder can't sell you that parking slot.\nEver wondered why some flats in a society come with no parking at all? Open and stilt parking is a common area. In 2010 the Supreme Court said a builder cannot sell it as a slot, and RERA lists open parking among a project's common areas. Only a garage, a space with a roof and walls on three sides, can be sold.\nBefore you pay, read the parking line in your agreement. A covered slot with a number and size? Or just \"open parking\" with its own price? Ask what exactly you are buying.\nSend this to the friend whose builder just quoted a parking price.\nFollow TrueYards for more such content about real estate. Tomorrow: why the park-facing flat costs more.\nGeneral information, not legal advice. Rules vary by state. Sources: Supreme Court, Nahalchand Laloochand v Panchali CHS, 31 Aug 2010; RERA Act 2016, s. 2(n) and 2(y).\n#beforeyousign #rera #parking #homebuyers #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-04-morning-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-before-you-sign-4/reel.mp4",
+  "description": "Before You Sign #4: who really owns the parking in your housing society?\nMany families pay extra for an \"open parking\" slot when they book a flat. But open and stilt parking is a common area that belongs to all residents. The Supreme Court said so in 2010 (Nahalchand Laloochand v Panchali CHS), and the RERA Act 2016 lists open parking areas among a project's common areas.\nWhat a builder can sell is a garage: a space with a roof and walls on three sides.\nA simple habit before paying: read the parking clause in the agreement. Does it name a covered slot with a number and size, or does it just say \"open parking\" with a separate price? Ask what you are actually buying.\nShare this with someone in your family who is booking a flat.\nGeneral information, not legal advice. Rules vary by state. Sources: Supreme Court judgment of 31 Aug 2010; RERA Act 2016, s. 2(n), 2(y)."
+ },
+ "social/requests/2026-12-04-morning-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-before-you-sign-4/reel-yt.mp4",
+  "title": "Your builder can't sell you that parking slot | Before You Sign #4",
+  "description": "Before You Sign #4: why open and stilt parking is not the builder's to sell, and the one line to check in your agreement before you pay.\n\nIn Nahalchand Laloochand Pvt Ltd v Panchali Co-operative Housing Society (31 August 2010), the Supreme Court held that stilt parking is neither a flat nor a garage; it is part of the common areas, and the promoter has no right to sell it. The RERA Act 2016 lists open parking areas among common areas (section 2(n)) and defines a garage as a place with a roof and walls on three sides, not an open or uncovered parking space (section 2(y)).\n\nCheck: does your agreement name a covered slot with a number and size, or \"open parking\" with its own price?\n\nFollow TrueYards for more such content about real estate. Next Before You Sign: why the park-facing flat costs more.\n\nGeneral information, not legal advice. Rules vary by state.\nProperty explained in simple words: https://trueyards.in\nSources: Supreme Court judgment, 31 Aug 2010 (Zee News, BCA Journal); RERA Act 2016 (India Code).",
+  "tags": [
+   "parking rules",
+   "rera",
+   "before you sign",
+   "home buying",
+   "housing society"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-before-you-sign-4/cover-ig.jpg"
+ },
+ "social/requests/2026-12-04-morning-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-before-you-sign-4/reel.mp4",
+  "text": "Ever noticed some flats in a society have no parking while the builder sells \"open parking\" to others? Open and stilt parking is a common area. The Supreme Court said in 2010 it can't be sold as a slot; only a garage with a roof and three walls can. Did your builder quote a parking price? (General info, not legal advice) #rera"
+ },
+ "social/requests/2026-12-04-morning-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-before-you-sign-4/reel-x.mp4",
+  "text": "Your builder can't sell you that open parking slot. The Supreme Court (2010) called stilt parking a common area, and RERA lists open parking as one. Only a garage, roof plus three walls, can be sold. Before You Sign #4 (general info, not legal advice)"
+ },
+ "social/requests/2026-12-04-morning-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-before-you-sign-4/reel.mp4",
+  "title": "Before You Sign #4: who owns the parking in a housing project",
+  "text": "Before You Sign #4: the parking line in your agreement.\nOpen and stilt parking is a common area. The Supreme Court held in 2010 that a promoter cannot sell it, and the RERA Act 2016 lists open parking among common areas, while a garage (roof and walls on three sides) can be sold.\nWhy it matters for buyers and investors: a separately priced \"open parking\" line may be paying for something the society already owns together.\nSources: Supreme Court, Nahalchand Laloochand v Panchali CHS, 31 Aug 2010; RERA Act 2016, s. 2(n), 2(y). General information, not legal advice.\nDoes your agreement name a numbered covered slot, or just \"open parking\"?"
+ }
+}
