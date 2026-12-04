@@ -1,0 +1,39 @@
+[
+ {
+  "kind": "batch_submit",
+  "name": "prep-2026-12-05-midday",
+  "model": "gemini-3-pro-image",
+  "images": [
+   {
+    "name": "2026-12-05-midday-1",
+    "prompt": "High aerial view of a tropical Indian east-coast harbour: a long stone breakwater reaching into a turquoise sea, on its south side a very wide golden sandy beach piled up against the wall, on its north side a thin eroded shore lined with boulder groins and fishing boats, city blocks behind, bright clear morning, hyper-realistic, looks like a real drone photo. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-05-midday-2",
+    "prompt": "An 18th-century style colonial fort rampart of pale stone on a tropical Indian coast, ocean surf breaking right at the foot of its walls with almost no beach, palm trees, bright clear daylight, period-accurate, no modern objects, no people. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-05-midday-3",
+    "prompt": "A 19th-century harbour under construction on a tropical Indian coast: rows of large cut stone blocks forming a breakwater into the sea, a wooden crane barge lowering a block, small sailing boats, bright daylight, period-accurate, no modern objects, no faces visible. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-05-midday-4",
+    "prompt": "Low close view along a massive stone breakwater meeting a beach: waves pushing sand against the wall, the sand banked high and wide on one side, foam and sparkle, bright midday sun, hyper-realistic. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-05-midday-5",
+    "prompt": "An eroded Indian fishing coast: lines of dark boulder groins jutting into the sea, colourful wooden fishing boats pulled up on a thin strip of sand, small houses very close to the waterline, waves reaching the boulders, bright clear daylight, no faces visible, no readable signs. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   }
+  ]
+ }
+]
