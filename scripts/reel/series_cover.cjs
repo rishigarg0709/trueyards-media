@@ -17,7 +17,11 @@ const SERIES = {
 (async () => {
   const [specF, out] = process.argv.slice(2);
   const S = JSON.parse(fs.readFileSync(specF));
-  const C = SERIES[S.series]; if (!C) throw new Error('series must be why, sign, maps, news, tested or built');
+  let C = SERIES[S.series]; if (!C) throw new Error('series must be why, sign, maps, news, tested or built');
+  // One yellow, one red, one green cover every day (Rishi, 4 Dec 2026): the colour belongs to the SLOT, not the series.
+  // A reel that goes out in another slot (for example a news reel that takes midday) passes "slot_colour" and wears that slot's colour.
+  const SLOT = { morning: ['#FFD23F', '#1A1400'], midday: ['#FF4B3E', '#FFFFFF'], evening: ['#28C39D', '#06120E'] };
+  if (S.slot_colour) { const k = SLOT[S.slot_colour]; if (!k) throw new Error('slot_colour must be morning, midday or evening'); C = { ...C, color: k[0], ink: k[1] }; }
   const R = path.resolve(__dirname, '../..'), F = path.join(__dirname, 'fonts');
   const t = C.tint;
   const html = `<!doctype html><html><head><meta charset="utf-8"><style>
