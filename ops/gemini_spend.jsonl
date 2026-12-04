@@ -314,3 +314,5 @@
 {"at": "2026-12-04T06:31Z", "n": 1, "model": "gemini-3-pro-image", "mode": "single"}
 {"at": "2026-12-04T06:32Z", "n": 1, "model": "gemini-3-pro-image", "mode": "single"}
 {"at": "2026-12-04T06:32Z", "n": 1, "model": "gemini-3-pro-image", "mode": "single"}
+{"at": "2026-12-04T17:39Z", "n": 5, "model": "gemini-3-pro-image", "mode": "batch"}
+{"at": "2026-12-04T17:39Z", "n": 5, "model": "gemini-3-pro-image", "mode": "batch"}
