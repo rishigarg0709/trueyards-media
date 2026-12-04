@@ -1,0 +1,22 @@
+{
+ "op": "threads_comments",
+ "ran_at": "2026-12-04T10:22:15.523457Z",
+ "result": {
+  "username": "trueyards.in",
+  "comments": [
+   {
+    "id": "18126200540319487",
+    "is_reply_owned_by_me": false,
+    "text": "Interesting bit of history. Today a project like that would need an environmental clearance under the CRZ and wetland rules, and the East Kolkata Wetlands are a Ramsar site precisely because of that kind of loss. Do you think Kolkata's newer Sector V extensions respect that buffer?",
+    "timestamp": "2026-12-04T09:45:57+0000",
+    "username": "eauctionhunt",
+    "replied_to": {
+     "id": "18061612994656299"
+    },
+    "post_id": "18061612994656299",
+    "post_text": "Thousands of people commute to Sector V every day and walk on river mud. In 1962 a pipeline pumped Hooghly silt into a s",
+    "permalink": "https://www.threads.com/@trueyards.in/post/DghUGNQyHMy"
+   }
+  ]
+ }
+}
