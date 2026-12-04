@@ -1,0 +1,29 @@
+{
+ "hook_0_2s": 6,
+ "hook_note": "Intriguing historical premise about an IT hub's origins.",
+ "text_readable": 6,
+ "text_note": "Captions are large, bold, and contrast well with the background.",
+ "pacing": 5,
+ "pacing_note": "Steady documentary pace, though slightly slow for short-form.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "Voiceover sounds synthetic; some images are marked as reconstructions.",
+ "payoff_clear": 6,
+ "reason_to_follow": 6,
+ "follow_note": "Clear CTA mentioning the specific real estate niche.",
+ "facts_to_check": [
+  "Salt Lake Kolkata history and timeline",
+  "Involvement of Yugoslav engineers",
+  "Naming of Bidhannagar after Bidhan Chandra Roy"
+ ],
+ "biggest_problem": "The pacing is somewhat slow and the synthetic voiceover lacks dynamic inflection.",
+ "fixes": [
+  "Increase the speed of the voiceover slightly for better retention.",
+  "Add more dynamic transitions between historical and modern visuals.",
+  "Shorten the pause before the final CTA."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-hidden-maps-4/reel.mp4",
+ "_ran_at": "2026-12-04T07:15Z"
+}
