@@ -1,87 +1,102 @@
-# 2026-12-04 midday: India's Hidden Maps #4
+NEWS
 
-> BATCH CHECK (nightly planner, 3 Dec 22:36 IST): prep-2026-12-04 (14 images, gemini-3-pro-image) and the photo fetch (fetch/2026-12-04.txt, 5 Unsplash photos) were NOT yet confirmed after about 6 minutes: the cloud-media and fetch-images runs for commit 0557f44 were still in progress (checkouts take 10 minutes or more, LIVE_STATUS 3 Dec 12:15). Gemini balance was LOW but funded (about INR 9,209, ops/BALANCES.md 21:30). Daytime run: first look for batches/pending/prep-2026-12-04*.json or batches/done, library/media/2026-12-04-<slot>-*.png and library/stock/d1204*; if the images are missing, generate them the normal way from the prompts in the jobs/prep-2026-12-04.json commit (git show 0557f44:jobs/prep-2026-12-04.json); if Gemini refuses (402), do not fall back silently (D5): say so in the Activity row and build from the real photos, stock cutaways and code-made graphics.
+# 2026-12-04 midday reel: RBI hikes the repo rate to 6%, what it does to your home loan EMI
 
-Planned by the nightly planner (3 Dec 2026, about 22:25 IST). Publish 13:30 IST. Faceless reel.
+- Written by the news desk, 2026-12-04 08:41 IST run (story scored after the 10:00 IST RBI announcement). Score 15 of 15 (money 3, fresh 3, India/NCR 3, explain 3, verify 3).
+- Displaced the nightly plan India's Hidden Maps #4 (Kolkata Salt Lake): plans/2026-12-04/midday/displaced-plan.md. Its images 2026-12-04-midday-1..4 and the d1204 stock photos stay in library; topic is back at the top of queue/reel-topics.md for the next nightly prep. The "Next: Kolkata" promise on Hidden Maps #3 is honoured by the next slot that reuses it.
+- Publish: as soon as built, ideally by 13:30 IST. Faceless reel, normal main-grid reel (D54), never trial.
+- Quick takes already queued on Threads and X (social/requests/2026-12-04-news-rbi-repo-6pc-*.json), so the reel cross-posts to Threads and X go out as normal video posts with different text, not a repeat of the quick take.
+- Story type: news explained ("what changed + what it costs you", NEWS_DESK hook archetype). Pillar: money. India, national, hits every NCR borrower.
+- Look: **E Blueprint** (ink blue #0C2340, white line work, cyan #4FD1FF; best for money breakdowns). Not used in the last 2 reels (4 Dec morning T; the evening is A Newsroom Red, so the news reel must not use A). Hook exception (editing rule 15): frame 0 to 2 s in bright clear daylight, YAVG at least 90; the blueprint grade starts from shot 3.
+- Voice: **Tara** (P7vsEyTOpZ6YUTulin8m, eleven_v3; India money story; morning and evening are the Rishi avatar). About 95% English.
+- Music: minimal electronic, clean pulse, about 96 BPM, steady beat, light.
+- Hero shot type: render (house model on a coin stack with a rising arrow, bright daylight).
+- Send test: anyone with a floating-rate home loan; anyone about to take one.
+- Tell-a-friend fact: on a ₹50 lakh, 20-year loan, a 0.5% rise is about ₹1,570 more EMI every month, or about 26 extra EMIs if the bank keeps the EMI the same and stretches the tenure (our maths, at an example 8% going to 8.5%; lands at about 55%).
+- Names: no bank or builder named. No advice: no "switch your loan", no "prepay", no "fix your rate". Present both paths (higher EMI or longer tenure) as what banks do, and close with the pick-a-side question.
+- Rules: no AI mention anywhere (D98, D100); use "Illustration" in fine print; rupees in Indian style (rule 18); no em dashes.
 
-- Series and episode: **India's Hidden Maps #4** (3 Dec Hussain Sagar Buddha was #3)
-- Topic: Salt Lake (Bidhannagar), Kolkata: a town made by pumping Hooghly river silt into a salt marsh, from 1962. Promised on the #3 follow card ("Next: the Kolkata town that was a salt marsh"); queue item ranked 1 Dec.
-- Story type: history with an anomaly (a city made from river mud; the "salt lakes" in its name are gone). X19 mark: **X19 shares**.
-- Look: **D Archive Sepia** (warm black, paper cream text, oxblood #8C2F2B stamps; series red #FF4B3E on captions and stamps; not used in the last 2 reels: 3 Dec evening E Blueprint, 4 Dec morning T). Frame 0 must still be bright: use the high-key sepia slurry shot, YAVG at least 90.
-- Voice: **Jessa** (yj30vwTGJxSHezdAGsv9, eleven_v3; 3 Dec midday was Tara). 100% English.
-- Cover series key: **maps**
-- Send-test answer ("tell a friend" fact): Salt Lake in Kolkata was a marsh of salt lakes and fish ponds; from 16 April 1962 a pipeline pumped silt from the Hooghly into it, and the land it made is now Sector V, eastern India's big IT hub.
-- Why its theme differs from the last 6 reels: the last 6 were OC vs possession letter, Connaught Place, Delhi's 4-floor limit, the MahaRERA QR code, Hussain Sagar's sunken Buddha and rooftop water tanks; this is land made from nothing (reclamation), which none of them covered (Mumbai's seven islands was 1 Dec, more than 6 reels ago, and was sea walls, not pumped silt).
-- Next on the follow card (not voiced): "Next: the Chennai beach the sea did not make" (Hidden Maps #5, queue item Marina Beach, ranked 2 Dec).
-- Opening shot type: render (archive-look pipeline pouring river mud into a marsh).
+## Verified facts (each from at least 2 reputable sources)
+1. On Friday 4 Dec 2026 the RBI MPC raised the policy repo rate by 50 basis points to 6% from 5.5% (Business Standard 10:04 IST; Upstox live 10:06 IST; Business Upturn 10:07 IST; Forbes India live headline; India TV live headline).
+2. The decision was unanimous (Business Standard). Stance kept at "calibrated tightening" (Business Standard; Upstox; Business Upturn).
+3. It is the second hike in a row: on 7 Oct 2026 the MPC raised the repo rate by 25 bps to 5.5% from 5.25% (Business Standard 7 Oct and 4 Dec preview; Business Upturn).
+4. October CPI inflation was 6.09%, above the RBI's 6% upper tolerance limit, first breach in two years (Business Standard 4 Dec preview; Deccan Herald 30 Nov).
+5. Floating-rate retail loans from banks, including home loans, have been linked to an external benchmark since 1 Oct 2019, most often the repo rate, so a repo change reaches them at the next reset (RBI circular 4 Sep 2019 on external benchmark linked lending; Business Upturn 4 Dec).
+6. EMI maths (our own calculation, standard EMI formula; label "illustrative"): ₹50 lakh, 240 months. At 8.0%: ₹41,822. At 8.5%: ₹43,391. Difference ₹1,569 a month. Same EMI kept at ₹41,822 with 8.5%: about 266 months, so about 26 more EMIs and about ₹10.8 lakh more paid in total. Upstox's 3 Dec piece reached the same "26 EMIs, ₹10.8 lakh" figure, which cross-checks the maths.
+Not verified, do not use: FY27 CPI projection, the 7.5% GDP figure (one source only), SDF/MSF corridor (one source states it, one derives it), any bank's actual new rate, any date banks will pass it on, the Governor's exact quotes.
 
-## Hooks (5 options, D89)
+## Sources
+- Business Standard, 4 Dec 2026 10:04 IST, "RBI hikes repo rate by 50 bps to 6%; retains calibrated tightening stance": https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html
+- Upstox live, 4 Dec 2026 10:06 IST: https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/
+- Business Upturn, 4 Dec 2026 10:07 IST: https://businessupturn.com/finance/economy/rbi-hikes-repo-rate-by-50-bps-to-6-00-and-keeps-calibrated-tightening-stance-raises-fy27-gdp-forecast-to-7-5/
+- Forbes India live: https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352
+- Business Standard preview, 4 Dec 2026 07:15 IST (October hike, CPI 6.09%): https://www.business-standard.com/finance/news/rbi-mpc-meeting-december-2026-when-where-to-watch-repo-rate-hike-decision-126120300144_1.html
+- Upstox, 3 Dec 2026 (EMI cross-check): https://upstox.com/news/personal-finance/latest-updates/will-rbi-hike-repo-rate-by-25-or-50-bps-a-50-bps-rise-could-add-26-em-is-and-10-8-lakh-to-a-50-lakh-home-loan/article-204421/
+- Builder at run time: re-check the Business Standard story for any update (for example corridor rates or CPI projection) before adding anything; add nothing that is single-source.
+
+## Hooks (5 options)
 | # | Hook (frame 0) | Words | Surprise | Stakes | Truth | Total |
 |---|---|---|---|---|---|---|
-| 1 | **This IT hub was pumped out of a river.** | 8 | 9 | 6 | 9 | **24 (CHOSEN)** |
-| 2 | Kolkata's Salt Lake has no salt lake left. | 8 | 9 | 5 | 8 | 22 |
-| 3 | In 1962, a pipe started building a city. | 8 | 8 | 5 | 9 | 22 |
-| 4 | This city was a lake 60 years ago. | 8 | 7 | 5 | 8 | 20 |
-| 5 | Thousands of offices stand on river mud. | 7 | 7 | 6 | 7 | 20 |
-Chosen: #1, impossible-sounding and proved by the 16 April 1962 pipeline from the Hooghly. Frame 0 number in series red: "1962".
+| 1 | **Your home loan EMI is about to rise. Again.** | 9 | 7 | 10 | 9 | **26 (CHOSEN)** |
+| 2 | RBI just made your home more expensive. | 7 | 7 | 9 | 7 | 23 |
+| 3 | ₹1,570 more. Every month. Here's why. | 6 | 8 | 9 | 7 | 24 |
+| 4 | 6%: the number that just changed your EMI. | 8 | 7 | 9 | 8 | 24 |
+| 5 | Two hikes in two months. Your loan felt both. | 9 | 6 | 8 | 8 | 22 |
+Chosen #1; frame 0 number in cyan: "6%".
 
-## Sources (each fact has at least 2)
-- The area was salt lakes, marsh and fish ponds east of Kolkata, part of the eastern wetlands: Wikipedia "Bidhannagar", https://en.wikipedia.org/wiki/Bidhannagar ; ORF, Snehashish Mitra, https://www.orfonline.org/expert-speak/refugee-resettlement-and-futuristic-planning-lessons-from-saltlake-township ; The Telegraph (mirror), https://obeta.ttef.in/culture/the-lost-lakes-the-city-found-a-recount-of-stories-of-salt-lakes-birth-62-years-ago/cid/2013212
-- 16 April 1962: Chief Minister Bidhan Chandra Roy switched on the delivery pipeline from the Hooghly; landfill inaugurated that day: Wikipedia; The Telegraph. Silt from the Hooghly used 1961 to 1967: ORF. Sector I reclaimed 1965, Sectors II and III by 1969: Wikipedia.
-- Purpose: relieve pressure on Kolkata after refugees from East Pakistan: Wikipedia; ORF.
-- Yugoslav role: the dredging and reclamation tender went to Ivan Milutinovic Invest Import of Yugoslavia (ORF); master planner and chief architect Dobrivoje Toskovic (Wikipedia). Script says only "Yugoslav engineers", no personal names.
-- Roy died 1 July 1962 (Wikipedia; National Doctors' Day on 1 July marks his birth and death anniversary, PIB). Renamed Bidhannagar by a Calcutta Gazette circular of 5 April 1973 (Wikipedia; ORF names it after Roy).
-- Sector V is the largest IT hub in eastern India (Wikipedia; ORF on the township's growth). Do not quote a company count or population (sources conflict).
-- East Kolkata Wetlands next door are a Ramsar wetland of international importance: EKWMA, https://ekwma.wb.gov.in/history_chronology ; Wikipedia.
+## Voiceover script (Tara, about 135 words, about 50 s)
+Your home loan EMI is about to rise. [short pause] Again.
+This morning, the RBI raised the repo rate by half a percent... to 6%.
+That's the second hike in a row. In October, it went from 5.25 to 5.5.
+Why does that reach you? Most floating home loans from banks are linked to the repo rate.
+So when it rises... your rate rises too, at your next reset.
+Take a 50 lakh loan, for 20 years, at 8%. EMI: about 41,800 rupees.
+At 8.5%... about 43,400. That's roughly 1,600 more. Every month.
+Or the bank keeps your EMI the same... and quietly adds about 26 more EMIs at the end.
+And why did the RBI do it? Inflation crossed 6% in October... above its comfort limit.
+So if your rate goes up... would you rather pay a bigger EMI, or a longer loan?
 
-On-screen source line: "Sources: ORF; The Telegraph; Govt of West Bengal (EKWMA)"
-
-## Voiceover script (107 words, about 43 s; speed the take 1.03 to 1.08x to land 40 to 47 s)
-1. This IT hub was pumped out of a river. (9)
-2. Salt Lake, Kolkata. (3)
-3. About seventy years ago, this was a marsh of salt lakes and fish ponds. (14)
-4. Kolkata was packed with refugees from East Pakistan. It needed land. (11)
-5. So on 16 April 1962, Chief Minister Bidhan Chandra Roy switched on a pipeline. (14)
-6. It carried silt dredged from the Hooghly, straight into the marsh. (11)
-7. Yugoslav engineers filled it and planned the town. (8)
-8. Roy died that July. The town was later named after him: Bidhannagar. (12)
-9. The salt lakes in its name? Gone. (7)
-10. Send this to the friend who works in Sector Five. (10)
-11. Follow TrueYards for more such content about real estate. (9)
-(Line 9 tail, on screen only, not voiced: "Next door, the East Kolkata Wetlands still survive.")
-Reveal (river silt pumped in) lands at lines 5 to 6, about 45 to 55% in.
+On-screen cards: "EMI ↑ AGAIN" with "6%" slam (frame 0) / kicker "RBI · 4 DEC 2026" / "Repo: 5.5% → 6%" (counter rolls) / "Hike #2 in a row" (Oct: 5.25 → 5.5) / "Floating home loan → linked to repo" (line diagram) / "Next reset" / "₹50 lakh · 20 yrs · 8%" / "EMI ₹41,822" / "8.5% → ₹43,391" / "+₹1,569 / month" (cyan) / "Or: +26 EMIs" (calendar pages flip) / "CPI Oct: 6.09% > 6% limit" / end question card.
+Fine print: "RBI MPC decision, 4 Dec 2026, as reported by Business Standard, Upstox, Business Upturn. EMI figures are illustrative, our calculation at an example rate with full pass-through; your bank's rate and reset date may differ. Illustration. Education only, not financial advice."
 
 ## Caption draft (Instagram)
-India's Hidden Maps #4: This IT hub was pumped out of a river.
+Your home loan EMI is about to rise again. On 4 Dec 2026 the RBI raised the repo rate by 50 bps to 6%, its second hike in a row (5.25% to 5.5% in October).
 
-Salt Lake in Kolkata was once a marsh of salt lakes and fish ponds. To make room for a crowded city full of refugees from East Pakistan, Chief Minister Bidhan Chandra Roy switched on a pipeline on 16 April 1962 that pumped silt from the Hooghly into the marsh. Yugoslav engineers filled it and planned the town. Roy died that July, and the town now carries his name: Bidhannagar. Its Sector V is eastern India's biggest IT hub. The salt lakes are gone; the East Kolkata Wetlands next door still survive.
+Most floating-rate home loans from banks are linked to the repo rate, so the change reaches your loan at its next reset.
 
-Send this to the friend who works in Sector Five.
-Follow TrueYards for more such content about real estate. Next Hidden Maps: the Chennai beach the sea did not make.
+Illustration: ₹50 lakh for 20 years at 8% has an EMI of about ₹41,822. At 8.5% it is about ₹43,391, roughly ₹1,570 more a month. If the bank keeps the EMI the same and stretches the tenure instead, that is about 26 extra EMIs.
 
-Sources: ORF (Snehashish Mitra); The Telegraph; Wikipedia, Bidhannagar; Govt of West Bengal, EKWMA.
-#kolkata #saltlake #bidhannagar #hiddenmaps #trueyards
+Why now: October inflation was 6.09%, above the RBI's 6% upper limit.
 
-## Images (batch prep-2026-12-04)
-2026-12-04-midday-1, 2026-12-04-midday-2, 2026-12-04-midday-3, 2026-12-04-midday-4
+Bigger EMI or longer loan: which would you pick?
 
-## Shot list (full frame 1080x1920)
-Archive-look renders are generic scenes (no named building, no real person); the real present day comes from real photos. Neutral tag where needed: "Reconstruction".
-| # | Line | Visual | Source | Crop or move |
+Send this to anyone paying a home loan.
+Follow TrueYards for real estate news, explained the same day.
+
+Sources: Business Standard, Upstox, Business Upturn (4 Dec 2026). EMI figures are our illustration with full pass-through. Education only, not financial advice.
+#RBI #RepoRate #HomeLoan #EMI #RealEstateNews #TrueYards
+
+YouTube title: "RBI hikes repo rate to 6%: what it does to your home loan EMI (4 Dec 2026)"
+Other platforms: write their own text per PLATFORM_VOICE.md (claim ledger: claim = repo up 50 bps to 6%, second hike; proof = Business Standard 4 Dec; caveat = pass-through and reset dates vary by bank).
+
+## Shot list (about 50 s)
+| # | Time | Shot | Source | Move |
 |---|---|---|---|---|
-| 1 | 1 | Pipeline pouring grey river slurry into a bright marsh; hook big, "1962" in red | new midday-1 | crop A (pipe mouth and slurry fan), fast push-in |
-| 2 | 2 | Real Kolkata skyline today, "SALT LAKE, KOLKATA" map label stamps in | stock d1204md-kolkata-pano | full frame, slow pan |
-| 3 | 3 | Marsh with shallow salt lakes and bamboo fish-pond fences | new midday-3 | crop A wide, slow pull-out |
-| 4 | 3 end | Same marsh, close on water and reeds | new midday-3 | crop B, drift |
-| 5 | 4 | Animated map: Kolkata with the marsh to the east shaded (code-made, OSM base) | graphic | zoom from city to marsh |
-| 6 | 5 | "16 APRIL 1962" date slam over the pipeline, wider | new midday-1 | crop B (pipeline across the marsh), drift left |
-| 7 | 6 | Dredger on a wide brown river | new midday-2 | crop A, push-in |
-| 8 | 6 end | Real Hooghly river with bridge, map line drawn from river to marsh | stock d1204md-hooghly | full frame, line draws on |
-| 9 | 7 | Drafting table with a grid town plan of sectors laid over a marsh map | new midday-4 | crop A, slow push |
-| 10 | 8 | Same drafting table close on the plan, "BIDHANNAGAR · 1973" stamp | new midday-4 | crop B |
-| 11 | 9 | Real Kolkata skyline from a rooftop, map label "salt lakes: gone" | stock d1204md-kolkata-roof | push-in |
-| 12 | 10 | Send line over the skyline | stock d1204md-kolkata-pano | crop on towers |
-| 13 | 11 | Follow card: "Every afternoon · 1:30 pm", "Next: the Chennai beach the sea did not make" | reels/_outro | loop to frame 0 |
+| 1 | 0 to 2.5 | HOOK: bright daylight, small house model on a tall coin stack, crisp; "EMI ↑ AGAIN", "6%" slams in cyan | new 2026-12-04-midday-6 (Pro, hero) | crop A, push-in 4% |
+| 2 | 2.5 to 5 | Real photo: RBI headquarters, Mumbai, daylight; kicker "RBI · 4 DEC 2026" | Wikimedia Commons (fetch at build, credit in fine print) | slow push |
+| 3 | 5 to 9 | Blueprint staircase, two steps rising; "5.25 → 5.5 → 6%" counter | new 2026-12-04-midday-7 | crop A, tilt up |
+| 4 | 9 to 14 | Blueprint line diagram: loan line connected to a "repo" dial; "linked to repo" | 2026-12-04-midday-7 crop B with drawn line work | push-in |
+| 5 | 14 to 18 | Home loan papers, calculator, pen on a desk, cyan lamp light; "₹50 lakh · 20 yrs · 8%" | new 2026-12-04-midday-8 | crop A wide |
+| 6 | 18 to 25 | Same desk, close on calculator; EMI ₹41,822 → ₹43,391, "+₹1,569 / month" | 2026-12-04-midday-8 crop B | push-in, counter |
+| 7 | 25 to 31 | Wall calendar pages fanning; "Or: +26 EMIs" (tell-a-friend fact) | new 2026-12-04-midday-9 | crop A, pages flip overlay |
+| 8 | 31 to 36 | Coin stacks rising like building floors, blueprint grade | new 2026-12-04-midday-10 | crop A, tilt up |
+| 9 | 36 to 42 | Supermarket price-tag style render (vegetables in a basket) for inflation; "CPI Oct: 6.09% > 6%" | library reuse if a fitting vegetables/market image exists, else 2026-12-04-midday-10 crop B | push-in |
+| 10 | 42 to 50 | Hero image wide again; question card "Bigger EMI or longer loan?"; loops to frame 0 | 2026-12-04-midday-6 crop B | pull-out |
 
-Stock video (optional, D94, 1 to 3 s): a river dredger or muddy river water, via stock-search (request stock/requests/2026-12-04-midday.json, query "dredger river"); log the page URL and licence. Not verified tonight.
-Fetch list: fetch/2026-12-04.txt (d1204md-kolkata-pano, Debashis RC Biswas; d1204md-kolkata-roof, Amlan Saha Kundu; d1204md-hooghly, Sourasish Karmakar; all Unsplash licence).
+## Images ordered (job jobs/2026-12-04-midday-news.json, "now": true so they are not batched; results in library/media)
+- 2026-12-04-midday-6 (hero, Pro): bright daylight house model on coin stack.
+- 2026-12-04-midday-7: blueprint staircase with rising steps.
+- 2026-12-04-midday-8: home loan papers and calculator on a desk.
+- 2026-12-04-midday-9: wall calendar pages fanning.
+- 2026-12-04-midday-10: coin stacks rising like building floors.
+Real photo to fetch at build: RBI headquarters Mumbai (Wikimedia Commons, check the licence, credit).
