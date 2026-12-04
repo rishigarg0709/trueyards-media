@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04 03:13",
+ "checked_at": "2026-12-04 07:27",
  "checks": [
   {
    "id": "gemini",
@@ -21,21 +21,22 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 13386,
+   "left": 13353,
    "burn_per_day": 833,
-   "runway_days": 16.1,
-   "detail": "About INR 13386 left, spending about INR 833 a day"
+   "runway_days": 16.0,
+   "detail": "About INR 13353 left, spending about INR 833 a day"
   },
   {
    "id": "whatsapp",
-   "name": "whatsapp",
-   "status": "check",
-   "left": null,
-   "burn_per_day": null,
-   "runway_days": null,
-   "detail": "check failed: TimeoutError",
-   "action": "",
-   "link": ""
+   "name": "WhatsApp wallet (autopilot, broadcasts, alerts)",
+   "unit": "INR",
+   "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
+   "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
+   "status": "ok",
+   "left": 11526,
+   "burn_per_day": 550,
+   "runway_days": 21.0,
+   "detail": "About INR 11526 left at INR 550 a day"
   },
   {
    "id": "elevenlabs",
@@ -44,10 +45,10 @@
    "link": "https://elevenlabs.io/app/subscription",
    "action": "Buy extra credits or upgrade the ElevenLabs plan, or wait for the monthly reset",
    "status": "ok",
-   "left": 32917,
+   "left": 32381,
    "burn_per_day": 5000,
-   "runway_days": 6.6,
-   "detail": "32,917 credits left, resets 2026-12-16 11:59 IST"
+   "runway_days": 6.5,
+   "detail": "32,381 credits left, resets 2026-12-16 11:59 IST"
   },
   {
    "id": "apify",
@@ -67,11 +68,11 @@
    "unit": "neurons per day",
    "link": "https://dash.cloudflare.com",
    "action": "Nothing to pay: it resets at 05:30 IST. Upgrade to Workers Paid only if the backup is needed every day",
-   "status": "out",
+   "status": "ok",
    "left": null,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "Today's free allowance is used up; resets 05:30 IST"
+   "detail": "Free allowance available"
   }
  ],
  "alerted": {}
