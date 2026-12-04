@@ -41,7 +41,7 @@ def clip(name, dur, src):
 
 def face(name, dur, off):
     n = round(dur * FPS)
-    run(f"ffmpeg -y -loglevel error -ss {off} -i {FACE} -an -vf \"scale={W}:{H},fps={FPS},tpad=stop_mode=clone:stop_duration=1,format=yuv420p\" -frames:v {n} {ENC} seg/{name}.mp4"); return f"seg/{name}.mp4"
+    run(f"ffmpeg -y -loglevel error -ss {off} -i {FACE} -an -vf \"scale={W}:{H},fps={FPS},tpad=stop_mode=clone:stop_duration=1,zoompan=z='1+0.0016*on':x='iw/2-(iw/zoom/2)':y='ih*0.4-(ih*0.4/zoom)':d=1:s={W}x{H}:fps={FPS},format=yuv420p\" -frames:v {n} {ENC} seg/{name}.mp4"); return f"seg/{name}.mp4"
 
 def split(name, dur, off, top_img=None, top_clip=None, focus=(0.5, 0.5), z0=1.0, z1=1.06):
     n = round(dur * FPS); FACE = FACESRC.get(name, "face.mp4")
