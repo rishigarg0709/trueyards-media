@@ -1,6 +1,4 @@
-2026-12-04 04:58 UTC
-2026-12-04-midday-6 [image]: image ok
-2026-12-04-midday-7 [image]: image ok
-2026-12-04-midday-8 [image]: image ok
-2026-12-04-midday-9 [image]: image ok
-2026-12-04-midday-10 [image]: image ok
+2026-12-04 06:32 UTC
+fit-gate-k2-000 [image]: image ok
+fit-gate-k2-192 [image]: image ok
+fit-gate-k2-384 [image]: image ok
