@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-04-evening-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-why-india-17/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-why-india-17/cover-ig.jpg",
+  "caption": "Why India Looks Like This #17: Two tolls within 60 km? One shouldn't exist.\nHighway tolls pay back the cost of building the road, and the national highway fee rules space plazas about 60 km apart. Closer is allowed only for reasons like land, traffic or location. In March 2022 the transport minister told the Lok Sabha there would be only one plaza within 60 km, and any second one would be shut within three months. And if you live within 20 km of a plaza, you can apply for a local concession with address proof.\nSend this to the friend who drives through a toll every day.\nFollow TrueYards for more such content about real estate. Next on Why India Looks Like This: why every Indian window wears a concrete cap.\nSources: NH Fee Rules 2008; Lok Sabha, 22 Mar 2022 (Business Today, Deccan Herald, Swarajya).\n#tollplaza #highways #nationalhighway #whyindialookslikethis #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-04-evening-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-why-india-17/reel.mp4",
+  "description": "Why India Looks Like This #17: why are highway toll plazas spaced so far apart?\nThere is a number behind it. Tolls on national highways exist to recover what it cost to build the road, and the National Highways Fee Rules of 2008 put plazas roughly 60 km apart. A closer plaza is allowed only for specific reasons such as land, traffic congestion or location.\nIn March 2022, the Union transport minister told the Lok Sabha that there would be only one plaza in a 60 km stretch, and any second one would be shut within three months.\nOne more thing many families don't know: people who live within 20 km of a plaza can apply, with address proof, for a local concession.\nWho in your family drives through a toll every day? Share this with them.\nSources: NH Fee Rules 2008; Lok Sabha reply, 22 Mar 2022 (Business Today, Deccan Herald, Swarajya)."
+ },
+ "social/requests/2026-12-04-evening-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-why-india-17/reel-yt.mp4",
+  "title": "Two tolls within 60 km? One shouldn't exist | Why India Looks Like This #17",
+  "description": "Why India Looks Like This #17: the 60 km rule behind highway toll plazas.\n\nNational highway tolls recover the cost of building the road. Under the National Highways Fee (Determination of Rates and Collection) Rules 2008, toll plazas are meant to sit about 60 km apart; a closer plaza is allowed only for reasons such as land, traffic congestion or location. On 22 March 2022, replying in the Lok Sabha, the Union road transport minister said there would be only one toll plaza within 60 km and that any second plaza would be closed within three months. Residents living within 20 km of a plaza can apply for a local concession with address proof.\n\nFollow TrueYards for more such content about real estate. Next on Why India Looks Like This: why every Indian window wears a concrete cap.\n\nProperty and cities explained in simple words: https://trueyards.in\nSources: Business Today (22 Mar 2022), Deccan Herald, Swarajya (24 Mar 2022), The Quint fact check (2 Aug 2024).",
+  "tags": [
+   "toll plaza",
+   "national highway",
+   "60 km rule",
+   "why india looks like this",
+   "indian roads"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-why-india-17/cover-ig.jpg"
+ },
+ "social/requests/2026-12-04-evening-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-why-india-17/reel.mp4",
+  "text": "Ever noticed highway toll plazas sit far apart? That's a rule, not luck: the national highway fee rules put them about 60 km apart, and in 2022 the minister told Parliament a second plaza within 60 km would be shut. Also: live within 20 km of one? You can apply for a local concession. Did you know that? #highways"
+ },
+ "social/requests/2026-12-04-evening-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-why-india-17/reel-x.mp4",
+  "text": "Two tolls within 60 km? One shouldn't exist. India's NH fee rules space plazas about 60 km apart, and in March 2022 the transport minister told the Lok Sabha a second one would be shut in three months. Why India Looks Like This #17"
+ },
+ "social/requests/2026-12-04-evening-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-why-india-17/reel.mp4",
+  "title": "Why India Looks Like This #17: the 60 km rule behind toll plazas",
+  "text": "Why India Looks Like This #17: the 60 km rule behind highway toll plazas.\nNational highway tolls recover construction cost, and the NH Fee Rules 2008 space plazas about 60 km apart, with closer plazas allowed only for land, traffic or location reasons. In March 2022 the transport minister told the Lok Sabha a second plaza within 60 km would be shut within three months.\nWhy it matters: road access and daily toll cost shape how people value homes and offices along new highway corridors, and residents within 20 km can apply for a local concession.\nSources: NH Fee Rules 2008; Lok Sabha, 22 Mar 2022 (Business Today, Deccan Herald).\nDoes a toll on your daily route change where you would buy?"
+ }
+}

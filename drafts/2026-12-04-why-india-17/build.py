@@ -57,7 +57,7 @@ def d(k): return round(S[k][3] - S[k][2], 3)
 segs = [
     split("A", d("A"), FACEPLAN["A"], top_img="img/1.jpg", focus=(0.5, 0.42), z0=1.0, z1=1.12),
     clip("B", d("B"), "gfx/aer.mp4"),
-    vis("C", d("C"), "img/stock.jpg", focus=(0.45, 1.0), z0=1.25, z1=1.35),
+    vis("C", d("C"), "img/stock.jpg", focus=(0.45, 1.0), z0=1.0, z1=1.08, zoom=1.75),
     face("D", d("D"), FACEPLAN["D"]),
     clip("E", d("E"), "gfx/dist.mp4"),
     clip("F", d("F"), "gfx/tags.mp4"),
@@ -185,11 +185,11 @@ def hook():
                 cx += ww + dr.textlength(" ", font=f)
             y += 112
         p = f"ov/{name}.png"; im.save(p); OV.append((p, a, b))
-    card("h1", 0, S["A"][3], [("Two tolls", []), ("within 60 km?", ["60", "km?"]), ("One shouldn't exist.", [])], y=170)
+    card("h1", 0, S["A"][3], [("Two tolls", []), ("within 60 km?", ["60", "km?"]), ("One shouldn't exist.", [])], y=240)
 hook()
 label("WHY INDIA LOOKS LIKE THIS  #17", (60, 60), "tag", 0, S["A"][3], fnt=ImageFont.truetype(PM, 36), fill=INK, bg=YEL + (255,))
 label("Source: NH Fee Rules 2008 (Swarajya, Deccan Herald)", (0, 1760), "src1", S["E"][2], S["F"][3], size=26, center=True)
-label("Lok Sabha, 22 Mar 2022 (Business Today, Deccan Herald)", (0, 1700), "src2", S["G"][2], S["H"][3], size=26, center=True)
+label("Lok Sabha, 22 Mar 2022 (Business Today, Deccan Herald)", (0, 1790), "src2", S["G"][2], S["H"][3], size=26, center=True)
 label("Source: NH Fee Rules 2008; ministry FAQ (Deccan Herald, The Quint)", (0, 1760), "src3", S["I"][2], S["J"][3], size=24, center=True)
 OV.sort(key=lambda o: (0 if "/miss" in o[0] else 1, o[1]))
 inputs = " ".join(f"-i {p}" for p, _, _ in OV)
