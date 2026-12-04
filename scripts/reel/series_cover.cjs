@@ -43,7 +43,7 @@ mark{white-space:nowrap;background:${C.color};color:${C.ink};padding:0 .14em .02
 <div class="top"><img src="file://${R}/library/brand/trueyards-icon.png"><span>True<b>Yards</b></span></div>
 <div class="tag"><div class="n">${C.name}</div><div class="e">#${S.ep}</div></div>
 <h1>${S.title}</h1>
-<div class="foot"><div class="bar"></div><div class="tx">${C.slot}</div></div>
+<div class="foot"><div class="bar"></div><div class="tx">${S.slot || C.slot}</div></div>
 </body></html>`;
   const tmp = path.join(os.tmpdir(), 'scover_' + Date.now() + '.html'); fs.writeFileSync(tmp, html);
   const b = await chromium.launch({ args: ['--allow-file-access-from-files'] });
