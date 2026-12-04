@@ -1,0 +1,8 @@
+{
+ "op": "ig_delete",
+ "ran_at": "2026-12-04T09:06:15.726294Z",
+ "result": {
+  "success": true,
+  "deleted_id": "18492235588119342"
+ }
+}
