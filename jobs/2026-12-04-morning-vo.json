@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-04-morning-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Your builder can't sell you that parking slot. Ever noticed some flats in a society have no parking at all? In 2010, the Supreme Court said open and stilt parking is a common area. It belongs to all residents. So the builder can't sell it as your slot. Under RERA, only a garage, with a roof and three walls, can be sold. So before you pay, check one line in your agreement. Does it name a covered slot, with a number? Or just open parking, with its own price? Ask what you are buying. Send this to the friend whose builder just quoted a parking price. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-04-morning-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Your builder can't sell you that parking slot. Ever noticed some flats in a society have no parking at all? In 2010, the Supreme Court said open and stilt parking is a common area. It belongs to all residents. So the builder can't sell it as your slot. Under RERA, only a garage, with a roof and three walls, can be sold. So before you pay, check one line in your agreement. Does it name a covered slot, with a number? Or just open parking, with its own price? Ask what you are buying. Send this to the friend whose builder just quoted a parking price. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ }
+]
