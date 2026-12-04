@@ -1,0 +1,27 @@
+{
+ "hook_0_2s": 6,
+ "hook_note": "Direct hook, but visually static.",
+ "text_readable": 7,
+ "text_note": "High contrast, good size.",
+ "pacing": 6,
+ "pacing_note": "Brisk movement through points.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "Avatar used, no major glitches.",
+ "payoff_clear": 6,
+ "reason_to_follow": 6,
+ "follow_note": "Useful checklist provided.",
+ "facts_to_check": [
+  "Haryana MSME subsidy percentages",
+  "RERA registration numbers"
+ ],
+ "biggest_problem": "Transition from education to pitch is slightly abrupt.",
+ "fixes": [
+  "Add smoother transition to pitch",
+  "Add subtle background music"
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-fit-factory-files-1/reel-v4.mp4",
+ "_ran_at": "2026-12-04T20:05Z"
+}
