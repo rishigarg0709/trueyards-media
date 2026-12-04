@@ -1,0 +1,30 @@
+{
+ "hook_0_2s": 8,
+ "hook_note": "Clear, direct question addressing the target audience with a numbered list promise.",
+ "text_readable": 9,
+ "text_note": "Text is large, uses good contrast (white/red on dark backgrounds), and is easy to read on mobile.",
+ "pacing": 8,
+ "pacing_note": "Brisk and engaging. Quick cuts between the presenter and high-quality B-roll/graphics keep the momentum going.",
+ "visual_quality": 8,
+ "looks_generated": true,
+ "generated_note": "The presenter is an AI avatar. While movements are slightly stiff, there are no major glitches, frozen frames, or severe lip-sync issues.",
+ "payoff_clear": 8,
+ "reason_to_follow": 5,
+ "follow_note": "Delivers value through the 5 points, but there is no explicit call to action to follow the account for more content.",
+ "facts_to_check": [
+  "FIT Kalanaur internal road widths (18m, 24m)",
+  "Distance to Bhiwani highway (5 mins) and NH-152D (10 mins)",
+  "Subsidy percentages (25% capital, 7% interest, 60% SGST, 75% stamp duty)",
+  "Plot sizes (400-4000 sq yd)",
+  "RERA registration numbers provided"
+ ],
+ "biggest_problem": "The video lacks a clear reason or call to action to follow the page for more real estate advice, focusing solely on the WhatsApp CTA for the specific project.",
+ "fixes": [
+  "Add a 'Follow for more industrial real estate tips' text overlay near the end.",
+  "Consider a slightly smoother verbal transition between the 5th point and the introduction of the FIT Kalanaur project."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-04-fit-factory-files-1/reel.mp4",
+ "_ran_at": "2026-12-04T15:18Z"
+}
