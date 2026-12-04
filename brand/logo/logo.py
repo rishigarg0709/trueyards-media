@@ -1,6 +1,6 @@
 from PIL import Image, ImageDraw, ImageFont
 GREEN=(95,192,159); INK=(12,10,9)
-def wordmark(h=120):
+def wordmark(h=120,ink=None):
     """TrueYards wordmark: app icon + 'True' (ink) + 'Yards' (green), height h, transparent background."""
     icon=Image.open('/tmp/ty-icon.png').convert('RGBA').resize((h,h),Image.LANCZOS)
     f=ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf',int(h*0.86))
@@ -9,7 +9,7 @@ def wordmark(h=120):
     gap=int(h*0.22); W=h+gap+int(w1+w2)+4
     im=Image.new('RGBA',(W,h),(0,0,0,0)); im.paste(icon,(0,0),icon)
     dd=ImageDraw.Draw(im); y=int(h*0.5)
-    dd.text((h+gap,y),'True',font=f,fill=INK,anchor='lm'); dd.text((h+gap+w1,y),'Yards',font=f,fill=GREEN,anchor='lm')
+    dd.text((h+gap,y),'True',font=f,fill=ink or INK,anchor='lm'); dd.text((h+gap+w1,y),'Yards',font=f,fill=GREEN,anchor='lm')
     return im
 def put_logo(im,h=None,margin=None):
     W,H=im.size; h=h or int(H*0.062); m=margin or int(H*0.035)
@@ -25,6 +25,6 @@ def put_logo_bare(im,h=None,margin=None):
     """Small logo straight on the art (no badge): actual colours, a soft light glow so 'True' stays readable."""
     from PIL import ImageFilter
     W,H=im.size; h=h or int(H*0.05); m=margin or int(H*0.035)
-    wm=wordmark(h)
+    wm=wordmark(h,ink=(255,255,255))
     a=wm.split()[3]; glow=Image.new('RGBA',wm.size,(0,0,0,0)); glow.putalpha(a.filter(ImageFilter.GaussianBlur(h*0.05)).point(lambda v:int(v*0.6)))
     base=im.convert('RGBA'); base.alpha_composite(glow,(m+max(2,h//28),m+max(2,h//28))); base.alpha_composite(wm,(m,m)); return base.convert('RGB')
