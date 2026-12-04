@@ -1,2 +1,5 @@
 2026-12-04 06:45 UTC
 _models [list]: 67 models
+2026-11-30 17:11 UTC
+fit-gate-omni-A2 [omni]: video ok 3547322 bytes usage {"total_tokens": 60091, "total_input_tokens": 1311, "input_tokens_by_modality": [{"modality": "text", "tokens": 211}, {"modality": "image", "tokens": 1100}], "total_cached_tokens": 0, "total_output_to
+fit-gate-omni-B2 [omni]: video ok 3737378 bytes usage {"total_tokens": 60719, "total_input_tokens": 1316, "input_tokens_by_modality": [{"modality": "image", "tokens": 1100}, {"modality": "text", "tokens": 216}], "total_cached_tokens": 0, "total_output_to
