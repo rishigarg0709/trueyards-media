@@ -56,9 +56,9 @@
   "why": "Within about 90 minutes of the site, where FIT's qualified leads and site visits come from (Rohtak, Jind, Hisar, Charkhi Dadri, Bhiwani); Gurugram, Noida, South and West Delhi bring chats but no qualified lead yet."
  },
  "google": {
-  "search_category_inr": 225,
-  "search_brand_inr": 85,
-  "youtube_inr": 450
+  "search_category_inr": 1100,
+  "search_brand_inr": 100,
+  "youtube_inr": 500
  },
- "_google_note": "Rishi 28 Nov (D71, D77): Google share INR 760 a day before GST (about 900 incl GST): YouTube Demand Gen 450, Search 310 (category 225, brand 85). Applied daily by gads/fit-coordination.js inside its hard caps. Google joins the cost per qualified lead rebalance after its first 14 days (D71)."
+ "_google_note": "Rishi 3 and 4 Dec 2026: Google INR 1,700 a day before GST (Search 1,100, Brand 100, YouTube 500) to use the INR 20k Google credit by 12 Dec. gads/fit-coordination.js only raises budgets to these, never cuts them; cuts are by hand or the GoogleOps budget op. Earlier (D71, D77, 28 Nov): INR 760 a day."
 }

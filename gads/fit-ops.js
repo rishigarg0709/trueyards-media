@@ -12,7 +12,8 @@
  *       -30% on "avoid" districts until they produce a qualified lead (then the cut is lifted by itself),
  *        0% everywhere else.
  *     Google ignores these under Maximise conversions / target CPA; the script then only reports.
- *  4. If the plan carries a `google` block with daily budgets, applies them within the hard caps below.
+ *  4. If the plan carries a `google` block with daily budgets, raises budgets up to them within the hard caps
+ *     below. It never lowers a budget (Rishi, 4 Dec 2026).
  *  5. Writes yesterday's numbers per campaign to the Control Room "Google" tab and one Activity row per change.
  *
  * It never enables a paused campaign, never creates or removes ads, and never touches Meta or WhatsApp.
@@ -32,7 +33,7 @@ var CFG = {
   DEFAULT_AVOID: ['Gurugram', 'Noida', 'South Delhi', 'West Delhi'],
   // Budget guard rails (INR a day, before GST). The plan can move money only inside these.
   BUDGET_MIN: 50,
-  BUDGET_MAX: { 'FIT Industry - Google Search': 600, 'FIT Brand - Google Search': 150, 'FIT Industry - YouTube': 500 },
+  BUDGET_MAX: { 'FIT Industry - Google Search': 1200, 'FIT Brand - Google Search': 150, 'FIT Industry - YouTube': 600 },
   QUALIFIED_STAGES: ['sv', 'vd', 'vdi', 'vdn', 'booked', 'won', 'qual'],
   AGENT_ID: 'pf.gads',
   AGENT: 'Paid Search and Video Media Buyer'
@@ -168,7 +169,9 @@ function applyBudgets(camps, g) {
     var cap = CFG.BUDGET_MAX[c.getName()] || CFG.BUDGET_MIN;
     w = Math.max(CFG.BUDGET_MIN, Math.min(cap, Math.round(Number(w))));
     var b = c.getBudget(), cur = b.getAmount();
-    if (Math.abs(cur - w) >= 1) {
+    // Rishi, 4 Dec 2026: the daily plan may raise a budget but never cuts one. Cuts are made by hand or
+    // through the GoogleOps `budget` op only, so a budget Rishi approves is not reset the next morning.
+    if (w - cur >= 1) {
       if (!CFG.DRY_RUN) b.setAmount(w);
       out.push(c.getName() + ': budget INR ' + cur + ' to ' + w + ' a day (plan)');
     }
