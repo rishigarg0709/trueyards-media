@@ -1,5 +1,7 @@
 # 2026-12-05 midday: India's Hidden Maps #5
 
+> BATCH CHECK (nightly planner, 4 Dec 22:35 IST): batches prep-2026-12-05 (5 evening images) and prep-2026-12-05-midday (5 midday images) and the photo fetch (fetch/2026-12-05.txt, 5 Unsplash photos) were NOT yet confirmed after about 13 minutes: cloud-media and fetch-images were still running for commit f7bdd28, with runs for f7f4495 queued behind them. Daytime run: first look for batches/pending/prep-2026-12-05*.json or batches/done, library/media/2026-12-05-<slot>-*.png and library/stock/d1205*; if the images are missing, generate them the normal way from the prompts in jobs/prep-2026-12-05.json and jobs/prep-2026-12-05-midday.json; if Gemini refuses (402), do not fall back silently (D5): say so in the Activity row and build from the real photos, stock cutaways and code-made graphics.
+
 Planned by the nightly planner (4 Dec 2026, about 22:55 IST). Publish 13:30 IST. Faceless reel.
 
 - Series and episode: **India's Hidden Maps #5** (#4 Salt Lake went out on 4 Dec at 14:20 as the red reel, LIVE_STATUS 4 Dec 14:50; log.md does not yet have that line, so the 5 Dec midday task should add it when it logs #5).

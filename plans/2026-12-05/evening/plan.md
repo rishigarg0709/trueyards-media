@@ -1,5 +1,7 @@
 # 2026-12-05 evening: Why India Looks Like This #18
 
+> BATCH CHECK (nightly planner, 4 Dec 22:35 IST): batches prep-2026-12-05 (5 evening images) and prep-2026-12-05-midday (5 midday images) and the photo fetch (fetch/2026-12-05.txt, 5 Unsplash photos) were NOT yet confirmed after about 13 minutes: cloud-media and fetch-images were still running for commit f7bdd28, with runs for f7f4495 queued behind them. Daytime run: first look for batches/pending/prep-2026-12-05*.json or batches/done, library/media/2026-12-05-<slot>-*.png and library/stock/d1205*; if the images are missing, generate them the normal way from the prompts in jobs/prep-2026-12-05.json and jobs/prep-2026-12-05-midday.json; if Gemini refuses (402), do not fall back silently (D5): say so in the Activity row and build from the real photos, stock cutaways and code-made graphics.
+
 Planned by the nightly planner (4 Dec 2026, about 22:45 IST). Publish 18:00 IST. Avatar reel (face). D99 control: pure trivia, no buyer check.
 
 - Series and episode: **Why India Looks Like This #18** (4 Dec toll plazas was #17)
