@@ -1,5 +1,3 @@
-2026-12-05 06:18 UTC
-mr1205-skyline [image]: image ok
-mr1205-runway [image]: image ok
-mr1205-crane [image]: image ok
-mr1205-cut [image]: image ok
+2026-12-05 06:50 UTC
+2026-12-05-midday-vo-1 [voice]: voice ok
+2026-12-05-midday-vo-2 [voice]: voice ok
