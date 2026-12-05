@@ -1,5 +1,7 @@
 # 2026-12-06 midday: India's Hidden Maps #6
 
+> BATCH CHECK (nightly planner, 5 Dec about 23:20 IST): batch prep-2026-12-06 (12 images) and the photo fetch (fetch/2026-12-06.txt, 4 Unsplash photos) were NOT yet confirmed about 5 minutes after the push: cloud-media and fetch-images were still running for commit bfe9d24. Daytime run: first look for batches/pending/prep-2026-12-06.json or batches/done/prep-2026-12-06.json, library/media/2026-12-06-<slot>-*.png and library/stock/d1206*; if the images are missing, generate them the normal way from the prompts in batches/done or git history of jobs/prep-2026-12-06.json; if Gemini refuses (402), do not fall back silently (D5): say so in the Activity row and build from the real photos, stock cutaways and code-made graphics.
+
 Planned by the nightly planner (5 Dec 2026, about 22:55 IST). Publish 13:30 IST. Faceless. Red cover (midday slot, D106).
 
 - Series and episode: **India's Hidden Maps #6** (#5 Marina Beach was 5 Dec)
