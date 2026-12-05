@@ -1,3 +1,2 @@
-2026-12-04 17:39 UTC
-prep-2026-12-05-midday: batch done, 5 saved, missing []
-prep-2026-12-05: batch done, 5 saved, missing []
+2026-12-05 17:24 UTC
+prep-2026-12-06: batch done, 12 saved, missing []
