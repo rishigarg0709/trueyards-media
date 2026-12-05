@@ -1,0 +1,22 @@
+{
+ "op": "activate_adset",
+ "ran_at": "2026-12-05T11:52:18.384380Z",
+ "result": {
+  "ads": [
+   {
+    "success": true,
+    "name": "T13 walkthrough full 96s"
+   },
+   {
+    "success": true,
+    "name": "T14 Factory Files 1: 5 checks"
+   }
+  ],
+  "adset": {
+   "success": true,
+   "name": "FIT T - Founder and walkthrough test",
+   "daily_budget_inr": 400.0
+  },
+  "active_budget_total_inr": 896.0
+ }
+}
