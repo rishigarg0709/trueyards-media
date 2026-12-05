@@ -1,0 +1,424 @@
+{
+ "at": "2026-12-05 16:12",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "sales.statusmsg",
+   "changes": false,
+   "result": {
+    "auto": true,
+    "run": {
+     "pk": "SET",
+     "at": "2026-12-05T10:36:48.144Z",
+     "last": {
+      "errors": 0,
+      "lastError": "",
+      "more": false,
+      "queued": 9,
+      "sent": 9,
+      "skipped": 0
+     },
+     "sk": "STATUSMSG"
+    },
+    "sync": {
+     "at": "2026-12-05T10:40:48.234Z",
+     "pk": "SET",
+     "sk": "SALESSYNC"
+    },
+    "syncLast": {
+     "leads": 668,
+     "at": "2026-12-05T10:40:57.805Z",
+     "rows": 886,
+     "pk": "SET",
+     "queued": 1,
+     "changed": 1,
+     "bulk": false,
+     "sk": "SALESSYNC_LAST"
+    },
+    "queued": [
+     {
+      "key": "visitplan",
+      "status": "Site Visit Planned",
+      "at": "2026-12-05T10:40:57.801Z",
+      "skip": ""
+     }
+    ],
+    "sent24h": {
+     "aftercall": 11,
+     "notint": 30,
+     "busy": 7,
+     "missed": 14,
+     "visitplan": 1
+    },
+    "recent": [
+     {
+      "at": "2026-12-05T10:40:57.220Z",
+      "status": "Site Visit Planned",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "aftercall"
+     },
+     {
+      "at": "2026-12-05T10:36:48.144Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:36:48.144Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:36:48.144Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:36:48.144Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:36:48.144Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:36:48.144Z",
+      "status": "Busy, Call Later",
+      "wa": "Busy, call back",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:36:48.144Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:36:48.144Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:36:48.144Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Busy, Call Later",
+      "wa": "Busy, call back",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Busy, Call Later",
+      "wa": "Busy, call back",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:32:48.300Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Busy, Call Later",
+      "wa": "Busy, call back",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Site Visit Planned",
+      "wa": "Plan the visit",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Busy, Call Later",
+      "wa": "Busy, call back",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Busy, Call Later",
+      "wa": "Busy, call back",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Site Visit Planned",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:21:09.464Z",
+      "status": "Busy, Call Later",
+      "wa": "Busy, call back",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-05T10:19:17.360Z",
+      "status": "Not Interested",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "notint"
+     },
+     {
+      "at": "2026-12-05T10:19:17.354Z",
+      "status": "Call them - Follow up",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "aftercall"
+     },
+     {
+      "at": "2026-12-05T10:09:31.602Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     }
+    ]
+   },
+   "by": "cos",
+   "at": "2026-12-05T10:42:28.622Z"
+  }
+ ]
+}
