@@ -1,0 +1,26 @@
+{
+ "op": "yt_reply",
+ "ran_at": "2026-12-05T15:34:15.864307Z",
+ "result": {
+  "kind": "youtube#comment",
+  "etag": "tOgXi9d5G9bkd7wUqxLzPuta9Jo",
+  "id": "UgzglAgaFxnOAZ4OEcN4AaABAg.Ae22a1RZymwAe271xZeRkM",
+  "snippet": {
+   "channelId": "UCWUQbt9Rh5Wpgbm3Am7r3tA",
+   "textDisplay": "It does both! The chajja shades the window and also keeps monsoon rain off it.",
+   "textOriginal": "It does both! The chajja shades the window and also keeps monsoon rain off it.",
+   "parentId": "UgzglAgaFxnOAZ4OEcN4AaABAg",
+   "authorDisplayName": "@trueyards_in",
+   "authorProfileImageUrl": "https://yt3.ggpht.com/cxITRsNYQAjilqFoFay4GWM2LNNZcWDNQkYYQAORYseKs3umH2xbH_RA4m9BxNIg0wskzfmFHYQ=s48-c-k-c0x00ffffff-no-rj",
+   "authorChannelUrl": "http://www.youtube.com/@trueyards_in",
+   "authorChannelId": {
+    "value": "UCWUQbt9Rh5Wpgbm3Am7r3tA"
+   },
+   "canRate": true,
+   "viewerRating": "none",
+   "likeCount": 0,
+   "publishedAt": "2026-12-05T15:34:15Z",
+   "updatedAt": "2026-12-05T15:34:15Z"
+  }
+ }
+}
