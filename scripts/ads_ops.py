@@ -320,7 +320,7 @@ def op_setup(req):
             if ad["name"] in existing_ads:
                 continue
             try:
-                r = (make_video_ad if "video" in ad else make_ad)(p["id"], s["id"], ad, "PAUSED")
+                r = (make_video_ad if ("video" in ad or "video_name" in ad or "video_id" in ad) else make_ad)(p["id"], s["id"], ad, "PAUSED")
             except Exception as e:
                 r = {"error": str(e)}
             out["ads"][ad["name"]] = r
@@ -1288,6 +1288,33 @@ def op_retarget_adset(req):
     return {"result": r, "cities": [c["q"] for c in a["cities"]], **notes}
 OPS["retarget_adset"] = op_retarget_adset
 
+
+
+def op_activate_adset(req):
+    """{"adset_key": "T"}: turn on one ad set of this product's campaign and its ads (except names in "skip"),
+    only when launch is approved, the campaign is live and all active budgets stay within daily_cap_inr. Touches nothing else."""
+    if not live_ok():
+        return {"blocked": "launch not approved in the config"}
+    camp = find_campaign()
+    a = next((x for x in CFG["adsets"] if x["key"] == req.get("adset_key") and x.get("enabled")), None)
+    if not camp or not a:
+        return {"error": "campaign or enabled ad set key missing"}
+    sets = adsets_of(camp["id"])
+    s_ = next((x for x in sets if x["name"] == a["name"]), None)
+    if not s_:
+        return {"error": f"ad set {a['name']} not built yet, run setup"}
+    total = sum(inr(x["daily_budget"]) for x in sets if x["status"] == "ACTIVE" and x["id"] != s_["id"]) + inr(s_["daily_budget"])
+    if total > CFG["daily_cap_inr"]:
+        return {"blocked": f"active budgets would be INR {total}, above the daily cap INR {CFG['daily_cap_inr']}"}
+    skip = set(req.get("skip", []))
+    out = {"ads": []}
+    for ad in ads_of(camp["id"]):
+        if ad["adset_id"] == s_["id"] and ad["status"] != "ARCHIVED" and ad["name"] not in skip:
+            out["ads"].append(call(ad["id"], {"status": "ACTIVE"}, "POST") | {"name": ad["name"]})
+    out["adset"] = call(s_["id"], {"status": "ACTIVE"}, "POST") | {"name": a["name"], "daily_budget_inr": inr(s_["daily_budget"])}
+    out["active_budget_total_inr"] = total
+    return out
+OPS["activate_adset"] = op_activate_adset
 
 if __name__ == "__main__":
     main()

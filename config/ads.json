@@ -15,10 +15,10 @@
  },
  "budget_approved": true,
  "launch_approved": true,
- "daily_cap_inr": 600,
+ "daily_cap_inr": 1000,
  "monthly_cap_inr": 18000,
  "min_adset_daily_inr": 50,
- "max_shift_pct_per_day": 20,
+ "max_shift_pct_per_day": 0,
  "target_cost_per_conversation_inr": 60,
  "target_cost_per_qualified_lead_inr": 400,
  "pause_multiple": 2,
@@ -33,7 +33,7 @@
    "key": "P",
    "name": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
    "enabled": true,
-   "daily_budget_inr": 495,
+   "daily_budget_inr": 400,
    "age_min": 25,
    "age_max": 65,
    "advantage_audience": 1,
@@ -154,6 +154,108 @@
      "text": "Forteasia Industrial Township (FIT), Kalanaur, Rohtak ka poora walkthrough dekhiye. Industrial plots 400 se 4,000 sq yd, 18 m aur 24 m wide roads, NH-152D se 10 min. HRERA-PKL-ROH-653-2025, HRERA-PKL-ROH-795-2025, www.haryanarera.gov.in. Neeche WhatsApp button se details mangaiye.",
      "prefill": "Hi, FIT walkthrough dekha. Details bhejiye.",
      "_added": "2026-12-01 by Rishi: the 96 s WhatsApp walkthrough reel, uploaded unchanged by Rishi to the ad account media library (too big for the repo), test next to P10 and P12"
+    }
+   ]
+  },
+  {
+   "key": "T",
+   "name": "FIT T - Founder and walkthrough test",
+   "enabled": true,
+   "daily_budget_inr": 400,
+   "age_min": 25,
+   "age_max": 65,
+   "advantage_audience": 1,
+   "cities": [
+    {
+     "q": "Rohtak",
+     "radius_km": 25
+    },
+    {
+     "q": "Bahadurgarh",
+     "radius_km": 17
+    },
+    {
+     "q": "Sonipat",
+     "radius_km": 20
+    },
+    {
+     "q": "Panipat",
+     "radius_km": 20
+    },
+    {
+     "q": "Jhajjar",
+     "radius_km": 17
+    },
+    {
+     "q": "Gurgaon",
+     "radius_km": 25
+    },
+    {
+     "q": "Faridabad",
+     "radius_km": 20
+    },
+    {
+     "q": "New Delhi",
+     "radius_km": 30
+    },
+    {
+     "q": "Noida",
+     "radius_km": 20
+    },
+    {
+     "q": "Ghaziabad",
+     "radius_km": 17
+    },
+    {
+     "q": "Bhiwani",
+     "radius_km": 20
+    },
+    {
+     "q": "Hisar",
+     "radius_km": 25
+    },
+    {
+     "q": "Jind",
+     "radius_km": 20
+    },
+    {
+     "q": "Charkhi Dadri",
+     "radius_km": 17
+    }
+   ],
+   "interests": [
+    "Small business",
+    "Manufacturing",
+    "Warehouse",
+    "Logistics",
+    "Entrepreneurship",
+    "Industrial engineering",
+    "Supply chain management",
+    "Factory"
+   ],
+   "behaviors": [
+    "Small business owners"
+   ],
+   "ads": [],
+   "_note": "Test ad set, 5 to 12 Dec 2026: same targeting as P on purpose, so the only difference is the creative.",
+   "video_ads": [
+    {
+     "video": "ads/creatives/fit-ff1/FIT-FF1-v6.mp4",
+     "thumb": "ads/creatives/fit-ff1/FIT-FF1-thumb.jpg",
+     "name": "T14 Factory Files 1: 5 checks",
+     "headline": "Industrial plot? Check these 5 first",
+     "text": "Industrial plot lene se pehle ye 5 cheezein zaroor check kijiye: internal roads, highway connectivity, subsidy eligibility, FAR aur RERA. Forteasia Industrial Township (FIT), Kalanaur, Rohtak in paanchon ko kaise meet karta hai, video mein dekhiye. HRERA-PKL-ROH-653-2025, HRERA-PKL-ROH-795-2025, www.haryanarera.gov.in. Neeche WhatsApp button se subsidy aur FAR ki details mangaiye.",
+     "prefill": "Hi, 5 checks wala video dekha. FIT mein subsidy aur FAR ki details bhejiye.",
+     "_added": "2026-12-05 by the ads chat at Rishi's word: Factory Files #1 v6, approved by Rishi"
+    },
+    {
+     "video_name": "FIT REEL 01",
+     "thumb": "ads/creatives/fit-reel-01-walkthrough-thumb.jpg",
+     "name": "T13 walkthrough full 96s",
+     "headline": "FIT walkthrough: Kalanaur, Rohtak",
+     "text": "Forteasia Industrial Township (FIT), Kalanaur, Rohtak ka poora walkthrough dekhiye. Industrial plots 400 se 4,000 sq yd, 18 m aur 24 m wide roads, NH-152D se 10 min. HRERA-PKL-ROH-653-2025, HRERA-PKL-ROH-795-2025, www.haryanarera.gov.in. Neeche WhatsApp button se details mangaiye.",
+     "prefill": "Hi, FIT walkthrough dekha. Details bhejiye.",
+     "_added": "2026-12-05: P13 moved from P into the T test (same video)"
     }
    ]
   },
@@ -462,5 +564,7 @@
  },
  "_tactics_28nov_note": "Rishi, 28 Nov 2026: Meta and Google each run (a) discovery, (b) warm-up and (c) small reminder (R) and unreachable (U) budgets. All list ads use P10 and P12 only (never P11).",
  "_cap_note_28nov": "Rishi 28 Nov 19:21 (D80): the Monday rebalance may take FIT Meta up to INR 1,400 a day before GST (INR 42,000 a month) when cost per qualified lead or per visit says so; the FIT total ceiling is unchanged.",
- "_floor_note_28nov": "Rishi 28 Nov 19:50: R and U at INR 50 a day each (they spent INR 846 in 7 days for 1 chat on audiences of 252 and 67 people); the rest goes to prospecting P."
+ "_floor_note_28nov": "Rishi 28 Nov 19:50: R and U at INR 50 a day each (they spent INR 846 in 7 days for 1 chat on audiences of 252 and 67 people); the rest goes to prospecting P.",
+ "use_planner": false,
+ "_test_T_vs_P": "Rishi 5 Dec 2026 17:06 (D-row in Directives): 7-day test 5 to 12 Dec, ad set T (Factory Files #1 founder reel + P13 walkthrough) vs ad set P (P12 + P10, P10b and P13 paused there), INR 400 a day each, same campaign, same targeting and exclusions so both share Meta's learning and exclusions and one daily report and creative ledger. For the test week: daily cap 1000, planner budgets off (use_planner false) and no budget shift between ad sets (max_shift_pct_per_day 0). Restore use_planner true, max_shift 20 and daily_cap 600 (or Rishi's new figure) after the verdict on 12 Dec."
 }
