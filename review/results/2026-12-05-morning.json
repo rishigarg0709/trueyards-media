@@ -1,0 +1,29 @@
+{
+ "hook_0_2s": 8,
+ "hook_note": "Strong, direct hook that immediately addresses a financial pain point for the target audience.",
+ "text_readable": 9,
+ "text_note": "Text is large, well-contrasted, and easy to read throughout the video.",
+ "pacing": 8,
+ "pacing_note": "Information is delivered at a good speed, keeping the viewer engaged without feeling rushed.",
+ "visual_quality": 7,
+ "looks_generated": true,
+ "generated_note": "The 3D illustrations of coins, houses, and graphs are clearly AI-generated.",
+ "payoff_clear": 8,
+ "reason_to_follow": 7,
+ "follow_note": "Clear CTA at the end, relevant to the real estate niche.",
+ "facts_to_check": [
+  "RBI repo rate hike on Dec 4th to 6%",
+  "October repo rate hike from 5.25% to 5.5%",
+  "EMI calculations for a 50 Lakh loan over 20 years",
+  "CPI inflation crossing 6% in October"
+ ],
+ "biggest_problem": "The graphics display future dates (2026) for past events, which severely damages credibility.",
+ "fixes": [
+  "Correct the years in the graphics at 0:05 (4 DEC 2026) and 0:09 (OCTOBER 2026) to the correct past year.",
+  "Ensure all factual data points align with the correct historical timeline."
+ ],
+ "verdict": "fix",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-05-news-rbi-repost/reel.mp4",
+ "_ran_at": "2026-12-05T02:09Z"
+}
