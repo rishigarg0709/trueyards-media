@@ -1,0 +1,124 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IN;font-weight:900;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
+@font-face{font-family:IN;font-weight:800;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:IN;font-weight:700;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}
+@font-face{font-family:IN;font-weight:200;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-200-normal.woff2)}
+@font-face{font-family:PM;font-weight:500;src:url(../../engine/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0C2340}
+#s{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0C2340;color:#FFFFFF;font-family:IN}
+.sc{position:absolute;inset:0;overflow:hidden;background:#0C2340}
+.sc>*{position:absolute}
+.sh{left:0;top:0;width:1080px;height:1920px}
+.H{font:800 104px/1.04 IN;letter-spacing:-.035em}
+.HK{font:900 124px/1.12 IN;letter-spacing:-.035em}
+.nb{background:rgba(12,35,64,.86);color:#fff;padding:0 .14em;border-radius:8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.M{font:800 80px/1.08 IN;letter-spacing:-.03em}
+.K{font:500 30px/1.2 PM;letter-spacing:.18em;text-transform:uppercase;color:#4FD1FF}
+.w{display:inline-block;white-space:pre}
+.hl{background:#4FD1FF;color:#0C2340;padding:0 .12em;border-radius:8px;text-shadow:none}
+.ts{text-shadow:0 4px 30px rgba(4,10,24,.9),0 1px 3px rgba(4,10,24,.7)}
+.big{font:200 330px/1 IN;letter-spacing:-.06em;color:#4FD1FF}
+#brand{position:absolute;left:70px;top:150px;font:800 32px/1 IN;letter-spacing:-.02em;z-index:21;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+#brand b{color:#28c39d}
+#fine{position:absolute;left:70px;width:860px;top:1612px;font:500 19px/1.35 PM;letter-spacing:.04em;z-index:21;color:rgba(255,255,255,.75);text-shadow:0 1px 6px rgba(0,0,0,.6)}
+#fol{position:absolute;inset:0;z-index:22;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(12,35,64,.9);color:#fff}
+#flash{position:absolute;inset:0;background:#E8FAFF;opacity:0;z-index:30}
+#grain{position:absolute;inset:0;width:1080px;height:1920px;opacity:.05;mix-blend-mode:overlay;z-index:25}
+#vig{position:absolute;inset:0;z-index:24;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 62%,rgba(4,10,24,.3) 100%)}
+svg.ov{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible}
+</style></head><body><div id="s">
+<div id="brand"><img src="img/logo.png" style="width:48px;height:48px;vertical-align:-12px;margin-right:12px;border-radius:10px">True<b>Yards</b></div>
+<div id="fol"><img src="img/logo.png" style="width:170px;height:170px;border-radius:34px;margin-bottom:40px"><div style="font:800 64px/1.15 IN;letter-spacing:-.03em;text-align:center">Follow for one real estate<br>story a day</div><div style="margin-top:34px;font:500 34px/1 PM;letter-spacing:.08em;color:#4FD1FF">@trueyards.in</div></div>
+<div id="fine"></div><div id="vig"></div><div id="flash"></div><img id="grain" src="img/grain.png">
+</div>
+<script>
+// Music-only reel (look E Blueprint): no voiceover. Every cut sits on a steady 110 BPM grid (beat 0.545 s, one card per 4 beats = 2.18 s)
+// so any 100 to 120 BPM song fits (55 to 60 BPM songs hit every other beat).
+const BPM=110,BT=60/BPM,b=k=>+(k*BT).toFixed(3);
+const CARDS_END=b(36);const END=CARDS_END+2.3;
+const S=document.getElementById('s');
+const cl=(x,a=0,c=1)=>Math.max(a,Math.min(c,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},eb=x=>{x=cl(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const mk=(p,cls,css,html)=>{const e=document.createElement('div');if(cls)e.className=cls;e.style.cssText=css||'';if(html!=null)e.innerHTML=html;p.appendChild(e);return e};
+const T=(p,cls,css,toks,t0=.06,st=BT/2)=>{const e=mk(p,cls,css);e.ts=[];let i=0;toks.forEach(k=>{if(k[0]==='\n'){e.appendChild(document.createElement('br'));return}const s=document.createElement('span');s.className='w'+(k[1]?' '+k[1]:'');s.textContent=k[0];e.appendChild(s);e.appendChild(document.createTextNode(' '));s.t=t0+i*st*.5;s.pop=k[2];i++;e.ts.push(s)});return e};
+const rv=(e,t)=>{e.ts.forEach(s=>{const p=(t-s.t)/.16;const q=eo(p);s.style.opacity=cl(p*2);s.style.transform=s.pop?`scale(${.55+.45*eb((t-s.t)/.24)})`:`translateY(${(1-q)*28}px)`;s.style.filter=p<1&&p>0?`blur(${(1-q)*5}px)`:'none'})};
+// hook: fully visible on frame 0, a gentle settle only (D73)
+const rvH=(e,t)=>{e.ts.forEach(s=>{s.style.opacity=1;s.style.filter='none';s.style.transform=`scale(${1.06-.06*eo(t/.2)})`})};
+const shake=(t,a,amp=10)=>t>=a&&t<a+.4?Math.sin(t*97)*amp*(1-(t-a)/.4):0;
+const box=(p,src,ox,oy,pos,lift=0)=>{const bx=mk(p,'',`left:0;top:0;width:1080px;height:1920px;transform-origin:${ox}px ${oy}px`);const i=document.createElement('img');i.src='img/'+src+'.jpg';i.style.cssText='position:absolute;left:0;top:'+(-lift)+'px;width:1080px;height:1920px;object-fit:cover;object-position:'+(pos||'50% 50%');bx.appendChild(i);return bx};
+const GB=a=>`linear-gradient(180deg,rgba(12,35,64,.6) 0%,rgba(12,35,64,.25) 9%,rgba(12,35,64,0) 17%,rgba(12,35,64,0) ${a}%,rgba(12,35,64,.78) ${a+14}%,rgba(12,35,64,.93) ${a+24}%,#0C2340 100%)`;
+const SC=[];const add=(k,fn)=>SC.push({t0:b(k),fn});
+const TOP=1150;
+const NS='http://www.w3.org/2000/svg';
+const svg=(p,inner)=>{const e=document.createElementNS(NS,'svg');e.setAttribute('class','ov');e.setAttribute('viewBox','0 0 1080 1920');e.innerHTML=inner;p.appendChild(e);return e};
+// slope line drawn on the skyline: from the runway end (x0,y0) up to (x1,y1), dimension ticks, label
+const PT=330,SL={x0:691,y0:889,x1:118,y1:448};
+const wbox=(p,ox,oy)=>{const bx=mk(p,'',`left:0;top:0;width:1080px;height:1920px;transform-origin:${ox}px ${oy}px`);const g=document.createElement('img');g.src='img/wide.jpg';g.style.cssText='position:absolute;left:-200px;top:-100px;width:1480px;height:2120px;object-fit:cover;filter:blur(28px) brightness(.62) saturate(.8)';bx.appendChild(g);const i=document.createElement('img');i.src='img/wide.jpg';i.style.cssText=`position:absolute;left:0;top:${PT}px;width:1080px;height:603px;box-shadow:0 20px 60px rgba(4,10,24,.6)`;bx.appendChild(i);const f=document.createElement('div');f.style.cssText=`position:absolute;left:0;top:${PT}px;width:1080px;height:603px;border-top:3px solid #4FD1FF;border-bottom:3px solid #4FD1FF`;bx.appendChild(f);return bx};
+const slope=(p)=>{const L=Math.hypot(SL.x1-SL.x0,SL.y1-SL.y0);const g=svg(p,`<defs><filter id="gl"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<line x1="${SL.x0}" y1="${SL.y0}" x2="${SL.x1}" y2="${SL.y1}" stroke="#4FD1FF" stroke-width="16" opacity=".55" filter="url(#gl)" stroke-dasharray="${L}" stroke-dashoffset="${L}" class="ln"/>
+<line x1="${SL.x0}" y1="${SL.y0}" x2="${SL.x1}" y2="${SL.y1}" stroke="#4FD1FF" stroke-width="6" stroke-dasharray="${L}" stroke-dashoffset="${L}" class="ln"/>
+<circle cx="${SL.x0}" cy="${SL.y0}" r="14" fill="#4FD1FF" class="dot"/>`);g.L=L;return g};
+const drawSlope=(g,p)=>{g.querySelectorAll('.ln').forEach(l=>l.setAttribute('stroke-dashoffset',g.L*(1-eio(p))));const d=g.querySelector('.dot');d.setAttribute('r',10+6*Math.abs(Math.sin(p*9)))};
+
+// 1. HOOK (beats 0-4): real landing approach over Mumbai, big question already on frame 0 (D73), solid blocks so it reads over the bright wing
+add(0,sc=>{const bx=box(sc,'wing',540,800,'50% 55%');mk(sc,'sh','background:'+GB(62));
+ const k=mk(sc,'K',`left:74px;top:560px;background:rgba(12,35,64,.86);padding:6px 12px;border-radius:6px`,'● Landing in Mumbai');
+ const h=mk(sc,'HK',`left:62px;top:612px;width:990px;transform-origin:0 0`,'<span class="nb">Why are buildings</span><br><span class="hl">so short</span><br><span class="nb">near airports?</span>');
+ return t=>{const sk=shake(t,b(2),5);bx.style.transform=`translate(${sk}px,0) scale(${1.04+.07*eo(t/2.2)})`;h.style.transform=`scale(${1.05-.05*eo(t/.2)})`}});
+// 2. runway (beats 4-8)
+add(4,sc=>{const bx=box(sc,'runway',540,900,'50% 50%');mk(sc,'sh','background:'+GB(52));
+ const k=T(sc,'K ts',`left:74px;top:${TOP}px`,[['●'],['Look'],['up']],.0,.1);
+ const h=T(sc,'H ts',`left:70px;top:${TOP+50}px;width:960px`,[['There’s'],['an'],['\n'],['invisible',"hl",1],['ceiling.',"hl",1]]);
+ return t=>{bx.style.transform=`scale(${1.14-.06*eio(t/2.2)})`;rv(k,t);rv(h,t)}});
+// 3. slope draws from the runway end (beats 8-12)
+add(8,sc=>{const bx=wbox(sc,540,640);mk(sc,'sh','background:'+GB(54));const g=slope(bx);
+ const k=T(sc,'K ts',`left:74px;top:${TOP}px`,[['●'],['From'],['the'],['runway’s'],['end']],.0,.1);
+ const h=T(sc,'H ts',`left:70px;top:${TOP+50}px;width:960px`,[['It'],['rises'],['1',"hl",1],['m',"hl",1],['\n'],['every'],['50',"hl",1],['m.',"hl",1]]);
+ return t=>{bx.style.transform=`translateX(${20-40*eio(t/2.2)}px) scale(1.1)`;drawSlope(g,t/1.6);rv(k,t);rv(h,t)}});
+// 4. 3 km out: about 60 m (beats 12-16)
+add(12,sc=>{const bx=wbox(sc,400,620);mk(sc,'sh','background:'+GB(44));const g=slope(bx);
+ const k=T(sc,'K ts',`left:74px;top:975px`,[['●'],['3'],['km'],['from'],['the'],['runway']],.0,.1);
+ const n=mk(sc,'big ts',`left:56px;top:1010px;font-size:260px`,'0 m');
+ const h=T(sc,'M ts',`left:70px;top:1290px;width:960px`,[['That’s'],['about'],['\n'],['20',"hl",1],['floors.',"hl",1]],.5,.14);
+ return t=>{bx.style.transform=`scale(${1.1+.1*eio(t/2.2)})`;drawSlope(g,1);const p=eo(t/.5);n.textContent=Math.round(60*p)+' m';n.style.transform=`scale(${p>=1?1+.08*Math.exp(-(t-.5)/.1):1})`;n.style.transformOrigin='0 50%';rv(k,t);rv(h,t)}});
+// 5. the NOC (beats 16-20)
+add(16,sc=>{const bx=box(sc,'crane',540,700,'50% 45%');mk(sc,'sh','background:'+GB(52));
+ const k=T(sc,'K ts',`left:74px;top:${TOP}px`,[['●'],['India’s'],['2015'],['height'],['rules']],.0,.1);
+ const h=T(sc,'H ts',`left:70px;top:${TOP+50}px;width:960px`,[['Within'],['20',"hl",1],['km?',"hl",1],['\n'],['Get'],['a'],['height',"hl",1],['NOC.',"hl",1]]);
+ return t=>{bx.style.transform=`scale(${1.04+.08*eio(t/2.2)})`;rv(k,t);rv(h,t)}});
+// 6. too tall (beats 20-24)
+add(20,sc=>{const bx=box(sc,'bandra',540,600,'50% 40%');mk(sc,'sh','background:'+GB(52));
+ const k=T(sc,'K ts',`left:74px;top:${TOP}px`,[['●'],['Built'],['too'],['tall?']],.0,.1);
+ const h=T(sc,'H ts',`left:70px;top:${TOP+50}px;width:960px`,[['Then'],['the'],['top'],['\n'],['comes',"hl",1],['off.',"hl",1]]);
+ return t=>{bx.style.transform=`translateY(${-20+40*eio(t/2.2)}px) scale(1.12)`;rv(k,t);rv(h,t)}});
+// 7. REVEAL (beats 24-28, about 60%): 48 slams in
+add(24,sc=>{const bx=box(sc,'cut',540,700,'50% 42%');mk(sc,'sh','background:'+GB(40));
+ const k=T(sc,'K ts',`left:74px;top:880px`,[['●'],['Bombay'],['High'],['Court,'],['2022']],.0,.1);
+ const n=mk(sc,'big ts',`left:50px;top:915px`,'48');
+ const h=T(sc,'M ts',`left:70px;top:1250px;width:960px`,[['buildings'],['told'],['to'],['\n'],['cut',"hl",1],['the',"hl",1],['extra',"hl",1],['height.',"hl",1]],.35,.14);
+ return t=>{const sk=shake(t,.12,14);bx.style.transform=`translate(${sk}px,${sk*.5}px) scale(${1.16+.05*eio(t/2)})`;n.style.transform=`scale(${.5+.5*eb(t/.22)})`;n.style.transformOrigin='0 50%';n.style.opacity=cl(t/.08);rv(k,t);rv(h,t)}});
+// 8. follow-through (beats 28-32)
+add(28,sc=>{const bx=box(sc,'wing2',540,900,'50% 55%');mk(sc,'sh','background:'+GB(52));
+ const k=T(sc,'K ts',`left:74px;top:${TOP}px`,[['●'],['Since'],['the'],['order']],.0,.1);
+ const h=T(sc,'H ts',`left:70px;top:${TOP+50}px;width:960px`,[['Parts'],['of'],['7',"hl",1],['\n'],['came',"hl",1],['down.',"hl",1]]);
+ return t=>{bx.style.transform=`translateX(${30-55*eio(t/2.2)}px) scale(1.12)`;rv(k,t);rv(h,t)}});
+// 9. loop back to the hook (beats 32-36), held under the follow card
+add(32,sc=>{const bx=box(sc,'wing',540,800,'50% 55%');mk(sc,'sh','background:'+GB(50));
+ const k=T(sc,'K ts',`left:74px;top:${TOP}px`,[['●'],['Next'],['time'],['you'],['land']],.0,.1);
+ const h=T(sc,'H ts',`left:70px;top:${TOP+50}px;width:960px`,[['Look'],['under'],['\n'],['the',"hl",1],['wings.',"hl",1]]);
+ return t=>{bx.style.transform=`scale(${1.2-.09*eo(t/2.2)})`;rv(k,t);rv(h,t)}});
+const scenes=SC.map((o,i)=>{const sc=mk(S,'sc','');S.insertBefore(sc,document.getElementById('brand'));return {sc,u:o.fn(sc),t0:o.t0,t1:i+1<SC.length?SC[i+1].t0:END}});
+window.DUR=END;
+const FINE=[[0,'Photo: Zoshua Colah / Unsplash.'],[b(4),'Illustration.'],[b(8),'Illustration. Approach surface slope 2% (ICAO Annex 14 standard, precision runways).'],[b(12),'Illustration. First 3 km of the approach surface at 2%: about 60 m.'],[b(16),'Illustration. Height Restrictions Rules 2015 (G.S.R. 751(E)), rule 4: 20 km of the aerodrome.'],[b(20),'Photo: Zoshua Colah / Unsplash. Bandra, Mumbai.'],[b(24),'Illustration. Bombay HC order, 29 Jul 2022 (Bar and Bench, ThePrint).'],[b(28),'Photo: Zoshua Colah / Unsplash. Parts of 7 buildings removed (Mumbai Live). Education only.'],[b(32),'Photo: Zoshua Colah / Unsplash. Education only.']];
+scenes.forEach(s=>{s.imgs=[...s.sc.querySelectorAll('img')];s.imgs.forEach(i=>{i.dataset.src=i.getAttribute('src');i.removeAttribute('src')})});
+window.ready=Promise.all([document.fonts.ready,...[...document.images].filter(i=>i.getAttribute('src')).map(i=>i.decode().catch(()=>{}))]);
+window.setT=t=>{const P=[];scenes.forEach(s=>{const near=t>=s.t0-.4&&t<s.t1+.4;s.imgs.forEach(im=>{if(near&&!im.getAttribute('src')){im.src=im.dataset.src;P.push(im.decode().catch(()=>{}))}else if(!near&&im.getAttribute('src'))im.removeAttribute('src')})});
+ draw(t);return P.length?Promise.all(P).then(()=>{draw(t)}):undefined};
+const draw=t=>{window.GT=t;
+ scenes.forEach(s=>{const on=t>=s.t0&&t<s.t1;s.sc.style.display=on?'block':'none';if(on)s.u(t-s.t0)});
+ let ft='';FINE.forEach(([tt,s])=>{if(t>=tt)ft=s});document.getElementById('fine').textContent=ft;
+ let fl=0;scenes.forEach((s,i)=>{if(i&&t>=s.t0)fl=Math.max(fl,.14*Math.exp(-(t-s.t0)/.06))});
+ [b(24)+.12].forEach(e=>{if(t>=e)fl=Math.max(fl,.4*Math.exp(-(t-e)/.08))});document.getElementById('flash').style.opacity=fl;
+ document.getElementById('fol').style.opacity=cl((t-(END-1.75))/.2)*(1-cl((t-(END-.3))/.25));
+};
+</script></body></html>

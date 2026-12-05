@@ -1,0 +1,31 @@
+MUSIC-ONLY REEL, 5 Dec 2026: Why are buildings so short near airports? (the invisible height ceiling around every airport)
+Test: does a trending song lift reach vs our usual voiceover reels? Post manually in the Instagram app. Do not use the API.
+
+FILES
+- reel-silent.mp4  (21.9 s, no audio track; upload this and add the song in the app)
+- reel-guide.mp4   (same video with a quiet music bed at 110 BPM; fallback, see option 3)
+- cover.jpg / cover-ig.jpg (set as the cover)
+- caption.txt (paste as is)
+
+TIMING GRID
+Every cut sits on a steady 110 BPM grid: one card every 4 beats (2.18 s). Cuts at 0.0, 2.2, 4.4, 6.5, 8.7, 10.9, 13.1, 15.3, 17.5 s; follow card from 20.2 s. Any song from about 100 to 120 BPM with a steady beat fits; a 55 to 60 BPM ballad hits every other beat. The big reveal ("48 buildings") slams in at 13.1 s (60%), so a drop or chorus near there helps.
+
+3 SONG OPTIONS (top pick first)
+1) Dilruba Dilnasheen, Rito Riba and Siddhant Kaushal  [TOP PICK]
+   Why: still the No. 1 sound on Instagram in India (about 45 lakh reels, Tracygram India chart 4 Dec) and No. 3 worldwide for new reels this week (71 in 7 days, Virlo 5 Dec). A Hindi hook Indian viewers already know, which is what this test is about: a known sound on our usual kind of story.
+   Start: at Instagram's suggested highlight (the clip the trend uses); drag so a beat lands on the very first frame. Licensed track: shows for creator accounts; a business account may not see it.
+2) Flower In A Hurricane, Justice feat. Tame Impala and SZA (from the GTA VI score)
+   Why: the No. 2 rising sound worldwide this week (87 new reels in 7 days, Virlo 5 Dec; about 5.8 lakh reels, Tracygram global 4 Dec). Cinematic, airborne mood that suits a landing shot and a skyline reveal.
+   Start: at the suggested highlight; set it so the beat or the vocal entry falls on 0:00 and the bigger lift lands near 13 s (the "48" card).
+3) Royalty-free / business-safe: our own track (reel-guide.mp4, upload it with its sound and keep it as original audio), or any upbeat track from the Royalty-free section of the app's music picker (Meta Sound Collection)
+   Why: always available on a business account and never muted later. Our bed is a minimal electronic pulse at 110 BPM, already cut to the grid.
+   Start: 0:00 (pre-aligned). If you pick a library track instead, choose one marked 100 to 120 BPM and start on a downbeat.
+
+Note: no trend list publishes song start points or BPM, and none confirms business-account availability for options 1 and 2; check the song shows in your picker and that the cuts feel on the beat in the preview. Christmas songs dominate the global charts this week but do not fit this story.
+
+HOW TO POST
+Open Instagram > + > Reel > upload reel-silent.mp4 > Add audio (option 1, else 2, else 3) > set the start as above > Next > paste caption.txt > Edit cover > Add from camera roll > cover.jpg > Share as a normal reel on the main grid (D54: no Trial).
+Best time: about 8 pm IST today. Today's evening reel goes out at 6 pm, so 8 pm keeps a 2 h gap and stays in the evening window. If you post another day, about 7 pm.
+
+Sources for the song data: tracygram.com/instagram-trending-audio (India and global charts, 4 Dec 2026), virlo.ai/data/trending-songs-on-instagram (5 Dec 2026), socialketchup.in trend roundup (4 Dec 2026), later.com/blog/instagram-reels-trends (27 Nov 2026, business-account note).
+Sources for the story: ICAO Annex 14 approach surface via Irish Aviation Authority guidance ASAM 014 (precision runway code 3/4: inner edge 60 m from the threshold, first section 3,000 m at 2%); Ministry of Civil Aviation Height Restrictions Rules 2015, G.S.R. 751(E), rule 4 (20 km from the aerodrome reference point, height NOC from AAI via NOCAS); ThePrint (PTI, 12 Jul 2025) on the 20 km rule around Noida airport; Bar and Bench and ThePrint (Bombay HC order on 48 buildings, 29 Jul 2022); Mumbai Live (parts of 7 buildings removed after the HC order).
