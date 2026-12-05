@@ -1,0 +1,81 @@
+[
+ {
+  "kind": "batch_submit",
+  "name": "prep-2026-12-06",
+  "model": "gemini-3-pro-image",
+  "images": [
+   {
+    "name": "2026-12-06-morning-1",
+    "prompt": "A modern Indian residential apartment tower of about 14 floors in bright clear morning daylight, standing right beside a large green public park with lawns and tall trees; one middle-floor balcony looks straight over the park, the rest of the tower behind; clean white and grey facade, no signage, no brand names, no people. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-06-morning-2",
+    "prompt": "Two identical apartment balconies side by side on the same floor of an Indian residential tower, bright daylight: the left balcony opens onto a wide green park with trees, the right balcony faces the blank concrete side wall of the neighbouring tower just a few metres away; same railings, same size, clear contrast in the view. No people, no signage. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-06-morning-3",
+    "prompt": "Close top-down view of a printed apartment cost sheet on a pale wooden table, a column of generic line items with blank rupee amounts, one line highlighted with a soft coral marker, a pen and reading glasses beside it, bright soft daylight; text on the paper is blurred and unreadable, no brand names, no logos. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-06-morning-4",
+    "prompt": "An architect's printed site layout plan of a residential housing project spread on a desk, towers drawn as simple blocks around a large green park area shaded in soft green, a ruler and pencil on the sheet, bright soft daylight; all text on the plan blurred and unreadable, no brand names. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-06-midday-1",
+    "prompt": "High bird's-eye view of an 18th century French colonial coastal town in South India, bright daylight: a long straight stone canal runs north to south through the town; on the sea side, wide straight tree-lined avenues and pastel two-storey villas with walled gardens; on the inland side, dense rows of low houses with clay-tiled roofs and narrow lanes; the blue Bay of Bengal along the top edge. Strictly period-accurate, no vehicles. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-06-midday-2",
+    "prompt": "A street in the old Tamil quarter of a South Indian coastal town: a row of single-storey houses with front verandas on wooden pillars, raised stone thinnai benches by each door, clay-tiled roofs, a white rice-flour kolam pattern on the threshold, bright early morning light, no people. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-06-midday-3",
+    "prompt": "An antique hand-drawn town plan of a small coastal colonial town in India from the late 1600s: a neat grid of rectangular street blocks, a straight canal dividing the grid, a star-shaped fort near the shore, the sea with small sailing ships, faded ink on aged paper with folds and stains; any lettering illegible. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-06-midday-4",
+    "prompt": "A straight old stone-lined canal running through the middle of a historic South Indian coastal town, mostly dry with a thin strip of water at the bottom, low parapet walls on both sides, colonial villas on one bank and tiled-roof Tamil houses on the other, bright daylight, no people. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-06-evening-1",
+    "prompt": "Bright midday daylight in a residential colony of an Indian city: a tall black wrought-iron gate about 3 metres high stands across a public lane, both leaves swung wide open, a small separate pedestrian side gate beside it, a small white guard cabin at the side with no one in it, three- and four-storey houses with balconies and trees lining the lane behind; clearly lit, true colours, no people, no signage. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic documentary photograph, high contrast, cool desaturated shadows, overcast or dusk light, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-06-evening-2",
+    "prompt": "View from inside an Indian residential colony lane looking out through a tall open black iron gate onto a busy main road with cars, autos and buses passing, bright daylight, parked scooters along the lane, houses on both sides, no readable signs, no identifiable faces. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic documentary photograph, high contrast, cool desaturated shadows, overcast or dusk light, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-06-evening-3",
+    "prompt": "A single official government circular on paper lying on a worn office desk, a round rubber stamp in purple ink and a signature at the bottom, a file folder and a cup of tea beside it, daylight from a window; the typed text blurred and unreadable, no emblems, no logos. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic documentary photograph, high contrast, cool desaturated shadows, overcast or dusk light, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-06-evening-4",
+    "prompt": "The same kind of tall black iron gate across an Indian colony lane at night, gate closed and locked with a chain, lit by a warm sodium street lamp, the small guard cabin glowing with a light inside, quiet empty lane behind, no people. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic documentary photograph, high contrast, cool desaturated shadows, overcast or dusk light, subtle 35mm film grain, shot on a full-frame camera, natural lens, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   }
+  ]
+ }
+]
