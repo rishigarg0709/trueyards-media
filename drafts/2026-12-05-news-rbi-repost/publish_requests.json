@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-05-morning-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-05-news-rbi-repost/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-05-news-rbi-repost/cover-ig.jpg",
+  "caption": "Property News #1: Your home loan EMI is about to rise. Again.\nOn 4 Dec 2026 the RBI raised the repo rate by 50 bps to 6%, its second hike in a row (5.25% to 5.5% in October).\n\nMost floating-rate home loans from banks are linked to the repo rate, so the change reaches your loan at its next reset.\n\nIllustration: ₹50 lakh for 20 years at 8% has an EMI of about ₹41,822. At 8.5% it is about ₹43,391, roughly ₹1,570 more a month. If the bank keeps the EMI the same and stretches the tenure instead, that is about 26 extra EMIs.\n\nWhy now: October inflation was 6.09%, above the RBI's 6% upper limit.\n\nBigger EMI or longer loan: which would you pick?\n\nSend this to anyone paying a home loan.\nFollow TrueYards for more such content about real estate: news explained the same day, and a new India's Hidden Maps every afternoon.\n\nSources: Business Standard, Upstox, Business Upturn (4 Dec 2026). EMI figures are our illustration with full pass-through. Education only, not financial advice.\n#RBI #RepoRate #HomeLoan #EMI #RealEstateNews #TrueYards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-05-morning-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-05-news-rbi-repost/reel.mp4",
+  "description": "The RBI raised the repo rate again on 4 December, by 0.5% to 6%. If you have a floating-rate home loan, this reaches you.\nIt is the second hike in a row after October's move from 5.25% to 5.5%, and it comes after October inflation reached 6.09%, above the RBI's 6% limit.\nWhat it can mean, as an illustration: a ₹50 lakh, 20-year loan at 8% has an EMI of about ₹41,822. At 8.5% it is about ₹43,391. Or the EMI stays the same and the loan runs about 26 months longer. Your bank's rate and reset date decide which, and when.\nIf your rate goes up, would you rather pay more each month or pay for longer?\nSources: Business Standard, Upstox, Business Upturn. Education only, not financial advice."
+ },
+ "social/requests/2026-12-05-morning-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-05-news-rbi-repost/reel-yt.mp4",
+  "title": "RBI hikes repo rate to 6%: what it does to your home loan EMI (4 Dec 2026)",
+  "description": "On 4 Dec 2026 the RBI's Monetary Policy Committee raised the repo rate by 50 basis points to 6%, the second hike in a row after October's 25 bps move to 5.5%. Most floating-rate bank home loans have been linked to an external benchmark, usually the repo rate, since 1 October 2019, so the change reaches borrowers at their next reset.\nIllustration: on a ₹50 lakh loan for 20 years, an EMI of about ₹41,822 at 8% becomes about ₹43,391 at 8.5%, about ₹1,569 more a month; if the EMI is kept the same, the loan runs about 26 more months. October CPI inflation was 6.09%, above the RBI's 6% upper limit.\n\nFollow TrueYards for more such content about real estate. Real estate news explained the same day, and a new India's Hidden Maps every afternoon.\n\nEducation only, not financial advice.\nProperty explained in simple words: https://trueyards.in\nSources: Business Standard, 4 Dec 2026; Upstox, 4 Dec 2026; Business Upturn, 4 Dec 2026; RBI circular on external benchmark linked lending, 4 Sep 2019. EMI figures are our calculation at example rates with full pass-through.",
+  "tags": [
+   "RBI repo rate",
+   "home loan EMI",
+   "repo rate hike",
+   "RBI policy December 2026",
+   "Property News"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-05-news-rbi-repost/cover-ig.jpg"
+ },
+ "social/requests/2026-12-05-morning-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-05-news-rbi-repost/reel.mp4",
+  "text": "Two repo hikes in two months, and the second one was 0.5%. The part people miss: if your bank does not raise your EMI, it usually stretches your loan instead. On ₹50 lakh over 20 years, 8% to 8.5% is about 26 extra EMIs.\nIf it were your loan, would you take the higher EMI or the longer tenure? #homeloan"
+ },
+ "social/requests/2026-12-05-morning-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-05-news-rbi-repost/reel-x.mp4",
+  "text": "RBI took the repo rate to 6% on 4 Dec, up 0.5%. On a ₹50 lakh, 20-year home loan that is about ₹1,569 more EMI a month at 8% to 8.5%, or about 26 more EMIs if the EMI stays the same. Our illustration."
+ },
+ "social/requests/2026-12-05-morning-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-05-news-rbi-repost/reel.mp4",
+  "title": "RBI repo rate at 6%: what it means for floating-rate home loans",
+  "text": "The RBI raised the repo rate by 50 bps to 6% on 4 Dec, the second hike in a row.\nFloating-rate bank home loans are linked to the repo rate, so borrowers face a choice at the next reset: a higher EMI, or the same EMI over a longer tenure. On a ₹50 lakh, 20-year loan, 8% to 8.5% means about ₹1,569 more a month, or about 26 more EMIs (our illustration).\nFor buyers planning a purchase, the rate cycle now matters as much as the price.\nSources: Business Standard; Upstox; Business Upturn. Education only, not financial advice.\nWhich would you choose for your own loan: higher EMI or longer tenure?"
+ }
+}
