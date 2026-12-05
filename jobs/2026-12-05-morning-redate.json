@@ -1,0 +1,4 @@
+[
+ {"kind":"voice","name":"2026-12-05-morning-redate-1","voice_id":"P7vsEyTOpZ6YUTulin8m","model":"eleven_v3","text":"On the fourth of December, the RBI raised the repo rate by half a percent... to six percent.","settings":{"stability":0.5,"similarity_boost":0.8,"style":0.3,"use_speaker_boost":true}},
+ {"kind":"voice","name":"2026-12-05-morning-redate-2","voice_id":"P7vsEyTOpZ6YUTulin8m","model":"eleven_v3","text":"On December fourth, the RBI raised the repo rate by half a percent... to six percent.","settings":{"stability":0.5,"similarity_boost":0.8,"style":0.3,"use_speaker_boost":true}}
+]
