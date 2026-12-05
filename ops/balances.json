@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05 11:44",
+ "checked_at": "2026-12-05 12:07",
  "checks": [
   {
    "id": "gemini",
@@ -8,11 +8,11 @@
    "link": "https://ai.studio/projects",
    "action": "Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets",
    "status": "ok",
-   "left": 8983,
-   "burn_per_day": 309,
+   "left": 8938,
+   "burn_per_day": 308,
    "runway_days": 29.0,
-   "detail": "About INR 8983 left of the INR 10000 top-up on 2026-12-03",
-   "spent_today": 0
+   "detail": "About INR 8938 left of the INR 10000 top-up on 2026-12-03",
+   "spent_today": 45
   },
   {
    "id": "meta",
@@ -21,21 +21,22 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 12344,
+   "left": 12325,
    "burn_per_day": 803,
    "runway_days": 15.4,
-   "detail": "About INR 12344 left, spending about INR 803 a day"
+   "detail": "About INR 12325 left, spending about INR 803 a day"
   },
   {
    "id": "whatsapp",
-   "name": "whatsapp",
-   "status": "check",
-   "left": null,
-   "burn_per_day": null,
-   "runway_days": null,
-   "detail": "check failed: TimeoutError",
-   "action": "",
-   "link": ""
+   "name": "WhatsApp wallet (autopilot, broadcasts, alerts)",
+   "unit": "INR",
+   "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
+   "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
+   "status": "ok",
+   "left": 10701,
+   "burn_per_day": 550,
+   "runway_days": 19.5,
+   "detail": "About INR 10701 left at INR 550 a day"
   },
   {
    "id": "elevenlabs",
