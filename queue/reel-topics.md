@@ -187,4 +187,4 @@ Re-ranked 2026-11-23 by the learning run: Bengaluru lake trial broke out (1,126 
 
 - [x] 2026-12-01 Before You Sign #1: super built-up vs carpet area (loading), morning slot, avatar
 - [ ] Before You Sign #2: OC vs possession letter (named in the #1 follow line; plan for 2 Dec morning, face slot)
-- [x] 2026-12-04 midday: NEWS Property News #1, RBI raises the repo rate to 6% (news desk plan, plans/2026-12-04/midday/plan.md)
+- [x] 2026-12-04 midday: NEWS Property News #1, RBI raises the repo rate to 6% (news desk plan, plans/2026-12-04/midday/plan.md); deleted 4 Dec, reposted [x] 2026-12-05 morning (D109)
