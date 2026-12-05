@@ -1,0 +1,28 @@
+{
+ "hook_0_2s": 6,
+ "hook_note": "Clear, intriguing statement.",
+ "text_readable": 7,
+ "text_note": "Large, high contrast.",
+ "pacing": 5,
+ "pacing_note": "Slightly slow delivery.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "AI avatar used, lip-sync is functional.",
+ "payoff_clear": 7,
+ "reason_to_follow": 6,
+ "follow_note": "Standard CTA.",
+ "facts_to_check": [
+  "Delhi sun angles in June and December",
+  "Chajja 75cm cap in building bye-laws"
+ ],
+ "biggest_problem": "Split-screen layout makes informative graphics too small.",
+ "fixes": [
+  "Make graphics full-screen from 0:16 to 0:23",
+  "Hide avatar during B-roll and diagrams",
+  "Increase audio speed slightly"
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-05-why-india-18/reel.mp4",
+ "_ran_at": "2026-12-05T11:38Z"
+}
