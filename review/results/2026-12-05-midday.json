@@ -1,0 +1,28 @@
+{
+ "hook_0_2s": 8,
+ "hook_note": "Strong historical hook that challenges common knowledge about a famous landmark, immediately grabbing attention.",
+ "text_readable": 9,
+ "text_note": "Captions are large, bold, and have good contrast against the background, making them very easy to read.",
+ "pacing": 8,
+ "pacing_note": "The narrative flows well, moving smoothly from the historical setup to the geographical explanation using clear maps.",
+ "visual_quality": 7,
+ "looks_generated": true,
+ "generated_note": "The historical reconstructions (e.g., at 0:08 and 0:30) are clearly AI-generated, which gives them a slightly artificial look, though they are labeled as reconstructions.",
+ "payoff_clear": 9,
+ "reason_to_follow": 7,
+ "follow_note": "The CTA is clear and the 'hidden maps' angle is good, but tying this specific historical/geographical story to 'real estate' feels a bit of a stretch.",
+ "facts_to_check": [
+  "Did the construction of the Madras harbour in 1876 cause the formation of Marina Beach?",
+  "Does the longshore drift carry sand northwards along the Chennai coast?",
+  "Did the coast north of the harbour erode and pull back by approximately 500 meters?"
+ ],
+ "biggest_problem": "The AI-generated historical images look somewhat artificial, and the final call to action mentioning 'real estate' doesn't perfectly align with the purely historical and geographical nature of the reel.",
+ "fixes": [
+  "Attempt to source actual historical photographs or use more realistic illustrations instead of obvious AI generations.",
+  "Adjust the final CTA script to better align with the 'urban history' or 'hidden maps' theme rather than strictly 'real estate'."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-05-hidden-maps-5/reel.mp4",
+ "_ran_at": "2026-12-05T07:13Z"
+}
