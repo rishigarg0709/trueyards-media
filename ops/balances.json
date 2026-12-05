@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-05 20:16",
+ "checked_at": "2026-12-05 20:25",
  "checks": [
   {
    "id": "gemini",
@@ -9,8 +9,8 @@
    "action": "Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets",
    "status": "ok",
    "left": 8938,
-   "burn_per_day": 308,
-   "runway_days": 29.1,
+   "burn_per_day": 303,
+   "runway_days": 29.5,
    "detail": "About INR 8938 left of the INR 10000 top-up on 2026-12-03",
    "spent_today": 45
   },
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 12008,
+   "left": 11997,
    "burn_per_day": 896,
    "runway_days": 13.4,
-   "detail": "About INR 12008 left, spending about INR 896 a day"
+   "detail": "About INR 11997 left, spending about INR 896 a day"
   },
   {
    "id": "whatsapp",
