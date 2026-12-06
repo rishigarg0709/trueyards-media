@@ -26,7 +26,7 @@ def hook(W=1080, H=960):
     dur = T.get("hook", 5.0) + 0.5
     box = (0, 1700, 3072, 1700 + 3072 * 960 / 1080)
     def fr(t):
-        im, _ = view("img/1.jpg", t, dur, W, H, box, 1.0, 1.10, 0.42, 0.6); return im
+        im, _ = view("img/1.jpg", t, dur, W, H, box, 1.0, 1.22, 0.42, 0.62); return im
     write("hook", fr, int(dur * 30), W, H)
 
 def street(W=1080, H=1920):
