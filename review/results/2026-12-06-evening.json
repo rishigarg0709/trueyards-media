@@ -1,0 +1,28 @@
+{
+ "hook_0_2s": 6,
+ "hook_note": "Direct statement, static visual.",
+ "text_readable": 7,
+ "text_note": "Clear and legible.",
+ "pacing": 5,
+ "pacing_note": "Consistent, slightly slow.",
+ "visual_quality": 5,
+ "looks_generated": true,
+ "generated_note": "AI avatar, stiff movement.",
+ "payoff_clear": 6,
+ "reason_to_follow": 6,
+ "follow_note": "Clear CTA.",
+ "facts_to_check": [
+  "2007 municipal circular",
+  "Delhi High Court order Oct 2025"
+ ],
+ "biggest_problem": "Mentions a future date (Oct 2025) for a past court order.",
+ "fixes": [
+  "Correct the Oct 2025 date",
+  "Speed up pacing",
+  "Add dynamic hook visual"
+ ],
+ "verdict": "fix",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-06-why-india-19/reel.mp4",
+ "_ran_at": "2026-12-06T11:38Z"
+}
