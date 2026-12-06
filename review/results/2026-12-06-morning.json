@@ -1,0 +1,28 @@
+{
+ "hook_0_2s": 7,
+ "hook_note": "Strong financial hook with clear visual context.",
+ "text_readable": 7,
+ "text_note": "Large, high-contrast text is easy to read.",
+ "pacing": 6,
+ "pacing_note": "Information flows well, graphics match narration.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "Presenter is an AI avatar, movements are slightly stiff but no major glitches.",
+ "payoff_clear": 6,
+ "reason_to_follow": 6,
+ "follow_note": "Educational content provides value, CTA is standard.",
+ "facts_to_check": [
+  "PLC calculation on super built-up area",
+  "RERA layout approval process"
+ ],
+ "biggest_problem": "Split-screen format makes explanatory graphics too small.",
+ "fixes": [
+  "Use full-screen graphics for the PLC calculation (0:14-0:26)",
+  "Reduce AI avatar screen time to allow larger B-roll",
+  "Add a visual highlight to the RERA website mention"
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-06-before-you-sign-5/reel.mp4",
+ "_ran_at": "2026-12-06T02:12Z"
+}
