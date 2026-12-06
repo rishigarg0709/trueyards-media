@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-06 12:19",
+ "checked_at": "2026-12-06 12:28",
  "checks": [
   {
    "id": "gemini",
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 11541,
+   "left": 11535,
    "burn_per_day": 896,
    "runway_days": 12.9,
-   "detail": "About INR 11541 left, spending about INR 896 a day"
+   "detail": "About INR 11535 left, spending about INR 896 a day"
   },
   {
    "id": "whatsapp",
@@ -33,10 +33,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "ok",
-   "left": 10558,
+   "left": 10556,
    "burn_per_day": 550,
    "runway_days": 19.2,
-   "detail": "About INR 10558 left at INR 550 a day"
+   "detail": "About INR 10556 left at INR 550 a day"
   },
   {
    "id": "elevenlabs",
@@ -45,10 +45,10 @@
    "link": "https://elevenlabs.io/app/subscription",
    "action": "Buy extra credits or upgrade the ElevenLabs plan, or wait for the monthly reset",
    "status": "ok",
-   "left": 22993,
+   "left": 22471,
    "burn_per_day": 5000,
-   "runway_days": 4.6,
-   "detail": "22,993 credits left, resets 2026-12-16 11:59 IST"
+   "runway_days": 4.5,
+   "detail": "22,471 credits left, resets 2026-12-16 11:59 IST"
   },
   {
    "id": "apify",
