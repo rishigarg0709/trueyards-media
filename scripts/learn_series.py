@@ -31,7 +31,7 @@ if "no_ai_line" in rows[0]:
     out.append(agg("ai_line", "no AI line (from 2 Dec evening, D98)", [r for r in rows if r.get("no_ai_line") == "yes"]))
     out.append(agg("ai_line", "AI line in caption (1 to 2 Dec)", [r for r in rows if r.get("no_ai_line") != "yes" and r["date_utc"] >= "2026-11-30T21"]))
 # D99 morning split test (3 to 9 Dec): Before You Sign trivia + buyer payoff vs evening pure trivia
-out.append(agg("d99", "morning trivia + buyer check (from 3 Dec)", [r for r in rows if r["slot"] == "morning" and r["date_utc"] >= "2026-12-02T21"]))
+out.append(agg("d99", "morning trivia + buyer check (from 3 Dec)", [r for r in rows if r["slot"] == "morning" and r["series"] == "Before You Sign" and r["date_utc"] >= "2026-12-02T21"]))
 out.append(agg("d99", "evening pure trivia (from 3 Dec, control)", [r for r in rows if r["slot"] == "evening" and r["date_utc"] >= "2026-12-02T21"]))
 with open(f"learnings/data/{day}-series.csv", "w", newline="") as fh:
     w = csv.DictWriter(fh, list(out[0].keys())); w.writeheader(); w.writerows(out)
