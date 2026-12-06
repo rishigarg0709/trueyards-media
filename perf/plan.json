@@ -1,23 +1,23 @@
 {
- "date": "2026-11-28",
+ "date": "2026-12-07",
  "status": "ok",
  "product": "FIT",
- "total": 1150,
- "wa_budget_inr": 550,
- "meta_budget_inr": 600,
+ "total": 1780,
+ "wa_budget_inr": 1018,
+ "meta_budget_inr": 762,
  "meta_tactics": {
-  "prospect_A": 400,
+  "prospect_A": 555,
   "prospect_B": 0,
-  "warm": 100,
-  "remind": 50,
-  "unreach": 50
+  "warm": 69,
+  "remind": 69,
+  "unreach": 69
  },
  "meta_shares": {
-  "prospect_A": 0.667,
+  "prospect_A": 0.728,
   "prospect_B": 0.0,
-  "warm": 0.167,
-  "remind": 0.083,
-  "unreach": 0.083
+  "warm": 0.091,
+  "remind": 0.091,
+  "unreach": 0.091
  },
  "warm": {
   "cellsPerDay": 1,
@@ -28,54 +28,141 @@
   "window_days": 14,
   "channels": {
    "wa": {
-    "spend": 11655,
-    "leads": 274,
-    "qualified": 11,
-    "visit_planned": 6,
-    "visit_done": 2,
+    "spend": 16140,
+    "leads": 315,
+    "qualified": 51,
+    "visit_planned": 18,
+    "visit_done": 6,
     "booked": 0,
-    "per_visit": 1942,
-    "per_qualified": 1060,
-    "per_lead": 43
+    "per_visit": 897,
+    "per_qualified": 316,
+    "per_lead": 51
    },
    "meta": {
-    "spend": 6036,
-    "leads": 108,
-    "qualified": 15,
-    "visit_planned": 13,
-    "visit_done": 8,
+    "spend": 9226,
+    "leads": 163,
+    "qualified": 44,
+    "visit_planned": 7,
+    "visit_done": 2,
     "booked": 0,
-    "per_visit": 464,
-    "per_qualified": 402,
-    "per_lead": 56
+    "per_visit": 1318,
+    "per_qualified": 210,
+    "per_lead": 57
    }
   },
   "meta_spend": {
    "other": {
-    "spend": 5139.09,
-    "chats": 59
+    "spend": 6762.95,
+    "chats": 125
    },
    "remind": {
-    "spend": 586.85,
-    "chats": 0
+    "spend": 1187.13,
+    "chats": 2
    },
    "unreach": {
-    "spend": 309.78,
-    "chats": 1
+    "spend": 1127.12,
+    "chats": 3
+   },
+   "warm": {
+    "spend": 149.29,
+    "chats": 0
    }
   },
   "lift": {
-   "all": {},
-   "zone": {},
-   "industry": {}
+   "all": {
+    "all": {
+     "wd": 957,
+     "wl": 19,
+     "cd": 925,
+     "cl": 18,
+     "waves": 8,
+     "lift": 1.02,
+     "rawLift": 1.02
+    }
+   },
+   "zone": {
+    "W": {
+     "wd": 249,
+     "wl": 4,
+     "cd": 219,
+     "cl": 8,
+     "waves": 2,
+     "lift": 0.7,
+     "rawLift": 0.44
+    },
+    "O": {
+     "wd": 485,
+     "wl": 10,
+     "cd": 493,
+     "cl": 8,
+     "waves": 4,
+     "lift": 1.16,
+     "rawLift": 1.27
+    },
+    "D": {
+     "wd": 223,
+     "wl": 5,
+     "cd": 213,
+     "cl": 2,
+     "waves": 2,
+     "lift": 1.4,
+     "rawLift": 2.39
+    }
+   },
+   "industry": {
+    "elec": {
+     "wd": 218,
+     "wl": 6,
+     "cd": 231,
+     "cl": 6,
+     "waves": 2,
+     "lift": 1.03,
+     "rawLift": 1.06
+    },
+    "oth": {
+     "wd": 213,
+     "wl": 5,
+     "cd": 188,
+     "cl": 3,
+     "waves": 2,
+     "lift": 1.16,
+     "rawLift": 1.47
+    },
+    "chem": {
+     "wd": 116,
+     "wl": 2,
+     "cd": 138,
+     "cl": 6,
+     "waves": 1,
+     "lift": 0.76,
+     "rawLift": 0.4
+    },
+    "eng": {
+     "wd": 274,
+     "wl": 5,
+     "cd": 254,
+     "cl": 0,
+     "waves": 2,
+     "lift": 2.41,
+     "rawLift": null
+    },
+    "trd": {
+     "wd": 136,
+     "wl": 1,
+     "cd": 114,
+     "cl": 3,
+     "waves": 1,
+     "lift": 0.72,
+     "rawLift": 0.28
+    }
+   }
   },
   "summary": "ok"
  },
  "reasons": [
-  "Rishi 28 Nov: INR 3,000/day incl GST (2,540 before GST). WhatsApp 760, Meta 1,020 (discovery 550, warm-up 300, R 85, U 85); Google Search 420 and YouTube 340 by the Google Ads agent.",
-  "Chief of Staff 28 Nov 18:55: focus and google blocks added (D76, D77): Google Search 310 (category 225, brand 85) and YouTube 450 before GST.",
-  "Rishi 28 Nov 19:50: R and U cut to INR 50 a day each (INR 846 in 7 days for 1 chat, frequency 6 to 11); INR 70 moved to prospecting P.",
-  "Rishi 2 Dec 15:30 ('ok, do it', D97 cap): FIT Meta 600 a day before GST: prospecting P 400, warm-up W 100, R 50, U 50 (replaces the D85 hold); WhatsApp autopilot 550; TrueYards Follow - spread stopped at his word 15:30."
+  "Total changed to INR 1780; kept last week's proportions.",
+  "Moved INR 167/day to WhatsApp: INR 897 vs 1318 per site visit planned.",
+  "Warm-up not paying yet (lift 1.02, cost per extra lead INR 3542). Warm-up share halved."
  ],
  "focus": {
   "districts": [
@@ -94,11 +181,11 @@
    "West Delhi"
   ],
   "why": "Within about 90 minutes of the site, where FIT's qualified leads and site visits come from (Rohtak, Jind, Hisar, Charkhi Dadri, Bhiwani); Gurugram, Noida, South and West Delhi bring chats but no qualified lead yet.",
-  "week_of": "2026-11-30"
+  "week_of": "2026-12-07"
  },
  "google": {
-  "search_category_inr": 225,
-  "search_brand_inr": 85,
-  "youtube_inr": 450
+  "search_category_inr": 1100,
+  "search_brand_inr": 100,
+  "youtube_inr": 500
  }
 }
