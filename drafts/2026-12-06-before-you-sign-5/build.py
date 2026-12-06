@@ -61,7 +61,7 @@ segs = [
     clip("E", d("E"), "gfx/plan.mp4"),
     vis("F", d("F"), "img/1.jpg", focus=(0.5, 0.25), z0=1.0, z1=1.1),
     clip("G", d("G"), "gfx/maths.mp4"),
-    vis("L", d("L"), "img/4.jpg", focus=(0.5, 0.3), z0=1.05, z1=1.15),
+    vis("L", d("L"), "img/4.jpg", focus=(0.5, 0.22), z0=1.0, z1=1.08, zoom=1.9),
     split("H", d("H"), FACEPLAN["H"], top_clip="gfx/layoutplan.mp4"),
     face("I", d("I"), FACEPLAN["I"]),
     face("J", d("J"), FACEPLAN["J"]),
