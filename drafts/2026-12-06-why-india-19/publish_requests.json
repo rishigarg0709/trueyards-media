@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-06-evening-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-06-why-india-19/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-06-why-india-19/cover-ig.jpg",
+  "caption": "Why India Looks Like This #19: Your colony gate must stay open all day.\n\nThe lane behind most colony gates is a public road. In Delhi, a 2007 municipal circular lets a residents' welfare association put up a gate only with a traffic police no-objection certificate: at least 5 m wide, at most 3 m high, a small side gate for people on foot, room for ambulances and fire engines, open through the day and closed only from 11 pm to 5 am with a guard. In October 2025 the Delhi High Court told one colony to run its gate exactly that way. Other cities have their own rules.\n\nSend this to the friend who runs your RWA group.\nFollow TrueYards for more such content about real estate. Next on Why India Looks Like This: why Indian streets have so few dustbins.\n\nGeneral information, not legal advice.\nSources: MCD circular D/664/SE(P)-I, 25 Jun 2007; Delhi High Court orders of 3 Nov 2022 (W.P.(C) 531/2021) and 14 Oct 2025 (W.P.(C) 13241/2025); Scroll; CityLab.\n#whyindialookslikethis #delhi #rwa #citylife #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-06-evening-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-06-why-india-19/reel.mp4",
+  "description": "Why India Looks Like This #19: who decides when your colony gate is locked?\n\nMost colony gates stand across a public road, not private land. That is why Delhi has a rule for them. A 2007 municipal circular says a residents' welfare association may put one up only with a traffic police no-objection certificate. The gate must be at least 5 metres wide and at most 3 metres high, with a small side gate for people walking, and fire engines and ambulances must always get through.\nThe part most residents never hear: it stays open through the day and may be shut only from 11 pm to 5 am, with a guard on duty.\nIn October 2025 the Delhi High Court ordered one colony to run its gate on exactly those terms.\nDoes your colony follow this? Tag the neighbour who handles the RWA group.\nGeneral information, not legal advice. Rules differ in other cities.\nSources: MCD circular, 25 Jun 2007; Delhi High Court, 3 Nov 2022 and 14 Oct 2025."
+ },
+ "social/requests/2026-12-06-evening-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-06-why-india-19/reel-yt.mp4",
+  "title": "Your colony gate must stay open all day | Why India Looks Like This #19",
+  "description": "Why India Looks Like This #19: the iron gates on colony lanes, and the Delhi rule behind them.\n\nThe lane behind most colony gates is a public road. Under the Delhi Municipal Corporation Act, nothing may be fixed on a street without the Commissioner's permission, so an MCD circular of 25 June 2007 (No. D/664/SE(P)-I) sets the terms for residents' welfare associations: a traffic police no-objection certificate, a gate at least 5.0 m wide and at most 3.0 m high, a wicket gate for pedestrians, free passage for emergency vehicles, open by day and closed only from 11 pm to 5 am with the gate manned. The Delhi High Court quoted these terms in 2022 and applied them to one colony gate on 14 October 2025.\n\nGeneral information, not legal advice. Other cities have their own rules.\n\nFollow TrueYards for more such content about real estate. Next on Why India Looks Like This: why Indian streets have so few dustbins.\n\nProperty and cities explained in simple words: https://trueyards.in\nSources: MCD circular D/664/SE(P)-I, 25 Jun 2007; Delhi High Court, Navjiwan RWA v. SDMC, W.P.(C) 531/2021, order of 3 Nov 2022; Delhi High Court, W.P.(C) 13241/2025, 14 Oct 2025; Scroll (30 Jun 2016); CityLab (Jun 2019).",
+  "tags": [
+   "colony gate",
+   "rwa",
+   "delhi",
+   "why india looks like this",
+   "city rules"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-06-why-india-19/cover-ig.jpg"
+ },
+ "social/requests/2026-12-06-evening-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-06-why-india-19/reel.mp4",
+  "text": "Most of us live behind a colony gate, but the lane behind it is usually a public road. In Delhi the rule is strict: a traffic police NOC, at least 5 m wide, a side gate for walkers, open all day and shut only from 11 pm to 5 am with a guard. Does your colony's gate follow that? #delhi"
+ },
+ "social/requests/2026-12-06-evening-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-06-why-india-19/reel-x.mp4",
+  "text": "Your colony gate must stay open all day. In Delhi, a 2007 municipal rule lets RWAs gate a public lane only if it is shut just 11 pm to 5 am, with a guard. Why India Looks Like This #19"
+ },
+ "social/requests/2026-12-06-evening-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-06-why-india-19/reel.mp4",
+  "title": "Why India Looks Like This #19: the rule behind colony gates",
+  "text": "Why India Looks Like This #19: the iron gate on a colony lane usually stands on a public road.\nIn Delhi, a 2007 municipal circular allows residents' welfare associations to gate a lane only with a traffic police NOC, a gate at least 5 m wide and at most 3 m high, a pedestrian side gate, emergency access, and closure only from 11 pm to 5 am with a guard. The Delhi High Court applied these terms to one colony in October 2025.\nWhy it matters: security, access and traffic on a street are set by the civic body and the courts, not by the residents alone.\nSources: MCD circular, 25 Jun 2007; Delhi High Court, 3 Nov 2022 and 14 Oct 2025.\nShould colonies be allowed to gate public lanes at all?"
+ }
+}
