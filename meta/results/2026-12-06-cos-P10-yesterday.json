@@ -1,0 +1,87 @@
+{
+ "op": "ad_breakdown",
+ "ran_at": "2026-12-06T05:09:47.994798Z",
+ "result": {
+  "data": [
+   {
+    "date_start": "2026-12-05",
+    "date_stop": "2026-12-05",
+    "publisher_platform": "facebook",
+    "platform_position": "facebook_reels",
+    "impressions": "3",
+    "reach": "3",
+    "spend": "0.29"
+   },
+   {
+    "actions": [
+     {
+      "action_type": "post_engagement",
+      "value": "2"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "2"
+     },
+     {
+      "action_type": "video_view",
+      "value": "2"
+     }
+    ],
+    "date_start": "2026-12-05",
+    "date_stop": "2026-12-05",
+    "publisher_platform": "facebook",
+    "platform_position": "feed",
+    "impressions": "2",
+    "reach": "2",
+    "spend": "0.27"
+   },
+   {
+    "actions": [
+     {
+      "action_type": "post_engagement",
+      "value": "2"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "2"
+     },
+     {
+      "action_type": "video_view",
+      "value": "2"
+     }
+    ],
+    "date_start": "2026-12-05",
+    "date_stop": "2026-12-05",
+    "publisher_platform": "instagram",
+    "platform_position": "feed",
+    "impressions": "7",
+    "reach": "7",
+    "spend": "0.6"
+   },
+   {
+    "date_start": "2026-12-05",
+    "date_stop": "2026-12-05",
+    "publisher_platform": "instagram",
+    "platform_position": "instagram_explore_grid_home",
+    "impressions": "1",
+    "reach": "1",
+    "spend": "0.01"
+   },
+   {
+    "date_start": "2026-12-05",
+    "date_stop": "2026-12-05",
+    "publisher_platform": "instagram",
+    "platform_position": "instagram_reels",
+    "impressions": "1",
+    "reach": "1",
+    "spend": "0.23"
+   }
+  ],
+  "paging": {
+   "cursors": {
+    "before": "MAZDZD",
+    "after": "NAZDZD"
+   }
+  }
+ }
+}

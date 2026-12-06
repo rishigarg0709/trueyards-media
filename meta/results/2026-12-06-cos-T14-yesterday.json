@@ -1,0 +1,192 @@
+{
+ "op": "ad_breakdown",
+ "ran_at": "2026-12-06T05:09:51.012035Z",
+ "result": {
+  "data": [
+   {
+    "actions": [
+     {
+      "action_type": "post_engagement",
+      "value": "27"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "27"
+     },
+     {
+      "action_type": "video_view",
+      "value": "27"
+     }
+    ],
+    "date_start": "2026-12-05",
+    "date_stop": "2026-12-05",
+    "publisher_platform": "facebook",
+    "platform_position": "facebook_reels",
+    "impressions": "126",
+    "reach": "100",
+    "spend": "15.52"
+   },
+   {
+    "actions": [
+     {
+      "action_type": "post_reaction",
+      "value": "1"
+     },
+     {
+      "action_type": "post_engagement",
+      "value": "12"
+     },
+     {
+      "action_type": "post_interaction_gross",
+      "value": "1"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "12"
+     },
+     {
+      "action_type": "post_interaction_net",
+      "value": "1"
+     },
+     {
+      "action_type": "onsite_conversion.post_net_like",
+      "value": "1"
+     },
+     {
+      "action_type": "video_view",
+      "value": "11"
+     }
+    ],
+    "date_start": "2026-12-05",
+    "date_stop": "2026-12-05",
+    "publisher_platform": "facebook",
+    "platform_position": "feed",
+    "impressions": "58",
+    "reach": "51",
+    "spend": "7.6"
+   },
+   {
+    "actions": [
+     {
+      "action_type": "post_engagement",
+      "value": "1"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "1"
+     },
+     {
+      "action_type": "video_view",
+      "value": "1"
+     }
+    ],
+    "date_start": "2026-12-05",
+    "date_stop": "2026-12-05",
+    "publisher_platform": "facebook",
+    "platform_position": "instream_video",
+    "impressions": "1",
+    "reach": "1",
+    "spend": "0.1"
+   },
+   {
+    "actions": [
+     {
+      "action_type": "link_click",
+      "value": "1"
+     },
+     {
+      "action_type": "onsite_conversion.total_messaging_connection",
+      "value": "1"
+     },
+     {
+      "action_type": "post_engagement",
+      "value": "10"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "10"
+     },
+     {
+      "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+      "value": "1"
+     },
+     {
+      "action_type": "onsite_conversion.messaging_first_reply",
+      "value": "1"
+     },
+     {
+      "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+      "value": "1"
+     },
+     {
+      "action_type": "onsite_conversion.messaging_conversation_started_7d",
+      "value": "1"
+     },
+     {
+      "action_type": "video_view",
+      "value": "9"
+     }
+    ],
+    "date_start": "2026-12-05",
+    "date_stop": "2026-12-05",
+    "publisher_platform": "instagram",
+    "platform_position": "feed",
+    "impressions": "49",
+    "reach": "47",
+    "spend": "3.78"
+   },
+   {
+    "actions": [
+     {
+      "action_type": "post_engagement",
+      "value": "11"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "11"
+     },
+     {
+      "action_type": "video_view",
+      "value": "11"
+     }
+    ],
+    "date_start": "2026-12-05",
+    "date_stop": "2026-12-05",
+    "publisher_platform": "instagram",
+    "platform_position": "instagram_reels",
+    "impressions": "75",
+    "reach": "73",
+    "spend": "6.86"
+   },
+   {
+    "actions": [
+     {
+      "action_type": "post_engagement",
+      "value": "1"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "1"
+     },
+     {
+      "action_type": "video_view",
+      "value": "1"
+     }
+    ],
+    "date_start": "2026-12-05",
+    "date_stop": "2026-12-05",
+    "publisher_platform": "instagram",
+    "platform_position": "instagram_stories",
+    "impressions": "1",
+    "reach": "1",
+    "spend": "0.14"
+   }
+  ],
+  "paging": {
+   "cursors": {
+    "before": "MAZDZD",
+    "after": "NQZDZD"
+   }
+  }
+ }
+}

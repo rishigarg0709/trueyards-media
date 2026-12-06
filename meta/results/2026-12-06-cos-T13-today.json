@@ -1,0 +1,115 @@
+{
+ "op": "ad_breakdown",
+ "ran_at": "2026-12-06T05:09:49.561516Z",
+ "result": {
+  "data": [
+   {
+    "actions": [
+     {
+      "action_type": "post_engagement",
+      "value": "5"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "5"
+     },
+     {
+      "action_type": "video_view",
+      "value": "5"
+     }
+    ],
+    "date_start": "2026-12-06",
+    "date_stop": "2026-12-06",
+    "publisher_platform": "facebook",
+    "platform_position": "facebook_reels",
+    "impressions": "29",
+    "reach": "23",
+    "spend": "2.820726"
+   },
+   {
+    "actions": [
+     {
+      "action_type": "post_engagement",
+      "value": "9"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "9"
+     },
+     {
+      "action_type": "video_view",
+      "value": "9"
+     }
+    ],
+    "date_start": "2026-12-06",
+    "date_stop": "2026-12-06",
+    "publisher_platform": "facebook",
+    "platform_position": "feed",
+    "impressions": "45",
+    "reach": "41",
+    "spend": "5.261129"
+   },
+   {
+    "actions": [
+     {
+      "action_type": "post_engagement",
+      "value": "5"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "5"
+     },
+     {
+      "action_type": "video_view",
+      "value": "5"
+     }
+    ],
+    "date_start": "2026-12-06",
+    "date_stop": "2026-12-06",
+    "publisher_platform": "instagram",
+    "platform_position": "feed",
+    "impressions": "11",
+    "reach": "10",
+    "spend": "0.813468"
+   },
+   {
+    "actions": [
+     {
+      "action_type": "post_engagement",
+      "value": "4"
+     },
+     {
+      "action_type": "page_engagement",
+      "value": "4"
+     },
+     {
+      "action_type": "video_view",
+      "value": "4"
+     }
+    ],
+    "date_start": "2026-12-06",
+    "date_stop": "2026-12-06",
+    "publisher_platform": "instagram",
+    "platform_position": "instagram_reels",
+    "impressions": "28",
+    "reach": "25",
+    "spend": "5.303387"
+   },
+   {
+    "date_start": "2026-12-06",
+    "date_stop": "2026-12-06",
+    "publisher_platform": "instagram",
+    "platform_position": "instagram_stories",
+    "impressions": "1",
+    "reach": "1",
+    "spend": "0.21129"
+   }
+  ],
+  "paging": {
+   "cursors": {
+    "before": "MAZDZD",
+    "after": "NAZDZD"
+   }
+  }
+ }
+}
