@@ -1,3 +1,3 @@
-2026-12-06 01:49 UTC
-2026-12-06-morning-vo-t1 [voice]: voice ok
-2026-12-06-morning-vo-t2 [voice]: voice ok
+2026-12-06 06:55 UTC
+2026-12-06-midday-vo-t1 [voice]: voice ok
+2026-12-06-midday-vo-t2 [voice]: voice ok
