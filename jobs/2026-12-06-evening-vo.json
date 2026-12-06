@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-06-evening-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Your colony gate must stay open all day. The lane behind it is usually a public road... not the society's. So who allowed the gate? In Delhi, a 2007 municipal circular lets residents' associations put one up, with a traffic police no-objection certificate. At least 5 metres wide. At most 3 metres high. With a side gate for walkers. It stays open by day... and may close only from 11 pm to 5 am, with a guard. In October 2025, the Delhi High Court ordered one colony gate run exactly that way. Send this to the friend who runs your RWA group. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-06-evening-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Your colony gate must stay open all day. The lane behind it is usually a public road... not the society's. So who allowed the gate? In Delhi, a 2007 municipal circular lets residents' associations put one up, with a traffic police no-objection certificate. At least 5 metres wide. At most 3 metres high. With a side gate for walkers. It stays open by day... and may close only from 11 pm to 5 am, with a guard. In October 2025, the Delhi High Court ordered one colony gate run exactly that way. Send this to the friend who runs your RWA group. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ }
+]
