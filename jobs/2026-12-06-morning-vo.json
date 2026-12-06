@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-06-morning-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "That park view can cost you four and a half lakh rupees. Same tower, same floor. The park-facing flat costs more. That extra has a name: preferential location charge, or P L C. Builders charge it for park views, corners and high floors, often one hundred to five hundred rupees a square foot. And it's billed on super built-up area. Fifteen hundred square feet at three hundred is four and a half lakh. So before you pay it, check two things. Is the park on the approved layout on the RERA website? Does your agreement name the feature you're paying for? Send this to the friend choosing between two flats. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-06-morning-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "That park view can cost you four and a half lakh rupees. Same tower, same floor. The park-facing flat costs more. That extra has a name: preferential location charge, or P L C. Builders charge it for park views, corners and high floors, often one hundred to five hundred rupees a square foot. And it's billed on super built-up area. Fifteen hundred square feet at three hundred is four and a half lakh. So before you pay it, check two things. Is the park on the approved layout on the RERA website? Does your agreement name the feature you're paying for? Send this to the friend choosing between two flats. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ }
+]
