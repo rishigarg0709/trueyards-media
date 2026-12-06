@@ -36,3 +36,5 @@ Every handled comment: date | platform | comment id | gist | action | reply
 - 2026-12-05 | YouTube | UgzglAgaFxnOAZ4OEcN4AaABAg | @gunjansingh__: "I thought its for water" (thought the chajja was for rain) | replied (reply UgzglAgaFxnOAZ4OEcN4AaABAg.Ae22a1RZymwAe271xZeRkM) | "It does both! The chajja shades the window and also keeps monsoon rain off it."
 - 2026-12-05 16:21 UTC run: Facebook 0, Threads 0, YouTube 0 new (both YouTube items already answered); Instagram 1 new on Why India #18 chajja reel (18123038198052975), the other Instagram item already answered on 4 Dec.
 - 2026-12-05 | Instagram | 18132565999883213 | @discovery_euro: promo spam ("Send Post on @HomeyaDecors") on Why India #18 chajja reel | hidden (hide op success) | no reply
+- 2026-12-06 09:21 UTC run: Instagram 0, Facebook 0, Threads 0 new; YouTube 1 new (the other two already answered).
+- 2026-12-06 | YouTube | UgzRsyYW-_6jjNTWnCJ4AaABAg | @tragas8181: link-only comment (another YouTube video URL) on oNDvLADcaAo | skipped as spam (no YouTube hide op) | no reply
