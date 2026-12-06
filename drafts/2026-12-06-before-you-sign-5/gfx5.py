@@ -42,7 +42,7 @@ def twins(dur, W=1080, H=1920):
         return Image.alpha_composite(im, ov).convert("RGB")
     write("twins", fr, round(dur * 30), W, H)
 
-def plan(dur, W=1080, H=1920, hits=(1.0, 2.0, 3.0)):
+def plan(dur, W=1080, H=1920, hits=(1.0, 1.92, 2.6)):
     """Top view of one tower floor: park on the left. Park-facing units glow coral, then corners, then a high-floor bar."""
     def fr(t):
         im = Image.new("RGB", (W, H), PAPER); d = ImageDraw.Draw(im)
@@ -79,7 +79,7 @@ def plan(dur, W=1080, H=1920, hits=(1.0, 2.0, 3.0)):
         return im
     write("plan", fr, round(dur * 30), W, H)
 
-def maths(dur, W=1080, H=1920, t_count=1.2):
+def maths(dur, W=1080, H=1920, t_count=4.75, ta=2.85, tb=4.05):
     """1,500 sq ft x ₹300 = ₹4,50,000 counts up, on a blurred cost-sheet background."""
     def fr(t):
         im = bgf("img/3.jpg", t, dur, W, H, (0.5, 0.45), 1.0, 1.05, blur=18).convert("RGBA")
@@ -88,13 +88,13 @@ def maths(dur, W=1080, H=1920, t_count=1.2):
         d.text((110, 350), "HOW PLC IS BILLED", font=ImageFont.truetype(PM, 34), fill=GREY)
         d.text((110, 400), "Super built-up area", font=font("InterDisplay-ExtraBold.otf", 56), fill=INK)
         d.text((110, 470), "x PLC rate", font=font("InterDisplay-ExtraBold.otf", 56), fill=INK)
-        a = ease((t - 0.4) / 0.4); fb = font("InterDisplay-Black.otf", 92)
+        a = ease((t - ta) / 0.3); fb = font("InterDisplay-Black.otf", 92)
         if a > 0:
             d.text((110, 600), "1,500 sq ft", font=fb, fill=INK + (int(255 * a),))
-        b = ease((t - 0.9) / 0.4)
+        b = ease((t - tb) / 0.3)
         if b > 0:
             d.text((110, 720), "x ₹300 / sq ft", font=fb, fill=INK + (int(255 * b),))
-        p = ease((t - t_count) / 1.4)
+        p = ease((t - t_count) / 1.0)
         if p > 0:
             d.line((110, 860, 970, 860), fill=INK + (255,), width=6)
             v = int(round(450000 * p / 1000.0) * 1000)
@@ -113,9 +113,9 @@ def layoutplan(dur, W=1080, H=960):
     def fr(t):
         im = bgf("img/4.jpg", t, dur, W, H, (0.5, 0.33), 1.0, 1.08).convert("RGBA")
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-        p = ease((t - 0.3) / 0.8)
+        p = ease((t - 0.4) / 0.8)
         if p > 0: d.arc((330, 300, 790, 700), -90, -90 + 360 * p, fill=CORAL + (255,), width=12)
-        a = ease((t - 0.9) / 0.35)
+        a = ease((t - 0.1) / 0.3)
         if a > 0: pill(d, "Is the park on the approved layout?", W / 2, 110, font("InterDisplay-ExtraBold.otf", 46), OFFBLK, WHITE, a)
         return Image.alpha_composite(im, ov).convert("RGB")
     write("layoutplan", fr, round(dur * 30), W, H)
