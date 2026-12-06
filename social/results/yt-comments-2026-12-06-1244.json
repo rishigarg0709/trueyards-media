@@ -1,0 +1,28 @@
+{
+ "op": "yt_comments",
+ "ran_at": "2026-12-06T07:21:05.427012Z",
+ "result": {
+  "comments": [
+   {
+    "comment_id": "UgzglAgaFxnOAZ4OEcN4AaABAg",
+    "video_id": "TOqujdgMxHI",
+    "author": "@gunjansingh__",
+    "text": "I thought its for water.",
+    "likes": 0,
+    "published": "2026-12-05T14:55:21Z",
+    "is_ours": false,
+    "we_replied": true
+   },
+   {
+    "comment_id": "UgyDqz85zqIo4K8kB5B4AaABAg",
+    "video_id": "LiKnxLLHOoA",
+    "author": "@UmeshUmesh-wl9jf",
+    "text": "4hrs? \ud83d\ude02 Even less",
+    "likes": 1,
+    "published": "2026-12-03T15:20:35Z",
+    "is_ours": false,
+    "we_replied": true
+   }
+  ]
+ }
+}
