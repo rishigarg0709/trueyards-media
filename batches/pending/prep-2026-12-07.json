@@ -1,0 +1,93 @@
+{
+ "batch": "batches/gk5fvfbld5es3siqu53ielvdo0yi84vehe0n",
+ "name": "prep-2026-12-07",
+ "model": "gemini-3-pro-image",
+ "submitted": "2026-12-06T17:04Z",
+ "images": [
+  {
+   "name": "2026-12-07-morning-1",
+   "prompt": "Bright clear daytime view of two modern Indian residential apartment towers of about 18 floors, white and grey facades; at the base of one tower a large soundproof diesel generator enclosure with a short exhaust stack beside the parking; a thin glowing cyan power line runs from the generator up the facade into the flats, several windows lit; well lit, high key, no people, no signage, no brand names. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-morning-2",
+   "prompt": "Inside an Indian housing society electrical meter room, bright clean light: a long wall of identical grey electricity meters in rows and a large changeover switch panel with thick cables, tidy cable trays; no readable text, no labels, no brand names, no people. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-morning-3",
+   "prompt": "Technical vertical cutaway section of an Indian residential tower during a power cut: the street grid cable on the left is dark, a diesel generator at ground level feeds bright power up the vertical risers, flats on every floor lit warm, cyan accent along the cables; clean light background, no people. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-morning-4",
+   "prompt": "Top-down view of a printed flat purchase agreement on a pale desk, one clause highlighted with a soft yellow marker, a pen and a small calculator beside it, bright daylight; all text blurred and unreadable, no names, no logos. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-midday-1",
+   "prompt": "Hyper-realistic aerial photograph of a calm turquoise Himalayan reservoir between steep green hills in bright daylight; under the clear water the faint outlines of a drowned old hill town are visible: rooftops, narrow lanes, a tall stone clock tower and a small palace courtyard; a single small boat on the surface casting a shadow, believable scale, looks like a real news photo. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-midday-2",
+   "prompt": "An old Himalayan hill town in the 1990s at the meeting point of two rivers, stone and timber houses with slate roofs, a busy bazaar lane, a stone clock tower, terraced hills behind, bright natural daylight, no people close to camera, no signs. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-midday-3",
+   "prompt": "Looking up at a gigantic earth and rockfill dam wall in a deep Himalayan valley, about 260 metres high, construction scale, a road zigzagging on its face, tiny trucks for scale, bright daylight. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-midday-4",
+   "prompt": "A huge concrete diversion tunnel portal in a Himalayan valley with river water rushing into it, spray and mist, dam works around it, bright daylight, no people. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-midday-5",
+   "prompt": "A planned hillside township of white and cream houses and terraces on a green Himalayan ridge, high above a wide turquoise reservoir, bright daylight, no signage, no people. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-evening-1",
+   "prompt": "A spotless Indian residential street corner in bright morning light, neem tree, clean pavement, on the pavement a faint rectangular discoloured outline where a large public dustbin once stood, nothing in it; quiet, no people, no signs. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-evening-2",
+   "prompt": "A large overflowing green municipal community dustbin on an Indian street corner in daylight, garbage bags spilling around it onto the road, a cow nosing at the bags, a stray dog nearby; realistic, not gross, no people, no readable text. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-evening-3",
+   "prompt": "A small Indian door-to-door garbage collection van with separate green and blue compartments parked in a narrow residential lane of low houses in early morning light, clean lane, no people, no readable text, no logos. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-evening-4",
+   "prompt": "A green bucket and a blue bucket placed side by side at the doorstep of an Indian house, morning light, a doormat and potted plant, clean and calm, no people, no text. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-07-evening-5",
+   "prompt": "A municipal yard in daylight where old rusted community dustbins are stacked and one is being lifted onto a flatbed truck by a small crane, wide view, no people close up, no text. Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top 300 px slightly darker. quiet minimal photograph, muted natural colours, soft even light, lots of negative space, calm composition, no text, no logos",
+   "aspect": "9:16",
+   "size": "2K"
+  }
+ ],
+ "fallback_after_utc": null
+}
