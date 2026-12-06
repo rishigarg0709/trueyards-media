@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-06-midday-vo-t1",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "text": "One canal split this city by colour. This is Pondicherry. East of the Grand Canal, by the sea, the French built Ville Blanche... the White Town. West of it, Ville Noire, for Tamil families. The Dutch drew its street grid in the sixteen-nineties. In seventeen sixty-one, the British razed it. The French rebuilt... keeping the line. On paper, it was just a water channel. In practice, it was a border. Look today: French villas on one side, Tamil verandas with thinnai benches on the other. Send this to the friend planning a Pondy trip. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-06-midday-vo-t2",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "text": "One canal split this city by colour. This is Pondicherry. East of the Grand Canal, by the sea, the French built Ville Blanche... the White Town. West of it, Ville Noire, for Tamil families. The Dutch drew its street grid in the sixteen-nineties. In seventeen sixty-one, the British razed it. The French rebuilt... keeping the line. On paper, it was just a water channel. In practice, it was a border. Look today: French villas on one side, Tamil verandas with thinnai benches on the other. Send this to the friend planning a Pondy trip. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ }
+]
