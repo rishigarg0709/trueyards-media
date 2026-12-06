@@ -1,5 +1,7 @@
 # 2026-12-07 morning: Before You Sign #6
 
+> BATCH CHECK (nightly planner, 6 Dec about 22:35 IST): batch prep-2026-12-07 (14 images) and the photo fetch (fetch/2026-12-07.txt, 4 Unsplash photos) were NOT yet confirmed about 4 minutes after the push: the cloud-media and fetch-images runs for commit eadebd5 were still in progress. Daytime run: first look for batches/pending/prep-2026-12-07.json or batches/done/prep-2026-12-07.json, library/media/2026-12-07-morning-*.png and library/stock/d1207*; if the images are missing, generate them the normal way from the prompts in jobs history (commit eadebd5, jobs/prep-2026-12-07.json); if Gemini refuses (402), do not fall back silently (D5): say so in the Activity row and build from the real photos, stock cutaways and code-made graphics.
+
 Planned by the nightly planner (6 Dec 2026, about 22:45 IST). Publish 08:30 IST. Avatar reel (face). Yellow cover (morning slot, D106).
 
 - Series and episode: **Before You Sign #6** (#5 park view PLC was 6 Dec)
