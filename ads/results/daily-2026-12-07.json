@@ -1,0 +1,308 @@
+{
+ "op": "daily",
+ "ran_at": "2026-12-07T03:25:23.569712Z",
+ "result": {
+  "date": "2026-12-07",
+  "dry_run": false,
+  "actions": [
+   "PAUSED ad U12 reel A1: factory ka address: INR 209 per conversation, over 2x the INR 60 target",
+   "Tester paused P10 reel Hinglish HQ: mil gaya: 0% chance of being best after INR 3533 (45 results)"
+  ],
+  "flags": [
+   "U10 reel Hinglish HQ: mil gaya: 7-day frequency 3.1, creative fatigue, replace it this week"
+  ],
+  "campaign_status": "ACTIVE",
+  "spend_month_inr": 4058.03,
+  "spend_yesterday_inr": 989.83,
+  "daily_budget_total_inr": 896.0,
+  "monthly_cap_inr": 18000,
+  "lead_data": "not available, rules use WhatsApp conversations only",
+  "ads": [
+   {
+    "ad": "T13 walkthrough full 96s",
+    "status": "ACTIVE",
+    "spend_yday": 194.19,
+    "conv_yday": 5,
+    "spend_life": 311.54,
+    "conv_life": 5,
+    "cpc_life": 62,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 1.322263,
+    "ctr_7d": 3.023256
+   },
+   {
+    "ad": "T14 Factory Files 1: 5 checks",
+    "status": "ACTIVE",
+    "spend_yday": 148.13,
+    "conv_yday": 2,
+    "spend_life": 198.15,
+    "conv_life": 3,
+    "cpc_life": 66,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 1.476281,
+    "ctr_7d": 2.120823
+   },
+   {
+    "ad": "P13 walkthrough full 96s",
+    "status": "PAUSED",
+    "spend_yday": 0.0,
+    "conv_yday": 0,
+    "spend_life": 600.88,
+    "conv_life": 11,
+    "cpc_life": 55,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 2.059671,
+    "ctr_7d": 2.863803
+   },
+   {
+    "ad": "P10b reel Hinglish: mil gayi",
+    "status": "PAUSED",
+    "spend_yday": 0.0,
+    "conv_yday": 0,
+    "spend_life": 93.77,
+    "conv_life": 1,
+    "cpc_life": 94,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 1.448889,
+    "ctr_7d": 1.226994
+   },
+   {
+    "ad": "U10 reel Hinglish HQ: mil gaya",
+    "status": "ACTIVE",
+    "spend_yday": 31.41,
+    "conv_yday": 0,
+    "spend_life": 328.97,
+    "conv_life": 0,
+    "cpc_life": null,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 3.11828,
+    "ctr_7d": 0.45977
+   },
+   {
+    "ad": "U12 reel A1: factory ka address",
+    "status": "PAUSED (today)",
+    "spend_yday": 81.01,
+    "conv_yday": 0,
+    "spend_life": 417.88,
+    "conv_life": 2,
+    "cpc_life": 209,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 3.253776,
+    "ctr_7d": 0.742804
+   },
+   {
+    "ad": "U10b reel Hinglish: mil gayi",
+    "status": "ACTIVE",
+    "spend_yday": 7.15,
+    "conv_yday": 0,
+    "spend_life": 64.94,
+    "conv_life": 0,
+    "cpc_life": null,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 2.155172,
+    "ctr_7d": 0.0
+   },
+   {
+    "ad": "R12 reel A1: factory ka address",
+    "status": "ADSET_PAUSED",
+    "spend_yday": 0.0,
+    "conv_yday": 0,
+    "spend_life": 244.84,
+    "conv_life": 1,
+    "cpc_life": 245,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 2.475336,
+    "ctr_7d": 1.449275
+   },
+   {
+    "ad": "R10b reel Hinglish: mil gayi",
+    "status": "ADSET_PAUSED",
+    "spend_yday": 0.0,
+    "conv_yday": 0,
+    "spend_life": 69.15,
+    "conv_life": 0,
+    "cpc_life": null,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 1.542857,
+    "ctr_7d": 0.925926
+   },
+   {
+    "ad": "R10 reel Hinglish HQ: mil gaya",
+    "status": "ADSET_PAUSED",
+    "spend_yday": 0.0,
+    "conv_yday": 0,
+    "spend_life": 244.67,
+    "conv_life": 1,
+    "cpc_life": 245,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 2.455056,
+    "ctr_7d": 0.915332
+   },
+   {
+    "ad": "P11 reel 3 things HQ",
+    "status": "PAUSED",
+    "spend_yday": 0.0,
+    "conv_yday": 0,
+    "spend_life": 229.92,
+    "conv_life": 4,
+    "cpc_life": 57,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 0.0,
+    "ctr_7d": 0.0
+   },
+   {
+    "ad": "P8 reel voiceover Hinglish: mil gaya",
+    "status": "PAUSED",
+    "spend_yday": 0.0,
+    "conv_yday": 0,
+    "spend_life": 3.31,
+    "conv_life": 1,
+    "cpc_life": 3,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 0.0,
+    "ctr_7d": 0.0
+   },
+   {
+    "ad": "P9 reel 3 things: planned industrial plot",
+    "status": "PAUSED",
+    "spend_yday": 0.0,
+    "conv_yday": 0,
+    "spend_life": 0.84,
+    "conv_life": 1,
+    "cpc_life": 1,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 0.0,
+    "ctr_7d": 0.0
+   },
+   {
+    "ad": "P10 reel Hinglish HQ: mil gaya",
+    "status": "ACTIVE",
+    "spend_yday": 4.35,
+    "conv_yday": 0,
+    "spend_life": 3533.24,
+    "conv_life": 45,
+    "cpc_life": 79,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 1.333333,
+    "ctr_7d": 1.25
+   },
+   {
+    "ad": "P12 reel A1: factory ka address",
+    "status": "ACTIVE",
+    "spend_yday": 523.59,
+    "conv_yday": 14,
+    "spend_life": 4053.06,
+    "conv_life": 91,
+    "cpc_life": 45,
+    "qualified": null,
+    "visit_planned": null,
+    "visit_done": null,
+    "freq_7d": 1.678964,
+    "ctr_7d": 1.615865
+   }
+  ],
+  "meta_cost_per_chat": 63,
+  "tester": {
+   "T13 walkthrough full 96s": {
+    "spend": 312,
+    "results": 5,
+    "metric": "chats",
+    "p_best": 0.546
+   },
+   "T14 Factory Files 1: 5 checks": {
+    "spend": 198,
+    "results": 3,
+    "metric": "chats",
+    "p_best": 0.454
+   },
+   "U10 reel Hinglish HQ: mil gaya": {
+    "spend": 329,
+    "results": 0,
+    "metric": "chats",
+    "p_best": 0.24
+   },
+   "U10b reel Hinglish: mil gayi": {
+    "spend": 65,
+    "results": 0,
+    "metric": "chats",
+    "p_best": 0.76
+   },
+   "R12 reel A1: factory ka address": {
+    "spend": 245,
+    "results": 1,
+    "metric": "chats",
+    "p_best": 0.321
+   },
+   "R10b reel Hinglish: mil gayi": {
+    "spend": 69,
+    "results": 0,
+    "metric": "chats",
+    "p_best": 0.367
+   },
+   "R10 reel Hinglish HQ: mil gaya": {
+    "spend": 245,
+    "results": 1,
+    "metric": "chats",
+    "p_best": 0.311
+   },
+   "P10 reel Hinglish HQ: mil gaya": {
+    "spend": 3533,
+    "results": 45,
+    "metric": "chats",
+    "p_best": 0.001
+   },
+   "P12 reel A1: factory ka address": {
+    "spend": 4053,
+    "results": 91,
+    "metric": "chats",
+    "p_best": 1.0
+   },
+   "W10b reel Hinglish: mil gayi": {
+    "spend": 0,
+    "results": 0,
+    "metric": "chats",
+    "p_best": 0.337
+   },
+   "W12 reel A1: factory ka address": {
+    "spend": 0,
+    "results": 0,
+    "metric": "chats",
+    "p_best": 0.334
+   },
+   "W10 reel Hinglish HQ: mil gaya": {
+    "spend": 0,
+    "results": 0,
+    "metric": "chats",
+    "p_best": 0.33
+   }
+  }
+ }
+}
