@@ -1,0 +1,30 @@
+{
+ "hook_0_2s": 8,
+ "hook_note": "Strong visual of a submerged town with a clear, intriguing text hook about a 190-year-old royal capital.",
+ "text_readable": 9,
+ "text_note": "Text is large, bold, and well-contrasted against the background. Very easy to read.",
+ "pacing": 8,
+ "pacing_note": "The narrative flows well from the historical context to the construction of the dam and the resulting flood.",
+ "visual_quality": 7,
+ "looks_generated": true,
+ "generated_note": "The opening shot of the submerged town and the dam construction scenes are clearly AI-generated illustrations, though they are labeled as such.",
+ "payoff_clear": 8,
+ "reason_to_follow": 7,
+ "follow_note": "The CTA is clear, but calling this 'content about real estate' feels a bit of a stretch for a historical infrastructure story.",
+ "facts_to_check": [
+  "Tehri became the capital in 1815",
+  "Tehri dam is 260 meters high",
+  "Tunnel 2 was shut in October 2005",
+  "125 villages were hit and 33 fully submerged"
+ ],
+ "biggest_problem": "The final call to action mentions 'real estate', which feels slightly disconnected from the historical and geographical nature of the story told.",
+ "fixes": [
+  "Change the final CTA text to better reflect the content, e.g., 'more such content about India's hidden history' instead of 'real estate'.",
+  "Fix the unnatural shadow of the boat in the opening AI illustration.",
+  "Ensure the transition between the historical map and the dam construction is slightly smoother."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-07-hidden-maps-7/reel.mp4",
+ "_ran_at": "2026-12-07T07:23Z"
+}
