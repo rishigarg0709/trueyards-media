@@ -129,6 +129,11 @@ for pi, ph in enumerate(phr):
         elif kind == "split": y = H // 2 - 40 - total
         elif n in GRAPHIC: y = 1610 - total / 2
         else: y = 1000 - total / 2
+        if kind == "visual" and n not in GRAPHIC:
+            mw = max(dr.textlength(" ".join(toks[j] for j in ln), font=CF) for ln in lines)
+            sh_ = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sh_)
+            sd.rounded_rectangle(((W - mw) / 2 - 40, y - 24, (W + mw) / 2 + 40, y + total + 10), 30, fill=(8, 18, 32, 150))
+            im = Image.alpha_composite(im, sh_.filter(ImageFilter.GaussianBlur(14))); dr = ImageDraw.Draw(im)
         for ln in lines:
             txt = " ".join(toks[j] for j in ln); x = (W - dr.textlength(txt, font=CF)) / 2
             for j in ln:
@@ -153,24 +158,26 @@ def smallcaps(txt, y, name, t0, t1, size=24):
 
 def chapter(num, words_, t0, t1):
     im = ov(); dr = ImageDraw.Draw(im); f = ImageFont.truetype(PM, 30); x, y = 60, 150
-    dr.rectangle((x, y + 4, x + 8, y + 36), fill=YEL + (255,))
     s1 = f"{num} / 04"; s2 = "  " + words_.upper()
+    dr.rounded_rectangle((x - 14, y - 12, x + 24 + dr.textlength(s1 + s2, font=f) + 18, y + 48), 12, fill=(8, 18, 32, 150))
+    dr.rectangle((x, y + 4, x + 8, y + 36), fill=YEL + (255,))
     for ox, oy in ((0, 2), (2, 2)): dr.text((x + 24 + ox, y + oy), s1 + s2, font=f, fill=(0, 0, 0, 160))
     dr.text((x + 24, y), s1, font=f, fill=YEL + (255,)); dr.text((x + 24 + dr.textlength(s1, font=f), y), s2, font=f, fill=WHITE + (255,))
     p = f"ov/ch{num}.png"; im.save(p); OV.append((p, t0, t1))
 
 def rail(t0, t1, t2):
     """Thin numbered rail on the right during the check: item 1 lit, item 2 dim then lit."""
-    items = ["Backup load (kVA) and rate", "Meter: your own connection"]
+    items = [("Backup load", "(kVA) and rate"), ("Meter: your", "own connection")]
     for st, a, b in ((1, t0, t2), (2, t2, t1)):
         im = ov(); dr = ImageDraw.Draw(im); f = font("Inter-SemiBold.otf", 34); fn = ImageFont.truetype(PM, 30)
-        x = 690; dr.line((x - 24, 300, x - 24, 640), fill=(255, 255, 255, 120), width=3)
+        x = 690; dr.rounded_rectangle((x - 64, 286, 1050, 620), 26, fill=(8, 18, 32, 185))
+        dr.line((x - 24, 300, x - 24, 600), fill=(255, 255, 255, 120), width=3)
         for i, it in enumerate(items):
             y = 320 + i * 170; on = i + 1 <= st
             col = WHITE + (255,) if on else (255, 255, 255, 110)
             dr.rounded_rectangle((x - 44, y - 4, x - 4, y + 36), 10, fill=YEL + (255,) if on else (60, 60, 60, 150))
             dr.text((x - 33, y), str(i + 1), font=fn, fill=INK + (255,) if on else (220, 220, 220, 200))
-            for j, part in enumerate(it.split(": ") if ":" in it else [it[:13], it[13:].strip()]):
+            for j, part in enumerate(it):
                 for ox, oy in ((0, 2), (2, 2)): dr.text((x + 12 + ox, y + j * 44 + oy), part, font=f, fill=(0, 0, 0, 150))
                 dr.text((x + 12, y + j * 44), part, font=f, fill=col)
         p = f"ov/rail{st}.png"; im.save(p); OV.append((p, a, b))

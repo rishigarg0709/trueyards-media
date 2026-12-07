@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-07-morning-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-07-before-you-sign-6/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-07-before-you-sign-6/cover-ig.jpg",
+  "caption": "Before You Sign #6: When the grid fails, your bill can triple.\nThe power cuts, the generator starts, and your society bills you for every unit. Grid power costs about ₹7 a unit. Generator power has been billed at ₹11 to ₹25 a unit in Gurugram and Noida societies, and that rate is set by whoever runs the society, not by the power company.\nBefore you sign: find the backup load (kVA) you are paying for and how the backup rate is worked out, in the agreement. And ask whether your meter is your own connection with the power company. In Uttar Pradesh, new society connections must be individual meters at the official tariff (UPERC, 2018).\nSend this to the friend moving into a new society.\nFollow TrueYards for more such content about real estate. Tomorrow on Before You Sign: why so many homes are in the wife's name.\nGeneral information, not legal advice. Rules and rates vary by state and society.\nSources: Millennium Post (2017, 2018), Republic World (2023), Tribune (2024), UPERC Supply Code amendment 13 (2018).\n#beforeyousign #homebuying #electricitybill #realestateindia #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-07-morning-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-07-before-you-sign-6/reel.mp4",
+  "description": "Before You Sign #6: why does your electricity get so expensive the moment the power goes?\nWhen the grid fails, most apartment societies switch to a diesel generator within seconds. That backup power is not billed by the power company. It is billed by whoever runs the society, at a rate they set. News reports from Gurugram and Noida put grid power at about ₹7 a unit and society generator power at ₹11 to ₹25 a unit.\nTwo things worth checking before you buy into a society: how much backup load (kVA) the agreement says you pay for and how the backup rate is worked out, and whether your flat's meter is your own connection with the power company. In Uttar Pradesh, new society connections have to be individual meters at the official tariff since a 2018 rule by the state regulator.\nShare this with someone in your family who is moving into a new society.\nGeneral information, not legal advice. Rules and rates vary by state and society. Sources: Millennium Post 2017 and 2018, Republic World 2023, Tribune 2024, UPERC Supply Code amendment 13 (2018)."
+ },
+ "social/requests/2026-12-07-morning-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-07-before-you-sign-6/reel-yt.mp4",
+  "title": "Why society generator power costs up to 3x more | Before You Sign #6",
+  "description": "Before You Sign #6: what generator backup power really costs in an apartment society, and the two checks to make before you buy.\n\nGrid power costs about ₹7 a unit (Millennium Post, Gurugram, 2017 and 2018; UPERC domestic slabs). Society generator power has been billed at ₹11 to ₹15 a unit in Gurugram (Millennium Post 2018) and ₹25 a unit in a Noida society after residents protested a ₹27 notice (Republic World, 2023). The backup rate is set by whoever runs the society (builder, maintenance agency or insolvency professional), not by the power company.\n\nCheck 1: the backup load (kVA) in your agreement and how the backup rate is worked out.\nCheck 2: whether your meter is your own connection with the power company. In Uttar Pradesh, new connections in multi-storey societies must be individual (multipoint) meters at the regulator's tariff (UPERC Supply Code amendment 13, 2018).\n\nFollow TrueYards for more such content about real estate. Next Before You Sign: why so many homes are in the wife's name.\n\nGeneral information, not legal advice. Rules and rates vary by state and society.\nProperty explained in simple words: https://trueyards.in\nSources: Millennium Post (2017, 2018), Republic World (2023), Tribune (2024), UPERC (2018).",
+  "tags": [
+   "power backup",
+   "dg backup",
+   "before you sign",
+   "home buying",
+   "apartment society"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-07-before-you-sign-6/cover-ig.jpg"
+ },
+ "social/requests/2026-12-07-morning-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-07-before-you-sign-6/reel.mp4",
+  "text": "Ever noticed your society's generator kick in during a power cut? That backup power is billed by whoever runs the society, not the power company. Reported rates: about ₹7 a unit on the grid, ₹11 to ₹25 on the generator. Do you know what your society charges per unit? (General info, not legal advice) #homebuying"
+ },
+ "social/requests/2026-12-07-morning-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-07-before-you-sign-6/reel-x.mp4",
+  "text": "When the grid fails, your bill can triple. Grid power: about ₹7 a unit. Society generator power: reported at ₹11 to ₹25 a unit in Gurugram and Noida, and the society sets that rate, not the power company. Before You Sign #6"
+ },
+ "social/requests/2026-12-07-morning-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-07-before-you-sign-6/reel.mp4",
+  "title": "Before You Sign #6: what backup power really costs in a society",
+  "text": "Before You Sign #6: the price of backup power in an apartment society.\nWhen the grid fails, a society's diesel generator takes over, and that power is billed at a rate set by whoever runs the society. Reported cases in Gurugram and Noida show about ₹7 a unit on the grid against ₹11 to ₹25 a unit on the generator.\nFor a buyer or investor this is a running cost that sits outside the purchase price: check the backup load (kVA) and how the rate is set in the agreement, and whether each flat has its own connection with the power company. Uttar Pradesh has required individual meters for new society connections since 2018 (UPERC).\nSources: Millennium Post 2017, 2018; Republic World 2023; Tribune 2024; UPERC. General information, not legal advice.\nWould backup power costs change which society you buy into?"
+ }
+}
