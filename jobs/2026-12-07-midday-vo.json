@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-07-midday-vo-t1",
+  "voice_id": "yj30vwTGJxSHezdAGsv9",
+  "model": "eleven_v3",
+  "text": "A hundred and ninety year old royal capital... lies under this lake. In eighteen fifteen, a Garhwal king made Tehri his capital, where two Himalayan rivers meet. Then India planned a two hundred and sixty metre dam... right below it. In October two thousand five, a tunnel was shut. The water rose... and the town went under. Shops. Homes. Streets. All of it. Around it, a hundred and twenty-five villages were hit... thirty-three drowned. Families moved uphill, to a new town called New Tehri. Today, boats cross the lake... right above the old streets. Send this to the friend planning a trip to the hills. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-07-midday-vo-t2",
+  "voice_id": "yj30vwTGJxSHezdAGsv9",
+  "model": "eleven_v3",
+  "text": "A hundred and ninety year old royal capital... lies under this lake. In eighteen fifteen, a Garhwal king made Tehri his capital, where two Himalayan rivers meet. Then India planned a two hundred and sixty metre dam... right below it. In October two thousand five, a tunnel was shut. The water rose... and the town went under. Shops. Homes. Streets. All of it. Around it, a hundred and twenty-five villages were hit... thirty-three drowned. Families moved uphill, to a new town called New Tehri. Today, boats cross the lake... right above the old streets. Send this to the friend planning a trip to the hills. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ }
+]
