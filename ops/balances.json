@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-07 09:29",
+ "checked_at": "2026-12-07 10:22",
  "checks": [
   {
    "id": "gemini",
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 10488,
+   "left": 10404,
    "burn_per_day": 896,
-   "runway_days": 11.7,
-   "detail": "About INR 10488 left, spending about INR 896 a day"
+   "runway_days": 11.6,
+   "detail": "About INR 10404 left, spending about INR 896 a day"
   },
   {
    "id": "whatsapp",
@@ -56,10 +56,10 @@
    "link": "https://console.apify.com/billing",
    "action": "Upgrade the Apify plan or skip the comment mining in the weekly scan until the month resets",
    "status": "ok",
-   "left": 3.95,
+   "left": 3.72,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "USD 1.05 used of USD 5.00 this month"
+   "detail": "USD 1.28 used of USD 5.00 this month"
   },
   {
    "id": "cloudflare",
@@ -67,11 +67,11 @@
    "unit": "neurons per day",
    "link": "https://dash.cloudflare.com",
    "action": "Nothing to pay: it resets at 05:30 IST. Upgrade to Workers Paid only if the backup is needed every day",
-   "status": "ok",
+   "status": "out",
    "left": null,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "Free allowance available"
+   "detail": "Today's free allowance is used up; resets 05:30 IST"
   }
  ],
  "alerted": {}
