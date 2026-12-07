@@ -44,3 +44,18 @@ For each shared post: what it is, why it works, what we can borrow, and status (
 - Seen: the most detailed comment on an NCR reel called out wrong labels (forest marked as South Delhi, a road mislabelled as the expressway), and the post ran at half the creator's median.
 - Borrow: every map or place label in a city reel is checked against an official map before render, because residents are the audience most likely to send it, and also to correct it in public.
 - Status: proposed (source: weekly scan).
+
+## 2026-12-07 | weekly scan | either/or title on frame 0 | instagram.com/p/DgaZUKdTim8, instagram.com/p/DgX8R4tTQ8a
+- Seen: "Jail yaa 5 Star Hotel?" (labourlawadvisor) ran 6.9x the creator's median plays and "Songs are Okay, Shows are Not" 3.5x, while the same creator's "Delimitation EXPLAINED" parts sat at 0.4x to 0.9x.
+- Borrow: a 3 to 5 word either/or or "this yes, that no" title that names two things the viewer thinks are the same, then the rule that splits them. Fits D61 when both sides are things urban Indians see (a balcony vs a terrace, a 4th floor vs a 5th floor, a society pool vs a municipal one). Our own words only.
+- Status: proposed (source: weekly scan).
+
+## 2026-12-07 | weekly scan | on big news, lead with the consequence, not the news | instagram.com/p/Dgcf5JTiKVc
+- Seen: on the week's biggest finance news, a carousel framed as "his fortune won't go to his children, here's why" ran 9.8x its creator's median (weak baseline), while plain tribute posts from other creators sat near 1x to 1.9x.
+- Borrow: when a property news story breaks, the hook is one surprising consequence for an ordinary owner or buyer, then the rule behind it. Our Property News #1 (a plain update) hit 87.9% skip, so this is the fix to test before dropping news reels.
+- Status: proposed (source: weekly scan).
+
+## 2026-12-07 | weekly scan | every series episode stands alone | instagram.com/p/DgkvLgZz0R-, instagram.com/p/DgkvTfKz1pP
+- Seen: "Part 1: Delimitation EXPLAINED" 0.89x, "Part 2" 0.44x, while a standalone take on the same topic the same week hit 2.3x.
+- Borrow: in Before You Sign and Why India Looks Like This, never lean on "Part 2" as the hook; each episode opens with its own question and pays off on its own, and the series name stays in the end card and cover only.
+- Status: proposed (source: weekly scan).
