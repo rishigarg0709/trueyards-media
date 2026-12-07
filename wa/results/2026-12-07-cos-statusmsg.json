@@ -1,0 +1,437 @@
+{
+ "at": "2026-12-07 16:59",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "sales.statusmsg",
+   "changes": false,
+   "result": {
+    "auto": true,
+    "run": {
+     "pk": "SET",
+     "at": "2026-12-07T11:24:48.148Z",
+     "last": {
+      "errors": 0,
+      "lastError": "",
+      "more": false,
+      "queued": 0,
+      "sent": 0,
+      "skipped": 0
+     },
+     "sk": "STATUSMSG"
+    },
+    "sync": {
+     "at": "2026-12-07T11:12:59.604Z",
+     "pk": "SET",
+     "sk": "SALESSYNC"
+    },
+    "syncLast": {
+     "leads": 723,
+     "at": "2026-12-07T11:13:06.517Z",
+     "rows": 941,
+     "pk": "SET",
+     "queued": 0,
+     "changed": 1,
+     "bulk": false,
+     "sk": "SALESSYNC_LAST"
+    },
+    "queued": [],
+    "sent24h": {
+     "missed": 13,
+     "aftercall": 5,
+     "notint": 3
+    },
+    "recent": [
+     {
+      "at": "2026-12-07T11:13:06.140Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T10:52:55.482Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T10:52:55.476Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T10:40:48.163Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T10:32:54.414Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T10:32:54.406Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T10:32:54.366Z",
+      "status": "Call them - Follow up",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "aftercall"
+     },
+     {
+      "at": "2026-12-07T10:18:48.164Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T10:10:57.662Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T10:10:57.653Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T10:10:57.621Z",
+      "status": "Call them - Not picked",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "missed"
+     },
+     {
+      "at": "2026-12-07T09:55:37.512Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T09:55:37.512Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T09:50:59.083Z",
+      "status": "Not Interested",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "notint"
+     },
+     {
+      "at": "2026-12-07T09:50:58.998Z",
+      "status": "Call them - Not picked",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "missed"
+     },
+     {
+      "at": "2026-12-07T08:58:48.216Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T08:58:48.216Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T08:58:48.216Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T08:58:48.216Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T08:58:48.216Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T08:46:56.507Z",
+      "status": "Call them - Not picked",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "missed"
+     },
+     {
+      "at": "2026-12-07T08:46:56.502Z",
+      "status": "Call them - Follow up",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "aftercall"
+     },
+     {
+      "at": "2026-12-07T08:46:56.495Z",
+      "status": "Call them - Not picked",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "missed"
+     },
+     {
+      "at": "2026-12-07T08:46:56.481Z",
+      "status": "Not Interested",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "notint"
+     },
+     {
+      "at": "2026-12-07T08:46:56.475Z",
+      "status": "Call them - Not picked",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "missed"
+     },
+     {
+      "at": "2026-12-07T08:36:48.160Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T08:36:48.160Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T08:36:48.160Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T08:36:48.160Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T08:25:08.081Z",
+      "status": "Call them - Follow up",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "aftercall"
+     },
+     {
+      "at": "2026-12-07T08:25:08.009Z",
+      "status": "Call them - Not picked",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "missed"
+     },
+     {
+      "at": "2026-12-07T08:25:08.003Z",
+      "status": "Call them - Not picked",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "missed"
+     },
+     {
+      "at": "2026-12-07T08:25:07.996Z",
+      "status": "Call them - Not picked",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "missed"
+     },
+     {
+      "at": "2026-12-07T07:24:54.285Z",
+      "status": "Visit Done - Interested",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T07:08:48.278Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T07:02:55.684Z",
+      "status": "Call them - Follow up",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "aftercall"
+     },
+     {
+      "at": "2026-12-07T06:24:48.211Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-07T06:21:46.358Z",
+      "status": "Call them - Not picked",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "missed"
+     },
+     {
+      "at": "2026-12-07T04:56:57.592Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T03:54:54.275Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T03:32:54.888Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T03:12:54.453Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": "missed"
+     },
+     {
+      "at": "2026-12-07T02:01:10.113Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T02:01:10.107Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T02:01:10.100Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T02:01:10.094Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T02:01:10.088Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T02:01:10.081Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T02:01:10.074Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T02:01:10.068Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T02:01:10.060Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-07T02:01:10.053Z",
+      "status": "Call them - New Lead",
+      "from": "sheet",
+      "change": true,
+      "sentKeys": ""
+     },
+     {
+      "at": "2026-12-06T13:44:48.242Z",
+      "status": "Call them - Follow up",
+      "wa": "After the call",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-06T13:44:48.242Z",
+      "status": "Not Interested",
+      "wa": "Thank you note",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-06T13:00:48.240Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-06T13:00:48.240Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-06T13:00:48.240Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     },
+     {
+      "at": "2026-12-06T12:16:48.141Z",
+      "status": "Call them - Not picked",
+      "wa": "Tried calling",
+      "skip": ""
+     }
+    ]
+   },
+   "by": "cos",
+   "at": "2026-12-07T11:29:31.857Z"
+  }
+ ]
+}
