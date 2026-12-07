@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-07-morning-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "When the grid fails, your power bill can triple. The lights go out, and your society switches to a diesel generator in seconds. Grid power costs about seven rupees a unit. Generator power? Societies have billed eleven to twenty-five rupees a unit. And that rate is set by whoever runs the society, not by the power company. In Uttar Pradesh, new society connections must now be individual meters, at the official tariff. So check two things before you sign. How much backup load you are paying for. And whether your meter is your own connection. Send this to the friend moving into a new society. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-07-morning-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "When the grid fails, your power bill can triple. The lights go out, and your society switches to a diesel generator in seconds. Grid power costs about seven rupees a unit. Generator power? Societies have billed eleven to twenty-five rupees a unit. And that rate is set by whoever runs the society, not by the power company. In Uttar Pradesh, new society connections must now be individual meters, at the official tariff. So check two things before you sign. How much backup load you are paying for. And whether your meter is your own connection. Send this to the friend moving into a new society. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ }
+]
