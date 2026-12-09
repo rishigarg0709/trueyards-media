@@ -1,0 +1,68 @@
+{
+ "at": "2026-12-09 18:42",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-09T13:11:53.417Z#b94b69",
+     "name": "Resort SCO launch: Resort customers (v2 text)",
+     "audience": "Resort customers",
+     "template": "resort_sco_launch",
+     "language": "en",
+     "state": "running",
+     "total": 143,
+     "cursor": 0,
+     "sent": 0,
+     "delivered": 0,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 0,
+     "createdAt": "2026-12-09T13:11:53.420Z",
+     "lastRunAt": "2026-12-09T13:13:39.341Z",
+     "nextAt": "2026-12-09T13:14:39.341Z",
+     "note": "Next batch at 6:44 pm (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 59987
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-09T13:13:39.369Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-09T13:12:18.493Z#d2ed97",
+     "name": "Resort SCO cold 1: Rohtak businesses",
+     "audience": "Resort SCO cold 1",
+     "template": "resort_sco_launch",
+     "language": "en",
+     "state": "running",
+     "total": 400,
+     "cursor": 9,
+     "sent": 9,
+     "delivered": 1,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 2,
+     "createdAt": "2026-12-09T13:12:18.496Z",
+     "lastRunAt": "2026-12-09T13:14:05.243Z",
+     "nextAt": "2026-12-09T13:15:10.043Z",
+     "note": "Next batch at 6:45 pm (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 64781
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-09T13:14:05.276Z"
+  }
+ ]
+}
