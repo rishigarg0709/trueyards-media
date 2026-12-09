@@ -1,0 +1,21 @@
+{
+ "at": "2026-12-09 18:33",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-09T13:03:38.733Z#5105b1",
+    "total": 1,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-09T13:03:38.778Z"
+  }
+ ]
+}
