@@ -1,0 +1,29 @@
+{
+ "hook_0_2s": 8,
+ "hook_note": "Strong, intriguing hook that sets up a historical mystery.",
+ "text_readable": 9,
+ "text_note": "Large, bold text with good contrast.",
+ "pacing": 7,
+ "pacing_note": "Steady, but could be slightly faster.",
+ "visual_quality": 7,
+ "looks_generated": true,
+ "generated_note": "The initial cannon shot and fort reconstruction appear AI-generated.",
+ "payoff_clear": 8,
+ "reason_to_follow": 8,
+ "follow_note": "Clear CTA with a good tease for the next video.",
+ "facts_to_check": [
+  "British won Battle of Plassey in 1757",
+  "Fort William built a year later",
+  "Gobindapur village flattened for line of fire",
+  "Maidan was originally a firing ground"
+ ],
+ "biggest_problem": "Some visuals look obviously AI-generated, which might detract slightly from the historical feel.",
+ "fixes": [
+  "Consider using more authentic historical maps or photos if possible.",
+  "Slightly increase the pacing of the narration."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-09-hidden-maps-8/reel.mp4",
+ "_ran_at": "2026-12-09T07:34Z"
+}
