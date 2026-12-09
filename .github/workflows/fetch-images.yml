@@ -15,7 +15,7 @@ jobs:
           ref: main
       - name: Download listed photos (and rendered HeyGen avatar clips into library/avatar)
         run: |
-          mkdir -p library/stock library/avatar library/stockvideo
+          mkdir -p library/stock library/avatar library/stockvideo library/docs
           for f in fetch/*.txt; do
             [ -f "$f" ] || continue
             while read -r name url; do
@@ -27,6 +27,7 @@ jobs:
                 https://videos.pexels.com/*|https://*.pexels.com/*.mp4*|https://cdn.pixabay.com/video/*|https://assets.mixkit.co/videos/*) ext=mp4; dest=library/stockvideo ;;
                 https://upload.wikimedia.org/*|https://commons.wikimedia.org/wiki/Special:FilePath/*) ;;
                 https://commons.wikimedia.org/w/api.php*) ext=json ;;
+                https://haryanarera.gov.in/view_project/view_certificate/*) ext=pdf; dest=library/docs ;; # public HRERA registration certificates (9 Dec 2026)
                 *) echo "skip $url"; continue ;;
               esac
               safe=$(echo "$name" | tr -cd 'A-Za-z0-9_-')
@@ -39,7 +40,7 @@ jobs:
         run: |
           git config user.name "trueyards-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add -A library/stock library/avatar library/stockvideo fetch
+          git add -A library/stock library/avatar library/stockvideo library/docs fetch
           git diff --cached --quiet || git commit -m "Fetch stock photos"
           # retry: on a busy day a single pull and push loses the race to other pushes (3 Dec 2026)
           for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push && exit 0; sleep $((i*4)); done; exit 1
