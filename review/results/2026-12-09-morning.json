@@ -1,0 +1,28 @@
+{
+ "hook_0_2s": 6,
+ "hook_note": "Relevant question.",
+ "text_readable": 7,
+ "text_note": "High contrast, large.",
+ "pacing": 6,
+ "pacing_note": "Static B-roll slows momentum.",
+ "visual_quality": 5,
+ "looks_generated": true,
+ "generated_note": "Stiff AI avatar.",
+ "payoff_clear": 6,
+ "reason_to_follow": 6,
+ "follow_note": "Clear CTA.",
+ "facts_to_check": [
+  "Delhi stamp duty rates",
+  "Haryana stamp duty rates"
+ ],
+ "biggest_problem": "Static B-roll.",
+ "fixes": [
+  "Animate door image at 0:03",
+  "Highlight joint rate at 0:25",
+  "Tighten CTA cut at 0:35"
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-09-before-you-sign-7/reel.mp4",
+ "_ran_at": "2026-12-09T06:45Z"
+}
