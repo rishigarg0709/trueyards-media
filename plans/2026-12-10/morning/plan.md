@@ -1,5 +1,7 @@
 # 2026-12-10 morning (08:30 IST, yellow cover): Before You Sign #8
 
+> BATCH NOTE (planner, 9 Dec 23:10 IST): jobs/prep-2026-12-10.json (11 images) was pushed at 22:30 IST; the cloud-media and fetch-images runs were still checking out the repo after 9 minutes, so the submit was NOT yet confirmed. Before building, check batches/pending/prep-2026-12-10.json, batches/done or library/media/_last_run.txt for prep-2026-12-10; if it is not there, generate this reel's images the normal way from the prompts in that job file. Also check library/stock/ty1210-*.jpg; if missing, re-push the lines from this plan in a fetch/*.txt file.
+
 Written by the nightly planner on 9 Dec 2026, 22:50 IST.
 
 - Series and episode: **Before You Sign #8** (log.md: #7 was the last, 9 Dec).
