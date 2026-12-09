@@ -1,3 +1,2 @@
-2026-12-09 11:50 UTC
-fr-sco-plots-v1 [image]: image ok
-fr-sco-plots-v2 [image]: image ok
+2026-12-09 17:11 UTC
+prep-2026-12-10 [batch_submit]: batch submitted prep-2026-12-10: gemini-3-pro-image 11 images (batches/3zxgwy564x9kb0ob2d38gd7wdpcjwr50e2t6)
