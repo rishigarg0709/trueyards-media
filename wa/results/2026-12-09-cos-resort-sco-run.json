@@ -1,0 +1,37 @@
+{
+ "at": "2026-12-09 18:30",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-09T12:18:19.663Z#cdf540",
+     "name": "Resort SCO launch: Resort customers",
+     "audience": "Resort customers",
+     "template": "resort_sco_launch",
+     "language": "en",
+     "state": "running",
+     "total": 143,
+     "cursor": 0,
+     "sent": 0,
+     "delivered": 0,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 0,
+     "createdAt": "2026-12-09T12:18:19.667Z",
+     "lastRunAt": "2026-12-09T13:01:13.656Z",
+     "nextAt": "2026-12-09T13:02:13.607Z",
+     "note": "Next batch at 6:32 pm (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 59935
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-09T13:01:13.689Z"
+  }
+ ]
+}
