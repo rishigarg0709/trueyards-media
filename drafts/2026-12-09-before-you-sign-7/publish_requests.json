@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-09-morning-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-09-before-you-sign-7/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-09-before-you-sign-7/cover-ig.jpg",
+  "caption": "Before You Sign #7: Why are so many homes in the wife's name?\nSame flat, her name, ₹2 lakh less. In Delhi, stamp duty is 6% for a man, 4% for a woman and 5% if they buy jointly. On a ₹1 crore flat that is ₹6 lakh against ₹4 lakh. Haryana does the same in cities: 7% for men, 5% for women.\nBefore you sign: check your state's stamp duty rate for women, and remember that whoever is named on the sale deed is the legal owner.\nSend this to the couple buying their first home.\nFollow TrueYards for more such content about real estate. Tomorrow on Before You Sign: who owns the roof above you.\nGeneral information, not legal advice. Rules vary by state.\nSources: Cleartax and Housing.com, Delhi and Haryana stamp duty rates (2025).\n#beforeyousign #stampduty #homebuying #realestateindia #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-09-morning-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-09-before-you-sign-7/reel.mp4",
+  "description": "Before You Sign #7: have you noticed how many homes in your family are registered in a woman's name?\nThere is a money reason. Several states charge women less stamp duty. In Delhi it is 6% for men, 4% for women and 5% for a joint purchase, so on a ₹1 crore flat a woman pays about ₹4 lakh instead of ₹6 lakh. Haryana charges 7% and 5% in cities, 5% and 3% in rural areas.\nTwo things to check before the registry: your own state's rate for women, and whose name actually goes on the sale deed, because that person is the legal owner.\nShare this with a couple who is about to buy their first home.\nGeneral information, not legal advice. Rules vary by state. Sources: Cleartax and Housing.com stamp duty pages (2025)."
+ },
+ "social/requests/2026-12-09-morning-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-09-before-you-sign-7/reel-yt.mp4",
+  "title": "Why so many homes are in the wife's name | Before You Sign #7",
+  "description": "Before You Sign #7: the stamp duty reason many Indian families register a home in a woman's name.\n\nDelhi stamp duty: 6% for men, 4% for women, 5% for joint owners (Cleartax, Housing.com, 2025). On a ₹1 crore flat that is ₹6 lakh against ₹4 lakh. Haryana: 7% for men and 5% for women in urban areas, 5% and 3% in rural areas. Registration charges are extra.\n\nCheck 1: your state's stamp duty rate for women.\nCheck 2: whose name goes on the sale deed. That person is the legal owner.\n\nFollow TrueYards for more such content about real estate. Next Before You Sign: who owns the roof above you.\n\nGeneral information, not legal advice. Rules vary by state.\nProperty explained in simple words: https://trueyards.in\nSources: Cleartax (Delhi and Haryana stamp duty, 2025), Housing.com (2025).",
+  "tags": [
+   "stamp duty",
+   "home buying",
+   "Delhi",
+   "property registration",
+   "women"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-09-before-you-sign-7/cover-ig.jpg"
+ },
+ "social/requests/2026-12-09-morning-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-09-before-you-sign-7/reel.mp4",
+  "text": "Ever wondered why so many homes are in the wife's or mother's name? Stamp duty. Delhi charges men 6% and women 4%, so a ₹1 crore flat costs about ₹2 lakh less to register in her name. Would you put the house in her name for that, knowing she becomes the legal owner? (General info, not legal advice) #homebuying"
+ },
+ "social/requests/2026-12-09-morning-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-09-before-you-sign-7/reel-x.mp4",
+  "text": "Same flat. Her name. ₹2 lakh cheaper. Delhi stamp duty is 6% for men and 4% for women, so a ₹1 crore flat costs ₹6 lakh vs ₹4 lakh to register. Before You Sign #7"
+ },
+ "social/requests/2026-12-09-morning-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-09-before-you-sign-7/reel.mp4",
+  "title": "Before You Sign #7: why so many homes are registered in a woman's name",
+  "text": "Before You Sign #7: the stamp duty gap between men and women.\nDelhi charges 6% stamp duty to men, 4% to women and 5% to joint buyers; Haryana charges 7% and 5% in urban areas. On a ₹1 crore Delhi flat the difference is about ₹2 lakh at registration.\nFor a buyer the saving is real, but so is the trade-off: the person named on the sale deed is the legal owner, so the choice of name is an ownership decision, not only a tax one.\nSources: Cleartax and Housing.com (2025). General information, not legal advice.\nWould a ₹2 lakh saving change whose name you put on the deed?"
+ }
+}

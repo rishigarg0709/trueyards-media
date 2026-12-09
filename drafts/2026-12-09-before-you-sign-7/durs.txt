@@ -1,0 +1,1 @@
+hooktop=3.23 hookfull=4.37 bars=4.083 haryana=5.027 jointtop=3.31 fol=4.447
