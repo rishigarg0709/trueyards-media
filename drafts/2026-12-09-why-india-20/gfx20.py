@@ -15,7 +15,7 @@ def switchtop(dur, W=1080, H=1120):
     def fr(t): return bright(bgf("img/5.jpg", t, dur, W, H, (0.75, 0.62), 1.15, 1.28))
     write("switchtop", fr, round(dur * 30), W, H)
 
-def wetdry(dur, W=1080, H=1920, t1=0.5, t2=1.3):
+def wetdry(dur, W=1080, H=1920, t1=0.1, t2=1.0):
     """Two household buckets at a doorstep; WET and DRY tags pop in turn."""
     def fr(t):
         im = bright(bgf("img/4.jpg", t, dur, W, H, (0.62, 0.16), 1.55, 1.68)).convert("RGBA")
