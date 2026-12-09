@@ -1,9 +1,7 @@
-2026-12-09 07:00 UTC
-2026-12-09-midday-vo-t1 [voice]: voice ok
-2026-12-09-midday-vo-t2 [voice]: voice ok
-2026-12-09-midday-1 [image]: image ok
-2026-12-09-midday-2 [image]: image ok
-2026-12-09-midday-3 [image]: image ok
-2026-12-09-midday-4 [image]: image ok
-2026-12-09-midday-5 [image]: image ok
-2026-12-09-midday-6 [image]: image ok
+2026-12-09 10:21 UTC
+fr-sco-hero-gate-v1 [image]: image ok
+fr-sco-hero-table-v1 [image]: image ok
+fr-sco-hero-facade-v1 [image]: image ok
+fr-sco-hero-gate-v2 [image]: image ok
+fr-sco-hero-table-v2 [image]: image ok
+fr-sco-hero-facade-v2 [image]: image ok
