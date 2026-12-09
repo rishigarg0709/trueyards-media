@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "image",
+  "now": true,
+  "hero": true,
+  "aspect": "4:5",
+  "size": "2K",
+  "name": "fr-sco-plots-v1",
+  "inputs": [
+   "jobs/refs/fr-sco/light-built.jpg",
+   "jobs/refs/fr-sco/sco-layout.png"
+  ],
+  "prompt": "Edit the FIRST reference image (a premium architect's scale model on a cream table in soft window light). Keep EXACTLY the same table, room, window light, camera angle, framing, model base, the township entrance gate with its two cream stone pillars and iron gate, the road with lane markings, the trees, the landscaped greens, palms and small homes behind, and the empty top area of the frame. Change only one thing: REMOVE the whole long row of shop buildings and the small kiosk. In their place show the commercial land as flat, empty, neatly levelled shop plots: a long strip of individual narrow rectangular plots laid side by side, each marked out with crisp thin white boundary lines and tiny corner pegs on smooth light-beige compacted ground, like a premium master-plan model of plotted land ready for construction. Keep the open paved parking forecourt with white parking bays and a few miniature cars in front of the plots, and the separate entry and exit driveways. No buildings on the plots at all. Same warm, luxury, photorealistic look. No text, no letters, no numbers, no logos, no watermarks; the gate pillar panels plain marble."
+ },
+ {
+  "kind": "image",
+  "now": true,
+  "hero": true,
+  "aspect": "4:5",
+  "size": "2K",
+  "name": "fr-sco-plots-v2",
+  "inputs": [
+   "jobs/refs/fr-sco/light-built.jpg",
+   "jobs/refs/fr-sco/sco-layout.png"
+  ],
+  "prompt": "Edit the FIRST reference image (a premium architect's scale model on a cream table in soft window light). Keep EXACTLY the same table, room, window light, camera angle, framing, model base, the township entrance gate with its two cream stone pillars and iron gate, the road with lane markings, the trees, the landscaped greens, palms and small homes behind, and the empty top area of the frame. Change only one thing: REMOVE the whole long row of shop buildings and the small kiosk. In their place show the commercial land as flat, empty, neatly levelled shop plots: a long strip of individual narrow rectangular plots laid side by side, each marked out with crisp thin white boundary lines and tiny corner pegs on smooth light-beige compacted ground, like a premium master-plan model of plotted land ready for construction. Keep the open paved parking forecourt with white parking bays and a few miniature cars in front of the plots, and the separate entry and exit driveways. No buildings on the plots at all. Same warm, luxury, photorealistic look. No text, no letters, no numbers, no logos, no watermarks; the gate pillar panels plain marble."
+ }
+]
