@@ -1,0 +1,35 @@
+{
+ "at": "2026-12-09 18:34",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-09T13:03:38.733Z#5105b1",
+     "name": "Resort SCO launch: TEST to one number",
+     "audience": "Resort SCO test",
+     "template": "resort_sco_launch",
+     "language": "en",
+     "state": "done",
+     "total": 1,
+     "cursor": 1,
+     "sent": 1,
+     "delivered": 0,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 0,
+     "createdAt": "2026-12-09T13:03:38.748Z",
+     "lastRunAt": "2026-12-09T13:04:24.734Z",
+     "by": "Agent: cos",
+     "waitMs": 0
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-09T13:04:24.768Z"
+  }
+ ]
+}
