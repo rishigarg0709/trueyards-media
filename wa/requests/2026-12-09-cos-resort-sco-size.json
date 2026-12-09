@@ -1,0 +1,4 @@
+{"by":"cos","ops":[
+ {"op":"audience.size","args":{"q":{"lat":28.8955,"lng":76.6066,"maxKm":12,"fresh":true,"exclude":["FR SCO","Resort","FV Jind"],"limit":5000}}},
+ {"op":"audience.size","args":{"q":{"towns":"rohtak","fresh":true,"exclude":["FR SCO","Resort","FV Jind"],"limit":5000}}}
+]}
