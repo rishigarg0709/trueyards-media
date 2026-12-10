@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-10-morning-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-10-before-you-sign-8/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-10-before-you-sign-8/cover-ig.jpg",
+  "caption": "Before You Sign #8: You bought the top floor. Not the roof.\nA common case: a family buys the top floor of a Delhi builder floor, and a year later the builder starts using the terrace above them. Their sale deed said: without roof rights. In a builder floor, the roof goes to whoever the deed gives it to, and Delhi High Court records show floors sold \"without roof or terrace rights\". In Haryana, the rooftop is meant to stay open to every floor owner.\nBefore you pay: find the roof line in your deed. With roof rights, or without.\nSend this to the friend buying a builder floor this year.\nFollow TrueYards for more such content about real estate. One property rule explained every morning; tomorrow: Property News #2.\nGeneral information, not legal advice. Rules vary by state and by deed.\nSources: Delhi High Court records via SupremeToday; The Tribune (24 May 2023); Housing.com (3 Jun 2024).\n#beforeyousign #builderfloor #homebuying #realestateindia #trueyards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-10-morning-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-10-before-you-sign-8/reel.mp4",
+  "description": "Before You Sign #8: if you buy the top floor of a builder floor, do you own the roof above it?\nNot automatically. The roof and terrace go to whoever the sale deed gives them to. Delhi High Court records show floors sold \"without roof or terrace rights\", and owners have lost roof claims because their deed never granted them. In Haryana, the rooftop is meant to stay open to every floor owner, which is why roof fights are so common there.\nA common case: a family buys the top floor, and a year later the builder starts using the terrace for tanks, a dish or even a new room.\nOne check before you pay: find the roof line in your deed. With roof rights, or without.\nShare this with a friend who is buying a builder floor this year.\nGeneral information, not legal advice. Rules vary by state and by deed. Sources: Delhi High Court records via SupremeToday; The Tribune, 24 May 2023; Housing.com, 3 Jun 2024."
+ },
+ "social/requests/2026-12-10-morning-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-10-before-you-sign-8/reel-yt.mp4",
+  "title": "You bought the top floor. Not the roof. | Before You Sign #8",
+  "description": "Before You Sign #8: who owns the roof above a builder floor?\n\nBuying the top floor does not by itself give you the roof or terrace. In builder floors, roof rights go with whatever the sale deed says. Delhi High Court records show floors sold \"without roof or terrace rights\" (via SupremeToday). In Haryana, rooftops are meant to stay accessible to every floor owner, and roof rights cause frequent disputes between floor owners (The Tribune, 24 May 2023). Housing.com advises checking the sale deed and title papers for exclusive roof rights before buying.\n\nThe check: find the roof line in your deed. With roof rights, or without.\n\nFollow TrueYards for more such content about real estate.\n\nGeneral information, not legal advice. Rules vary by state and by deed.\nProperty explained in simple words: https://trueyards.in\nSources: SupremeToday summary of Delhi High Court judgments; The Tribune (24 May 2023); Housing.com (3 Jun 2024).",
+  "tags": [
+   "builder floor",
+   "roof rights",
+   "sale deed",
+   "home buying",
+   "Delhi"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-10-before-you-sign-8/cover-ig.jpg"
+ },
+ "social/requests/2026-12-10-morning-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-10-before-you-sign-8/reel.mp4",
+  "text": "Bought the top floor of a builder floor? That does not mean you own the roof. It depends on one line in your sale deed: with roof rights, or without. Delhi court records show floors sold \"without roof or terrace rights\". Did you check yours? (General info, not legal advice) #builderfloor"
+ },
+ "social/requests/2026-12-10-morning-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-10-before-you-sign-8/reel-x.mp4",
+  "text": "You bought the top floor. Not the roof. In builder floors, roof rights go to whoever the sale deed names, and some deeds say \"without roof or terrace rights\". Check that line before you pay. Before You Sign #8"
+ },
+ "social/requests/2026-12-10-morning-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-10-before-you-sign-8/reel.mp4",
+  "title": "Before You Sign #8: who owns the roof above a builder floor",
+  "text": "Before You Sign #8: roof rights in builder floors.\nBuyers often assume the top floor comes with the terrace. Legally it comes with whatever the sale deed says. Delhi High Court records show floors sold \"without roof or terrace rights\", and in Haryana rooftops are meant to stay open to every floor owner, which makes the roof one of the most disputed spaces in independent floors.\nThe roof has real value: solar panels, water tanks, a terrace garden, and sometimes the right to build later. So the roof clause is a money question, not fine print.\nSources: Delhi High Court records via SupremeToday; The Tribune (24 May 2023); Housing.com (3 Jun 2024). General information, not legal advice.\nHave you seen a roof dispute between floor owners?"
+ }
+}
