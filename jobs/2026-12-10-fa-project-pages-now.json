@@ -1,0 +1,156 @@
+[
+ {
+  "kind": "image",
+  "name": "fp-resort-club",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/resort-club.jpg"
+  ],
+  "prompt": "Golden-hour evening at the clubhouse of a gated township in Rohtak, Haryana: families relaxing on the lawn and by the clubhouse, warm lights coming on, children playing. Keep the architecture, layout, materials and colours of the reference image exactly; make it look like a real photograph taken on site. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-resort-walk",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/resort-garden.jpg"
+  ],
+  "prompt": "Early morning in the landscaped gardens of the township: residents walking and jogging on the curving pathways among flowering beds and trees, soft mist and warm sunrise light. Keep the architecture, layout, materials and colours of the reference image exactly; make it look like a real photograph taken on site. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-ks-club",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/ks-club.jpg"
+  ],
+  "prompt": "Evening at the two-storey clubhouse of a luxury plotted colony in Bahadurgarh: the swimming pool lit, families on the deck, warm interior light. Keep the architecture, layout, materials and colours of the reference image exactly; make it look like a real photograph taken on site. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-ks-street",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/ks-homes.jpg"
+  ],
+  "prompt": "A calm tree-lined residential street of modern villas at golden hour, residents walking a dog, cars parked neatly. Keep the architecture, layout, materials and colours of the reference image exactly; make it look like a real photograph taken on site. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-ts-night",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/ts-street.jpg"
+  ],
+  "prompt": "Blue-hour evening at a lively air-conditioned shopping street: illuminated shopfronts, digital display screens, shoppers with bags walking the curated walkway, warm and cool lights. Keep the architecture, layout, materials and colours of the reference image exactly; make it look like a real photograph taken on site. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-sv-garden",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/sv-flowers.jpg"
+  ],
+  "prompt": "Families enjoying an evening stroll among the flower-tower gardens of a residential township in Rohtak, soft golden light, children running on the brick path. Keep the garden layout, flower towers and pathways of the reference photograph exactly. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-sv-street",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/sv-road.jpg"
+  ],
+  "prompt": "A finished residential boulevard in the township at sunrise with villas behind the trees, a family cycling, light traffic. Keep the road, median and greenery of the reference photograph exactly. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-jind-evening",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/jind-gazebo.jpg"
+  ],
+  "prompt": "Evening at the gazebo garden of a gated township in Jind: families sitting in the gazebo and on the lawn, path lights glowing, warm sky. Keep the gazebo, paths and planting of the reference photograph exactly. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-ynr-plaza",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/ynr-plaza.jpg"
+  ],
+  "prompt": "Evening at the fountain plaza of a gated township in Yamunanagar: fountain lit, families and children around it, warm lights. Keep the plaza, fountain and surroundings of the reference image exactly. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-grand-villas",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/grand-villas.jpg"
+  ],
+  "prompt": "A row of modern villas at golden hour with families arriving home, lights on inside, neat landscaping. Keep the architecture, layout, materials and colours of the reference image exactly; make it look like a real photograph taken on site. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-grand-park",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/grand-park.jpg"
+  ],
+  "prompt": "Morning in the township park: residents doing yoga on the lawn, children on the swings, elders on benches, soft light. Keep the architecture, layout, materials and colours of the reference image exactly; make it look like a real photograph taken on site. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-res-street",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/res-villas.jpg"
+  ],
+  "prompt": "A peaceful villa street at golden hour with residents chatting outside their homes, children cycling, trees and lawns. Keep the architecture, layout, materials and colours of the reference image exactly; make it look like a real photograph taken on site. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-pv-street",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/pv-street.jpg"
+  ],
+  "prompt": "Evening at the high-street shops at the entrance of a township on Delhi Road, Rohtak: shops lit, customers walking, the clock tower glowing. Keep the architecture, layout, materials and colours of the reference image exactly; make it look like a real photograph taken on site. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "fp-mart-evening",
+  "hero": true,
+  "aspect": "16:9",
+  "inputs": [
+   "jobs/refs/fa-proj/mart-front.jpg"
+  ],
+  "prompt": "Evening at a commercial shop-cum-office block: shops lit up, customers and cars outside, a lively organised marketplace. Keep the architecture, layout, materials and colours of the reference image exactly; make it look like a real photograph taken on site. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks.",
+  "now": true
+ }
+]
