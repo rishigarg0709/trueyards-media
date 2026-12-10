@@ -1,0 +1,110 @@
+{
+ "at": "2026-12-10 11:19",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-10T05:49:07.281Z#1d4d8a",
+    "total": 169,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-10T05:49:07.314Z"
+  },
+  {
+   "ok": true,
+   "op": "audience.build",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "db": {
+     "rows": 408000,
+     "built": "2026-11-11"
+    },
+    "scanned": 408000,
+    "matched": 2737,
+    "optedOutLeftOut": 2208,
+    "byGroup": {
+     "Retail shops & stores": 1454,
+     "Other businesses": 530,
+     "Hotels, restaurants & banquets": 172,
+     "Auto dealers & garages": 162,
+     "Real estate agents & builders": 146,
+     "Professionals (CA, lawyers, consultants)": 87,
+     "Doctors, hospitals & clinics": 69,
+     "Schools, colleges & coaching": 57,
+     "Warehousing & logistics": 22,
+     "Gyms, salons & wellness": 22,
+     "Building materials": 7,
+     "Traders, wholesalers & suppliers": 4,
+     "Industrial property agents (channel partners)": 2,
+     "Other manufacturing": 2,
+     "Pharma & chemicals": 1
+    },
+    "byDistance": {
+     "5-10 km": 268,
+     "<5 km": 2433,
+     "10-20 km": 36
+    },
+    "topCategories": {
+     "Hardware store": 127,
+     "Clothing store": 83,
+     "Electronics store": 79,
+     "Petrol Pump": 64,
+     "Auto parts store": 48,
+     "Paint store": 46,
+     "General store": 45,
+     "Store": 44,
+     "Print shop": 44,
+     "Real estate consultant": 42,
+     "Electrical supply store": 39,
+     "Battery Store": 37,
+     "Cosmetics store": 34,
+     "Bakery and Cake Shop": 33,
+     "Dairy store": 32,
+     "Medical supply store": 32,
+     "Jewelry store": 27,
+     "Real Estate Builders & Construction Company": 26,
+     "Grocery store": 25,
+     "Electronics repair shop": 25,
+     "Shoe store": 24,
+     "Auto repair shop": 23,
+     "Tile store": 23,
+     "Interior designer": 23,
+     "Photography studio": 22,
+     "Furniture store": 22,
+     "Transportation service": 21,
+     "Diagnostic center": 21,
+     "Internet marketing service": 21,
+     "Sweet shop": 20
+    },
+    "selected": 400,
+    "imported": 400,
+    "tag": "Resort SCO cold 2"
+   },
+   "by": "cos",
+   "at": "2026-12-10T05:49:24.079Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-10T05:49:27.761Z#4a2553",
+    "total": 400,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-10T05:49:27.799Z"
+  }
+ ]
+}
