@@ -1,0 +1,5541 @@
+{
+ "at": "2026-12-10 22:27",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "autopilot",
+   "changes": false,
+   "result": {
+    "cfg": {
+     "on": true,
+     "budgetInr": 1018,
+     "costPerDelivered": 1.02,
+     "maxLeadsPerDay": 25,
+     "minRelValue": 0.3,
+     "followShare": 0.25,
+     "firstOnly": true,
+     "coldRetry": true,
+     "retryMaxShare": 0.3,
+     "coldFollow": "learn",
+     "followLearn": {
+      "floor": 0.05,
+      "lowRatio": 0.3,
+      "max": 0.25,
+      "minDelivered": 300,
+      "minLeads": 15
+     },
+     "maxRetries": 3,
+     "retryGapDays": [
+      4,
+      6,
+      8
+     ],
+     "retryShare": 0.1,
+     "retryPrior": {
+      "ratio": 0.9,
+      "strength": 400,
+      "deliver": 0.4
+     },
+     "explore": 0.2,
+     "maxCellShare": 0.35,
+     "testCellSends": 120,
+     "maxTestCells": 20,
+     "provenTouches": 5,
+     "testTouches": 2,
+     "hotScore": 75,
+     "hotTouches": 4,
+     "slots": [
+      "08:15",
+      "10:00",
+      "11:45",
+      "13:30",
+      "15:15",
+      "17:00",
+      "20:30",
+      "21:15"
+     ],
+     "minSlotShare": 0.08,
+     "slotPrior": {
+      "08:15": [
+       4,
+       550
+      ],
+      "10:00": [
+       8,
+       380
+      ],
+      "11:45": [
+       8,
+       380
+      ],
+      "13:30": [
+       4,
+       550
+      ],
+      "15:15": [
+       4,
+       550
+      ],
+      "17:00": [
+       6,
+       440
+      ],
+      "18:45": [
+       5,
+       470
+      ],
+      "20:30": [
+       5,
+       470
+      ],
+      "21:15": [
+       5,
+       470
+      ]
+     },
+     "sequence": [
+      "fit_industry",
+      "fit_industry_carousel",
+      "fit_video_nudge",
+      "fit_subsidy_nudge"
+     ],
+     "firstTemplates": [
+      "fit_industry",
+      "fit_video_nudge",
+      "fit_subsidy_nudge"
+     ],
+     "learnFirst": true,
+     "followTemplates": [
+      "fit_video_nudge",
+      "fit_industry_carousel",
+      "fit_subsidy_nudge",
+      "fit_industry"
+     ],
+     "videoTemplates": [
+      "fit_video_nudge",
+      "fit_walkthrough_video"
+     ],
+     "points": {
+      "lead": 1,
+      "fu": 4,
+      "sv": 10,
+      "vdone": 25,
+      "stop": -3
+     },
+     "festivalDays": [],
+     "festivalShare": 0.5,
+     "pausedCells": [],
+     "planAt": "07:30",
+     "reportTo": [
+      "[number]"
+     ],
+     "warm": {
+      "on": true,
+      "reengage": {
+       "gapDays": 3,
+       "max": 8,
+       "rotation": [
+        "fit_industry",
+        "fit_industry_carousel",
+        "fit_video_nudge",
+        "fit_subsidy_nudge",
+        "fit_fact_card",
+        "fit_walkthrough_video",
+        "fit_fact_card",
+        "fit_fact_card"
+       ]
+      },
+      "visit": {
+       "gapDays": 4,
+       "max": 6,
+       "rotation": [
+        "fit_fact_card",
+        "fit_subsidy_nudge",
+        "fit_fact_card",
+        "fit_fact_card",
+        "fit_fact_card",
+        "fit_fact_card"
+       ]
+      },
+      "quietDays": 2,
+      "stopAfterUnread": 3
+     },
+     "reportTemplate": "fit_autopilot_daily",
+     "mmApi": false
+    },
+    "pool": {
+     "rows": 136452,
+     "at": "2026-12-04T10:02:48.070Z"
+    },
+    "report": {
+     "broadcasts": [
+      {
+       "id": "C#2026-12-10T02:45:00.000Z#ap700afe",
+       "n": 63,
+       "slot": "08:15",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-10T06:15:00.000Z#ap4e5555",
+       "n": 32,
+       "slot": "11:45",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-10T02:45:00.000Z#ap7ed983",
+       "n": 113,
+       "slot": "08:15",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-10T15:00:00.000Z#ap69a5f6",
+       "n": 64,
+       "slot": "20:30",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-10T09:45:00.000Z#apaeec13",
+       "n": 85,
+       "slot": "15:15",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-10T15:00:00.000Z#ap1bd393",
+       "n": 132,
+       "slot": "20:30",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-10T02:45:00.000Z#ap1b4c7b",
+       "n": 49,
+       "slot": "08:15",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-10T08:00:00.000Z#ap2dd46a",
+       "n": 54,
+       "slot": "13:30",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-10T11:30:00.000Z#ap8a0b3e",
+       "n": 59,
+       "slot": "17:00",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-10T08:00:00.000Z#apfdbb2c",
+       "n": 40,
+       "slot": "13:30",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-10T04:30:00.000Z#ap066384",
+       "n": 43,
+       "slot": "10:00",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-10T11:30:00.000Z#ap0dc412",
+       "n": 48,
+       "slot": "17:00",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-10T15:00:00.000Z#ap8ea0b6",
+       "n": 51,
+       "slot": "20:30",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-10T04:30:00.000Z#ap4c386c",
+       "n": 51,
+       "slot": "10:00",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-10T06:15:00.000Z#ap7b88ce",
+       "n": 39,
+       "slot": "11:45",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-10T15:45:00.000Z#apb0b0b0",
+       "n": 58,
+       "slot": "21:15",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-10T15:45:00.000Z#ap993720",
+       "n": 167,
+       "slot": "21:15",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-10T08:00:00.000Z#ap455deb",
+       "n": 113,
+       "slot": "13:30",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-10T09:45:00.000Z#ap2130c4",
+       "n": 45,
+       "slot": "15:15",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-10T11:30:00.000Z#apdd19bb",
+       "n": 101,
+       "slot": "17:00",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-10T04:30:00.000Z#apa989f3",
+       "n": 100,
+       "slot": "10:00",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-10T15:45:00.000Z#ap04a9f5",
+       "n": 77,
+       "slot": "21:15",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-10T09:45:00.000Z#apf624b3",
+       "n": 37,
+       "slot": "15:15",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-10T06:15:00.000Z#apba29bf",
+       "n": 89,
+       "slot": "11:45",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-10T02:45:00.000Z#ap3044f8",
+       "n": 21,
+       "slot": "08:15",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-10T15:45:00.000Z#apcc9c80",
+       "n": 18,
+       "slot": "21:15",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-10T04:30:00.000Z#ap8ee196",
+       "n": 11,
+       "slot": "10:00",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-10T06:15:00.000Z#apd587c9",
+       "n": 10,
+       "slot": "11:45",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-10T09:45:00.000Z#ap586709",
+       "n": 14,
+       "slot": "15:15",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-10T08:00:00.000Z#ap9d24dc",
+       "n": 13,
+       "slot": "13:30",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-10T15:00:00.000Z#apa3aedd",
+       "n": 20,
+       "slot": "20:30",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-10T11:30:00.000Z#ap2b1bc7",
+       "n": 10,
+       "slot": "17:00",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T02:45:00.000Z#aw9a29ff",
+       "n": 4,
+       "slot": "08:15",
+       "template": "fit_subsidy_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T11:30:00.000Z#awba7f5e",
+       "n": 2,
+       "slot": "17:00",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T06:15:00.000Z#aw4d24f3",
+       "n": 4,
+       "slot": "11:45",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T15:45:00.000Z#awbc9226",
+       "n": 3,
+       "slot": "21:15",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T08:00:00.000Z#aw952b14",
+       "n": 5,
+       "slot": "13:30",
+       "template": "fit_video_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T02:45:00.000Z#awb63762",
+       "n": 4,
+       "slot": "08:15",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T15:00:00.000Z#aw49b25d",
+       "n": 5,
+       "slot": "20:30",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "08-plots",
+       "id": "C#2026-12-10T06:15:00.000Z#awc88c04",
+       "n": 1,
+       "slot": "11:45",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "02-highways",
+       "id": "C#2026-12-10T15:45:00.000Z#aweed329",
+       "n": 1,
+       "slot": "21:15",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T09:45:00.000Z#awad9a0a",
+       "n": 4,
+       "slot": "15:15",
+       "template": "fit_video_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T04:30:00.000Z#awa00652",
+       "n": 2,
+       "slot": "10:00",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T06:15:00.000Z#aw580ec3",
+       "n": 1,
+       "slot": "11:45",
+       "template": "fit_video_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T15:45:00.000Z#awa11d06",
+       "n": 2,
+       "slot": "21:15",
+       "template": "fit_subsidy_nudge",
+       "warm": true
+      },
+      {
+       "card": "02-highways",
+       "id": "C#2026-12-10T09:45:00.000Z#awd7a73d",
+       "n": 1,
+       "slot": "15:15",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T15:00:00.000Z#awcf7cf3",
+       "n": 2,
+       "slot": "20:30",
+       "template": "fit_video_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T08:00:00.000Z#awcb31a9",
+       "n": 3,
+       "slot": "13:30",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T15:45:00.000Z#awa051d0",
+       "n": 3,
+       "slot": "21:15",
+       "template": "fit_video_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T11:30:00.000Z#aw3ae00c",
+       "n": 4,
+       "slot": "17:00",
+       "template": "fit_subsidy_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T04:30:00.000Z#aw373f0d",
+       "n": 2,
+       "slot": "10:00",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T06:15:00.000Z#aw9a05d5",
+       "n": 1,
+       "slot": "11:45",
+       "template": "fit_subsidy_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T15:45:00.000Z#aweb32ff",
+       "n": 3,
+       "slot": "21:15",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T04:30:00.000Z#awe70cd4",
+       "n": 1,
+       "slot": "10:00",
+       "template": "fit_subsidy_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T15:00:00.000Z#awcad47d",
+       "n": 1,
+       "slot": "20:30",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T11:30:00.000Z#aweb81bd",
+       "n": 1,
+       "slot": "17:00",
+       "template": "fit_video_nudge",
+       "warm": true
+      },
+      {
+       "card": "02-highways",
+       "id": "C#2026-12-10T15:00:00.000Z#aw2bc877",
+       "n": 1,
+       "slot": "20:30",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "08-plots",
+       "id": "C#2026-12-10T08:00:00.000Z#awe64f7d",
+       "n": 2,
+       "slot": "13:30",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T08:00:00.000Z#aw919a0b",
+       "n": 1,
+       "slot": "13:30",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T02:45:00.000Z#aw36cd0f",
+       "n": 2,
+       "slot": "08:15",
+       "template": "fit_video_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T09:45:00.000Z#awe48ba3",
+       "n": 3,
+       "slot": "15:15",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "01-rera",
+       "id": "C#2026-12-10T04:30:00.000Z#aw1271fc",
+       "n": 1,
+       "slot": "10:00",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T15:00:00.000Z#awd3cbf8",
+       "n": 2,
+       "slot": "20:30",
+       "template": "fit_subsidy_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T11:30:00.000Z#aw7f08c2",
+       "n": 2,
+       "slot": "17:00",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "08-plots",
+       "id": "C#2026-12-10T04:30:00.000Z#aw7a1bb4",
+       "n": 2,
+       "slot": "10:00",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T02:45:00.000Z#aw04c79d",
+       "n": 1,
+       "slot": "08:15",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-10T06:15:00.000Z#aw56641c",
+       "n": 1,
+       "slot": "11:45",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "08-plots",
+       "id": "C#2026-12-10T15:45:00.000Z#aw3e3ea7",
+       "n": 1,
+       "slot": "21:15",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "08-plots",
+       "id": "C#2026-12-10T11:30:00.000Z#aw224dd7",
+       "n": 1,
+       "slot": "17:00",
+       "template": "fit_fact_card",
+       "warm": true
+      }
+     ],
+     "budgetDeliv": 922,
+     "cells": [
+      {
+       "c": "a.chem.hi",
+       "delivered": 304,
+       "freshLeft": 0,
+       "fu": 3,
+       "label": "Within 30 km, plastics/pharma/chem, score 75+",
+       "leads": 8,
+       "optouts": 0,
+       "proven": true,
+       "q": 5.7,
+       "rate": 2.31,
+       "today": {
+        "first": 0,
+        "follow": 1,
+        "retry": 6
+       },
+       "visits": 3
+      },
+      {
+       "c": "a.oth.hi",
+       "delivered": 1100,
+       "freshLeft": 0,
+       "fu": 8,
+       "label": "Within 30 km, textile/furniture/other mfg, score 75+",
+       "leads": 28,
+       "optouts": 3,
+       "proven": true,
+       "q": 3.8,
+       "rate": 2.51,
+       "today": {
+        "first": 0,
+        "follow": 18,
+        "retry": 34
+       },
+       "visits": 7
+      },
+      {
+       "c": "a.eng.hi",
+       "delivered": 692,
+       "freshLeft": 0,
+       "fu": 7,
+       "label": "Within 30 km, engineering/auto, score 75+",
+       "leads": 20,
+       "optouts": 2,
+       "proven": true,
+       "q": 3.1,
+       "rate": 2.81,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 43
+       },
+       "visits": 4
+      },
+      {
+       "c": "a.chem.lo",
+       "delivered": 4,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, plastics/pharma/chem, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 4.9,
+       "rate": 1.63,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "W.eng.lo",
+       "delivered": 526,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "West cluster, engineering/auto, score <55",
+       "leads": 7,
+       "optouts": 0,
+       "proven": false,
+       "q": 5.8,
+       "rate": 1.35,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 2
+      },
+      {
+       "c": "a.oth.lo",
+       "delivered": 17,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, textile/furniture/other mfg, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.6,
+       "rate": 2.01,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "O.eng.mid",
+       "delivered": 521,
+       "freshLeft": 0,
+       "fu": 3,
+       "label": "Other 51 to 75 km, engineering/auto, score 55-74",
+       "leads": 9,
+       "optouts": 0,
+       "proven": false,
+       "q": 4.1,
+       "rate": 1.76,
+       "today": {
+        "first": 0,
+        "follow": 8,
+        "retry": 9
+       },
+       "visits": 2
+      },
+      {
+       "c": "a.elec.hi",
+       "delivered": 186,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Within 30 km, electrical, score 75+",
+       "leads": 5,
+       "optouts": 0,
+       "proven": true,
+       "q": 3,
+       "rate": 2.29,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "a.eng.lo",
+       "delivered": 4,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, engineering/auto, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.8,
+       "rate": 2.36,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "D.trd.mid",
+       "delivered": 365,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Rest of Delhi, traders/warehousing, score 55-74",
+       "leads": 6,
+       "optouts": 0,
+       "proven": false,
+       "q": 4.2,
+       "rate": 1.57,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "a.trd.hi",
+       "delivered": 667,
+       "freshLeft": 0,
+       "fu": 3,
+       "label": "Within 30 km, traders/warehousing, score 75+",
+       "leads": 17,
+       "optouts": 1,
+       "proven": true,
+       "q": 2.6,
+       "rate": 2.45,
+       "today": {
+        "first": 0,
+        "follow": 1,
+        "retry": 1
+       },
+       "visits": 2
+      },
+      {
+       "c": "W.elec.lo",
+       "delivered": 289,
+       "freshLeft": 0,
+       "fu": 3,
+       "label": "West cluster, electrical, score <55",
+       "leads": 6,
+       "optouts": 0,
+       "proven": false,
+       "q": 3,
+       "rate": 1.95,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "a.trd.lo",
+       "delivered": 11,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, traders/warehousing, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.1,
+       "rate": 1.88,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "a.oth.mid",
+       "delivered": 478,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Within 30 km, textile/furniture/other mfg, score 55-74",
+       "leads": 8,
+       "optouts": 0,
+       "proven": true,
+       "q": 3.2,
+       "rate": 1.81,
+       "today": {
+        "first": 0,
+        "follow": 318,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "a.trd.mid",
+       "delivered": 463,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "Within 30 km, traders/warehousing, score 55-74",
+       "leads": 6,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.9,
+       "rate": 1.47,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "a.elec.lo",
+       "delivered": 8,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, electrical, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.2,
+       "rate": 1.71,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "G.elec.mid",
+       "delivered": 99,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "Gurugram/Manesar, electrical, score 55-74",
+       "leads": 4,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.2,
+       "rate": 2.43,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "O.elec.mid",
+       "delivered": 87,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Other 51 to 75 km, electrical, score 55-74",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 3,
+       "rate": 1.66,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "a.chem.mid",
+       "delivered": 327,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "Within 30 km, plastics/pharma/chem, score 55-74",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 5.1,
+       "rate": 0.94,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 2
+       },
+       "visits": 1
+      },
+      {
+       "c": "W.eng.mid",
+       "delivered": 318,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "West cluster, engineering/auto, score 55-74",
+       "leads": 5,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.1,
+       "rate": 1.53,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 19
+       },
+       "visits": 0
+      },
+      {
+       "c": "O.elec.lo",
+       "delivered": 728,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Other 51 to 75 km, electrical, score <55",
+       "leads": 8,
+       "optouts": 1,
+       "proven": false,
+       "q": 4.1,
+       "rate": 1.13,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 2
+      },
+      {
+       "c": "O.eng.lo",
+       "delivered": 693,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Other 51 to 75 km, engineering/auto, score <55",
+       "leads": 14,
+       "optouts": 1,
+       "proven": false,
+       "q": 2.3,
+       "rate": 1.99,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "W.elec.mid",
+       "delivered": 99,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "West cluster, electrical, score 55-74",
+       "leads": 1,
+       "optouts": 2,
+       "proven": false,
+       "q": 3.2,
+       "rate": 1.43,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "WD.trd.lo",
+       "delivered": 134,
+       "freshLeft": 400,
+       "fu": 1,
+       "label": "West Delhi industrial, traders/warehousing, score <55",
+       "leads": 5,
+       "optouts": 1,
+       "proven": false,
+       "q": 1.5,
+       "rate": 3.05,
+       "today": {
+        "first": 400,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "a.elec.mid",
+       "delivered": 271,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Within 30 km, electrical, score 55-74",
+       "leads": 3,
+       "optouts": 2,
+       "proven": false,
+       "q": 3.3,
+       "rate": 1.36,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "O.oth.mid",
+       "delivered": 699,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "Other 51 to 75 km, textile/furniture/other mfg, score 55-74",
+       "leads": 11,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.9,
+       "rate": 1.53,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 103
+       },
+       "visits": 1
+      },
+      {
+       "c": "F.chem.lo",
+       "delivered": 120,
+       "freshLeft": 9935,
+       "fu": 1,
+       "label": "75 to 100 km, plastics/pharma/chem, score <55",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.6,
+       "rate": 1.55,
+       "today": {
+        "first": 120,
+        "follow": 0,
+        "retry": 4
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.eng.lo",
+       "delivered": 85,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, engineering/auto, score <55",
+       "leads": 4,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.4,
+       "rate": 2.86,
+       "today": {
+        "first": 0,
+        "follow": 43,
+        "retry": 16
+       },
+       "visits": 0
+      },
+      {
+       "c": "WD.oth.lo",
+       "delivered": 36,
+       "freshLeft": 1110,
+       "fu": 0,
+       "label": "West Delhi industrial, textile/furniture/other mfg, score <55",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.5,
+       "rate": 2.63,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "O.chem.mid",
+       "delivered": 104,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Other 51 to 75 km, plastics/pharma/chem, score 55-74",
+       "leads": 3,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.6,
+       "rate": 2.43,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 1
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.trd.hi",
+       "delivered": 1,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, traders/warehousing, score 75+",
+       "leads": 1,
+       "optouts": 0,
+       "proven": true,
+       "q": 1.8,
+       "rate": 2.12,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.trd.mid",
+       "delivered": 415,
+       "freshLeft": 0,
+       "fu": 3,
+       "label": "31 to 50 km, traders/warehousing, score 55-74",
+       "leads": 7,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.3,
+       "rate": 1.63,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "G.oth.mid",
+       "delivered": 198,
+       "freshLeft": 506,
+       "fu": 1,
+       "label": "Gurugram/Manesar, textile/furniture/other mfg, score 55-74",
+       "leads": 5,
+       "optouts": 1,
+       "proven": false,
+       "q": 1.8,
+       "rate": 2.04,
+       "today": {
+        "first": 18,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.chem.mid",
+       "delivered": 1,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "75 to 100 km, plastics/pharma/chem, score 55-74",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.5,
+       "rate": 1.45,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.chem.mid",
+       "delivered": 143,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, plastics/pharma/chem, score 55-74",
+       "leads": 5,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.3,
+       "rate": 2.73,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "D.oth.mid",
+       "delivered": 1060,
+       "freshLeft": 73,
+       "fu": 3,
+       "label": "Rest of Delhi, textile/furniture/other mfg, score 55-74",
+       "leads": 19,
+       "optouts": 0,
+       "proven": false,
+       "q": 2,
+       "rate": 1.76,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "W.chem.mid",
+       "delivered": 124,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "West cluster, plastics/pharma/chem, score 55-74",
+       "leads": 3,
+       "optouts": 1,
+       "proven": false,
+       "q": 1.8,
+       "rate": 1.93,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "WD.trd.mid",
+       "delivered": 20,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "West Delhi industrial, traders/warehousing, score 55-74",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.6,
+       "rate": 2.16,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "NWD.eng.mid",
+       "delivered": 164,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "North-West Delhi industrial, engineering/auto, score 55-74",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.2,
+       "rate": 1.06,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "a.eng.mid",
+       "delivered": 312,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, engineering/auto, score 55-74",
+       "leads": 5,
+       "optouts": 2,
+       "proven": true,
+       "q": 1.8,
+       "rate": 1.87,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "O.chem.lo",
+       "delivered": 523,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Other 51 to 75 km, plastics/pharma/chem, score <55",
+       "leads": 11,
+       "optouts": 1,
+       "proven": true,
+       "q": 1.6,
+       "rate": 2.1,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "D.trd.lo",
+       "delivered": 273,
+       "freshLeft": 3728,
+       "fu": 0,
+       "label": "Rest of Delhi, traders/warehousing, score <55",
+       "leads": 3,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.7,
+       "rate": 1.2,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.oth.mid",
+       "delivered": 575,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "31 to 50 km, textile/furniture/other mfg, score 55-74",
+       "leads": 7,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.5,
+       "rate": 1.26,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "b.oth.lo",
+       "delivered": 205,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, textile/furniture/other mfg, score <55",
+       "leads": 4,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.8,
+       "rate": 1.73,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "W.oth.lo",
+       "delivered": 183,
+       "freshLeft": 781,
+       "fu": 0,
+       "label": "West cluster, textile/furniture/other mfg, score <55",
+       "leads": 3,
+       "optouts": 0,
+       "proven": false,
+       "q": 2,
+       "rate": 1.55,
+       "today": {
+        "first": 18,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "N.oth.mid",
+       "delivered": 365,
+       "freshLeft": 952,
+       "fu": 2,
+       "label": "North cluster, textile/furniture/other mfg, score 55-74",
+       "leads": 7,
+       "optouts": 1,
+       "proven": false,
+       "q": 1.7,
+       "rate": 1.78,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "W.chem.lo",
+       "delivered": 195,
+       "freshLeft": 345,
+       "fu": 1,
+       "label": "West cluster, plastics/pharma/chem, score <55",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.4,
+       "rate": 1.24,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.trd.mid",
+       "delivered": 1,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "75 to 100 km, traders/warehousing, score 55-74",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.3,
+       "rate": 1.29,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.oth.mid",
+       "delivered": 4,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "75 to 100 km, textile/furniture/other mfg, score 55-74",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.3,
+       "rate": 1.27,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "W.oth.mid",
+       "delivered": 368,
+       "freshLeft": 188,
+       "fu": 1,
+       "label": "West cluster, textile/furniture/other mfg, score 55-74",
+       "leads": 5,
+       "optouts": 2,
+       "proven": false,
+       "q": 2.1,
+       "rate": 1.39,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "F.oth.lo",
+       "delivered": 73,
+       "freshLeft": 22312,
+       "fu": 0,
+       "label": "75 to 100 km, textile/furniture/other mfg, score <55",
+       "leads": 1,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.2,
+       "rate": 1.32,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.trd.lo",
+       "delivered": 76,
+       "freshLeft": 15018,
+       "fu": 0,
+       "label": "75 to 100 km, traders/warehousing, score <55",
+       "leads": 1,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.2,
+       "rate": 1.31,
+       "today": {
+        "first": 18,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "NWD.chem.mid",
+       "delivered": 134,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "North-West Delhi industrial, plastics/pharma/chem, score 55-74",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.4,
+       "rate": 1.2,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.oth.hi",
+       "delivered": 10,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, textile/furniture/other mfg, score 75+",
+       "leads": 0,
+       "optouts": 0,
+       "proven": true,
+       "q": 2.1,
+       "rate": 1.33,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.eng.hi",
+       "delivered": 8,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, engineering/auto, score 75+",
+       "leads": 0,
+       "optouts": 0,
+       "proven": true,
+       "q": 1.6,
+       "rate": 1.72,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.elec.mid",
+       "delivered": 0,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "75 to 100 km, electrical, score 55-74",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.4,
+       "rate": 1.11,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "WD.oth.mid",
+       "delivered": 97,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "West Delhi industrial, textile/furniture/other mfg, score 55-74",
+       "leads": 1,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.6,
+       "rate": 1.57,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "N.elec.lo",
+       "delivered": 61,
+       "freshLeft": 819,
+       "fu": 0,
+       "label": "North cluster, electrical, score <55",
+       "leads": 1,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.9,
+       "rate": 1.32,
+       "today": {
+        "first": 18,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "N.elec.mid",
+       "delivered": 100,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "North cluster, electrical, score 55-74",
+       "leads": 1,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.2,
+       "rate": 1.12,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 87
+       },
+       "visits": 0
+      },
+      {
+       "c": "O.trd.mid",
+       "delivered": 114,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Other 51 to 75 km, traders/warehousing, score 55-74",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.5,
+       "rate": 1.62,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      }
+     ],
+     "changes": [
+      {
+       "c": "WD.trd.lo",
+       "delivered": 134,
+       "fu": 1,
+       "label": "West Delhi industrial, traders/warehousing, score <55",
+       "leads": 5,
+       "now": 400,
+       "rate": 3.05,
+       "visits": 0,
+       "was": 3
+      },
+      {
+       "c": "a.oth.mid",
+       "delivered": 478,
+       "fu": 2,
+       "label": "Within 30 km, textile/furniture/other mfg, score 55-74",
+       "leads": 8,
+       "now": 318,
+       "rate": 1.81,
+       "visits": 1,
+       "was": 0
+      },
+      {
+       "c": "a.trd.hi",
+       "delivered": 667,
+       "fu": 3,
+       "label": "Within 30 km, traders/warehousing, score 75+",
+       "leads": 17,
+       "now": 2,
+       "rate": 2.45,
+       "visits": 2,
+       "was": 235
+      },
+      {
+       "c": "NWD.oth.mid",
+       "delivered": 74,
+       "fu": 0,
+       "label": "North-West Delhi industrial, textile/furniture/other mfg, score 55-74",
+       "leads": 1,
+       "now": 159,
+       "rate": 1,
+       "visits": 0,
+       "was": 0
+      },
+      {
+       "c": "F.chem.lo",
+       "delivered": 120,
+       "fu": 1,
+       "label": "75 to 100 km, plastics/pharma/chem, score <55",
+       "leads": 2,
+       "now": 124,
+       "rate": 1.55,
+       "visits": 0,
+       "was": 0
+      },
+      {
+       "c": "O.elec.lo",
+       "delivered": 728,
+       "fu": 2,
+       "label": "Other 51 to 75 km, electrical, score <55",
+       "leads": 8,
+       "now": 0,
+       "rate": 1.13,
+       "visits": 2,
+       "was": 121
+      },
+      {
+       "c": "O.eng.lo",
+       "delivered": 693,
+       "fu": 2,
+       "label": "Other 51 to 75 km, engineering/auto, score <55",
+       "leads": 14,
+       "now": 0,
+       "rate": 1.99,
+       "visits": 1,
+       "was": 118
+      },
+      {
+       "c": "D.oth.mid",
+       "delivered": 1060,
+       "fu": 3,
+       "label": "Rest of Delhi, textile/furniture/other mfg, score 55-74",
+       "leads": 19,
+       "now": 0,
+       "rate": 1.76,
+       "visits": 1,
+       "was": 115
+      }
+     ],
+     "counts": {
+      "first": 1069,
+      "follow": 389,
+      "hot": 20,
+      "retry": 369
+     },
+     "date": "2026-12-10",
+     "dry": false,
+     "expectedCost": 1018,
+     "expectedDelivered": 922,
+     "expectedLeads": 15.7,
+     "festival": false,
+     "firstTemplates": {
+      "D": {
+       "fit_industry": 8,
+       "fit_subsidy_nudge": 8,
+       "fit_video_nudge": 2
+      },
+      "F": {
+       "fit_industry": 59,
+       "fit_subsidy_nudge": 62,
+       "fit_video_nudge": 35
+      },
+      "G": {
+       "fit_industry": 3,
+       "fit_subsidy_nudge": 15,
+       "fit_video_nudge": 54
+      },
+      "N": {
+       "fit_industry": 93,
+       "fit_subsidy_nudge": 59,
+       "fit_video_nudge": 25
+      },
+      "NWD": {
+       "fit_industry": 20,
+       "fit_subsidy_nudge": 151,
+       "fit_video_nudge": 3
+      },
+      "W": {
+       "fit_industry": 13,
+       "fit_subsidy_nudge": 4,
+       "fit_video_nudge": 1
+      },
+      "WD": {
+       "fit_industry": 351,
+       "fit_subsidy_nudge": 82,
+       "fit_video_nudge": 21
+      }
+     },
+     "followEvidence": {
+      "delivered": 6056,
+      "leads": 95,
+      "proven": true,
+      "ratio": 1.2
+     },
+     "followMode": "learn",
+     "followShare": 0.25,
+     "fuRatio": 1.17,
+     "planner": {
+      "budget": 1018,
+      "clamped": false,
+      "from": "2026-12-07",
+      "ok": true,
+      "prev": 1018,
+      "warm": {
+       "cellsPerDay": 1,
+       "leadDays": 4,
+       "waveSize": 400
+      }
+     },
+     "recent": {
+      "all": {
+       "d": 8890,
+       "l": 109,
+       "s": 18128
+      },
+      "calibration": 0.85,
+      "days": 14,
+      "first": {
+       "d": 5600,
+       "l": 65,
+       "s": 10647
+      },
+      "firstDelivery": 0.53,
+      "follow": {
+       "d": 1720,
+       "l": 17,
+       "s": 2941
+      },
+      "followDelivery": 0.59,
+      "retry": {
+       "d": 1570,
+       "l": 27,
+       "s": 4540
+      }
+     },
+     "rescoreNote": "Weekly re-score from 18,645 delivered: ranked up km from FIT 10-20 (x2.00), town Jind (x2.00); down town Rewari (x0.55), Google reviews 50+ (x0.60).",
+     "rescoredAt": "2026-12-10T02:07:28.000Z",
+     "retryDelivery": 0.35,
+     "retryOn": true,
+     "retryRatio": 1.38,
+     "retryStats": {
+      "delivered": 2419,
+      "leads": 46,
+      "sent": 6171
+     },
+     "sheetSync": {
+      "bulk": false,
+      "changed": 0,
+      "leads": 787,
+      "queued": 0,
+      "rows": 1005
+     },
+     "slotShares": {
+      "08:15": 12.8,
+      "10:00": 10.3,
+      "11:45": 9.9,
+      "13:30": 14.6,
+      "15:15": 10.4,
+      "17:00": 12.2,
+      "20:30": 14.2,
+      "21:15": 15.7
+     },
+     "slotStats": {
+      "08:15": {
+       "d": 2320,
+       "l": 41,
+       "s": 4476
+      },
+      "10:00": {
+       "d": 2521,
+       "l": 31,
+       "s": 5060
+      },
+      "11:45": {
+       "d": 2581,
+       "l": 30,
+       "s": 5173
+      },
+      "13:30": {
+       "d": 1899,
+       "l": 21,
+       "s": 3716
+      },
+      "15:15": {
+       "d": 2047,
+       "l": 31,
+       "s": 4013
+      },
+      "17:00": {
+       "d": 2212,
+       "l": 29,
+       "s": 4335
+      },
+      "18:45": {
+       "d": 259,
+       "l": 2,
+       "s": 591
+      },
+      "20:30": {
+       "d": 2270,
+       "l": 32,
+       "s": 4337
+      },
+      "21:15": {
+       "d": 2536,
+       "l": 42,
+       "s": 4844
+      }
+     },
+     "testCells": 22,
+     "tplStats": {
+      "fit_industry": {
+       "d": 7016,
+       "l": 104,
+       "s": 13109
+      },
+      "fit_industry_carousel": {
+       "d": 412,
+       "l": 5,
+       "s": 842
+      },
+      "fit_subsidy_nudge": {
+       "d": 1327,
+       "l": 18,
+       "s": 2543
+      },
+      "fit_video_nudge": {
+       "d": 3834,
+       "l": 37,
+       "s": 7088
+      }
+     },
+     "warm": {
+      "cost": 78,
+      "reengage": 78,
+      "retry": 26,
+      "total": 80,
+      "visit": 2
+     },
+     "waveHeld": 400,
+     "waveSends": 400,
+     "yesterday": {
+      "cost": 851,
+      "date": "2026-12-09",
+      "delivered": 834,
+      "expectedLeads": 13.6,
+      "fu": 1,
+      "leads": 8,
+      "optouts": 0,
+      "read": 467,
+      "sent": 1851
+     },
+     "zones": {
+      "D": {
+       "delivered": 3166,
+       "fresh": 12774,
+       "fu": 5,
+       "label": "Rest of Delhi",
+       "leads": 40,
+       "numbers": 18064,
+       "sends": 6208,
+       "visits": 2
+      },
+      "F": {
+       "delivered": 356,
+       "fresh": 68809,
+       "fu": 1,
+       "label": "75 to 100 km",
+       "leads": 4,
+       "numbers": 70071,
+       "sends": 705,
+       "visits": 0
+      },
+      "G": {
+       "delivered": 1348,
+       "fresh": 9279,
+       "fu": 4,
+       "label": "Gurugram/Manesar",
+       "leads": 12,
+       "numbers": 11733,
+       "sends": 2546,
+       "visits": 0
+      },
+      "N": {
+       "delivered": 1848,
+       "fresh": 5543,
+       "fu": 4,
+       "label": "North cluster",
+       "leads": 20,
+       "numbers": 9097,
+       "sends": 3661,
+       "visits": 0
+      },
+      "NWD": {
+       "delivered": 804,
+       "fresh": 4279,
+       "fu": 3,
+       "label": "North-West Delhi industrial",
+       "leads": 5,
+       "numbers": 5948,
+       "sends": 1766,
+       "visits": 0
+      },
+      "O": {
+       "delivered": 4643,
+       "fresh": 1311,
+       "fu": 11,
+       "label": "Other 51 to 75 km",
+       "leads": 74,
+       "numbers": 6852,
+       "sends": 8540,
+       "visits": 6
+      },
+      "W": {
+       "delivered": 2640,
+       "fresh": 1532,
+       "fu": 9,
+       "label": "West cluster",
+       "leads": 38,
+       "numbers": 5500,
+       "sends": 5200,
+       "visits": 4
+      },
+      "WD": {
+       "delivered": 655,
+       "fresh": 1977,
+       "fu": 2,
+       "label": "West Delhi industrial",
+       "leads": 11,
+       "numbers": 3226,
+       "sends": 1342,
+       "visits": 0
+      },
+      "a": {
+       "delivered": 4844,
+       "fresh": 0,
+       "fu": 29,
+       "label": "Within 30 km",
+       "leads": 102,
+       "numbers": 3379,
+       "sends": 8483,
+       "visits": 20
+      },
+      "b": {
+       "delivered": 1996,
+       "fresh": 0,
+       "fu": 5,
+       "label": "31 to 50 km",
+       "leads": 31,
+       "numbers": 2582,
+       "sends": 3901,
+       "visits": 1
+      }
+     }
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-10T16:57:34.844Z"
+  },
+  {
+   "ok": true,
+   "op": "autopilot.summary",
+   "changes": false,
+   "result": {
+    "days": {
+     "24 Nov": {
+      "new": {
+       "s": 1177,
+       "d": 516,
+       "r": 365,
+       "l": 10,
+       "f": 654
+      },
+      "follow": {
+       "s": 52,
+       "d": 41,
+       "r": 28,
+       "l": 0,
+       "f": 11
+      },
+      "retry": {
+       "s": 267,
+       "d": 88,
+       "r": 70,
+       "l": 3,
+       "f": 175
+      },
+      "warm": {
+       "s": 52,
+       "d": 36,
+       "r": 28,
+       "l": 3,
+       "f": 12
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 32,
+        "d": 23,
+        "r": 18,
+        "l": 1,
+        "f": 6
+       },
+       "fit_industry_carousel": {
+        "s": 10,
+        "d": 7,
+        "r": 6,
+        "l": 1,
+        "f": 3
+       },
+       "fit_industry": {
+        "s": 8,
+        "d": 6,
+        "r": 4,
+        "l": 1,
+        "f": 2
+       },
+       "fit_subsidy_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 728,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 113,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 9,
+        "retry": false
+       },
+       "131000 Something went wrong": {
+        "n": 2,
+        "retry": true
+       }
+      },
+      "date": "2026-11-24"
+     },
+     "10 Dec": {
+      "new": {
+       "s": 601,
+       "d": 329,
+       "r": 174,
+       "l": 5,
+       "f": 263
+      },
+      "follow": {
+       "s": 217,
+       "d": 162,
+       "r": 87,
+       "l": 1,
+       "f": 50
+      },
+      "retry": {
+       "s": 204,
+       "d": 85,
+       "r": 27,
+       "l": 2,
+       "f": 114
+      },
+      "warm": {
+       "s": 25,
+       "d": 16,
+       "r": 10,
+       "l": 2,
+       "f": 8
+      },
+      "wretry": {
+       "s": 13,
+       "d": 8,
+       "r": 3,
+       "l": 0,
+       "f": 4
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 8,
+        "d": 8,
+        "r": 6,
+        "l": 1,
+        "f": 0
+       },
+       "fit_industry_carousel": {
+        "s": 10,
+        "d": 8,
+        "r": 4,
+        "l": 1,
+        "f": 2
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 5,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 8,
+        "d": 3,
+        "r": 1,
+        "l": 0,
+        "f": 4
+       },
+       "fit_subsidy_nudge": {
+        "s": 6,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 3
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 359,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 72,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 8,
+        "retry": false
+       }
+      },
+      "date": "2026-12-10"
+     },
+     "01 Dec": {
+      "new": {
+       "s": 692,
+       "d": 376,
+       "r": 242,
+       "l": 4,
+       "f": 312
+      },
+      "follow": {
+       "s": 34,
+       "d": 28,
+       "r": 16,
+       "l": 0,
+       "f": 6
+      },
+      "retry": {
+       "s": 314,
+       "d": 136,
+       "r": 71,
+       "l": 3,
+       "f": 177
+      },
+      "warm": {
+       "s": 135,
+       "d": 109,
+       "r": 79,
+       "l": 4,
+       "f": 19
+      },
+      "wretry": {
+       "s": 12,
+       "d": 7,
+       "r": 2,
+       "l": 0,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 42,
+        "d": 36,
+        "r": 27,
+        "l": 4,
+        "f": 5
+       },
+       "fit_subsidy_nudge": {
+        "s": 29,
+        "d": 18,
+        "r": 13,
+        "l": 0,
+        "f": 6
+       },
+       "fit_industry_carousel": {
+        "s": 40,
+        "d": 31,
+        "r": 18,
+        "l": 0,
+        "f": 9
+       },
+       "fit_video_nudge": {
+        "s": 2,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 30,
+        "d": 26,
+        "r": 20,
+        "l": 0,
+        "f": 4
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 3,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 396,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 106,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 17,
+        "retry": false
+       }
+      },
+      "date": "2026-12-01"
+     },
+     "20 Nov": {
+      "new": {
+       "s": 763,
+       "d": 448,
+       "r": 320,
+       "l": 5,
+       "f": 313
+      },
+      "follow": {
+       "s": 259,
+       "d": 195,
+       "r": 144,
+       "l": 4,
+       "f": 59
+      },
+      "retry": {
+       "s": 445,
+       "d": 176,
+       "r": 101,
+       "l": 3,
+       "f": 264
+      },
+      "warm": {
+       "s": 2,
+       "d": 2,
+       "r": 1,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 54,
+       "d": 36,
+       "r": 27,
+       "l": 0,
+       "f": 14
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 32,
+        "d": 24,
+        "r": 18,
+        "l": 0,
+        "f": 7
+       },
+       "fit_industry": {
+        "s": 21,
+        "d": 11,
+        "r": 9,
+        "l": 0,
+        "f": 7
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 520,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 115,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 15,
+        "retry": false
+       }
+      },
+      "date": "2026-11-20"
+     },
+     "27 Nov": {
+      "new": {
+       "s": 964,
+       "d": 499,
+       "r": 336,
+       "l": 7,
+       "f": 458
+      },
+      "follow": {
+       "s": 53,
+       "d": 45,
+       "r": 33,
+       "l": 0,
+       "f": 8
+      },
+      "retry": {
+       "s": 555,
+       "d": 169,
+       "r": 106,
+       "l": 3,
+       "f": 380
+      },
+      "warm": {
+       "s": 34,
+       "d": 25,
+       "r": 17,
+       "l": 1,
+       "f": 9
+      },
+      "wretry": {
+       "s": 17,
+       "d": 5,
+       "r": 3,
+       "l": 0,
+       "f": 12
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 18,
+        "d": 12,
+        "r": 7,
+        "l": 0,
+        "f": 6
+       },
+       "fit_industry_carousel": {
+        "s": 21,
+        "d": 10,
+        "r": 7,
+        "l": 0,
+        "f": 11
+       },
+       "fit_video_nudge": {
+        "s": 6,
+        "d": 5,
+        "r": 3,
+        "l": 1,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 4,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 706,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 141,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 20,
+        "retry": false
+       }
+      },
+      "date": "2026-11-27"
+     },
+     "14 Nov": {
+      "new": {
+       "s": 975,
+       "d": 586,
+       "r": 401,
+       "l": 11,
+       "f": 384
+      },
+      "follow": {
+       "s": 273,
+       "d": 224,
+       "r": 159,
+       "l": 4,
+       "f": 44
+      },
+      "retry": {
+       "s": 299,
+       "d": 117,
+       "r": 83,
+       "l": 3,
+       "f": 180
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {},
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 391,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 194,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 23,
+        "retry": false
+       }
+      },
+      "date": "2026-11-14"
+     },
+     "12 Nov": {
+      "new": {
+       "s": 988,
+       "d": 627,
+       "r": 460,
+       "l": 12,
+       "f": 355
+      },
+      "follow": {
+       "s": 273,
+       "d": 218,
+       "r": 175,
+       "l": 6,
+       "f": 54
+      },
+      "retry": {
+       "s": 279,
+       "d": 55,
+       "r": 46,
+       "l": 2,
+       "f": 223
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {},
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 452,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 159,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 21,
+        "retry": false
+       }
+      },
+      "date": "2026-11-12"
+     },
+     "05 Dec": {
+      "new": {
+       "s": 490,
+       "d": 218,
+       "r": 153,
+       "l": 0,
+       "f": 271
+      },
+      "follow": {
+       "s": 199,
+       "d": 124,
+       "r": 94,
+       "l": 2,
+       "f": 74
+      },
+      "retry": {
+       "s": 99,
+       "d": 32,
+       "r": 18,
+       "l": 0,
+       "f": 65
+      },
+      "warm": {
+       "s": 126,
+       "d": 95,
+       "r": 62,
+       "l": 3,
+       "f": 30
+      },
+      "wretry": {
+       "s": 5,
+       "d": 4,
+       "r": 2,
+       "l": 0,
+       "f": 1
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 36,
+        "d": 24,
+        "r": 17,
+        "l": 2,
+        "f": 12
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 24,
+        "d": 23,
+        "r": 19,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 18,
+        "d": 14,
+        "r": 8,
+        "l": 1,
+        "f": 3
+       },
+       "fit_subsidy_nudge": {
+        "s": 29,
+        "d": 17,
+        "r": 7,
+        "l": 0,
+        "f": 12
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry": {
+        "s": 15,
+        "d": 13,
+        "r": 7,
+        "l": 0,
+        "f": 2
+       },
+       "fit_video_nudge": {
+        "s": 4,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 06-subsidy": {
+        "s": 3,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 378,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 60,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 3,
+        "retry": false
+       }
+      },
+      "date": "2026-12-05"
+     },
+     "18 Nov": {
+      "new": {
+       "s": 773,
+       "d": 441,
+       "r": 304,
+       "l": 4,
+       "f": 328
+      },
+      "follow": {
+       "s": 405,
+       "d": 337,
+       "r": 279,
+       "l": 4,
+       "f": 64
+      },
+      "retry": {
+       "s": 248,
+       "d": 118,
+       "r": 70,
+       "l": 2,
+       "f": 128
+      },
+      "warm": {
+       "s": 36,
+       "d": 24,
+       "r": 20,
+       "l": 0,
+       "f": 12
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 6,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 4
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 18,
+        "d": 12,
+        "r": 10,
+        "l": 0,
+        "f": 6
+       },
+       "fit_subsidy_nudge": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry": {
+        "s": 5,
+        "d": 4,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_video_nudge": {
+        "s": 5,
+        "d": 4,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 416,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 104,
+        "retry": false
+       },
+       "Person stopped marketing messages (131050)": {
+        "n": 1,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 11,
+        "retry": false
+       }
+      },
+      "date": "2026-11-18"
+     },
+     "26 Nov": {
+      "new": {
+       "s": 1103,
+       "d": 597,
+       "r": 416,
+       "l": 6,
+       "f": 498
+      },
+      "follow": {
+       "s": 53,
+       "d": 40,
+       "r": 25,
+       "l": 1,
+       "f": 13
+      },
+      "retry": {
+       "s": 381,
+       "d": 155,
+       "r": 92,
+       "l": 3,
+       "f": 226
+      },
+      "warm": {
+       "s": 50,
+       "d": 36,
+       "r": 28,
+       "l": 2,
+       "f": 13
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 13,
+        "d": 8,
+        "r": 6,
+        "l": 1,
+        "f": 5
+       },
+       "fit_industry_carousel": {
+        "s": 18,
+        "d": 14,
+        "r": 10,
+        "l": 1,
+        "f": 3
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 6,
+        "d": 6,
+        "r": 6,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 3,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 3,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 7,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 4
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 575,
+        "retry": true
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 24,
+        "retry": false
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 151,
+        "retry": false
+       }
+      },
+      "date": "2026-11-26"
+     },
+     "21 Nov": {
+      "new": {
+       "s": 1213,
+       "d": 719,
+       "r": 504,
+       "l": 9,
+       "f": 487
+      },
+      "follow": {
+       "s": 54,
+       "d": 41,
+       "r": 31,
+       "l": 0,
+       "f": 12
+      },
+      "retry": {
+       "s": 337,
+       "d": 194,
+       "r": 149,
+       "l": 1,
+       "f": 141
+      },
+      "warm": {
+       "s": 10,
+       "d": 9,
+       "r": 8,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 6,
+       "d": 4,
+       "r": 3,
+       "l": 0,
+       "f": 2
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 9,
+        "d": 7,
+        "r": 6,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 5,
+        "d": 4,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 2,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 474,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 150,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 18,
+        "retry": false
+       }
+      },
+      "date": "2026-11-21"
+     },
+     "06 Dec": {
+      "new": {
+       "s": 387,
+       "d": 187,
+       "r": 136,
+       "l": 1,
+       "f": 200
+      },
+      "follow": {
+       "s": 217,
+       "d": 128,
+       "r": 81,
+       "l": 0,
+       "f": 86
+      },
+      "retry": {
+       "s": 349,
+       "d": 124,
+       "r": 57,
+       "l": 0,
+       "f": 222
+      },
+      "warm": {
+       "s": 51,
+       "d": 33,
+       "r": 20,
+       "l": 1,
+       "f": 17
+      },
+      "wretry": {
+       "s": 27,
+       "d": 8,
+       "r": 2,
+       "l": 0,
+       "f": 18
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 3,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 38,
+        "d": 17,
+        "r": 7,
+        "l": 0,
+        "f": 19
+       },
+       "fit_subsidy_nudge": {
+        "s": 10,
+        "d": 3,
+        "r": 3,
+        "l": 0,
+        "f": 7
+       },
+       "fit_industry": {
+        "s": 17,
+        "d": 12,
+        "r": 7,
+        "l": 1,
+        "f": 5
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 6,
+        "d": 4,
+        "r": 3,
+        "l": 0,
+        "f": 2
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 3,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 489,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 49,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 5,
+        "retry": false
+       }
+      },
+      "date": "2026-12-06"
+     },
+     "23 Nov": {
+      "new": {
+       "s": 1192,
+       "d": 623,
+       "r": 442,
+       "l": 7,
+       "f": 559
+      },
+      "follow": {
+       "s": 53,
+       "d": 47,
+       "r": 43,
+       "l": 2,
+       "f": 6
+      },
+      "retry": {
+       "s": 285,
+       "d": 137,
+       "r": 99,
+       "l": 1,
+       "f": 146
+      },
+      "warm": {
+       "s": 23,
+       "d": 14,
+       "r": 11,
+       "l": 1,
+       "f": 9
+      },
+      "wretry": {
+       "s": 10,
+       "d": 4,
+       "r": 4,
+       "l": 0,
+       "f": 6
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 8,
+        "d": 4,
+        "r": 3,
+        "l": 0,
+        "f": 4
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 10,
+        "d": 5,
+        "r": 4,
+        "l": 0,
+        "f": 5
+       },
+       "fit_industry": {
+        "s": 7,
+        "d": 6,
+        "r": 5,
+        "l": 1,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 7,
+        "d": 3,
+        "r": 3,
+        "l": 0,
+        "f": 4
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 530,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 173,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 23,
+        "retry": false
+       }
+      },
+      "date": "2026-11-23"
+     },
+     "28 Nov": {
+      "new": {
+       "s": 1197,
+       "d": 645,
+       "r": 457,
+       "l": 8,
+       "f": 546
+      },
+      "follow": {
+       "s": 54,
+       "d": 36,
+       "r": 26,
+       "l": 1,
+       "f": 17
+      },
+      "retry": {
+       "s": 359,
+       "d": 134,
+       "r": 74,
+       "l": 2,
+       "f": 222
+      },
+      "warm": {
+       "s": 2,
+       "d": 1,
+       "r": 1,
+       "l": 0,
+       "f": 1
+      },
+      "wretry": {
+       "s": 11,
+       "d": 6,
+       "r": 0,
+       "l": 0,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_fact_card · 02-highways": {
+        "s": 5,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 3
+       },
+       "fit_industry_carousel": {
+        "s": 4,
+        "d": 4,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 633,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 136,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 22,
+        "retry": false
+       }
+      },
+      "date": "2026-11-28"
+     },
+     "15 Nov": {
+      "new": {
+       "s": 848,
+       "d": 83,
+       "r": 54,
+       "l": 1,
+       "f": 764
+      },
+      "follow": {
+       "s": 251,
+       "d": 19,
+       "r": 13,
+       "l": 1,
+       "f": 232
+      },
+      "retry": {
+       "s": 225,
+       "d": 13,
+       "r": 6,
+       "l": 0,
+       "f": 212
+      },
+      "warm": {
+       "s": 79,
+       "d": 5,
+       "r": 2,
+       "l": 0,
+       "f": 74
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 45,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 43
+       },
+       "fit_industry": {
+        "s": 29,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 27
+       },
+       "fit_video_nudge": {
+        "s": 5,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 4
+       }
+      },
+      "fails": {
+       "Sent too fast for Meta (rate limit), safe to retry (130429)": {
+        "n": 1130,
+        "retry": true
+       },
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 34,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 117,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 1,
+        "retry": false
+       }
+      },
+      "date": "2026-11-15"
+     },
+     "29 Nov": {
+      "new": {
+       "s": 756,
+       "d": 350,
+       "r": 247,
+       "l": 2,
+       "f": 406
+      },
+      "follow": {
+       "s": 41,
+       "d": 34,
+       "r": 23,
+       "l": 1,
+       "f": 7
+      },
+      "retry": {
+       "s": 476,
+       "d": 144,
+       "r": 96,
+       "l": 3,
+       "f": 329
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 12,
+       "d": 7,
+       "r": 4,
+       "l": 1,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 6,
+        "d": 5,
+        "r": 3,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 3,
+        "d": 2,
+        "r": 1,
+        "l": 1,
+        "f": 1
+       },
+       "fit_industry": {
+        "s": 2,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       },
+       "fit_subsidy_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 631,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 105,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 11,
+        "retry": false
+       }
+      },
+      "date": "2026-11-29"
+     },
+     "16 Nov": {
+      "new": {
+       "s": 158,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 158
+      },
+      "follow": {
+       "s": 72,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 72
+      },
+      "retry": {
+       "s": 41,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 41
+      },
+      "warm": {
+       "s": 8,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 8
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 4,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 4
+       },
+       "fit_industry": {
+        "s": 2,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 2,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       }
+      },
+      "fails": {
+       "Sent too fast for Meta (rate limit), safe to retry (130429)": {
+        "n": 254,
+        "retry": true
+       },
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 2,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 23,
+        "retry": false
+       }
+      },
+      "date": "2026-11-16"
+     },
+     "13 Nov": {
+      "new": {
+       "s": 1010,
+       "d": 592,
+       "r": 428,
+       "l": 10,
+       "f": 415
+      },
+      "follow": {
+       "s": 273,
+       "d": 206,
+       "r": 159,
+       "l": 2,
+       "f": 66
+      },
+      "retry": {
+       "s": 245,
+       "d": 95,
+       "r": 53,
+       "l": 0,
+       "f": 148
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {},
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 436,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 177,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 16,
+        "retry": false
+       }
+      },
+      "date": "2026-11-13"
+     },
+     "03 Dec": {
+      "new": {
+       "s": 240,
+       "d": 97,
+       "r": 65,
+       "l": 0,
+       "f": 143
+      },
+      "follow": {
+       "s": 29,
+       "d": 17,
+       "r": 12,
+       "l": 0,
+       "f": 11
+      },
+      "retry": {
+       "s": 345,
+       "d": 68,
+       "r": 40,
+       "l": 2,
+       "f": 277
+      },
+      "warm": {
+       "s": 32,
+       "d": 26,
+       "r": 9,
+       "l": 0,
+       "f": 5
+      },
+      "wretry": {
+       "s": 1,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 1
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 9,
+        "d": 7,
+        "r": 3,
+        "l": 0,
+        "f": 2
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 9,
+        "d": 7,
+        "r": 4,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 7,
+        "d": 5,
+        "r": 1,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 5,
+        "d": 5,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 402,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 29,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 6,
+        "retry": false
+       }
+      },
+      "date": "2026-12-03"
+     },
+     "22 Nov": {
+      "new": {
+       "s": 1292,
+       "d": 834,
+       "r": 581,
+       "l": 8,
+       "f": 450
+      },
+      "follow": {
+       "s": 54,
+       "d": 44,
+       "r": 34,
+       "l": 0,
+       "f": 9
+      },
+      "retry": {
+       "s": 179,
+       "d": 96,
+       "r": 62,
+       "l": 5,
+       "f": 82
+      },
+      "warm": {
+       "s": 27,
+       "d": 24,
+       "r": 21,
+       "l": 4,
+       "f": 3
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 10,
+        "d": 10,
+        "r": 10,
+        "l": 2,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry_carousel": {
+        "s": 7,
+        "d": 6,
+        "r": 4,
+        "l": 1,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 6,
+        "d": 4,
+        "r": 3,
+        "l": 1,
+        "f": 2
+       },
+       "fit_video_nudge": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 391,
+        "retry": true
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 16,
+        "retry": false
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 137,
+        "retry": false
+       }
+      },
+      "date": "2026-11-22"
+     },
+     "30 Nov": {
+      "new": {
+       "s": 894,
+       "d": 510,
+       "r": 341,
+       "l": 10,
+       "f": 383
+      },
+      "follow": {
+       "s": 41,
+       "d": 33,
+       "r": 17,
+       "l": 0,
+       "f": 8
+      },
+      "retry": {
+       "s": 204,
+       "d": 92,
+       "r": 54,
+       "l": 2,
+       "f": 112
+      },
+      "warm": {
+       "s": 9,
+       "d": 7,
+       "r": 5,
+       "l": 1,
+       "f": 2
+      },
+      "wretry": {
+       "s": 14,
+       "d": 6,
+       "r": 5,
+       "l": 2,
+       "f": 8
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 5,
+        "d": 1,
+        "r": 1,
+        "l": 1,
+        "f": 4
+       },
+       "fit_industry": {
+        "s": 7,
+        "d": 5,
+        "r": 4,
+        "l": 1,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 5,
+        "d": 2,
+        "r": 2,
+        "l": 1,
+        "f": 3
+       },
+       "fit_video_nudge": {
+        "s": 4,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 2,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 358,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 145,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 10,
+        "retry": false
+       }
+      },
+      "date": "2026-11-30"
+     },
+     "25 Nov": {
+      "new": {
+       "s": 986,
+       "d": 582,
+       "r": 374,
+       "l": 11,
+       "f": 396
+      },
+      "follow": {
+       "s": 54,
+       "d": 48,
+       "r": 40,
+       "l": 1,
+       "f": 5
+      },
+      "retry": {
+       "s": 559,
+       "d": 257,
+       "r": 146,
+       "l": 7,
+       "f": 300
+      },
+      "warm": {
+       "s": 29,
+       "d": 20,
+       "r": 14,
+       "l": 2,
+       "f": 8
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 6,
+        "d": 4,
+        "r": 3,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry": {
+        "s": 8,
+        "d": 6,
+        "r": 4,
+        "l": 1,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 13,
+        "d": 9,
+        "r": 7,
+        "l": 1,
+        "f": 3
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 554,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 130,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 25,
+        "retry": false
+       }
+      },
+      "date": "2026-11-25"
+     },
+     "19 Nov": {
+      "new": {
+       "s": 1560,
+       "d": 939,
+       "r": 659,
+       "l": 11,
+       "f": 613
+      },
+      "follow": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "retry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warm": {
+       "s": 2,
+       "d": 1,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 461,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 127,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 22,
+        "retry": false
+       },
+       "131000 Something went wrong": {
+        "n": 2,
+        "retry": true
+       },
+       "2 Something went wrong.": {
+        "n": 1,
+        "retry": false
+       }
+      },
+      "date": "2026-11-19"
+     },
+     "04 Dec": {
+      "new": {
+       "s": 590,
+       "d": 353,
+       "r": 233,
+       "l": 5,
+       "f": 233
+      },
+      "follow": {
+       "s": 29,
+       "d": 23,
+       "r": 15,
+       "l": 0,
+       "f": 6
+      },
+      "retry": {
+       "s": 281,
+       "d": 125,
+       "r": 65,
+       "l": 2,
+       "f": 154
+      },
+      "warm": {
+       "s": 22,
+       "d": 17,
+       "r": 16,
+       "l": 0,
+       "f": 4
+      },
+      "wretry": {
+       "s": 2,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 2
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 11,
+        "d": 7,
+        "r": 6,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 3,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry": {
+        "s": 5,
+        "d": 5,
+        "r": 5,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 5,
+        "d": 4,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 303,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 81,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 15,
+        "retry": false
+       }
+      },
+      "date": "2026-12-04"
+     },
+     "09 Dec": {
+      "new": {
+       "s": 749,
+       "d": 369,
+       "r": 238,
+       "l": 6,
+       "f": 374
+      },
+      "follow": {
+       "s": 389,
+       "d": 292,
+       "r": 186,
+       "l": 4,
+       "f": 91
+      },
+      "retry": {
+       "s": 713,
+       "d": 182,
+       "r": 99,
+       "l": 2,
+       "f": 525
+      },
+      "warm": {
+       "s": 100,
+       "d": 79,
+       "r": 49,
+       "l": 4,
+       "f": 21
+      },
+      "wretry": {
+       "s": 12,
+       "d": 4,
+       "r": 2,
+       "l": 0,
+       "f": 8
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 9,
+        "d": 6,
+        "r": 4,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 10,
+        "d": 5,
+        "r": 3,
+        "l": 1,
+        "f": 5
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 17,
+        "d": 15,
+        "r": 10,
+        "l": 0,
+        "f": 2
+       },
+       "fit_fact_card · 06-subsidy": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 16,
+        "d": 10,
+        "r": 6,
+        "l": 1,
+        "f": 6
+       },
+       "fit_industry_carousel": {
+        "s": 13,
+        "d": 10,
+        "r": 5,
+        "l": 0,
+        "f": 3
+       },
+       "fit_industry": {
+        "s": 20,
+        "d": 17,
+        "r": 9,
+        "l": 2,
+        "f": 3
+       },
+       "fit_fact_card · 07-oem-belt": {
+        "s": 3,
+        "d": 3,
+        "r": 3,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 23,
+        "d": 16,
+        "r": 10,
+        "l": 0,
+        "f": 7
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 906,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 96,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 17,
+        "retry": false
+       }
+      },
+      "date": "2026-12-09"
+     },
+     "02 Dec": {
+      "new": {
+       "s": 727,
+       "d": 448,
+       "r": 275,
+       "l": 7,
+       "f": 274
+      },
+      "follow": {
+       "s": 39,
+       "d": 32,
+       "r": 27,
+       "l": 0,
+       "f": 6
+      },
+      "retry": {
+       "s": 184,
+       "d": 86,
+       "r": 33,
+       "l": 0,
+       "f": 94
+      },
+      "warm": {
+       "s": 39,
+       "d": 32,
+       "r": 18,
+       "l": 2,
+       "f": 6
+      },
+      "wretry": {
+       "s": 8,
+       "d": 5,
+       "r": 4,
+       "l": 1,
+       "f": 3
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 22,
+        "d": 19,
+        "r": 11,
+        "l": 1,
+        "f": 2
+       },
+       "fit_video_nudge": {
+        "s": 2,
+        "d": 1,
+        "r": 1,
+        "l": 1,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 10,
+        "d": 7,
+        "r": 4,
+        "l": 0,
+        "f": 3
+       },
+       "fit_subsidy_nudge": {
+        "s": 5,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 5,
+        "d": 5,
+        "r": 2,
+        "l": 1,
+        "f": 0
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 278,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 91,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 14,
+        "retry": false
+       }
+      },
+      "date": "2026-12-02"
+     },
+     "08 Dec": {
+      "new": {
+       "s": 816,
+       "d": 388,
+       "r": 243,
+       "l": 6,
+       "f": 422
+      },
+      "follow": {
+       "s": 440,
+       "d": 330,
+       "r": 227,
+       "l": 6,
+       "f": 105
+      },
+      "retry": {
+       "s": 771,
+       "d": 295,
+       "r": 156,
+       "l": 6,
+       "f": 467
+      },
+      "warm": {
+       "s": 33,
+       "d": 22,
+       "r": 19,
+       "l": 1,
+       "f": 10
+      },
+      "wretry": {
+       "s": 7,
+       "d": 2,
+       "r": 1,
+       "l": 0,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 10,
+        "d": 5,
+        "r": 5,
+        "l": 0,
+        "f": 4
+       },
+       "fit_video_nudge": {
+        "s": 6,
+        "d": 5,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry": {
+        "s": 11,
+        "d": 6,
+        "r": 4,
+        "l": 0,
+        "f": 5
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 5,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 7,
+        "d": 5,
+        "r": 5,
+        "l": 0,
+        "f": 2
+       },
+       "fit_subsidy_nudge": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 1,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 836,
+        "retry": true
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 19,
+        "retry": false
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 154,
+        "retry": false
+       }
+      },
+      "date": "2026-12-08"
+     },
+     "07 Dec": {
+      "new": {
+       "s": 1042,
+       "d": 566,
+       "r": 386,
+       "l": 6,
+       "f": 474
+      },
+      "follow": {
+       "s": 445,
+       "d": 262,
+       "r": 181,
+       "l": 1,
+       "f": 177
+      },
+      "retry": {
+       "s": 387,
+       "d": 132,
+       "r": 75,
+       "l": 2,
+       "f": 252
+      },
+      "warm": {
+       "s": 39,
+       "d": 30,
+       "r": 14,
+       "l": 1,
+       "f": 9
+      },
+      "wretry": {
+       "s": 10,
+       "d": 2,
+       "r": 1,
+       "l": 0,
+       "f": 8
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 4,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 13,
+        "d": 7,
+        "r": 2,
+        "l": 0,
+        "f": 6
+       },
+       "fit_fact_card · 06-subsidy": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 4,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry": {
+        "s": 19,
+        "d": 14,
+        "r": 9,
+        "l": 1,
+        "f": 5
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 6,
+        "d": 5,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 784,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 122,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 14,
+        "retry": false
+       }
+      },
+      "date": "2026-12-07"
+     }
+    },
+    "retry": {
+     "waiting": 8741,
+     "dueToday": 5713,
+     "dueTomorrow": 543,
+     "dueLater": 2485,
+     "byDay": {
+      "10 Dec": 5713,
+      "11 Dec": 543,
+      "12 Dec": 548,
+      "13 Dec": 545,
+      "14 Dec": 565,
+      "15 Dec": 405,
+      "16 Dec": 227,
+      "17 Dec": 151,
+      "18 Dec": 44
+     },
+     "gaveUp": 111,
+     "permanent": 3659,
+     "permReasons": {
+      "Number can't receive WhatsApp messages (131026)": 3255,
+      "Meta test group (not delivered) (130472)": 402,
+      "2 Something went wrong.": 1,
+      "Person stopped marketing messages (131050)": 1
+     },
+     "sent": {
+      "s": 9031,
+      "d": 3305,
+      "r": 1948,
+      "l": 59,
+      "f": 5656
+     },
+     "earlier": 802
+    },
+    "warmRetry": {
+     "waiting": 103,
+     "dueToday": 29,
+     "dueTomorrow": 9,
+     "dueLater": 65,
+     "byDay": {
+      "10 Dec": 29,
+      "11 Dec": 9,
+      "12 Dec": 19,
+      "13 Dec": 24,
+      "14 Dec": 13,
+      "15 Dec": 2,
+      "16 Dec": 5,
+      "17 Dec": 2
+     },
+     "gaveUp": 12,
+     "permanent": 4,
+     "permReasons": {
+      "Meta test group (not delivered) (130472)": 2,
+      "Number can't receive WhatsApp messages (131026)": 2
+     },
+     "sent": {
+      "s": 221,
+      "d": 108,
+      "r": 63,
+      "l": 4,
+      "f": 107
+     }
+    },
+    "warm": {
+     "reengage": 366,
+     "visit": 24,
+     "stopped": 529,
+     "total": 919,
+     "sent": {
+      "s": 1186,
+      "d": 771,
+      "r": 515,
+      "l": 36,
+      "f": 387
+     },
+     "neverSent": 67
+    },
+    "readers": {
+     "total": 12283,
+     "hot": 773,
+     "due": 7630,
+     "hotDue": 29,
+     "done": 4449
+    },
+    "gaps": [
+     4,
+     6,
+     8
+    ]
+   },
+   "by": "cos",
+   "at": "2026-12-10T16:57:57.541Z"
+  },
+  {
+   "ok": true,
+   "op": "funds",
+   "changes": false,
+   "result": {
+    "set": true,
+    "balance": 12101,
+    "at": "2026-12-02T09:06:11.923Z",
+    "by": "SMX HQ (cos)",
+    "spent": 6754.68,
+    "pending": 0,
+    "pendingCost": 0,
+    "left": 5346.32,
+    "threshold": 200,
+    "estimateLow": false,
+    "low": false,
+    "hold": null,
+    "metaUpto": "2026-12-10T18:30:00.000Z",
+    "error": ""
+   },
+   "by": "cos",
+   "at": "2026-12-10T16:58:15.582Z"
+  },
+  {
+   "ok": true,
+   "op": "analytics",
+   "changes": false,
+   "result": {
+    "days": 30,
+    "since": "2026-11-10T18:30:00.000Z",
+    "until": "2026-12-10T18:30:00.000Z",
+    "from": "2026-11-11",
+    "to": "2026-12-10",
+    "kpis": {
+     "incoming": 5109,
+     "botReplies": 10126,
+     "agentReplies": 7428,
+     "broadcastSent": 45426,
+     "chatsStarted": 2247,
+     "callbacks": 37,
+     "agentRequests": 69,
+     "activeChats": 2332,
+     "brochures": 158,
+     "taps": 1674,
+     "contacts": 41618,
+     "newContacts": 31430,
+     "needsReply": 60,
+     "optedOut": 55
+    },
+    "daily": [
+     {
+      "date": "2026-11-11",
+      "in": 27,
+      "out": 1257,
+      "newChats": 9
+     },
+     {
+      "date": "2026-11-12",
+      "in": 137,
+      "out": 1936,
+      "newChats": 72
+     },
+     {
+      "date": "2026-11-13",
+      "in": 139,
+      "out": 2010,
+      "newChats": 89
+     },
+     {
+      "date": "2026-11-14",
+      "in": 111,
+      "out": 2035,
+      "newChats": 65
+     },
+     {
+      "date": "2026-11-15",
+      "in": 16,
+      "out": 1737,
+      "newChats": 11
+     },
+     {
+      "date": "2026-11-16",
+      "in": 5,
+      "out": 310,
+      "newChats": 1
+     },
+     {
+      "date": "2026-11-17",
+      "in": 1,
+      "out": 13,
+      "newChats": 1
+     },
+     {
+      "date": "2026-11-18",
+      "in": 366,
+      "out": 3024,
+      "newChats": 115
+     },
+     {
+      "date": "2026-11-19",
+      "in": 220,
+      "out": 2545,
+      "newChats": 95
+     },
+     {
+      "date": "2026-11-20",
+      "in": 208,
+      "out": 2361,
+      "newChats": 64
+     },
+     {
+      "date": "2026-11-21",
+      "in": 254,
+      "out": 3267,
+      "newChats": 131
+     },
+     {
+      "date": "2026-11-22",
+      "in": 491,
+      "out": 4806,
+      "newChats": 237
+     },
+     {
+      "date": "2026-11-23",
+      "in": 223,
+      "out": 2925,
+      "newChats": 124
+     },
+     {
+      "date": "2026-11-24",
+      "in": 90,
+      "out": 2025,
+      "newChats": 42
+     },
+     {
+      "date": "2026-11-25",
+      "in": 145,
+      "out": 2153,
+      "newChats": 78
+     },
+     {
+      "date": "2026-11-26",
+      "in": 159,
+      "out": 2159,
+      "newChats": 81
+     },
+     {
+      "date": "2026-11-27",
+      "in": 193,
+      "out": 2581,
+      "newChats": 63
+     },
+     {
+      "date": "2026-11-28",
+      "in": 246,
+      "out": 2389,
+      "newChats": 90
+     },
+     {
+      "date": "2026-11-29",
+      "in": 151,
+      "out": 1978,
+      "newChats": 59
+     },
+     {
+      "date": "2026-11-30",
+      "in": 182,
+      "out": 1778,
+      "newChats": 89
+     },
+     {
+      "date": "2026-12-01",
+      "in": 124,
+      "out": 1750,
+      "newChats": 63
+     },
+     {
+      "date": "2026-12-02",
+      "in": 148,
+      "out": 1502,
+      "newChats": 58
+     },
+     {
+      "date": "2026-12-03",
+      "in": 88,
+      "out": 1057,
+      "newChats": 31
+     },
+     {
+      "date": "2026-12-04",
+      "in": 138,
+      "out": 1382,
+      "newChats": 69
+     },
+     {
+      "date": "2026-12-05",
+      "in": 116,
+      "out": 1395,
+      "newChats": 33
+     },
+     {
+      "date": "2026-12-06",
+      "in": 163,
+      "out": 1507,
+      "newChats": 57
+     },
+     {
+      "date": "2026-12-07",
+      "in": 183,
+      "out": 2493,
+      "newChats": 71
+     },
+     {
+      "date": "2026-12-08",
+      "in": 217,
+      "out": 2763,
+      "newChats": 90
+     },
+     {
+      "date": "2026-12-09",
+      "in": 287,
+      "out": 3393,
+      "newChats": 132
+     },
+     {
+      "date": "2026-12-10",
+      "in": 281,
+      "out": 2449,
+      "newChats": 127
+     }
+    ],
+    "hours": [
+     20,
+     14,
+     6,
+     5,
+     7,
+     6,
+     37,
+     49,
+     281,
+     217,
+     479,
+     490,
+     368,
+     443,
+     168,
+     348,
+     151,
+     400,
+     235,
+     335,
+     406,
+     503,
+     90,
+     51
+    ],
+    "sources": [
+     {
+      "label": "Autopilot",
+      "value": 24893
+     },
+     {
+      "label": "Master DB",
+      "value": 3798
+     },
+     {
+      "label": "Forteasia customer list",
+      "value": 1644
+     },
+     {
+      "label": "Jind customer base",
+      "value": 364
+     },
+     {
+      "label": "Meta ad (click to WhatsApp)",
+      "value": 251
+     },
+     {
+      "label": "Jind site visits",
+      "value": 247
+     },
+     {
+      "label": "Resort customer list",
+      "value": 135
+     },
+     {
+      "label": "Jind site visits (dealer)",
+      "value": 36
+     },
+     {
+      "label": "WhatsApp (direct)",
+      "value": 35
+     },
+     {
+      "label": "Google Search",
+      "value": 22
+     },
+     {
+      "label": "Other",
+      "value": 2
+     },
+     {
+      "label": "Added manually",
+      "value": 2
+     }
+    ],
+    "taps": [
+     {
+      "label": "Check my subsidies",
+      "value": 198
+     },
+     {
+      "label": "Download brochure",
+      "value": 131
+     },
+     {
+      "label": "Know more",
+      "value": 100
+     },
+     {
+      "label": "Download Brochure",
+      "value": 98
+     },
+     {
+      "label": "Talk to our team",
+      "value": 97
+     },
+     {
+      "label": "Explore Township",
+      "value": 62
+     },
+     {
+      "label": "Explore Projects",
+      "value": 58
+     },
+     {
+      "label": "Factory / unit",
+      "value": 51
+     },
+     {
+      "label": "Request Callback",
+      "value": 48
+     },
+     {
+      "label": "Main menu",
+      "value": 47
+     },
+     {
+      "label": "500 to 1,000 sq yd",
+      "value": 47
+     },
+     {
+      "label": "Get brochure",
+      "value": 39
+     }
+    ],
+    "failures": [
+     {
+      "label": "Meta's limit on marketing messages to this person (131049)",
+      "value": 16365
+     },
+     {
+      "label": "Number can't receive WhatsApp messages (131026)",
+      "value": 3783
+     },
+     {
+      "label": "Sent too fast for Meta (rate limit), safe to retry (130429)",
+      "value": 1465
+     },
+     {
+      "label": "Meta test group (not delivered) (130472)",
+      "value": 475
+     },
+     {
+      "label": "131000 Something went wrong",
+      "value": 4
+     },
+     {
+      "label": "Person stopped marketing messages (131050)",
+      "value": 1
+     },
+     {
+      "label": "2 Something went wrong.",
+      "value": 1
+     }
+    ],
+    "projects": [
+     {
+      "name": "Forteasia Industrial Township",
+      "views": 309,
+      "brochures": 136
+     },
+     {
+      "name": "Forteasia Flower Valley",
+      "views": 3,
+      "brochures": 6
+     },
+     {
+      "name": "Forteasia Mart",
+      "views": 4,
+      "brochures": 4
+     },
+     {
+      "name": "Forteasia Resort",
+      "views": 3,
+      "brochures": 3
+     },
+     {
+      "name": "Forteasia Kingstreet",
+      "views": 2,
+      "brochures": 4
+     },
+     {
+      "name": "Forteasia Silicon Valley",
+      "views": 3,
+      "brochures": 2
+     },
+     {
+      "name": "Forteasia Residency",
+      "views": 1,
+      "brochures": 1
+     },
+     {
+      "name": "Forteasia The Grand",
+      "views": 0,
+      "brochures": 1
+     },
+     {
+      "name": "Forteasia Park View",
+      "views": 0,
+      "brochures": 1
+     },
+     {
+      "name": "Forteasia Times Square",
+      "views": 0,
+      "brochures": 0
+     }
+    ],
+    "sourceFunnel": [
+     {
+      "label": "Autopilot",
+      "chats": 1407,
+      "engaged": 1309,
+      "explored": 1291,
+      "brochure": 1283,
+      "call": 228
+     },
+     {
+      "label": "Master DB",
+      "chats": 317,
+      "engaged": 248,
+      "explored": 236,
+      "brochure": 234,
+      "call": 41
+     },
+     {
+      "label": "Meta ad (click to WhatsApp)",
+      "chats": 250,
+      "engaged": 239,
+      "explored": 225,
+      "brochure": 101,
+      "call": 54
+     },
+     {
+      "label": "Jind customer base",
+      "chats": 59,
+      "engaged": 56,
+      "explored": 52,
+      "brochure": 39,
+      "call": 9
+     },
+     {
+      "label": "Buyability index",
+      "chats": 41,
+      "engaged": 39,
+      "explored": 38,
+      "brochure": 38,
+      "call": 6
+     },
+     {
+      "label": "WhatsApp (direct / page button)",
+      "chats": 35,
+      "engaged": 22,
+      "explored": 16,
+      "brochure": 9,
+      "call": 11
+     },
+     {
+      "label": "Resort customer list",
+      "chats": 35,
+      "engaged": 35,
+      "explored": 35,
+      "brochure": 30,
+      "call": 6
+     },
+     {
+      "label": "Google Maps (DataForSEO)",
+      "chats": 27,
+      "engaged": 23,
+      "explored": 23,
+      "brochure": 22,
+      "call": 6
+     },
+     {
+      "label": "Google Search",
+      "chats": 22,
+      "engaged": 22,
+      "explored": 22,
+      "brochure": 8,
+      "call": 5
+     },
+     {
+      "label": "Forteasia customer list",
+      "chats": 19,
+      "engaged": 18,
+      "explored": 17,
+      "brochure": 14,
+      "call": 3
+     },
+     {
+      "label": "Jind site visits",
+      "chats": 16,
+      "engaged": 12,
+      "explored": 7,
+      "brochure": 5,
+      "call": 3
+     },
+     {
+      "label": "Free sources Nov 2026",
+      "chats": 11,
+      "engaged": 10,
+      "explored": 9,
+      "brochure": 9,
+      "call": 2
+     },
+     {
+      "label": "Google Maps (Rohtak)",
+      "chats": 4,
+      "engaged": 3,
+      "explored": 3,
+      "brochure": 2,
+      "call": 1
+     },
+     {
+      "label": "Added manually",
+      "chats": 2,
+      "engaged": 2,
+      "explored": 2,
+      "brochure": 2,
+      "call": 2
+     },
+     {
+      "label": "YouTube",
+      "chats": 1,
+      "engaged": 1,
+      "explored": 1,
+      "brochure": 0,
+      "call": 0
+     },
+     {
+      "label": "Facebook / Instagram post",
+      "chats": 1,
+      "engaged": 1,
+      "explored": 1,
+      "brochure": 1,
+      "call": 0
+     }
+    ],
+    "ads": [
+     {
+      "label": "Your factory's address in Rohtak",
+      "chats": 119,
+      "engaged": 119,
+      "explored": 118,
+      "brochure": 47,
+      "call": 19,
+      "type": "Ad",
+      "url": "https://fb.me/7xZkWlXd9"
+     },
+     {
+      "label": "Rohtak mein industrial plot",
+      "chats": 54,
+      "engaged": 54,
+      "explored": 54,
+      "brochure": 26,
+      "call": 15,
+      "type": "Ad",
+      "url": "https://www.instagram.com/p/Df2t8ugMe3f/"
+     },
+     {
+      "label": "The right address for your SCO in Jind",
+      "chats": 27,
+      "engaged": 20,
+      "explored": 13,
+      "brochure": 13,
+      "call": 8,
+      "type": "Ad",
+      "url": "https://fb.me/6VOw1lqLa"
+     },
+     {
+      "label": "FIT walkthrough: Kalanaur, Rohtak",
+      "chats": 25,
+      "engaged": 25,
+      "explored": 23,
+      "brochure": 7,
+      "call": 9,
+      "type": "Ad",
+      "url": "https://fb.me/8S4I8zZMe"
+     },
+     {
+      "label": "Commercial plots in Jind",
+      "chats": 21,
+      "engaged": 17,
+      "explored": 14,
+      "brochure": 13,
+      "call": 3,
+      "type": "Ad",
+      "url": "https://fb.me/axDCIGuSq"
+     },
+     {
+      "label": "Industrial plot? Check these 5 first",
+      "chats": 12,
+      "engaged": 12,
+      "explored": 12,
+      "brochure": 3,
+      "call": 3,
+      "type": "Ad",
+      "url": "https://www.instagram.com/p/DgkNzKpMWRP/"
+     },
+     {
+      "label": "Industrial plots, Rohtak",
+      "chats": 4,
+      "engaged": 4,
+      "explored": 3,
+      "brochure": 2,
+      "call": 2,
+      "type": "Ad",
+      "url": "https://www.instagram.com/p/Df2uBOPs4B0/"
+     },
+     {
+      "label": "Your shop on Jind's 24 m road",
+      "chats": 1,
+      "engaged": 1,
+      "explored": 1,
+      "brochure": 1,
+      "call": 0,
+      "type": "Ad",
+      "url": "https://fb.me/5vzXI63NZ"
+     },
+     {
+      "label": "Industrial Business Meet, 29 Nov",
+      "chats": 1,
+      "engaged": 1,
+      "explored": 1,
+      "brochure": 0,
+      "call": 0,
+      "type": "Ad",
+      "url": "https://www.instagram.com/p/DgAPn0hM4_A/"
+     }
+    ],
+    "funnel": {
+     "attempted": 43735,
+     "sent": 23276,
+     "delivered": 22957,
+     "read": 15597,
+     "engaged": 594,
+     "replied": 253,
+     "tapped": 430,
+     "autoReplied": 1439,
+     "explored": 1761,
+     "brochure": 1719,
+     "call": 72,
+     "optedOut": 34,
+     "failed": 20459
+    },
+    "broadcasts": [
+     {
+      "id": "C#2026-12-10T05:49:27.761Z#4a2553",
+      "name": "Resort SCO cold 2: Rohtak businesses",
+      "createdAt": "2026-12-10T05:49:27.779Z",
+      "total": 400,
+      "sent": 240,
+      "delivered": 231,
+      "read": 119,
+      "replied": 0,
+      "failed": 160
+     },
+     {
+      "id": "C#2026-12-10T05:49:07.281Z#1d4d8a",
+      "name": "Resort SCO cust 1: Forteasia customers",
+      "createdAt": "2026-12-10T05:49:07.285Z",
+      "total": 169,
+      "sent": 103,
+      "delivered": 101,
+      "read": 84,
+      "replied": 4,
+      "failed": 66
+     },
+     {
+      "id": "C#2026-12-10T11:30:00.000Z#aw224dd7",
+      "name": "AP-W 10 Dec 17:00 · fit_fact_card · 08-plots",
+      "createdAt": "2026-12-10T02:07:31.629Z",
+      "total": 1,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-10T15:45:00.000Z#aw3e3ea7",
+      "name": "AP-W 10 Dec 21:15 · fit_fact_card · 08-plots",
+      "createdAt": "2026-12-10T02:07:31.620Z",
+      "total": 1,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-10T06:15:00.000Z#aw56641c",
+      "name": "AP-W 10 Dec 11:45 · fit_industry",
+      "createdAt": "2026-12-10T02:07:31.613Z",
+      "total": 1,
+      "sent": 1,
+      "delivered": 1,
+      "read": 1,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-10T02:45:00.000Z#aw04c79d",
+      "name": "AP-W 10 Dec 08:15 · fit_industry_carousel",
+      "createdAt": "2026-12-10T02:07:31.604Z",
+      "total": 1,
+      "sent": 1,
+      "delivered": 1,
+      "read": 1,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-10T04:30:00.000Z#aw7a1bb4",
+      "name": "AP-W 10 Dec 10:00 · fit_fact_card · 08-plots",
+      "createdAt": "2026-12-10T02:07:31.595Z",
+      "total": 2,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 2
+     },
+     {
+      "id": "C#2026-12-10T11:30:00.000Z#aw7f08c2",
+      "name": "AP-W 10 Dec 17:00 · fit_industry",
+      "createdAt": "2026-12-10T02:07:31.587Z",
+      "total": 2,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-10T15:00:00.000Z#awd3cbf8",
+      "name": "AP-W 10 Dec 20:30 · fit_subsidy_nudge",
+      "createdAt": "2026-12-10T02:07:31.579Z",
+      "total": 2,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "replied": 0,
+      "failed": 0
+     },
+     {
+      "id": "C#2026-12-10T04:30:00.000Z#aw1271fc",
+      "name": "AP-W 10 Dec 10:00 · fit_fact_card · 01-rera",
+      "createdAt": "2026-12-10T02:07:31.571Z",
+      "total": 1,
+      "sent": 1,
+      "delivered": 1,
+      "read": 1,
+      "replied": 0,
+      "failed": 0
+     }
+    ],
+    "today": {
+     "date": "2026-12-10",
+     "kpis": {
+      "incoming": 281,
+      "botReplies": 489,
+      "agentReplies": 217,
+      "broadcastSent": 1743,
+      "chatsStarted": 127,
+      "callbacks": 2,
+      "agentRequests": 4,
+      "activeChats": 154,
+      "brochures": 4,
+      "taps": 104,
+      "contacts": 41618,
+      "newContacts": 969,
+      "needsReply": 60,
+      "optedOut": 55
+     },
+     "funnel": {
+      "attempted": 1629,
+      "sent": 964,
+      "delivered": 932,
+      "read": 506,
+      "engaged": 30,
+      "replied": 11,
+      "tapped": 25,
+      "autoReplied": 72,
+      "explored": 21,
+      "brochure": 16,
+      "call": 4,
+      "optedOut": 0,
+      "failed": 665
+     }
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-10T16:58:26.045Z"
+  }
+ ]
+}
