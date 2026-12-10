@@ -90,7 +90,7 @@ def deed(dur, W=1080, H=1920):
     """Line 6: deed close-up on the highlighted line, then the court wording card pops."""
     h = HITS.get("without", 2.0)
     def fr(t):
-        im = bgf("img/3c.jpg", t, dur, W, H, (0.42, 0.5), 1.0, 1.12).convert("RGBA")
+        im = bgf("img/3c.jpg", t, dur, W, H, (0.42, 0.5), 1.0, 1.22).convert("RGBA")
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov); b = ease((t - h + 0.2) / 0.35)
         if b > 0:
             s = 0.92 + 0.08 * b
@@ -105,7 +105,7 @@ def deed(dur, W=1080, H=1920):
         return Image.alpha_composite(im, ov).convert("RGB")
     write("deed", fr, round(dur * 30), W, H)
 
-def haryanatop(dur, W=1080, H=1120):
+def haryanatop(dur, W=1080, H=1120, name="haryanatop"):
     """Split top (line 7): real Delhi rooftops panorama, card 'Haryana: rooftop meant to stay open to every floor owner'."""
     def fr(t):
         im = bgf("img/rooftops.jpg", t, dur, W, H, (0.5, 0.4), 1.0, 1.08).convert("RGBA")
@@ -119,7 +119,9 @@ def haryanatop(dur, W=1080, H=1120):
         d.text((120, 380), txt, font=tf, fill=INK + (int(255 * a),))
         d.text((120, 490), "THE TRIBUNE, 24 MAY 2023", font=ImageFont.truetype(PM, 24), fill=GREY + (int(255 * a),))
         return Image.alpha_composite(im, ov).convert("RGB")
-    write("haryanatop", fr, round(dur * 30), W, H)
+    write(name, fr, round(dur * 30), W, H)
+
+def haryanafull(dur): haryanatop(dur, 1080, 1920, "haryanafull")
 
 def fol(dur): follow(nxt="Tomorrow: Property News #2", dur=dur)
 

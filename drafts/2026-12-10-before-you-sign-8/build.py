@@ -65,7 +65,7 @@ segs = [
     face("D", d("D"), FACEPLAN["D"]),
     clip("E", d("E"), "gfx/owner.mp4"),
     clip("F", d("F"), "gfx/deed.mp4"),
-    split("G", d("G"), FACEPLAN["G"], "gfx/haryanatop.mp4"),
+    clip("G", d("G"), "gfx/haryanafull.mp4"),  # Gemini review round 1: lip-sync looked exaggerated here, so full visual
     face("I", d("I"), FACEPLAN["I"]),
     face("K", d("K"), FACEPLAN["K"]),
     split("L", d("L"), FACEPLAN["L"], "gfx/follow.mp4"),
@@ -210,7 +210,7 @@ im.save("ov/tag.png"); OV.append(("ov/tag.png", 0, S["A"][3]))
 chapter("01", "The case", S["B"][2], S["D"][2])
 chapter("02", "The deed", S["D"][2], S["G"][2])
 chapter("03", "The check", S["I"][2], S["K"][2])
-smallcaps("Rules differ by state and by deed", 1080, "src2", S["G"][2], S["G"][3], 22)
+smallcaps("Rules differ by state and by deed", 1800, "src2", S["G"][2], S["G"][3], 22)
 rail(S["I"][2], S["I"][3], HITS["item2"] - 0.05)
 smallcaps("General information, not legal advice. Rules vary by state.", 1800, "src4", S["I"][2], S["K"][3], 22)
 inputs = " ".join(f"-i {p}" for p, _, _ in OV)
