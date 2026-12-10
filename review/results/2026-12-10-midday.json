@@ -1,0 +1,29 @@
+{
+ "hook_0_2s": 7,
+ "hook_note": "Strong opening statement with clear, bold text.",
+ "text_readable": 7,
+ "text_note": "Text is large, well-placed, and contrasts well with backgrounds.",
+ "pacing": 7,
+ "pacing_note": "Steady flow of information, keeps viewer engaged.",
+ "visual_quality": 7,
+ "looks_generated": true,
+ "generated_note": "Some B-roll images, like the milestone in the field, appear AI-generated.",
+ "payoff_clear": 7,
+ "reason_to_follow": 7,
+ "follow_note": "Clear CTA at the end specifying the niche (real estate).",
+ "facts_to_check": [
+  "1952 Periphery Control Act in Chandigarh",
+  "16km belt around the capital",
+  "40,000 illegal structures counted by 2004"
+ ],
+ "biggest_problem": "Some graphics and maps feel slightly static.",
+ "fixes": [
+  "Add subtle animations to the map elements",
+  "Include sound effects when key numbers appear",
+  "Quicken the transition from the map to the 3D city model"
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-10-hidden-maps-9/reel.mp4",
+ "_ran_at": "2026-12-10T07:13Z"
+}
