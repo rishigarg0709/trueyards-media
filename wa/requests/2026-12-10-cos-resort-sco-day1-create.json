@@ -1,0 +1,5 @@
+{"by":"cos","ops":[
+ {"op":"broadcast.create","args":{"name":"Resort SCO cust 1: Forteasia customers","template":"resort_sco_launch","language":"en","audience":"Resort SCO cust 1","params":{"headerUrl":"https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/ads/creatives/fr-sco/batch1/FR-SCO-right-address-light-4x5.jpg"}}},
+ {"op":"audience.build","args":{"tag":"Resort SCO cold 2","q":{"lat":28.8955,"lng":76.6066,"maxKm":12,"fresh":true,"exclude":["FR SCO","Resort"],"notGroups":"Government|Religious","limit":400}}},
+ {"op":"broadcast.create","args":{"name":"Resort SCO cold 2: Rohtak businesses","template":"resort_sco_launch","language":"en","audience":"Resort SCO cold 2","params":{"headerUrl":"https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/ads/creatives/fr-sco/batch1/FR-SCO-right-address-light-4x5.jpg"}}}
+]}
