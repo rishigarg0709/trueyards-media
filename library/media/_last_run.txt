@@ -1,15 +1,2 @@
-2026-12-10 17:20 UTC
-fp-resort-club [image]: image ok
-fp-resort-walk [image]: image ok
-fp-ks-club [image]: image ok
-fp-ks-street [image]: image ok
-fp-ts-night [image]: image ok
-fp-sv-garden [image]: image ok
-fp-sv-street [image]: image ok
-fp-jind-evening [image]: image ok
-fp-ynr-plaza [image]: image ok
-fp-grand-villas [image]: image ok
-fp-grand-park [image]: image ok
-fp-res-street [image]: image ok
-fp-pv-street [image]: image ok
-fp-mart-evening [image]: image ok
+2026-12-10 17:46 UTC
+prep-2026-12-11 [batch_submit]: batch submitted prep-2026-12-11: gemini-3-pro-image 12 images (batches/ltz3lzexprmfoew4jn3h7dju5n69fgekfnqz)
