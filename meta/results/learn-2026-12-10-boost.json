@@ -1,0 +1,1935 @@
+{
+ "op": "boost_status",
+ "ran_at": "2026-12-10T05:22:14.163838Z",
+ "result": {
+  "month_spend_inr": 73.7,
+  "campaigns": {
+   "data": [
+    {
+     "id": "120255720333370547",
+     "name": "FIT Business Meet 29 Nov",
+     "status": "PAUSED",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120255718171540547",
+     "name": "TrueYards Follow - spread",
+     "status": "PAUSED",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120255661706190547",
+     "name": "TrueYards Follow",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "daily_budget": "10000"
+    },
+    {
+     "id": "120255657866010547",
+     "name": "FV Jind SCO CTWA",
+     "status": "PAUSED",
+     "effective_status": "PAUSED"
+    },
+    {
+     "id": "120255647260270547",
+     "name": "FIT Warm v1",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE"
+    },
+    {
+     "id": "120255645738970547",
+     "name": "FIT CTWA Leads v2",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE"
+    },
+    {
+     "id": "120255620965680547",
+     "name": "TrueYards Boost",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "daily_budget": "20000"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVHNncG5nLVZAPRERVZAWpPaEYxZAFhwd211RjFwMHp1dmU0b2J2eGdhUEJMVlNDdWhKX2cxUkZA1ZA1UxV2pCUzNJaEVqY3MtS1hfNXdQbXloWnMwUEZABanBR",
+     "after": "QVFIVERNZAjlxVzltcVVDQlI4aDNfVEZAmSW9aQVpZAZAzNXVHFlam1vamlfTlkxc0ZAveWZAEMXZAiRlZALZAFNHc0J6SUdWYkJIYl9GM3J2ZAzZAEbWVLREl6SmxuVDdR"
+    }
+   }
+  },
+  "ads": {
+   "data": [
+    {
+     "id": "120255647736550547",
+     "name": "P10 reel Hinglish HQ: mil gaya",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "id": "1828448095073129"
+     }
+    },
+    {
+     "id": "120255850252610547",
+     "name": "U12 reel A1: factory ka address",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "id": "1603817721742901"
+     }
+    },
+    {
+     "id": "120255979121200547",
+     "name": "T13 walkthrough full 96s",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE",
+     "creative": {
+      "id": "1158649280113504"
+     }
+    },
+    {
+     "id": "120255979120920547",
+     "name": "T14 Factory Files 1: 5 checks",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE",
+     "creative": {
+      "id": "1894238088594880"
+     }
+    },
+    {
+     "id": "120255897201590547",
+     "name": "P13 walkthrough full 96s",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "id": "1423853263155371"
+     }
+    },
+    {
+     "id": "120255850191060547",
+     "name": "P10b reel Hinglish: mil gayi",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "id": "1197822695904512"
+     }
+    },
+    {
+     "id": "120255850237420547",
+     "name": "U10 reel Hinglish HQ: mil gaya",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE",
+     "creative": {
+      "id": "1159226463168072"
+     }
+    },
+    {
+     "id": "120255850239650547",
+     "name": "U10b reel Hinglish: mil gayi",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE",
+     "creative": {
+      "id": "2583737552040213"
+     }
+    },
+    {
+     "id": "120255850235560547",
+     "name": "R12 reel A1: factory ka address",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "1515474323763629"
+     }
+    },
+    {
+     "id": "120255850233720547",
+     "name": "R10b reel Hinglish: mil gayi",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "1103041022785210"
+     }
+    },
+    {
+     "id": "120255850231580547",
+     "name": "R10 reel Hinglish HQ: mil gaya",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "1839684727777755"
+     }
+    },
+    {
+     "id": "120255850213870547",
+     "name": "W10b reel Hinglish: mil gayi",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "1167209335854475"
+     }
+    },
+    {
+     "id": "120255850225490547",
+     "name": "W12 reel A1: factory ka address",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "1166584822528943"
+     }
+    },
+    {
+     "id": "120255850200080547",
+     "name": "W10 reel Hinglish HQ: mil gaya",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "1486296710311545"
+     }
+    },
+    {
+     "id": "120255914956920547",
+     "name": "follow 17920444323541872",
+     "status": "ACTIVE",
+     "effective_status": "CAMPAIGN_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "17920444323541872",
+      "id": "1056858680763743"
+     }
+    },
+    {
+     "id": "120255914955290547",
+     "name": "follow 18103787078094327",
+     "status": "ACTIVE",
+     "effective_status": "CAMPAIGN_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18103787078094327",
+      "id": "1102405316160526"
+     }
+    },
+    {
+     "id": "120255647744560547",
+     "name": "P11 reel 3 things HQ",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "id": "2312384199553977"
+     }
+    },
+    {
+     "id": "120255646885790547",
+     "name": "P8 reel voiceover Hinglish: mil gaya",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "id": "2338372330231229"
+     }
+    },
+    {
+     "id": "120255646891470547",
+     "name": "P9 reel 3 things: planned industrial plot",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "id": "1127209029905990"
+     }
+    },
+    {
+     "id": "120255828357900547",
+     "name": "P12 reel A1: factory ka address",
+     "status": "ACTIVE",
+     "effective_status": "ACTIVE",
+     "creative": {
+      "id": "1650731753205136"
+     }
+    },
+    {
+     "id": "120255870962990547",
+     "name": "follow 18184576609449897",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18184576609449897",
+      "id": "1149086457767604"
+     }
+    },
+    {
+     "id": "120255870961970547",
+     "name": "follow 17954290689055853",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "17954290689055853",
+      "id": "1413717533904019"
+     }
+    },
+    {
+     "id": "120255814289510547",
+     "name": "follow 18038784548709035",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18038784548709035",
+      "id": "1107278318976750"
+     }
+    },
+    {
+     "id": "120255814288050547",
+     "name": "follow 18114493301598863",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18114493301598863",
+      "id": "3107392752946690"
+     }
+    },
+    {
+     "id": "120255808013650547",
+     "name": "boost 18114493301598863",
+     "status": "ACTIVE",
+     "effective_status": "CAMPAIGN_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18114493301598863",
+      "id": "2379076826170102"
+     }
+    },
+    {
+     "id": "120255777895420547",
+     "name": "boost 18086326760340689",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18086326760340689",
+      "id": "29256917980628823"
+     }
+    },
+    {
+     "id": "120255787911700547",
+     "name": "boost 18140554237642623",
+     "status": "ACTIVE",
+     "effective_status": "CAMPAIGN_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18140554237642623",
+      "id": "1112870021563891"
+     }
+    },
+    {
+     "id": "120255777897570547",
+     "name": "boost 18508881529100400",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18508881529100400",
+      "id": "1585997619998292"
+     }
+    },
+    {
+     "id": "120255767700300547",
+     "name": "boost 18086326760340689",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18086326760340689",
+      "id": "2435264103945745"
+     }
+    },
+    {
+     "id": "120255753611660547",
+     "name": "boost 17920086021259928",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "source_instagram_media_id": "17920086021259928",
+      "id": "1093894980345672"
+     }
+    },
+    {
+     "id": "120255678724950547",
+     "name": "boost 18508881529100400",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18508881529100400",
+      "id": "1690628775914763"
+     }
+    },
+    {
+     "id": "120255777892960547",
+     "name": "boost 17920086021259928",
+     "status": "ACTIVE",
+     "effective_status": "CAMPAIGN_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "17920086021259928",
+      "id": "1121392890711257"
+     }
+    },
+    {
+     "id": "120255699197080547",
+     "name": "boost 18341456980274380",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18341456980274380",
+      "id": "1700724878087910"
+     }
+    },
+    {
+     "id": "120255661722430547",
+     "name": "follow 18131037979847506",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18131037979847506",
+      "id": "1137328585367135"
+     }
+    },
+    {
+     "id": "120255721398350547",
+     "name": "L-T1 invite feed, sign-up v2",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "id": "1471319648274277"
+     }
+    },
+    {
+     "id": "120255718190540547",
+     "name": "follow 18455422555132731",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18455422555132731",
+      "id": "1591207133040368"
+     }
+    },
+    {
+     "id": "120255718190890547",
+     "name": "follow 17995953015110577",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "17995953015110577",
+      "id": "1024743760683913"
+     }
+    },
+    {
+     "id": "120255721396300547",
+     "name": "M1-T1 invite feed, sign-up v2",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "1471319648274277"
+     }
+    },
+    {
+     "id": "120255721399280547",
+     "name": "W-T1 invite feed, sign-up v2",
+     "status": "ACTIVE",
+     "effective_status": "CAMPAIGN_PAUSED",
+     "creative": {
+      "id": "1471319648274277"
+     }
+    },
+    {
+     "id": "120255721397770547",
+     "name": "M1-T3 square, sign-up v2",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "2477722492977105"
+     }
+    },
+    {
+     "id": "120255721396850547",
+     "name": "M1-T2 see FIT feed, sign-up v2",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "1839933813930031"
+     }
+    },
+    {
+     "id": "120255700485000547",
+     "name": "R-v3b light: the right address for your SCO in Jind",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "1779073563198461"
+     }
+    },
+    {
+     "id": "120255700484620547",
+     "name": "J-v3b light: the right address for your SCO in Jind",
+     "status": "ACTIVE",
+     "effective_status": "CAMPAIGN_PAUSED",
+     "creative": {
+      "id": "1779073563198461"
+     }
+    },
+    {
+     "id": "120255700446350547",
+     "name": "J-v3 dark: your shop on Jind's 24 m road",
+     "status": "ACTIVE",
+     "effective_status": "CAMPAIGN_PAUSED",
+     "creative": {
+      "id": "2144276816211527"
+     }
+    },
+    {
+     "id": "120255700449200547",
+     "name": "R-v3 dark: your shop on Jind's 24 m road",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "2144276816211527"
+     }
+    },
+    {
+     "id": "120255700450110547",
+     "name": "R-v3 light: the right address for your SCO in Jind",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "id": "4785335898457684"
+     }
+    },
+    {
+     "id": "120255700448090547",
+     "name": "J-v3 light: the right address for your SCO in Jind",
+     "status": "PAUSED",
+     "effective_status": "PAUSED",
+     "creative": {
+      "id": "4785335898457684"
+     }
+    },
+    {
+     "id": "120255662370110547",
+     "name": "R1 poster: your commercial plot in Flower Valley",
+     "status": "ACTIVE",
+     "effective_status": "ADSET_PAUSED",
+     "creative": {
+      "id": "1848465859686602"
+     }
+    },
+    {
+     "id": "120255657868730547",
+     "name": "J1 poster: business location already alive",
+     "status": "ACTIVE",
+     "effective_status": "CAMPAIGN_PAUSED",
+     "creative": {
+      "id": "1652132623033513"
+     }
+    },
+    {
+     "id": "120255654404860547",
+     "name": "boost 18131037979847506",
+     "status": "ACTIVE",
+     "effective_status": "CAMPAIGN_PAUSED",
+     "creative": {
+      "source_instagram_media_id": "18131037979847506",
+      "id": "2288856808342422"
+     }
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVEczQ2VEQ3ZAUYUx4ZA0hnNnNra05IR1dnMmkyOEw3ZAkpFYkR2U3FFUkExc2E5RURKSkV6WGZA3VGFIR2lNdWtMakh5RVRtRk41aFpPLTJub09MQXpwVHpn",
+     "after": "QVFIVC1URVBWWDlVUFVNYkVXZA0RjdEppc3EwREFWLXRXbjBxUVF0dDJBX2NkUFBvTVJhaktrV0ZAPWXpZAR1Bsak11VjNhRWdYMElhS3l3Q1c3MDc2YTZAtY3NB"
+    }
+   }
+  },
+  "insights_7d": {
+   "data": [
+    {
+     "actions": [
+      {
+       "action_type": "post_engagement",
+       "value": "11"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "11"
+      },
+      {
+       "action_type": "video_view",
+       "value": "11"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "0.86"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "0.86"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "0.86"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "56",
+     "reach": "41",
+     "spend": "9.46",
+     "ad_id": "120255647736550547",
+     "ad_name": "P10 reel Hinglish HQ: mil gaya"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "97"
+      },
+      {
+       "action_type": "post_reaction",
+       "value": "44"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "54"
+      },
+      {
+       "action_type": "onsite_conversion.post_unlike",
+       "value": "3"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "3870"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "58"
+      },
+      {
+       "action_type": "comment",
+       "value": "2"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "3870"
+      },
+      {
+       "action_type": "post_interaction_net",
+       "value": "55"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "34"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "53"
+      },
+      {
+       "action_type": "post",
+       "value": "8"
+      },
+      {
+       "action_type": "onsite_conversion.post_save",
+       "value": "4"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_comment",
+       "value": "2"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "28"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_save",
+       "value": "4"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_like",
+       "value": "41"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "53"
+      },
+      {
+       "action_type": "video_view",
+       "value": "3715"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "0.724579"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "50.788868"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "79.170882"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "0.695558"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "49.848333"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "96.136071"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "46.410517"
+      },
+      {
+       "action_type": "link_click",
+       "value": "27.750619"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "0.695558"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "50.788868"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "17358",
+     "reach": "10028",
+     "spend": "2691.81",
+     "ad_id": "120255828357900547",
+     "ad_name": "P12 reel A1: factory ka address"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "1"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "13"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "13"
+      },
+      {
+       "action_type": "video_view",
+       "value": "12"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "0.373333"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "0.344615"
+      },
+      {
+       "action_type": "link_click",
+       "value": "4.48"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "0.344615"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "41",
+     "reach": "29",
+     "spend": "4.48",
+     "ad_id": "120255850191060547",
+     "ad_name": "P10b reel Hinglish: mil gayi"
+    },
+    {
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "4",
+     "reach": "4",
+     "spend": "0.31",
+     "ad_id": "120255850200080547",
+     "ad_name": "W10 reel Hinglish HQ: mil gaya"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "post_engagement",
+       "value": "2"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "2"
+      },
+      {
+       "action_type": "video_view",
+       "value": "2"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "1.705"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "1.705"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "1.705"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "13",
+     "reach": "13",
+     "spend": "3.41",
+     "ad_id": "120255850213870547",
+     "ad_name": "W10b reel Hinglish: mil gayi"
+    },
+    {
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "23",
+     "reach": "21",
+     "spend": "20.41",
+     "ad_id": "120255850225490547",
+     "ad_name": "W12 reel A1: factory ka address"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "post_engagement",
+       "value": "8"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "8"
+      },
+      {
+       "action_type": "video_view",
+       "value": "8"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "5.81625"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "5.81625"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "5.81625"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "100",
+     "reach": "57",
+     "spend": "46.53",
+     "ad_id": "120255850231580547",
+     "ad_name": "R10 reel Hinglish HQ: mil gaya"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "1"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "2"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "2"
+      },
+      {
+       "action_type": "video_view",
+       "value": "1"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "8.8"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "4.4"
+      },
+      {
+       "action_type": "link_click",
+       "value": "8.8"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "4.4"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "35",
+     "reach": "25",
+     "spend": "8.8",
+     "ad_id": "120255850233720547",
+     "ad_name": "R10b reel Hinglish: mil gayi"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "1"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "27"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "27"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "1"
+      },
+      {
+       "action_type": "video_view",
+       "value": "26"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "3.916538"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "101.83"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "3.771481"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "101.83"
+      },
+      {
+       "action_type": "link_click",
+       "value": "101.83"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "3.771481"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "101.83"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "236",
+     "reach": "114",
+     "spend": "101.83",
+     "ad_id": "120255850235560547",
+     "ad_name": "R12 reel A1: factory ka address"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "post_engagement",
+       "value": "95"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "95"
+      },
+      {
+       "action_type": "video_view",
+       "value": "95"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "4.722421"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "4.722421"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "4.722421"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "1368",
+     "reach": "393",
+     "spend": "448.63",
+     "ad_id": "120255850237420547",
+     "ad_name": "U10 reel Hinglish HQ: mil gaya"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "post_engagement",
+       "value": "25"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "25"
+      },
+      {
+       "action_type": "video_view",
+       "value": "25"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "1.7816"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "1.7816"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "1.7816"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "209",
+     "reach": "96",
+     "spend": "44.54",
+     "ad_id": "120255850239650547",
+     "ad_name": "U10b reel Hinglish: mil gayi"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "2"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "1"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "120"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "1"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "120"
+      },
+      {
+       "action_type": "post_interaction_net",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "1"
+      },
+      {
+       "action_type": "post",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "1"
+      },
+      {
+       "action_type": "video_view",
+       "value": "117"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "2.754188"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "322.24"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "322.24"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "2.685333"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "322.24"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "322.24"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "322.24"
+      },
+      {
+       "action_type": "link_click",
+       "value": "161.12"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "2.685333"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "322.24"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "920",
+     "reach": "300",
+     "spend": "322.24",
+     "ad_id": "120255850252610547",
+     "ad_name": "U12 reel A1: factory ka address"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "23"
+      },
+      {
+       "action_type": "post_reaction",
+       "value": "20"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "10"
+      },
+      {
+       "action_type": "onsite_conversion.post_unlike",
+       "value": "3"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "1113"
+      },
+      {
+       "action_type": "like",
+       "value": "1"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "25"
+      },
+      {
+       "action_type": "comment",
+       "value": "2"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "1114"
+      },
+      {
+       "action_type": "post_interaction_net",
+       "value": "22"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "7"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "9"
+      },
+      {
+       "action_type": "post",
+       "value": "3"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_comment",
+       "value": "2"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "4"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_like",
+       "value": "17"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "10"
+      },
+      {
+       "action_type": "video_view",
+       "value": "1065"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "0.501737"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "53.435"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "76.335714"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "0.480099"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "53.435"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "133.5875"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "21.374"
+      },
+      {
+       "action_type": "link_click",
+       "value": "23.232609"
+      },
+      {
+       "action_type": "like",
+       "value": "534.35"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "0.479668"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "59.372222"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "5320",
+     "reach": "2714",
+     "spend": "534.35",
+     "ad_id": "120255897201590547",
+     "ad_name": "P13 walkthrough full 96s"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "18"
+      },
+      {
+       "action_type": "post_reaction",
+       "value": "12"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "12"
+      },
+      {
+       "action_type": "onsite_conversion.post_unlike",
+       "value": "1"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "902"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "16"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "902"
+      },
+      {
+       "action_type": "post_interaction_net",
+       "value": "15"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "6"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "12"
+      },
+      {
+       "action_type": "post",
+       "value": "3"
+      },
+      {
+       "action_type": "onsite_conversion.post_save",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "6"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_save",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_like",
+       "value": "11"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "12"
+      },
+      {
+       "action_type": "video_view",
+       "value": "868"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "0.661659"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "47.86"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "95.72"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "0.636718"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "47.86"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "95.72"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "35.895"
+      },
+      {
+       "action_type": "link_click",
+       "value": "31.906667"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "0.636718"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "47.86"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "4080",
+     "reach": "2273",
+     "spend": "574.32",
+     "ad_id": "120255979120920547",
+     "ad_name": "T14 Factory Files 1: 5 checks"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "44"
+      },
+      {
+       "action_type": "post_reaction",
+       "value": "28"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "18"
+      },
+      {
+       "action_type": "onsite_conversion.post_unlike",
+       "value": "1"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "2031"
+      },
+      {
+       "action_type": "like",
+       "value": "1"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "30"
+      },
+      {
+       "action_type": "comment",
+       "value": "1"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "2032"
+      },
+      {
+       "action_type": "post_interaction_net",
+       "value": "29"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "14"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "16"
+      },
+      {
+       "action_type": "post",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_comment",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "13"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_like",
+       "value": "27"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "17"
+      },
+      {
+       "action_type": "video_view",
+       "value": "1957"
+      }
+     ],
+     "cost_per_action_type": [
+      {
+       "action_type": "video_view",
+       "value": "0.64675"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "74.452353"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "90.406429"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "0.623186"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "70.316111"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "97.360769"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "42.189667"
+      },
+      {
+       "action_type": "link_click",
+       "value": "28.765682"
+      },
+      {
+       "action_type": "like",
+       "value": "1265.69"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "0.622879"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "79.105625"
+      }
+     ],
+     "date_start": "2026-12-03",
+     "date_stop": "2026-12-09",
+     "impressions": "12094",
+     "reach": "6889",
+     "spend": "1265.69",
+     "ad_id": "120255979121200547",
+     "ad_name": "T13 walkthrough full 96s"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "MAZDZD",
+     "after": "MTQZD"
+    }
+   }
+  },
+  "insights_today": {
+   "data": [
+    {
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "4"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "2"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "119"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "119"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "2"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "2"
+      },
+      {
+       "action_type": "video_view",
+       "value": "115"
+      }
+     ],
+     "date_start": "2026-12-10",
+     "date_stop": "2026-12-10",
+     "impressions": "607",
+     "reach": "547",
+     "spend": "97.5",
+     "ad_id": "120255828357900547",
+     "ad_name": "P12 reel A1: factory ka address"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "post_engagement",
+       "value": "6"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "6"
+      },
+      {
+       "action_type": "video_view",
+       "value": "6"
+      }
+     ],
+     "date_start": "2026-12-10",
+     "date_stop": "2026-12-10",
+     "impressions": "100",
+     "reach": "73",
+     "spend": "27.07",
+     "ad_id": "120255850237420547",
+     "ad_name": "U10 reel Hinglish HQ: mil gaya"
+    },
+    {
+     "date_start": "2026-12-10",
+     "date_stop": "2026-12-10",
+     "impressions": "3",
+     "reach": "3",
+     "spend": "0.36",
+     "ad_id": "120255850239650547",
+     "ad_name": "U10b reel Hinglish: mil gayi"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "1"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "29"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "29"
+      },
+      {
+       "action_type": "video_view",
+       "value": "28"
+      }
+     ],
+     "date_start": "2026-12-10",
+     "date_stop": "2026-12-10",
+     "impressions": "92",
+     "reach": "82",
+     "spend": "39.38",
+     "ad_id": "120255979120920547",
+     "ad_name": "T14 Factory Files 1: 5 checks"
+    },
+    {
+     "actions": [
+      {
+       "action_type": "link_click",
+       "value": "1"
+      },
+      {
+       "action_type": "post_reaction",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.total_messaging_connection",
+       "value": "1"
+      },
+      {
+       "action_type": "post_engagement",
+       "value": "57"
+      },
+      {
+       "action_type": "post_interaction_gross",
+       "value": "1"
+      },
+      {
+       "action_type": "page_engagement",
+       "value": "57"
+      },
+      {
+       "action_type": "post_interaction_net",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_first_reply",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.post_net_like",
+       "value": "1"
+      },
+      {
+       "action_type": "onsite_conversion.messaging_conversation_started_7d",
+       "value": "1"
+      },
+      {
+       "action_type": "video_view",
+       "value": "55"
+      }
+     ],
+     "date_start": "2026-12-10",
+     "date_stop": "2026-12-10",
+     "impressions": "422",
+     "reach": "366",
+     "spend": "33.71",
+     "ad_id": "120255979121200547",
+     "ad_name": "T13 walkthrough full 96s"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "MAZDZD",
+     "after": "NAZDZD"
+    }
+   }
+  },
+  "adsets": {
+   "data": [
+    {
+     "id": "120255979117000547",
+     "name": "FIT T - Founder and walkthrough test",
+     "campaign": {
+      "name": "FIT CTWA Leads v2",
+      "id": "120255645738970547"
+     },
+     "effective_status": "ACTIVE",
+     "daily_budget": "40000",
+     "optimization_goal": "CONVERSATIONS"
+    },
+    {
+     "id": "120255914955660547",
+     "name": "TY reel 17920444323541872",
+     "campaign": {
+      "name": "TrueYards Follow - spread",
+      "id": "120255718171540547"
+     },
+     "effective_status": "CAMPAIGN_PAUSED",
+     "daily_budget": "10000",
+     "optimization_goal": "VISIT_INSTAGRAM_PROFILE"
+    },
+    {
+     "id": "120255914953320547",
+     "name": "TY reel 18103787078094327",
+     "campaign": {
+      "name": "TrueYards Follow - spread",
+      "id": "120255718171540547"
+     },
+     "effective_status": "CAMPAIGN_PAUSED",
+     "daily_budget": "10000",
+     "optimization_goal": "VISIT_INSTAGRAM_PROFILE"
+    },
+    {
+     "id": "120255870962330547",
+     "name": "TY reel 18184576609449897",
+     "campaign": {
+      "name": "TrueYards Follow - spread",
+      "id": "120255718171540547"
+     },
+     "effective_status": "PAUSED",
+     "daily_budget": "10000",
+     "optimization_goal": "VISIT_INSTAGRAM_PROFILE"
+    },
+    {
+     "id": "120255870961310547",
+     "name": "TY reel 17954290689055853",
+     "campaign": {
+      "name": "TrueYards Follow - spread",
+      "id": "120255718171540547"
+     },
+     "effective_status": "PAUSED",
+     "daily_budget": "10000",
+     "optimization_goal": "VISIT_INSTAGRAM_PROFILE"
+    },
+    {
+     "id": "120255814288250547",
+     "name": "TY reel 18038784548709035",
+     "campaign": {
+      "name": "TrueYards Follow - spread",
+      "id": "120255718171540547"
+     },
+     "effective_status": "PAUSED",
+     "daily_budget": "10000",
+     "optimization_goal": "VISIT_INSTAGRAM_PROFILE"
+    },
+    {
+     "id": "120255814287450547",
+     "name": "TY reel 18114493301598863",
+     "campaign": {
+      "name": "TrueYards Follow - spread",
+      "id": "120255718171540547"
+     },
+     "effective_status": "PAUSED",
+     "daily_budget": "10000",
+     "optimization_goal": "VISIT_INSTAGRAM_PROFILE"
+    },
+    {
+     "id": "120255721016990547",
+     "name": "FIT Meet W - reached on WhatsApp (warm)",
+     "campaign": {
+      "name": "FIT Business Meet 29 Nov",
+      "id": "120255720333370547"
+     },
+     "effective_status": "CAMPAIGN_PAUSED",
+     "daily_budget": "15000",
+     "optimization_goal": "CONVERSATIONS"
+    },
+    {
+     "id": "120255721015440547",
+     "name": "FIT Meet L - industry owners from our database",
+     "campaign": {
+      "name": "FIT Business Meet 29 Nov",
+      "id": "120255720333370547"
+     },
+     "effective_status": "CAMPAIGN_PAUSED",
+     "daily_budget": "35000",
+     "optimization_goal": "CONVERSATIONS"
+    },
+    {
+     "id": "120255720341420547",
+     "name": "FIT Meet M2 - industry, Delhi NCR",
+     "campaign": {
+      "name": "FIT Business Meet 29 Nov",
+      "id": "120255720333370547"
+     },
+     "effective_status": "PAUSED",
+     "daily_budget": "20000",
+     "optimization_goal": "CONVERSATIONS"
+    },
+    {
+     "id": "120255720335410547",
+     "name": "FIT Meet M1 - industry, Rohtak and Haryana belt",
+     "campaign": {
+      "name": "FIT Business Meet 29 Nov",
+      "id": "120255720333370547"
+     },
+     "effective_status": "PAUSED",
+     "daily_budget": "12000",
+     "optimization_goal": "CONVERSATIONS"
+    },
+    {
+     "id": "120255718190600547",
+     "name": "TY reel 17995953015110577",
+     "campaign": {
+      "name": "TrueYards Follow - spread",
+      "id": "120255718171540547"
+     },
+     "effective_status": "PAUSED",
+     "daily_budget": "10000",
+     "optimization_goal": "VISIT_INSTAGRAM_PROFILE"
+    },
+    {
+     "id": "120255718190170547",
+     "name": "TY reel 18455422555132731",
+     "campaign": {
+      "name": "TrueYards Follow - spread",
+      "id": "120255718171540547"
+     },
+     "effective_status": "PAUSED",
+     "daily_budget": "10000",
+     "optimization_goal": "VISIT_INSTAGRAM_PROFILE"
+    },
+    {
+     "id": "120255662369290547",
+     "name": "FV Jind R - customers and site visitors",
+     "campaign": {
+      "name": "FV Jind SCO CTWA",
+      "id": "120255657866010547"
+     },
+     "effective_status": "PAUSED",
+     "daily_budget": "15000",
+     "optimization_goal": "CONVERSATIONS"
+    },
+    {
+     "id": "120255661720970547",
+     "name": "TrueYards Follow - IG profile visits",
+     "campaign": {
+      "name": "TrueYards Follow",
+      "id": "120255661706190547"
+     },
+     "effective_status": "CAMPAIGN_PAUSED",
+     "optimization_goal": "VISIT_INSTAGRAM_PROFILE"
+    },
+    {
+     "id": "120255657866720547",
+     "name": "FV Jind J - Advantage+ Jind 30 km",
+     "campaign": {
+      "name": "FV Jind SCO CTWA",
+      "id": "120255657866010547"
+     },
+     "effective_status": "CAMPAIGN_PAUSED",
+     "daily_budget": "30000",
+     "optimization_goal": "CONVERSATIONS"
+    },
+    {
+     "id": "120255647446550547",
+     "name": "FIT W - Warm-up before WhatsApp",
+     "campaign": {
+      "name": "FIT Warm v1",
+      "id": "120255647260270547"
+     },
+     "effective_status": "PAUSED",
+     "daily_budget": "10000",
+     "optimization_goal": "REACH"
+    },
+    {
+     "id": "120255647397480547",
+     "name": "FIT U - Unreachable on WhatsApp",
+     "campaign": {
+      "name": "FIT CTWA Leads v2",
+      "id": "120255645738970547"
+     },
+     "effective_status": "ACTIVE",
+     "daily_budget": "9600",
+     "optimization_goal": "CONVERSATIONS"
+    },
+    {
+     "id": "120255647304890547",
+     "name": "FIT R - Reminder after WhatsApp",
+     "campaign": {
+      "name": "FIT CTWA Leads v2",
+      "id": "120255645738970547"
+     },
+     "effective_status": "PAUSED",
+     "daily_budget": "9600",
+     "optimization_goal": "CONVERSATIONS"
+    },
+    {
+     "id": "120255645739620547",
+     "name": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
+     "campaign": {
+      "name": "FIT CTWA Leads v2",
+      "id": "120255645738970547"
+     },
+     "effective_status": "ACTIVE",
+     "daily_budget": "40000",
+     "optimization_goal": "CONVERSATIONS"
+    },
+    {
+     "id": "120255620983010547",
+     "name": "TrueYards Boost - India engagement",
+     "campaign": {
+      "name": "TrueYards Boost",
+      "id": "120255620965680547"
+     },
+     "effective_status": "CAMPAIGN_PAUSED",
+     "optimization_goal": "POST_ENGAGEMENT"
+    }
+   ],
+   "paging": {
+    "cursors": {
+     "before": "QVFIVDZAyS2JTZAW94S1hoZAG9zRnV6SEdGdkRhZA1JQZAF9mWjRITi1nX09KWXBSMThtRE1RQ1QyLVAyMnlpTi1XdncxMDYwVGxhU3NkMm0yMFplUWNfcWktbHl3",
+     "after": "QVFIVFlpNFdCSFFiVXVtc0dNblJhYzRpaEFfY3RTT2YwMXZABUC1yOVhpT3hoSWxzZA0tPUHluYTgwTmpKQzFwNTNiaHM1WVFMTFhvTjNCWnpveGNfSHc2MTl3"
+    }
+   }
+  }
+ }
+}
