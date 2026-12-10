@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-10-evening-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "That crack on every flyover? Engineers put it there. In 2025, a viral video called a new Pune flyover unsafe over this line. The city's answer: it's not a crack. It's an expansion joint. Concrete grows in summer heat, and shrinks in winter. So the deck is built in pieces every thirty to forty metres, with gaps about two inches wide. That gap is the thud-thud you feel under your car. Without it, the pieces would push against each other. But joints need care. In 2023, one in Gurugram opened five inches wide. Send this to the friend who gets nervous on flyovers. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-10-evening-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "That crack on every flyover? Engineers put it there. In 2025, a viral video called a new Pune flyover unsafe over this line. The city's answer: it's not a crack. It's an expansion joint. Concrete grows in summer heat, and shrinks in winter. So the deck is built in pieces every thirty to forty metres, with gaps about two inches wide. That gap is the thud-thud you feel under your car. Without it, the pieces would push against each other. But joints need care. In 2023, one in Gurugram opened five inches wide. Send this to the friend who gets nervous on flyovers. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ }
+]
