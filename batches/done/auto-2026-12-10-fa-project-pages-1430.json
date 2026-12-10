@@ -131,5 +131,23 @@
    "prompt": "Evening at a commercial shop-cum-office block: shops lit up, customers and cars outside, a lively organised marketplace. Keep the architecture, layout, materials and colours of the reference image exactly; make it look like a real photograph taken on site. Ultra realistic architectural photography, full-frame camera, natural colours, crisp detail, premium real-estate campaign quality, believable Indian families and residents (no close-up faces), no text, no letters, no logos, no watermarks."
   }
  ],
- "fallback_after_utc": null
+ "fallback_after_utc": null,
+ "saved": [
+  "fp-resort-club",
+  "fp-resort-walk",
+  "fp-ks-club",
+  "fp-ks-street",
+  "fp-ts-night",
+  "fp-sv-garden",
+  "fp-sv-street",
+  "fp-jind-evening",
+  "fp-ynr-plaza",
+  "fp-grand-villas",
+  "fp-grand-park",
+  "fp-res-street",
+  "fp-pv-street",
+  "fp-mart-evening"
+ ],
+ "missing": [],
+ "finished": "2026-12-10T18:21Z"
 }
