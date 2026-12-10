@@ -1,0 +1,68 @@
+{
+ "at": "2026-12-10 11:19",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-10T05:49:07.281Z#1d4d8a",
+     "name": "Resort SCO cust 1: Forteasia customers",
+     "audience": "Resort SCO cust 1",
+     "template": "resort_sco_launch",
+     "language": "en",
+     "state": "running",
+     "total": 169,
+     "cursor": 17,
+     "sent": 17,
+     "delivered": 7,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 5,
+     "createdAt": "2026-12-10T05:49:07.285Z",
+     "lastRunAt": "2026-12-10T05:50:22.792Z",
+     "nextAt": "2026-12-10T05:52:25.183Z",
+     "note": "Next batch at 11:22 am (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 122373
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-10T05:50:22.820Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-10T05:49:27.761Z#4a2553",
+     "name": "Resort SCO cold 2: Rohtak businesses",
+     "audience": "Resort SCO cold 2",
+     "template": "resort_sco_launch",
+     "language": "en",
+     "state": "running",
+     "total": 400,
+     "cursor": 16,
+     "sent": 16,
+     "delivered": 3,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 7,
+     "createdAt": "2026-12-10T05:49:27.779Z",
+     "lastRunAt": "2026-12-10T05:50:47.664Z",
+     "nextAt": "2026-12-10T05:52:42.864Z",
+     "note": "Next batch at 11:22 am (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 115183
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-10T05:50:47.692Z"
+  }
+ ]
+}
