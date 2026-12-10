@@ -1,30 +1,28 @@
 {
- "hook_0_2s": 8,
- "hook_note": "Strong, concise hook that immediately highlights a common misconception in real estate.",
- "text_readable": 9,
- "text_note": "Text is large, well-contrasted with the background, and easy to read throughout.",
- "pacing": 8,
- "pacing_note": "Good flow from the problem statement to legal explanation and actionable advice.",
- "visual_quality": 8,
- "visual_quality_note": "Clean graphics and relevant B-roll that support the narrative well.",
+ "hook_0_2s": 7,
+ "hook_note": "Strong, clear opening statement with good text.",
+ "text_readable": 7,
+ "text_note": "Large, high contrast, easy to read.",
+ "pacing": 6,
+ "pacing_note": "Steady, but could use faster cuts.",
+ "visual_quality": 6,
  "looks_generated": true,
- "generated_note": "The avatar's lip-sync looks slightly exaggerated around 0:24-0:28, and the mouth continues to twitch slightly after the audio ends at 0:37-0:40.",
- "payoff_clear": 9,
- "payoff_note": "The advice to check the deed for roof rights is very clear and actionable.",
- "reason_to_follow": 7,
- "follow_note": "Standard CTA, but the high educational value of the video provides a good implicit reason to follow.",
+ "generated_note": "Movements are slightly stiff, but no major glitches or lip-sync drift.",
+ "payoff_clear": 7,
+ "reason_to_follow": 5,
+ "follow_note": "Standard CTA, lacks a unique hook.",
  "facts_to_check": [
-  "Delhi High Court 2019 records regarding floors sold without roof or terrace rights.",
-  "Haryana rules stating rooftops are meant to stay open to every floor owner (The Tribune, 24 May 2023)."
+  "Delhi High Court rulings on roof rights",
+  "Haryana rules on open rooftops"
  ],
- "biggest_problem": "The AI avatar exhibits minor lip-sync and facial glitches, particularly continuing to move after the speech has concluded.",
+ "biggest_problem": "Presenter segments feel static.",
  "fixes": [
-  "Cover the avatar with relevant B-roll (e.g., a rooftop in Haryana) from 0:24-0:28 to hide the awkward lip-sync.",
-  "Cut away from the avatar or freeze the frame exactly when the audio ends at 0:37 to prevent the unnatural mouth twitching at the end.",
-  "Add a slow, subtle zoom-in effect to the deed document at 0:19 to make the static image feel more dynamic."
+  "Use more B-roll to cover the presenter",
+  "Add subtle zoom-ins on the presenter",
+  "Add sound effects for text animations"
  ],
- "verdict": "fix",
+ "verdict": "publish",
  "_model": "gemini-pro-latest",
  "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-10-before-you-sign-8/reel.mp4",
- "_ran_at": "2026-12-10T02:15Z"
+ "_ran_at": "2026-12-10T02:41Z"
 }
