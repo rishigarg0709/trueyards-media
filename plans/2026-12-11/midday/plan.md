@@ -1,6 +1,8 @@
 # 2026-12-11 midday (13:30 IST, red cover): India's Hidden Maps #10
 
-Written by the nightly planner on 10 Dec 2026, about 23:05 IST.
+> BATCH NOTE (planner, 10 Dec 22:40 IST): jobs/prep-2026-12-11.json (12 images) was pushed at 22:32 IST (commit c8ce432); after about 5 minutes the cloud-media run was still pending in the Actions queue and fetch-images was still running, so the submit was NOT yet confirmed. Before building, check batches/pending/prep-2026-12-11.json, batches/done or library/media/_last_run.txt for prep-2026-12-11; if it is not there, generate this reel's images the normal way from the prompts in that job file. Also check library/stock/ty1211-*.jpg; if missing, re-push the lines from fetch/2026-12-11.txt in a new fetch/*.txt file.
+
+Written by the nightly planner on 10 Dec 2026, 22:30 IST.
 
 - Series and episode: **India's Hidden Maps #10** (log.md: #9 Chandigarh periphery, 10 Dec).
 - Topic: Gurugram's surviving villages: the city's sectors, malls and office towers were built on the fields of about 100 villages, but each village's old boundary around its houses (the village abadi line, drawn about a century ago) kept the village itself; about 50 still sit inside the city with lanes too narrow for cars. Promised by the #9 follow card ("Next: Gurugram's Cyber City was a village"); the planner widened it from Cyber City to the city's villages because the Cyber City land history is only sourced through one developer's memoir and naming a developer is not allowed in this series. The card's promise (Gurugram's glass city was village land) is kept.

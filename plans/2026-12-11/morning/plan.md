@@ -1,6 +1,8 @@
 # 2026-12-11 morning (08:30 IST, yellow cover): Property News #2
 
-Written by the nightly planner on 10 Dec 2026, about 23:05 IST.
+> BATCH NOTE (planner, 10 Dec 22:40 IST): jobs/prep-2026-12-11.json (12 images) was pushed at 22:32 IST (commit c8ce432); after about 5 minutes the cloud-media run was still pending in the Actions queue and fetch-images was still running, so the submit was NOT yet confirmed. Before building, check batches/pending/prep-2026-12-11.json, batches/done or library/media/_last_run.txt for prep-2026-12-11; if it is not there, generate this reel's images the normal way from the prompts in that job file. Also check library/stock/ty1211-*.jpg; if missing, re-push the lines from fetch/2026-12-11.txt in a new fetch/*.txt file.
+
+Written by the nightly planner on 10 Dec 2026, 22:30 IST.
 
 - Series and episode: **Property News #2** (log.md: Property News #1 was the RBI repo hike, 4 Dec midday, reposted 5 Dec morning; promised by the Before You Sign #8 follow card "Tomorrow: Property News #2").
 - Why this series: 11 Dec is a Friday. D95 morning rotation (Tue and Fri = Property News).

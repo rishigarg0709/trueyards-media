@@ -1,6 +1,8 @@
 # 2026-12-11 evening (18:00 IST, teal cover): Why India Looks Like This #22
 
-Written by the nightly planner on 10 Dec 2026, about 23:05 IST.
+> BATCH NOTE (planner, 10 Dec 22:40 IST): jobs/prep-2026-12-11.json (12 images) was pushed at 22:32 IST (commit c8ce432); after about 5 minutes the cloud-media run was still pending in the Actions queue and fetch-images was still running, so the submit was NOT yet confirmed. Before building, check batches/pending/prep-2026-12-11.json, batches/done or library/media/_last_run.txt for prep-2026-12-11; if it is not there, generate this reel's images the normal way from the prompts in that job file. Also check library/stock/ty1211-*.jpg; if missing, re-push the lines from fetch/2026-12-11.txt in a new fetch/*.txt file.
+
+Written by the nightly planner on 10 Dec 2026, 22:30 IST.
 
 - Series and episode: **Why India Looks Like This #22** (log.md: #21 flyover expansion joints, 10 Dec).
 - Topic: the narrow utility or "dry" balcony next to the kitchen in almost every new flat, and the hidden rule: in Delhi a balcony up to about 1.5 m wide is not counted in the floor area limit (FAR), and RERA keeps exclusive balconies out of carpet area, yet the balcony can still be priced in the agreement. Promised by the #21 follow card ("Next: the tiny balcony next to every new kitchen"); queue item ranked 27 Nov, marked [~].
