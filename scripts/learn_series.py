@@ -31,8 +31,21 @@ if "no_ai_line" in rows[0]:
     out.append(agg("ai_line", "no AI line (from 2 Dec evening, D98)", [r for r in rows if r.get("no_ai_line") == "yes"]))
     out.append(agg("ai_line", "AI line in caption (1 to 2 Dec)", [r for r in rows if r.get("no_ai_line") != "yes" and r["date_utc"] >= "2026-11-30T21"]))
 # D99 morning split test (3 to 9 Dec): Before You Sign trivia + buyer payoff vs evening pure trivia
-out.append(agg("d99", "morning trivia + buyer check (from 3 Dec)", [r for r in rows if r["slot"] == "morning" and r["series"] == "Before You Sign" and r["date_utc"] >= "2026-12-02T21"]))
-out.append(agg("d99", "evening pure trivia (from 3 Dec, control)", [r for r in rows if r["slot"] == "evening" and r["date_utc"] >= "2026-12-02T21"]))
+out.append(agg("d99", "morning trivia + buyer check (3 to 9 Dec)", [r for r in rows if r["slot"] == "morning" and r["series"] == "Before You Sign" and "2026-12-02T21" <= r["date_utc"] < "2026-12-09T21"]))
+out.append(agg("d99", "evening pure trivia (3 to 9 Dec, control)", [r for r in rows if r["slot"] == "evening" and "2026-12-02T21" <= r["date_utc"] < "2026-12-09T21"]))
+# series and face since 1 Dec only (D88 era)
+for sname in ("Before You Sign", "India's Hidden Maps", "Why India Looks Like This"):
+    out.append(agg("series from 1 Dec", sname, [r for r in rows if r["series"] == sname and r["date_utc"] >= "2026-11-30T21"]))
+for fc in ("avatar", "faceless"):
+    out.append(agg("face from 1 Dec", fc, [r for r in rows if r["face"] == fc and r["date_utc"] >= "2026-11-30T21"]))
+# D115 craft (from 7 Dec morning) vs the 6 reels before it in each slot
+if "craft" in rows[0]:
+    craft = [r for r in rows if r.get("craft") == "D115"]
+    out.append(agg("d115", "D115 craft reels", craft))
+    before = []
+    for sl in ("morning", "midday", "evening"):
+        before += sorted([r for r in rows if r["slot"] == sl and r.get("craft") != "D115" and r["date_utc"] >= "2026-11-30T21"], key=lambda r: r["date_utc"])[-6:]
+    out.append(agg("d115", "6 reels before D115 in each slot", before))
 with open(f"learnings/data/{day}-series.csv", "w", newline="") as fh:
     w = csv.DictWriter(fh, list(out[0].keys())); w.writeheader(); w.writerows(out)
 for o in out: print(o)

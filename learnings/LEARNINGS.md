@@ -9,75 +9,78 @@ Every reel and carousel run reads this file before choosing a topic, hook and st
 - Compare each post with the account's rolling median, not with absolute numbers. Call something a pattern only when it holds across at least 3 posts.
 
 ## Current findings
-Data: learnings/data/2026-12-07-media.csv, -account.csv, -facebook.csv, -cross.csv, -platforms.csv, -series.csv (pull 05:27 UTC 7 Dec). Growth ads are off (Rishi, 2 Dec 15:30), so everything since 2 Dec is organic. Reels still return no follows or profile visits per post, so follows per 1,000 reach on Instagram is account level only. YouTube now returns subscribers gained per Short.
-- Followers: IG 465 (+5 since the 6 Dec pull), FB page 12 (+1), YouTube 30 subscribers (+4; channel views 20,832), Threads 12 (+0), X not returned. Progress to 100,000: 0.47%.
-- Follows per 1,000 reach (account): 5 Dec was revised to +8 on 5,138 reach (1.56, the best day since ads stopped); the 24 h to this pull +5 on about 5,285 reach (about 0.95). Still 2 to 5 times under the 3 to 5 target. Non-follower reach 99.9% over 30 days (29,645 of 29,686).
-- India's Hidden Maps #6 Pondicherry canal (faceless, Tara, 46.1 s, "One canal split this city by colour.", send line "Send this to the friend planning a Pondy trip.") has 12 shares on 1,568 reach in 21 h: 7.7 per 1,000, the first reel over 1,000 reach to beat the 5 per 1,000 share target and the best share rate since Mumbai no-OC (25 Nov). Its opening is weak (skip 52.8%, hold 25.1%), so the topic and the send line, not the opening, earned the sends. Threads 121 views (best reel post on Threads ever), Facebook 140 plays, YouTube only 105.
-- Chajja #18 is now 2,641 reach at 41 h with skip 24.6% (best ever), hold 40.3%, 4 shares, 4 saves. YouTube 1,643 (p100).
-- Before You Sign #5 park view (avatar, money you lose, 43.2 s): 1,522 reach, skip 32.6%, 2 shares, 2 saves; Facebook 681 plays (p98, best Facebook reel since 30 Nov) but YouTube only 33.
-- Why India Looks Like This #19 colony gate (avatar, hidden rule): 1,374 reach in 17 h, skip 30.3%, hold 35.2%, 0 shares, 3 saves; YouTube 1,027, X 36 (best X post this month).
-- Before You Sign #6 generator (first reel in the D115 craft: one caption system, soft seam dissolve, chapter labels, numbered rail, small caps sources): 157 reach at 2 h, skip 37.9%, hold 23.2%, 1 save. Too early; judge skip and saves against #5 (32.6%, 1.3 saves per 1,000) at 72 h.
-- Best post of the last 7 days by follows per 1,000 reach: not measurable per post on Instagram. By shares: Hidden Maps #6 Pondicherry (7.7 per 1,000, skip 52.8%). By opening: chajja #18 (skip 24.6%, 1.5 shares per 1,000). By YouTube subscribers: Before You Sign #4 parking (3 subscribers on 1,443 views).
-- Shares since 1 Dec: 1.84 per 1,000 (19 reels, 17,918 reach) against 1.33 for 26 to 30 Nov; 31 of 33 sends come from Before You Sign (13), Pondicherry (12) and tolls and chajja (7).
+Data: learnings/data/2026-12-10-media.csv, -account.csv, -facebook.csv, -cross.csv, -platforms.csv, -series.csv (pull 05:26 UTC 10 Dec). Growth ads are off (Rishi, 2 Dec 15:30), so everything since 2 Dec is organic. Reels still return no follows or profile visits per post, so follows per 1,000 reach on Instagram is account level only. Gap: no reel was published on 7 Dec evening or on 8 Dec (3 of 9 slots in 3 days missed); 8 Dec reach fell to 2,255, the lowest day since 1 Dec.
+- Followers: IG 469 (+4 since the 7 Dec pull), FB page 13 (+1), YouTube 31 subscribers (+1; channel views 22,843), Threads 12 (+0), X not returned. Progress to 100,000: 0.47%.
+- Follows per 1,000 reach (account): 7 Dec +2 on 3,122 (0.64), 8 Dec +1 on 2,255 (0.44), 9 Dec 0 on 6,469 so far (likely still filling). Last 7 full days (3 to 9 Dec) +17 on 30,256 reach: 0.56 per 1,000, 5 to 9 times under the 3 to 5 target.
+- Before You Sign #8 roof (story-first, D95: "You bought the top floor. Not the roof.", avatar, 40.9 s) opened at 22.9% skip, the best ever, with hold 38.8% and 1,543 reach in 2.3 h (reach breakout flag; 0 shares and 3 saves so far). First reel of the D95 rotation's story-first opening.
+- Before You Sign #7 wife's name (hidden rule plus a Rs 2 lakh money proof): 1,545 reach in 22 h, skip 32.9%, 5 saves (3.2 per 1,000), 1 share; YouTube 816 views (p76).
+- Why India Looks Like This #20 Indore dustbins (avatar, civic rule): 1,297 reach in 17 h, skip 32.9%, hold 29.9%, 0 shares, 0 saves, 26 likes; YouTube 822 (p78). The evening opens well and earns nothing to forward, again.
+- Hidden Maps #7 Tehri (trip to the hills send line): 1,000 reach, skip 47.3%, 0 shares. Hidden Maps #8 Maidan (local send line): dud on Instagram (179 reach, skip 53.1%) but 8 shares and 4 likes on Threads (111 views, best Threads share count ever).
+- Before You Sign #6 generator (first D115 craft reel) is final at 74 h as a dud: 213 reach, skip 43.9%, 1 save.
+- Best post of the last 7 days by follows per 1,000 reach: not measurable per post on Instagram. By shares: Hidden Maps #6 Pondicherry (7.6 per 1,000, skip 52.8%). By opening: Before You Sign #8 roof (skip 22.9%, 0 shares at 2 h), then chajja #18 (24.5%, 1.5 shares per 1,000, 2,758 reach final).
+- Shares since 1 Dec: 1.43 per 1,000 (24 reels, 23,715 reach) against 1.32 for 26 to 30 Nov. Only 1 share on the 5,777 reach of the six reels since 7 Dec.
 
-### Series view (D88, learnings/data/2026-12-07-series.csv, reels from 1 Dec)
-| Series | Reels | Reach | Median skip | Median hold | Shares per 1,000 | Saves per 1,000 |
+### Series view (D88, learnings/data/2026-12-10-series.csv, reels from 1 Dec)
+| Series | Reels (final) | Reach | Median skip | Median hold | Shares per 1,000 | Saves per 1,000 |
 |---|---|---|---|---|---|---|
-| Before You Sign (avatar, morning) | 6 (4 final) | 3,953 | 37.3% | 24.4% | 3.3 | 2.5 |
-| India's Hidden Maps (faceless, midday) | 6 (3 final) | 4,337 | 47.8% | 24.2% | 2.8 (all 12 from Pondicherry) | 2.1 |
-| Why India Looks Like This (avatar, evening, from 1 Dec) | 6 | 9,563 | 29.2% | 37.1% | 0.8 | 1.1 |
-| Property News (faceless repost) | 1 | 65 | 88.1% | 4.6% | 0 | 0 |
-Avatar vs faceless since 1 Dec: avatar 11 reels, 12,335 reach, median skip 32.7%, hold 35.0%, 1.7 shares per 1,000; faceless 8 reels, 5,583 reach, 47.8%, 24.2%, 2.2 shares. Both arms now pass the bar (8 posts, 3,000 reach): the avatar opens 32% better (Proven on skip, L26 upgraded), while shares tie and come from the topic. Targets (shares 5+, follows 3 to 5 per 1,000, skip under 30%): chajja, tolls, speed breaker and the evening median meet skip; Pondicherry meets shares; nothing meets follows. Send and follow lines (D88): shares 1.84 vs 1.33 per 1,000 before 1 Dec, no follow lift above about 1 per 1,000. No AI line (D98, 14 reels): median skip 36.8%, 2.1 shares per 1,000 against 46.3% and 1.0 for the 5 reels with the line (confounded with the D99 rebuild and the avatar share: early sign).
+| Before You Sign (avatar, morning) | 8 (6) | 7,107 | 34.8% | 24.2% | 2.0 | 2.5 |
+| India's Hidden Maps (faceless, midday) | 8 (6) | 5,539 | 48.3% | 23.9% | 2.2 (12 of 12 from Pondicherry) | 1.6 |
+| Why India Looks Like This (avatar, evening) | 7 (6) | 11,004 | 30.2% | 36.3% | 0.7 | 1.0 |
+| Property News (faceless repost) | 1 | 65 | 88.2% | 4.5% | 0 | 0 |
+Avatar vs faceless since 1 Dec: avatar 14 reels, 16,928 reach, median skip 32.8%, hold 32.5%, 1.3 shares and 1.7 saves per 1,000; faceless 9 reels, 5,604 reach, 49.3%, 21.8%, 2.1 shares (all from Pondicherry) and 1.6 saves. Avatar Proven on skip; shares tie. Targets (shares 5+, follows 3 to 5 per 1,000, skip under 30%): Before You Sign #8 and chajja meet skip; Pondicherry alone meets shares; nothing meets follows. Send and follow lines (D88): 1.43 vs 1.32 shares per 1,000 before 1 Dec, no follow lift (account 0.56 per 1,000). No AI line (D98, 19 reels): median skip 36.7%, 1.5 shares per 1,000, against 46.3% and 1.0 for the 5 reels with the line (confounded with the avatar and the D99 rebuild; early sign).
+
+### D99 verdict (morning split test, 3 to 9 Dec, ended)
+Morning trivia plus buyer check: 5 reels (QR, parking, park view, generator, wife's name; 4 final), 5,252 reach, median skip 32.9%, hold 23.1%, 1.9 shares and 2.9 saves per 1,000. Evening pure trivia (control): 5 reels (tanks, tolls, chajja, colony gate, Indore), 8,106 reach, 30.2%, 35.5%, 0.9 shares and 1.1 saves per 1,000. Follows per reel are not returned by the API, so the first metric cannot decide; on the second (sends) the buyer check wins by 2.2 times and on saves by 2.6 times, while pure trivia reaches 1.5 times more per reel and holds better. Short of the 7 reels a side (no Before You Sign on 5 or 8 Dec, no evening on 7 and 8 Dec): Signal (L28), not Proven. The D95 rotation resumed today as planned.
 
 ### Hook tournament standings (IG reels, organic; ranked by skip because per-post follows are not returned)
-| Archetype | Posts | Reach | Median skip | Sends per 1,000 |
+| Archetype | Posts | Reach | Median skip | Shares per 1,000 |
 |---|---|---|---|---|
-| Hidden-rule or personal claim (speed breaker, Delhi 4 floors, tolls, chajja, colony gate, Before You Sign #2 to #4) | 8 | 10,463 | 31.5% | 1.4 |
-| Impossible fact, time jump or real number (Hidden Maps #1 to #6, tanks) | 7 | 5,518 | 46.3% | 2.2 |
-| 24 Why does X look like this | 9 | 6,054 | 48.0% | 1.7 |
+| Hidden-rule or personal claim (speed breaker, Delhi 4 floors, tolls, chajja, colony gate, Indore, Before You Sign #2, #3, #4, #7) | 10 | 13,448 | 32.9% | 1.2 |
+| Impossible fact on a place, time jump or real number (Hidden Maps #1 to #8, tanks) | 9 | 6,722 | 47.3% | 1.8 |
+| 24 Why does X look like this | 9 | 6,058 | 48.0% | 1.6 |
 | 1 Contradiction | 17 | 10,475 | 49.6% | 1.1 |
-| Money you lose without knowing or stake number (Before You Sign #1, #5, #6, Property News #1) | 4 | 1,937 | 43.0% | 3.1 |
-The hidden-rule claim reaches the 8-post bar with a 32% skip lead over the next shape: Proven on skip (X1, L27), with the caveat that 6 of its 8 reels are avatar reels. Sends follow the topic, not the hook shape.
+| Money you lose without knowing or stake number (Before You Sign #1, #5, #6, Property News #1) | 4 | 2,002 | 43.9% | 3.0 |
+| Story-first buyer case (Before You Sign #8, D95) | 1 | 1,543 | 22.9% | 0 (2 h) |
+Hidden rule stays Proven on skip (L27); sends follow the topic, not the hook. Story-first buyer case: early sign from 1 reel at 2 h.
 
 ### Story types (early sign unless marked)
-- A road, wall, window, roof, gate or building feature every urban Indian sees, plus the rule behind it: chajja 2,641, speed breaker 1,594, side wall 1,474, tolls 1,474, colony gate 1,374, Delhi 4 floors 1,299 (L17, Signal, 18 reels). Best openings, but 0 to 4 sends each.
-- A buyer check opened through an everyday thing (D99): parking 1,588 (36.7%, 4.4 shares per 1,000), park view 1,522 (32.6%, 1.3), QR 375 (33.1%). Warning-first: 118 and 193. The money payoff earns saves and YouTube subscribers.
-- A hidden divide or past inside a place people visit or walk through, with a trip send line: Pondicherry 1,568 (7.7 shares per 1,000), Connaught Place 1,209 (0 shares, best saves). Lakes, beaches and townships: Marina 230, Salt Lake 195, Hussain Sagar 415. New Hunch (1 post): a tourist place plus "send this to the friend planning a trip" earns sends; test X20 starts now.
-- News: the RBI repost died (65 reach, 88.1% skip); judge the news format only on a first post.
+- A road, wall, window, gate or civic feature every urban Indian sees, plus the rule behind it: chajja 2,758, tolls 1,474, colony gate 1,394, Indore 1,297 (L17, Signal). Best openings, 0 to 4 shares each.
+- A buyer case or everyday thing that ends in a money check: parking 1,588 (4.4 shares per 1,000), wife's name 1,545 (3.2 saves per 1,000), roof 1,543 in 2 h (skip 22.9%), park view 1,531. Generator (213, 43.9%) and QR (375) show the topic still decides.
+- A hidden past inside a place: Pondicherry 1,588 (7.6 shares per 1,000), Connaught Place 1,209, Tehri 1,000 (0 shares), Marina 231, Salt Lake 195, Maidan 179. The trip send line did not repeat on Tehri; Kolkata topics stalled twice (Salt Lake, Maidan).
 
 ### Looks, voice and craft
-Looks do not decide (X3 closed). English only (D89). Avatar face plus voice beats faceless narration on skip (32.7% vs 47.8%, Proven). D115 craft: 1 reel so far (Before You Sign #6), first verdict at 72 h on skip and saves.
+Looks do not decide (X3 closed). English only (D89). Avatar face plus voice beats faceless narration on skip (32.8% vs 49.3%, Proven). D115 craft (reported as asked): 6 reels use it (Before You Sign #6, #7, #8, Hidden Maps #7, #8, Indore #20; 1 final), 5,777 reach, median skip 38.4% and saves 1.6 per 1,000, against 37.5% and 1.6 for the 18 reels before it (6 per slot): no change on skip or saves so far, while shares fell to 0.2 per 1,000 (1 share) against 1.8, most likely from the topics (Tehri, Maidan, Indore, generator). Early sign; judge again on 14 Dec when 4 or more are final.
 
 ## Platform fit (compare within a platform only)
-- YouTube Shorts: +4 subscribers to 30. Per-Short subscribers now return: metro pillars 4 (1,250 views), Before You Sign #4 3 (1,443), half-built 3 (89), Before You Sign #1 2 (293). Buyer checks earn subscribers out of proportion to views (Before You Sign #1 and #4: 5 subscribers on 1,736 views, about 2.9 per 1,000). Views: chajja 1,643 (p100), Before You Sign #4 1,443 (p96), tanks 1,325, colony gate 1,027. But four recent Shorts stalled under 110 views (Marina 37, news 43, park view 33, Pondicherry 105) while their IG and Facebook did well, so YouTube is not following IG. Rule: YouTube title is the plain question plus the surprising answer or rule; keep the check in the title for Before You Sign.
-- Facebook: picks money stories. Park view 681 plays (p98), tolls 353 (p95), Pondicherry 140, Marina 130, news repost 107; chajja 5 and colony gate 30. The 6 Dec avatar money reel (park view) won, so the "faceless wins on Facebook" sign is gone; the money in line one is what Facebook rewards. Rule: Facebook text opens with the rupee figure or the money at stake.
-- Threads: Pondicherry reel post 121 views (p97, best reel post ever), with 1 share; text news "banks pass the hike" 366 (p100); colony gate 35, chajja 59; other reel posts 0 to 17. Travel and text-first stories win on Threads; early sign (3 posts).
-- X: colony gate 36 (p100), Before You Sign #4 24, park view 22; median about 13. Judge X on views only.
-- Underperformed on IG but top 20% elsewhere: Hidden Maps #5 Marina (IG 230 reach, X p89, Facebook p75), Property News repost (IG 65, Facebook 107 p73), Hussain Sagar (YouTube 1,025 p82). Reverse (IG top, weak elsewhere): park view (IG p88, YouTube 33 p12), Pondicherry (IG p91, YouTube 105 p31), chajja on Facebook (5 plays).
-- Same everywhere: Before You Sign #4, tolls and colony gate are top 20% on IG, YouTube and X.
+- YouTube Shorts: 31 subscribers (+1), channel views 22,843 (+2,011 in 3 days). Avatar reels travel on YouTube within a day (Indore 822, Before You Sign #7 816); the faceless Hidden Maps Shorts do not (Pondicherry 126, Tehri 53, Maidan 20; 5 of the last 6 under 130 views). Per-Short subscribers: Before You Sign #4 3, metro pillars 4, chajja and colony gate 1 each; the 9 Dec Shorts are not in YouTube Analytics yet. Rule: YouTube title is the plain question plus the surprising answer or rule; keep the check in the title for Before You Sign; YouTube is an avatar fit (early sign, 6 Shorts).
+- Facebook: reels fell back under 80 plays since 7 Dec (generator 78, Indore 44, Tehri 29, Maidan 12, wife's name 9), including the money reel, so "money in line one" no longer lifts Facebook on its own (park view 686 and tolls 353 were the exceptions). Keep the rupee-first text, but Facebook is now the weakest platform; early sign.
+- Threads: Hidden Maps is the Threads fit: Pondicherry 122 views, Maidan 111 (8 shares, 4 likes, the best Threads post by shares), Tehri 91, against 1 to 35 for the last 8 avatar reel posts; text news posts 367 and 257. Rule: post every Hidden Maps reel to Threads with the place and the surprising fact as the first line of text; post avatar reels to Threads as a text-first fact, not a bare reel (Signal, 3 Hidden Maps and 2 text posts against 8 avatar reel posts).
+- X: the 9 and 10 Dec posts show 0 to 1 views against 7 to 37 before; check the X cross-post (posting or view counts may have broken). Judge X on views only.
+- Underperformed on IG but top 20% elsewhere: Hidden Maps #8 Maidan (IG 179, Threads p93 engagement per view, 8 shares), Tehri (IG p8 engagement, Threads p86), Before You Sign #6 generator (IG 213, YouTube engagement p100, Facebook p89). Reverse (IG top, weak elsewhere): Before You Sign #7 (IG 1,545, Facebook 9 plays), Before You Sign #8 (IG 1,543 in 2 h, YouTube 18), Pondicherry (YouTube 126).
+- Same everywhere: Indore #20 and chajja are top 25% on IG and YouTube.
 
 ## Do more
-- Hidden-rule claims on a road, wall, window, gate or building feature every urban Indian sees, as a frame-0 claim with one real number, avatar, 40 to 45 s (8 reels, median skip 31.5%, L27 Proven on skip; chajja 24.6%, tolls 28.2%, colony gate 30.3%).
-- Give every reel a reason to send: a place the viewer's friend is about to visit or a rupee figure the friend is about to pay. Pondicherry (a trip, 7.7 per 1,000) and parking (money, 4.4) earn the sends; the evening trivia sits at 0.8.
-- Before You Sign built trivia-first (D99) with a rupee payoff: best saves and YouTube subscribers (2.9 per 1,000 views on #1 and #4).
-- Facebook text with the money in line one; Threads with the place or the number as text first.
+- Story-first buyer cases in the morning (D95): the buyer's situation in line one, the check as the payoff, avatar, about 41 s (Before You Sign #8 skip 22.9%, best ever; early sign, 1 reel).
+- Hidden-rule claims on a road, window, gate or civic feature every urban Indian sees, as a frame-0 claim with one real number, avatar, 40 to 45 s (10 reels, median skip 32.9%, L27 Proven on skip), but only with a money or safety fact a friend would forward (D99: buyer checks earn 2.2 times the shares and 2.6 times the saves of pure trivia).
+- Hidden Maps on Threads as text-first posts (Maidan 8 shares, Pondicherry 122 views).
+- Publish all three slots every day: the missed 7 Dec evening and 8 Dec cost about 3,000 to 4,000 reach (8 Dec 2,255 against 5,000 to 6,500 on full days).
 
 ## Do less
-- Faceless narration on lakes, beaches and planned townships (Marina 230, Salt Lake 195, Hussain Sagar 415; 0 shares). Keep the midday slot (D88) on places people visit or walk through.
-- Evening trivia with nothing to forward: 6 evening reels since 1 Dec, 9,563 reach, 0.8 shares per 1,000 despite the best openings.
-- Reposting a deleted reel (65 reach, 88.1% skip); warning-first legal openings (Before You Sign #2 68.4%).
+- Evening trivia with nothing to forward: 7 evening reels since 1 Dec, 11,004 reach, 0.7 shares per 1,000 (Indore 0 shares, 0 saves on 1,297).
+- Faceless Hidden Maps on lakes, beaches, planned townships and Kolkata history (Marina 231, Salt Lake 195, Hussain Sagar 417, Maidan 179; 0 shares on Instagram). Keep Hidden Maps for one place many Indians visit, with a divide or a past they can see today.
+- Posting faceless Hidden Maps to YouTube expecting views (5 of the last 6 under 130).
+- Reposting a deleted reel (65 reach, 88.2% skip); warning-first legal openings (Before You Sign #2 68.1%).
 - Reels over 50 s (L24 Proven), X19 argument framing (L23), famous landmarks whose story people already know, a bare number or text card as the first frame.
 
 ## Running experiments
-- D99 morning split test (3 to 10 Dec, extended by D109; no Before You Sign on 5 Dec): morning Before You Sign trivia plus buyer check, 4 reels (QR, parking, park view, generator at 2 h), 3,642 reach, median skip 34.9%, 2.5 shares and 2.7 saves per 1,000; evening pure trivia, 4 reels (tanks, tolls, chajja, colony gate), 6,670 reach, 29.2%, 1.0 shares, 1.2 saves. Evening reaches about 1.8 times more and opens better; morning earns 2.4 times the shares and 2.3 times the saves. Winner by follows per 1,000 reach (Instagram's per-reel number in the app, not returned by the API), then sends. 4 reels per arm of 7.
-- X20 (new, Hunch from Pondicherry): Hidden Maps on a place people visit or walk through, ending "send this to the friend planning a trip to X", against Hidden Maps on a home-city history with a local send line. Metric shares per 1,000 at 72 h; 4 reels per side; ends 21 Dec.
-- X1 hook tournament: hidden-rule claim reached the bar (8 reels, 31.5% vs 46.3%), Proven on skip (L27). Keeps running for sends to 14 Dec.
-- D115 craft (from 7 Dec morning): compare skip and saves of the craft reels against the 6 reels before it in each slot from 10 Dec.
-- No AI line (D98): 14 reels median skip 36.8% vs 46.3% with the line (5 reels). Confounded.
-- Facebook money test (watch): park view 681, tolls 353 against under 50 for most trivia. Check 9 Dec.
-- Threads text-first (early): text news 366 and 257, Pondicherry reel post 121, other reel posts 0 to 59. Next: 3 more text-first Threads posts.
+- D99 morning split test: ENDED 9 Dec (verdict above, L28 Signal). D95 rotation resumed 10 Dec; judge after 16 Dec on reach, skip, shares and follows per 1,000 per morning series.
+- X20 (Hidden Maps trip send line vs home-city send line): travel 2 reels (Pondicherry 12 shares on 1,588; Tehri 0 on 1,000), 2,588 reach, 4.6 shares per 1,000; home city 1 reel (Maidan 0 shares on 179 IG reach, 8 on Threads). Ends 21 Dec; next travel topic Goa Fontainhas (queued).
+- X1 hook tournament: hidden rule 10 reels, 32.9% median skip vs impossible fact 9 reels 47.3% (Proven on skip, L27); runs for sends to 14 Dec.
+- D115 craft: 6 reels, skip and saves unchanged so far (38.4% vs 37.5%; 1.6 vs 1.6 saves per 1,000). Judge on 14 Dec with 4 or more final.
+- No AI line (D98): 19 reels median skip 36.7% vs 46.3% with the line (5 reels). Confounded.
+- Threads text-first (Signal): Hidden Maps and text posts win; next 3 avatar reels go to Threads as text-first posts.
 - Growth ads: STOPPED by Rishi on 2 Dec 15:30. Both TrueYards Follow campaigns are paused; nothing is rotated or restarted until he says so.
-- Remixes queued (14-day rule): Bengaluru (6 Dec), Steinway (7 Dec), Chandigarh, Mumbai no-OC, Balcony grill (8 Dec), refuge floor (11 Dec), wires (12 Dec), side wall (13 Dec), floor 13 and metro pillars (14 Dec), speed breaker (15 Dec), Connaught Place and Delhi 4 floors (16 Dec), tanks (17 Dec), Before You Sign #4 parking and tolls #17 (18 Dec), chajja #18 (19 Dec), Pondicherry #6 (20 Dec, added today).
+- Remixes queued (14-day rule): side wall (13 Dec), floor 13 and metro pillars (14 Dec), speed breaker (15 Dec), Connaught Place and Delhi 4 floors (16 Dec), tanks (17 Dec), Before You Sign #4 parking and tolls #17 (18 Dec), chajja #18 (19 Dec), Pondicherry #6 (20 Dec), Hidden Maps #8 Maidan via Threads (23 Dec, added today), Before You Sign #8 roof (24 Dec, added today).
 
 ## Weekly series review (Sunday 6 Dec, reels 29 Nov to 6 Dec)
 Per-post non-follower share, profile visits and follows are not returned for reels; account level: 99.6% of reach is non-followers, about 0.7 to 0.9 follows per 1,000 reach.
@@ -113,3 +116,4 @@ Per-post non-follower share, profile visits and follows are not returned for ree
 - 2026-12-05: Before You Sign #4 parking broke out on day 2 (1,565 reach, 4.5 shares and 4.5 saves per 1,000, YouTube 1,399) and tolls #17 is the second reel under the 30% skip target (28.0%, 1,462 reach in 17 h, Facebook 209 plays, the first Facebook reel over 50 since 30 Nov); shares since 1 Dec back to 1.45 per 1,000 (11 of 15 sends from Before You Sign); avatar 32.8% median skip vs faceless 45.6%; Hidden Maps #4 Salt Lake weak (175, late slot); a text-only Threads news post got 257 views, the best Threads post ever; IG 457 (+3, about 0.7 follows per 1,000 reach), FB 10, YT 26 (+2), Threads 13; growth ads stay off (Rishi, 2 Dec), prepaid Meta funds about INR 10,495.
 - 2026-12-06: chajja #18 (avatar, a window ledge plus the bye-law and sun angle behind it) has the best opening ever (skip 26.0%, hold 40.3%, 2,032 reach in 17 h, YouTube 1,365), the third evening reel in a row under the 30% skip target; Hidden Maps #5 Marina (56.0%) and the RBI news repost (87.9%) were duds, so Hidden Maps is now 5 reels with 0 shares; avatar vs faceless since 1 Dec 32.7% vs 46.3% skip (Signal, L26); IG 460 (+3), FB 11, YT 26, Threads 12; first Sunday weekly series review added; growth ads still off.
 - 2026-12-07: Hidden Maps #6 Pondicherry (faceless, a canal that split a town people visit, trip send line) earned 12 shares on 1,568 reach (7.7 per 1,000), the first reel over 1,000 reach above the share target, despite a 52.8% skip; the hidden-rule hook reached 8 reels at 31.5% median skip vs 46.3% (L27 Proven on skip) and avatar vs faceless is Proven on skip (32.7% vs 47.8%) while shares tie; chajja is 2,641 reach at 24.6% skip; YouTube now returns subscribers per Short (Before You Sign #4 3) and grew +4 to 30; Facebook gave park view 681 plays; IG 465 (+5), FB 12, Threads 12; X20 trip send-line test starts; growth ads still off.
+- 2026-12-10: Before You Sign #8 (the first story-first buyer case of the D95 rotation, 'You bought the top floor. Not the roof.') opened at 22.9% skip, the best ever, with 1,543 reach in 2.3 h; D99 ended with the morning trivia plus buyer check earning 2.2 times the shares and 2.6 times the saves of the evening pure trivia, which reaches 1.5 times more (Signal, L28); the six D115 craft reels show no change in skip or saves (1 share in 5,777 reach); Hidden Maps #8 Maidan was an Instagram dud (179) but the best Threads post by shares (8); no reels on 7 Dec evening or 8 Dec; IG 469 (+4 in 3 days, 0.56 follows per 1,000 reach over 7 days), FB 13, YT 31, Threads 12; growth ads still off, about Rs 5,921 of prepaid Meta funds left.
