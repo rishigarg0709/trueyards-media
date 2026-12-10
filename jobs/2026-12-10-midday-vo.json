@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-10-midday-vo-t1",
+  "voice_id": "yj30vwTGJxSHezdAGsv9",
+  "model": "eleven_v3",
+  "text": "Around this city, about forty thousand buildings broke one law. The city is Chandigarh. The law is from nineteen fifty-two. Punjab drew a belt about sixteen kilometres wide around the new capital. Inside it, no one could put up a building, dig, or lay a road without written permission. Break it, and you could go to jail for up to two years. The belt was meant to stay farms and green land... a wall around the planned city. But inside this belt, Mohali and Panchkula were built. By two thousand four, rough surveys counted about forty thousand illegal structures inside it. Send this to the friend who lives in the Tricity. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-10-midday-vo-t2",
+  "voice_id": "yj30vwTGJxSHezdAGsv9",
+  "model": "eleven_v3",
+  "text": "Around this city, about forty thousand buildings broke one law. The city is Chandigarh. The law is from nineteen fifty-two. Punjab drew a belt about sixteen kilometres wide around the new capital. Inside it, no one could put up a building, dig, or lay a road without written permission. Break it, and you could go to jail for up to two years. The belt was meant to stay farms and green land... a wall around the planned city. But inside this belt, Mohali and Panchkula were built. By two thousand four, rough surveys counted about forty thousand illegal structures inside it. Send this to the friend who lives in the Tricity. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ }
+]
