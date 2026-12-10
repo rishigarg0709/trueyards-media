@@ -1,0 +1,5476 @@
+{
+ "at": "2026-12-10 14:08",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcasts",
+   "changes": false,
+   "result": {
+    "dailyCap": 5000,
+    "sentToday": 843,
+    "total": 80,
+    "broadcasts": [
+     {
+      "id": "C#2026-12-10T05:49:27.761Z#4a2553",
+      "name": "Resort SCO cold 2: Rohtak businesses",
+      "audience": "Resort SCO cold 2",
+      "template": "resort_sco_launch",
+      "language": "en",
+      "state": "running",
+      "total": 400,
+      "cursor": 238,
+      "sent": 143,
+      "delivered": 139,
+      "read": 52,
+      "failed": 95,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 1,
+      "autoReplied": 13,
+      "createdAt": "2026-12-10T05:49:27.779Z",
+      "lastRunAt": "2026-12-10T08:37:48.418Z",
+      "note": "Next batch at 2:08 pm (paced to avoid Meta limits)",
+      "by": "Agent: cos",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 238,
+       "sent": 143,
+       "delivered": 139,
+       "read": 52,
+       "engaged": 1,
+       "replied": 0,
+       "tapped": 1,
+       "autoReplied": 13,
+       "explored": 1,
+       "brochure": 1,
+       "call": 1,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T05:49:07.281Z#1d4d8a",
+      "name": "Resort SCO cust 1: Forteasia customers",
+      "audience": "Resort SCO cust 1",
+      "template": "resort_sco_launch",
+      "language": "en",
+      "state": "done",
+      "total": 169,
+      "cursor": 169,
+      "sent": 103,
+      "delivered": 99,
+      "read": 70,
+      "failed": 66,
+      "failedLater": 0,
+      "replied": 4,
+      "tapped": 16,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T05:49:07.285Z",
+      "lastRunAt": "2026-12-10T06:50:36.683Z",
+      "by": "Agent: cos",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 169,
+       "sent": 103,
+       "delivered": 99,
+       "read": 70,
+       "engaged": 17,
+       "replied": 4,
+       "tapped": 16,
+       "autoReplied": 0,
+       "explored": 15,
+       "brochure": 12,
+       "call": 3,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T11:30:00.000Z#aw224dd7",
+      "name": "AP-W 10 Dec 17:00 · fit_fact_card · 08-plots",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_fact_card",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.629Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:45:00.000Z#aw3e3ea7",
+      "name": "AP-W 10 Dec 21:15 · fit_fact_card · 08-plots",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_fact_card",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.620Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T06:15:00.000Z#aw56641c",
+      "name": "AP-W 10 Dec 11:45 · fit_industry",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.613Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T02:45:00.000Z#aw04c79d",
+      "name": "AP-W 10 Dec 08:15 · fit_industry_carousel",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "done",
+      "total": 1,
+      "cursor": 1,
+      "sent": 1,
+      "delivered": 1,
+      "read": 1,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.604Z",
+      "lastRunAt": "2026-12-10T02:59:39.610Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 1,
+       "sent": 1,
+       "delivered": 1,
+       "read": 1,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T04:30:00.000Z#aw7a1bb4",
+      "name": "AP-W 10 Dec 10:00 · fit_fact_card · 08-plots",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_fact_card",
+      "language": "en",
+      "state": "done",
+      "total": 2,
+      "cursor": 2,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 2,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.595Z",
+      "lastRunAt": "2026-12-10T04:49:55.397Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 2,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T11:30:00.000Z#aw7f08c2",
+      "name": "AP-W 10 Dec 17:00 · fit_industry",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "running",
+      "total": 2,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.587Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:00:00.000Z#awd3cbf8",
+      "name": "AP-W 10 Dec 20:30 · fit_subsidy_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 2,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.579Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T04:30:00.000Z#aw1271fc",
+      "name": "AP-W 10 Dec 10:00 · fit_fact_card · 01-rera",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_fact_card",
+      "language": "en",
+      "state": "done",
+      "total": 1,
+      "cursor": 1,
+      "sent": 1,
+      "delivered": 1,
+      "read": 1,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.571Z",
+      "lastRunAt": "2026-12-10T04:40:32.825Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 1,
+       "sent": 1,
+       "delivered": 1,
+       "read": 1,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T09:45:00.000Z#awe48ba3",
+      "name": "AP-W 10 Dec 15:15 · fit_industry_carousel",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 3,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.562Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T02:45:00.000Z#aw36cd0f",
+      "name": "AP-W 10 Dec 08:15 · fit_video_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "done",
+      "total": 2,
+      "cursor": 2,
+      "sent": 2,
+      "delivered": 1,
+      "read": 1,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.553Z",
+      "lastRunAt": "2026-12-10T03:05:40.527Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 2,
+       "sent": 2,
+       "delivered": 1,
+       "read": 1,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T08:00:00.000Z#aw919a0b",
+      "name": "AP-W 10 Dec 13:30 · fit_industry",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.544Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T08:00:00.000Z#awe64f7d",
+      "name": "AP-W 10 Dec 13:30 · fit_fact_card · 08-plots",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_fact_card",
+      "language": "en",
+      "state": "running",
+      "total": 2,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.536Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:00:00.000Z#aw2bc877",
+      "name": "AP-W 10 Dec 20:30 · fit_fact_card · 02-highways",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_fact_card",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.528Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T11:30:00.000Z#aweb81bd",
+      "name": "AP-W 10 Dec 17:00 · fit_video_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.519Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:00:00.000Z#awcad47d",
+      "name": "AP-W 10 Dec 20:30 · fit_industry",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.509Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T04:30:00.000Z#awe70cd4",
+      "name": "AP-W 10 Dec 10:00 · fit_subsidy_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "done",
+      "total": 1,
+      "cursor": 1,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 1,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.501Z",
+      "lastRunAt": "2026-12-10T04:53:41.462Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 1,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:45:00.000Z#aweb32ff",
+      "name": "AP-W 10 Dec 21:15 · fit_industry_carousel",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 3,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.491Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T06:15:00.000Z#aw9a05d5",
+      "name": "AP-W 10 Dec 11:45 · fit_subsidy_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.482Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T04:30:00.000Z#aw373f0d",
+      "name": "AP-W 10 Dec 10:00 · fit_industry",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "done",
+      "total": 2,
+      "cursor": 2,
+      "sent": 2,
+      "delivered": 1,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.472Z",
+      "lastRunAt": "2026-12-10T04:57:37.244Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 2,
+       "sent": 2,
+       "delivered": 1,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T11:30:00.000Z#aw3ae00c",
+      "name": "AP-W 10 Dec 17:00 · fit_subsidy_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 4,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.463Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:45:00.000Z#awa051d0",
+      "name": "AP-W 10 Dec 21:15 · fit_video_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 3,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.449Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T08:00:00.000Z#awcb31a9",
+      "name": "AP-W 10 Dec 13:30 · fit_industry_carousel",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 3,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.439Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:00:00.000Z#awcf7cf3",
+      "name": "AP-W 10 Dec 20:30 · fit_video_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 2,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.431Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T09:45:00.000Z#awd7a73d",
+      "name": "AP-W 10 Dec 15:15 · fit_fact_card · 02-highways",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_fact_card",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.422Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:45:00.000Z#awa11d06",
+      "name": "AP-W 10 Dec 21:15 · fit_subsidy_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 2,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.413Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T06:15:00.000Z#aw580ec3",
+      "name": "AP-W 10 Dec 11:45 · fit_video_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.404Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T04:30:00.000Z#awa00652",
+      "name": "AP-W 10 Dec 10:00 · fit_industry_carousel",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "done",
+      "total": 2,
+      "cursor": 2,
+      "sent": 2,
+      "delivered": 2,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.394Z",
+      "lastRunAt": "2026-12-10T04:53:37.345Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 2,
+       "sent": 2,
+       "delivered": 2,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T09:45:00.000Z#awad9a0a",
+      "name": "AP-W 10 Dec 15:15 · fit_video_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 4,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.385Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:45:00.000Z#aweed329",
+      "name": "AP-W 10 Dec 21:15 · fit_fact_card · 02-highways",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_fact_card",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.375Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T06:15:00.000Z#awc88c04",
+      "name": "AP-W 10 Dec 11:45 · fit_fact_card · 08-plots",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_fact_card",
+      "language": "en",
+      "state": "running",
+      "total": 1,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.366Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:00:00.000Z#aw49b25d",
+      "name": "AP-W 10 Dec 20:30 · fit_industry_carousel",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 5,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.345Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T02:45:00.000Z#awb63762",
+      "name": "AP-W 10 Dec 08:15 · fit_industry",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "done",
+      "total": 4,
+      "cursor": 4,
+      "sent": 4,
+      "delivered": 4,
+      "read": 2,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 1,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.336Z",
+      "lastRunAt": "2026-12-10T03:09:41.389Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 4,
+       "sent": 4,
+       "delivered": 4,
+       "read": 2,
+       "engaged": 1,
+       "replied": 0,
+       "tapped": 1,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T08:00:00.000Z#aw952b14",
+      "name": "AP-W 10 Dec 13:30 · fit_video_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 5,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.328Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:45:00.000Z#awbc9226",
+      "name": "AP-W 10 Dec 21:15 · fit_industry",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "running",
+      "total": 3,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.319Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T06:15:00.000Z#aw4d24f3",
+      "name": "AP-W 10 Dec 11:45 · fit_industry_carousel",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 4,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.309Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T11:30:00.000Z#awba7f5e",
+      "name": "AP-W 10 Dec 17:00 · fit_industry_carousel",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 2,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.298Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T02:45:00.000Z#aw9a29ff",
+      "name": "AP-W 10 Dec 08:15 · fit_subsidy_nudge",
+      "audience": "Autopilot: warm leads",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "done",
+      "total": 4,
+      "cursor": 4,
+      "sent": 2,
+      "delivered": 1,
+      "read": 0,
+      "failed": 2,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.288Z",
+      "lastRunAt": "2026-12-10T03:07:43.298Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 4,
+       "sent": 2,
+       "delivered": 1,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T11:30:00.000Z#ap2b1bc7",
+      "name": "AP 10 Dec 17:00 · fit_industry_carousel",
+      "audience": "Autopilot",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 10,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.278Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:00:00.000Z#apa3aedd",
+      "name": "AP 10 Dec 20:30 · fit_industry_carousel",
+      "audience": "Autopilot",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 20,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.268Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T08:00:00.000Z#ap9d24dc",
+      "name": "AP 10 Dec 13:30 · fit_industry_carousel",
+      "audience": "Autopilot",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 13,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.258Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T09:45:00.000Z#ap586709",
+      "name": "AP 10 Dec 15:15 · fit_industry_carousel",
+      "audience": "Autopilot",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 14,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.248Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T06:15:00.000Z#apd587c9",
+      "name": "AP 10 Dec 11:45 · fit_industry_carousel",
+      "audience": "Autopilot",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 10,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.237Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T04:30:00.000Z#ap8ee196",
+      "name": "AP 10 Dec 10:00 · fit_industry_carousel",
+      "audience": "Autopilot",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "done",
+      "total": 11,
+      "cursor": 11,
+      "sent": 9,
+      "delivered": 9,
+      "read": 4,
+      "failed": 2,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 3,
+      "createdAt": "2026-12-10T02:07:31.227Z",
+      "lastRunAt": "2026-12-10T04:47:36.753Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 11,
+       "sent": 9,
+       "delivered": 9,
+       "read": 4,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 3,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:45:00.000Z#apcc9c80",
+      "name": "AP 10 Dec 21:15 · fit_industry_carousel",
+      "audience": "Autopilot",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "running",
+      "total": 18,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.216Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T02:45:00.000Z#ap3044f8",
+      "name": "AP 10 Dec 08:15 · fit_industry_carousel",
+      "audience": "Autopilot",
+      "template": "fit_industry_carousel",
+      "language": "en",
+      "state": "done",
+      "total": 21,
+      "cursor": 21,
+      "sent": 19,
+      "delivered": 19,
+      "read": 10,
+      "failed": 2,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.205Z",
+      "lastRunAt": "2026-12-10T02:55:51.038Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 21,
+       "sent": 19,
+       "delivered": 19,
+       "read": 10,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T06:15:00.000Z#apba29bf",
+      "name": "AP 10 Dec 11:45 · fit_industry",
+      "audience": "Autopilot",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "running",
+      "total": 89,
+      "cursor": 45,
+      "sent": 23,
+      "delivered": 23,
+      "read": 6,
+      "failed": 22,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 3,
+      "createdAt": "2026-12-10T02:07:31.195Z",
+      "lastRunAt": "2026-12-10T08:19:43.689Z",
+      "note": "Next batch at 1:51 pm (paced to avoid Meta limits)",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 45,
+       "sent": 23,
+       "delivered": 23,
+       "read": 6,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 3,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T09:45:00.000Z#apf624b3",
+      "name": "AP 10 Dec 15:15 · fit_video_nudge",
+      "audience": "Autopilot",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 37,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.185Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:45:00.000Z#ap04a9f5",
+      "name": "AP 10 Dec 21:15 · fit_subsidy_nudge",
+      "audience": "Autopilot",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 77,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.165Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T04:30:00.000Z#apa989f3",
+      "name": "AP 10 Dec 10:00 · fit_industry",
+      "audience": "Autopilot",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "done",
+      "total": 100,
+      "cursor": 100,
+      "sent": 58,
+      "delivered": 57,
+      "read": 22,
+      "failed": 42,
+      "failedLater": 0,
+      "replied": 1,
+      "tapped": 0,
+      "autoReplied": 2,
+      "createdAt": "2026-12-10T02:07:31.154Z",
+      "lastRunAt": "2026-12-10T05:15:46.695Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 100,
+       "sent": 58,
+       "delivered": 57,
+       "read": 22,
+       "engaged": 1,
+       "replied": 1,
+       "tapped": 0,
+       "autoReplied": 2,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T11:30:00.000Z#apdd19bb",
+      "name": "AP 10 Dec 17:00 · fit_industry",
+      "audience": "Autopilot",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "running",
+      "total": 101,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.143Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T09:45:00.000Z#ap2130c4",
+      "name": "AP 10 Dec 15:15 · fit_subsidy_nudge",
+      "audience": "Autopilot",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 45,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.134Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T08:00:00.000Z#ap455deb",
+      "name": "AP 10 Dec 13:30 · fit_industry",
+      "audience": "Autopilot",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "running",
+      "total": 113,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.122Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:45:00.000Z#ap993720",
+      "name": "AP 10 Dec 21:15 · fit_industry",
+      "audience": "Autopilot",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "running",
+      "total": 167,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.109Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:45:00.000Z#apb0b0b0",
+      "name": "AP 10 Dec 21:15 · fit_video_nudge",
+      "audience": "Autopilot",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 58,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.098Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T06:15:00.000Z#ap7b88ce",
+      "name": "AP 10 Dec 11:45 · fit_video_nudge",
+      "audience": "Autopilot",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 39,
+      "cursor": 28,
+      "sent": 20,
+      "delivered": 20,
+      "read": 13,
+      "failed": 8,
+      "failedLater": 0,
+      "replied": 1,
+      "tapped": 1,
+      "autoReplied": 1,
+      "createdAt": "2026-12-10T02:07:31.088Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 28,
+       "sent": 20,
+       "delivered": 20,
+       "read": 13,
+       "engaged": 1,
+       "replied": 1,
+       "tapped": 1,
+       "autoReplied": 1,
+       "explored": 1,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T04:30:00.000Z#ap4c386c",
+      "name": "AP 10 Dec 10:00 · fit_subsidy_nudge",
+      "audience": "Autopilot",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "done",
+      "total": 51,
+      "cursor": 51,
+      "sent": 33,
+      "delivered": 31,
+      "read": 16,
+      "failed": 18,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 4,
+      "createdAt": "2026-12-10T02:07:31.077Z",
+      "lastRunAt": "2026-12-10T04:49:39.182Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 51,
+       "sent": 33,
+       "delivered": 31,
+       "read": 16,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 4,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:00:00.000Z#ap8ea0b6",
+      "name": "AP 10 Dec 20:30 · fit_video_nudge",
+      "audience": "Autopilot",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 51,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.067Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T11:30:00.000Z#ap0dc412",
+      "name": "AP 10 Dec 17:00 · fit_video_nudge",
+      "audience": "Autopilot",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 48,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.043Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T04:30:00.000Z#ap066384",
+      "name": "AP 10 Dec 10:00 · fit_video_nudge",
+      "audience": "Autopilot",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "done",
+      "total": 43,
+      "cursor": 43,
+      "sent": 23,
+      "delivered": 21,
+      "read": 12,
+      "failed": 20,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.033Z",
+      "lastRunAt": "2026-12-10T04:52:57.156Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 43,
+       "sent": 23,
+       "delivered": 21,
+       "read": 12,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T08:00:00.000Z#apfdbb2c",
+      "name": "AP 10 Dec 13:30 · fit_video_nudge",
+      "audience": "Autopilot",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 40,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.023Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T11:30:00.000Z#ap8a0b3e",
+      "name": "AP 10 Dec 17:00 · fit_subsidy_nudge",
+      "audience": "Autopilot",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 59,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:31.009Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T08:00:00.000Z#ap2dd46a",
+      "name": "AP 10 Dec 13:30 · fit_subsidy_nudge",
+      "audience": "Autopilot",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 54,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:30.997Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T02:45:00.000Z#ap1b4c7b",
+      "name": "AP 10 Dec 08:15 · fit_video_nudge",
+      "audience": "Autopilot",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "done",
+      "total": 49,
+      "cursor": 49,
+      "sent": 34,
+      "delivered": 34,
+      "read": 20,
+      "failed": 15,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:30.987Z",
+      "lastRunAt": "2026-12-10T03:00:53.218Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 49,
+       "sent": 34,
+       "delivered": 34,
+       "read": 20,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:00:00.000Z#ap1bd393",
+      "name": "AP 10 Dec 20:30 · fit_industry",
+      "audience": "Autopilot",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "running",
+      "total": 132,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:30.973Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T09:45:00.000Z#apaeec13",
+      "name": "AP 10 Dec 15:15 · fit_industry",
+      "audience": "Autopilot",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "running",
+      "total": 85,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:30.956Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T15:00:00.000Z#ap69a5f6",
+      "name": "AP 10 Dec 20:30 · fit_subsidy_nudge",
+      "audience": "Autopilot",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "running",
+      "total": 64,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-10T02:07:30.945Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T02:45:00.000Z#ap7ed983",
+      "name": "AP 10 Dec 08:15 · fit_industry",
+      "audience": "Autopilot",
+      "template": "fit_industry",
+      "language": "en",
+      "state": "done",
+      "total": 113,
+      "cursor": 113,
+      "sent": 67,
+      "delivered": 66,
+      "read": 33,
+      "failed": 46,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 5,
+      "createdAt": "2026-12-10T02:07:30.927Z",
+      "lastRunAt": "2026-12-10T03:33:45.528Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 113,
+       "sent": 67,
+       "delivered": 66,
+       "read": 33,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 5,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T06:15:00.000Z#ap4e5555",
+      "name": "AP 10 Dec 11:45 · fit_subsidy_nudge",
+      "audience": "Autopilot",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "done",
+      "total": 32,
+      "cursor": 32,
+      "sent": 19,
+      "delivered": 19,
+      "read": 5,
+      "failed": 13,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 4,
+      "createdAt": "2026-12-10T02:07:30.907Z",
+      "lastRunAt": "2026-12-10T07:01:43.696Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 32,
+       "sent": 19,
+       "delivered": 19,
+       "read": 5,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 4,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-10T02:45:00.000Z#ap700afe",
+      "name": "AP 10 Dec 08:15 · fit_subsidy_nudge",
+      "audience": "Autopilot",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "done",
+      "total": 63,
+      "cursor": 63,
+      "sent": 34,
+      "delivered": 34,
+      "read": 18,
+      "failed": 29,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 3,
+      "createdAt": "2026-12-10T02:07:30.890Z",
+      "lastRunAt": "2026-12-10T03:19:53.086Z",
+      "autoRetry": false,
+      "by": "Autopilot",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 63,
+       "sent": 34,
+       "delivered": 34,
+       "read": 18,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 3,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-09T13:12:18.493Z#d2ed97",
+      "name": "Resort SCO cold 1: Rohtak businesses",
+      "audience": "Resort SCO cold 1",
+      "template": "resort_sco_launch",
+      "language": "en",
+      "state": "done",
+      "total": 400,
+      "cursor": 400,
+      "sent": 235,
+      "delivered": 229,
+      "read": 142,
+      "failed": 165,
+      "failedLater": 0,
+      "replied": 4,
+      "tapped": 4,
+      "autoReplied": 38,
+      "createdAt": "2026-12-09T13:12:18.496Z",
+      "lastRunAt": "2026-12-09T16:10:38.608Z",
+      "by": "Agent: cos",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 400,
+       "sent": 235,
+       "delivered": 229,
+       "read": 142,
+       "engaged": 8,
+       "replied": 4,
+       "tapped": 4,
+       "autoReplied": 38,
+       "explored": 3,
+       "brochure": 3,
+       "call": 2,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-09T13:11:53.417Z#b94b69",
+      "name": "Resort SCO launch: Resort customers (v2 text)",
+      "audience": "Resort customers",
+      "template": "resort_sco_launch",
+      "language": "en",
+      "state": "done",
+      "total": 143,
+      "cursor": 143,
+      "sent": 106,
+      "delivered": 106,
+      "read": 85,
+      "failed": 37,
+      "failedLater": 0,
+      "replied": 10,
+      "tapped": 34,
+      "autoReplied": 0,
+      "createdAt": "2026-12-09T13:11:53.420Z",
+      "lastRunAt": "2026-12-09T14:19:42.650Z",
+      "by": "Agent: cos",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 143,
+       "sent": 106,
+       "delivered": 106,
+       "read": 85,
+       "engaged": 36,
+       "replied": 10,
+       "tapped": 34,
+       "autoReplied": 0,
+       "explored": 36,
+       "brochure": 31,
+       "call": 7,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-09T13:03:38.733Z#5105b1",
+      "name": "Resort SCO launch: TEST to one number",
+      "audience": "Resort SCO test",
+      "template": "resort_sco_launch",
+      "language": "en",
+      "state": "done",
+      "total": 1,
+      "cursor": 1,
+      "sent": 1,
+      "delivered": 1,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-09T13:03:38.748Z",
+      "lastRunAt": "2026-12-09T13:04:24.734Z",
+      "by": "Agent: cos",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 1,
+       "sent": 1,
+       "delivered": 1,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-12-09T12:18:19.663Z#cdf540",
+      "name": "Resort SCO launch: Resort customers",
+      "audience": "Resort customers",
+      "template": "resort_sco_launch",
+      "language": "en",
+      "state": "stopped",
+      "total": 143,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-12-09T12:18:19.667Z",
+      "lastRunAt": "2026-12-09T13:01:13.656Z",
+      "note": "Next batch at 6:32 pm (paced to avoid Meta limits)",
+      "by": "Agent: cos",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-11-27T14:41:25.899Z#27649c",
+      "name": "FIT warm retarget 27 Nov: carousel",
+      "audience": "FIT retarget 27 Nov - carousel",
+      "template": "fit_carousel",
+      "language": "en",
+      "state": "ready",
+      "total": 11,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-11-27T14:41:25.914Z",
+      "by": "Agent: Chief of Staff",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-11-27T14:41:23.076Z#d3cfda",
+      "name": "FIT warm retarget 27 Nov: fact card",
+      "audience": "FIT retarget 27 Nov - fact card",
+      "template": "fit_fact_card",
+      "language": "en",
+      "state": "ready",
+      "total": 6,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-11-27T14:41:23.078Z",
+      "by": "Agent: Chief of Staff",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-11-27T14:41:20.214Z#247c24",
+      "name": "FIT warm retarget 27 Nov: subsidy",
+      "audience": "FIT retarget 27 Nov - subsidy",
+      "template": "fit_subsidy_nudge",
+      "language": "en",
+      "state": "ready",
+      "total": 64,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-11-27T14:41:20.217Z",
+      "by": "Agent: Chief of Staff",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-11-27T14:41:17.338Z#4b68c6",
+      "name": "FIT warm retarget 27 Nov: video walkthrough",
+      "audience": "FIT retarget 27 Nov - video",
+      "template": "fit_video_nudge",
+      "language": "en",
+      "state": "ready",
+      "total": 159,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-11-27T14:41:17.341Z",
+      "by": "Agent: Chief of Staff",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     },
+     {
+      "id": "C#2026-11-21T04:47:51.207Z#7e4bc2",
+      "name": "FV Jind SCO cold 2: shop owners within 10 km",
+      "audience": "FV Jind cold shops 2",
+      "template": "fv_jind_sco_v2",
+      "language": "en",
+      "state": "ready",
+      "total": 200,
+      "cursor": 0,
+      "sent": 0,
+      "delivered": 0,
+      "read": 0,
+      "failed": 0,
+      "failedLater": 0,
+      "replied": 0,
+      "tapped": 0,
+      "autoReplied": 0,
+      "createdAt": "2026-11-21T04:47:51.225Z",
+      "by": "Agent: Chief of Staff",
+      "source": "inbox",
+      "funnel": {
+       "attempted": 0,
+       "sent": 0,
+       "delivered": 0,
+       "read": 0,
+       "engaged": 0,
+       "replied": 0,
+       "tapped": 0,
+       "autoReplied": 0,
+       "explored": 0,
+       "brochure": 0,
+       "call": 0,
+       "optedOut": 0
+      }
+     }
+    ]
+   },
+   "by": "cos",
+   "at": "2026-12-10T08:38:28.939Z"
+  },
+  {
+   "ok": true,
+   "op": "autopilot.summary",
+   "changes": false,
+   "result": {
+    "days": {
+     "23 Nov": {
+      "new": {
+       "s": 1192,
+       "d": 622,
+       "r": 442,
+       "l": 7,
+       "f": 559
+      },
+      "follow": {
+       "s": 53,
+       "d": 47,
+       "r": 43,
+       "l": 2,
+       "f": 6
+      },
+      "retry": {
+       "s": 285,
+       "d": 137,
+       "r": 99,
+       "l": 1,
+       "f": 146
+      },
+      "warm": {
+       "s": 23,
+       "d": 14,
+       "r": 11,
+       "l": 1,
+       "f": 9
+      },
+      "wretry": {
+       "s": 10,
+       "d": 4,
+       "r": 4,
+       "l": 0,
+       "f": 6
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 8,
+        "d": 4,
+        "r": 3,
+        "l": 0,
+        "f": 4
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 10,
+        "d": 5,
+        "r": 4,
+        "l": 0,
+        "f": 5
+       },
+       "fit_industry": {
+        "s": 7,
+        "d": 6,
+        "r": 5,
+        "l": 1,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 7,
+        "d": 3,
+        "r": 3,
+        "l": 0,
+        "f": 4
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 530,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 173,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 23,
+        "retry": false
+       }
+      },
+      "date": "2026-11-23"
+     },
+     "10 Dec": {
+      "new": {
+       "s": 358,
+       "d": 197,
+       "r": 96,
+       "l": 2,
+       "f": 157
+      },
+      "follow": {
+       "s": 108,
+       "d": 91,
+       "r": 46,
+       "l": 0,
+       "f": 15
+      },
+      "retry": {
+       "s": 90,
+       "d": 45,
+       "r": 17,
+       "l": 0,
+       "f": 45
+      },
+      "warm": {
+       "s": 12,
+       "d": 8,
+       "r": 4,
+       "l": 1,
+       "f": 2
+      },
+      "wretry": {
+       "s": 7,
+       "d": 3,
+       "r": 1,
+       "l": 0,
+       "f": 3
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 3,
+        "d": 3,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 2,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 5,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 3
+       },
+       "fit_industry": {
+        "s": 6,
+        "d": 5,
+        "r": 2,
+        "l": 1,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 169,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 49,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 4,
+        "retry": false
+       }
+      },
+      "date": "2026-12-10"
+     },
+     "24 Nov": {
+      "new": {
+       "s": 1177,
+       "d": 516,
+       "r": 365,
+       "l": 10,
+       "f": 654
+      },
+      "follow": {
+       "s": 52,
+       "d": 41,
+       "r": 28,
+       "l": 0,
+       "f": 11
+      },
+      "retry": {
+       "s": 267,
+       "d": 88,
+       "r": 70,
+       "l": 3,
+       "f": 175
+      },
+      "warm": {
+       "s": 52,
+       "d": 36,
+       "r": 28,
+       "l": 3,
+       "f": 12
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 32,
+        "d": 23,
+        "r": 18,
+        "l": 1,
+        "f": 6
+       },
+       "fit_industry_carousel": {
+        "s": 10,
+        "d": 7,
+        "r": 6,
+        "l": 1,
+        "f": 3
+       },
+       "fit_industry": {
+        "s": 8,
+        "d": 6,
+        "r": 4,
+        "l": 1,
+        "f": 2
+       },
+       "fit_subsidy_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 728,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 113,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 9,
+        "retry": false
+       },
+       "131000 Something went wrong": {
+        "n": 2,
+        "retry": true
+       }
+      },
+      "date": "2026-11-24"
+     },
+     "20 Nov": {
+      "new": {
+       "s": 763,
+       "d": 448,
+       "r": 318,
+       "l": 5,
+       "f": 313
+      },
+      "follow": {
+       "s": 259,
+       "d": 195,
+       "r": 144,
+       "l": 4,
+       "f": 59
+      },
+      "retry": {
+       "s": 445,
+       "d": 176,
+       "r": 100,
+       "l": 3,
+       "f": 264
+      },
+      "warm": {
+       "s": 2,
+       "d": 2,
+       "r": 1,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 54,
+       "d": 36,
+       "r": 27,
+       "l": 0,
+       "f": 14
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 32,
+        "d": 24,
+        "r": 18,
+        "l": 0,
+        "f": 7
+       },
+       "fit_industry": {
+        "s": 21,
+        "d": 11,
+        "r": 9,
+        "l": 0,
+        "f": 7
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 520,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 115,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 15,
+        "retry": false
+       }
+      },
+      "date": "2026-11-20"
+     },
+     "14 Nov": {
+      "new": {
+       "s": 975,
+       "d": 586,
+       "r": 401,
+       "l": 11,
+       "f": 384
+      },
+      "follow": {
+       "s": 273,
+       "d": 224,
+       "r": 159,
+       "l": 4,
+       "f": 44
+      },
+      "retry": {
+       "s": 299,
+       "d": 117,
+       "r": 82,
+       "l": 3,
+       "f": 180
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {},
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 391,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 194,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 23,
+        "retry": false
+       }
+      },
+      "date": "2026-11-14"
+     },
+     "12 Nov": {
+      "new": {
+       "s": 988,
+       "d": 627,
+       "r": 460,
+       "l": 12,
+       "f": 355
+      },
+      "follow": {
+       "s": 273,
+       "d": 218,
+       "r": 175,
+       "l": 6,
+       "f": 54
+      },
+      "retry": {
+       "s": 279,
+       "d": 55,
+       "r": 46,
+       "l": 2,
+       "f": 223
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {},
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 452,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 159,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 21,
+        "retry": false
+       }
+      },
+      "date": "2026-11-12"
+     },
+     "05 Dec": {
+      "new": {
+       "s": 490,
+       "d": 218,
+       "r": 153,
+       "l": 0,
+       "f": 271
+      },
+      "follow": {
+       "s": 199,
+       "d": 124,
+       "r": 93,
+       "l": 2,
+       "f": 74
+      },
+      "retry": {
+       "s": 99,
+       "d": 32,
+       "r": 18,
+       "l": 0,
+       "f": 65
+      },
+      "warm": {
+       "s": 126,
+       "d": 95,
+       "r": 62,
+       "l": 3,
+       "f": 30
+      },
+      "wretry": {
+       "s": 5,
+       "d": 4,
+       "r": 2,
+       "l": 0,
+       "f": 1
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 36,
+        "d": 24,
+        "r": 17,
+        "l": 2,
+        "f": 12
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 24,
+        "d": 23,
+        "r": 19,
+        "l": 0,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 29,
+        "d": 17,
+        "r": 7,
+        "l": 0,
+        "f": 12
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 18,
+        "d": 14,
+        "r": 8,
+        "l": 1,
+        "f": 3
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry": {
+        "s": 15,
+        "d": 13,
+        "r": 7,
+        "l": 0,
+        "f": 2
+       },
+       "fit_video_nudge": {
+        "s": 4,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 06-subsidy": {
+        "s": 3,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 378,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 60,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 3,
+        "retry": false
+       }
+      },
+      "date": "2026-12-05"
+     },
+     "13 Nov": {
+      "new": {
+       "s": 1010,
+       "d": 592,
+       "r": 428,
+       "l": 10,
+       "f": 415
+      },
+      "follow": {
+       "s": 273,
+       "d": 206,
+       "r": 159,
+       "l": 2,
+       "f": 66
+      },
+      "retry": {
+       "s": 245,
+       "d": 95,
+       "r": 53,
+       "l": 0,
+       "f": 148
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {},
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 436,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 177,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 16,
+        "retry": false
+       }
+      },
+      "date": "2026-11-13"
+     },
+     "28 Nov": {
+      "new": {
+       "s": 1197,
+       "d": 645,
+       "r": 457,
+       "l": 8,
+       "f": 546
+      },
+      "follow": {
+       "s": 54,
+       "d": 36,
+       "r": 26,
+       "l": 1,
+       "f": 17
+      },
+      "retry": {
+       "s": 359,
+       "d": 134,
+       "r": 74,
+       "l": 2,
+       "f": 222
+      },
+      "warm": {
+       "s": 2,
+       "d": 1,
+       "r": 1,
+       "l": 0,
+       "f": 1
+      },
+      "wretry": {
+       "s": 11,
+       "d": 6,
+       "r": 0,
+       "l": 0,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_fact_card · 02-highways": {
+        "s": 5,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 3
+       },
+       "fit_industry_carousel": {
+        "s": 4,
+        "d": 4,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 633,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 136,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 22,
+        "retry": false
+       }
+      },
+      "date": "2026-11-28"
+     },
+     "03 Dec": {
+      "new": {
+       "s": 240,
+       "d": 97,
+       "r": 64,
+       "l": 0,
+       "f": 143
+      },
+      "follow": {
+       "s": 29,
+       "d": 17,
+       "r": 12,
+       "l": 0,
+       "f": 11
+      },
+      "retry": {
+       "s": 345,
+       "d": 68,
+       "r": 40,
+       "l": 2,
+       "f": 277
+      },
+      "warm": {
+       "s": 32,
+       "d": 26,
+       "r": 9,
+       "l": 0,
+       "f": 5
+      },
+      "wretry": {
+       "s": 1,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 1
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 9,
+        "d": 7,
+        "r": 3,
+        "l": 0,
+        "f": 2
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 9,
+        "d": 7,
+        "r": 4,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 7,
+        "d": 5,
+        "r": 1,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 5,
+        "d": 5,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 402,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 29,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 6,
+        "retry": false
+       }
+      },
+      "date": "2026-12-03"
+     },
+     "22 Nov": {
+      "new": {
+       "s": 1292,
+       "d": 834,
+       "r": 581,
+       "l": 8,
+       "f": 450
+      },
+      "follow": {
+       "s": 54,
+       "d": 44,
+       "r": 34,
+       "l": 0,
+       "f": 9
+      },
+      "retry": {
+       "s": 179,
+       "d": 96,
+       "r": 62,
+       "l": 5,
+       "f": 82
+      },
+      "warm": {
+       "s": 27,
+       "d": 24,
+       "r": 21,
+       "l": 4,
+       "f": 3
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 10,
+        "d": 10,
+        "r": 10,
+        "l": 2,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry_carousel": {
+        "s": 7,
+        "d": 6,
+        "r": 4,
+        "l": 1,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 6,
+        "d": 4,
+        "r": 3,
+        "l": 1,
+        "f": 2
+       },
+       "fit_video_nudge": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 391,
+        "retry": true
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 16,
+        "retry": false
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 137,
+        "retry": false
+       }
+      },
+      "date": "2026-11-22"
+     },
+     "18 Nov": {
+      "new": {
+       "s": 773,
+       "d": 441,
+       "r": 304,
+       "l": 4,
+       "f": 328
+      },
+      "follow": {
+       "s": 405,
+       "d": 337,
+       "r": 278,
+       "l": 4,
+       "f": 64
+      },
+      "retry": {
+       "s": 248,
+       "d": 118,
+       "r": 70,
+       "l": 2,
+       "f": 128
+      },
+      "warm": {
+       "s": 36,
+       "d": 24,
+       "r": 20,
+       "l": 0,
+       "f": 12
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 6,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 4
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 18,
+        "d": 12,
+        "r": 10,
+        "l": 0,
+        "f": 6
+       },
+       "fit_subsidy_nudge": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry": {
+        "s": 5,
+        "d": 4,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_video_nudge": {
+        "s": 5,
+        "d": 4,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 416,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 104,
+        "retry": false
+       },
+       "Person stopped marketing messages (131050)": {
+        "n": 1,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 11,
+        "retry": false
+       }
+      },
+      "date": "2026-11-18"
+     },
+     "01 Dec": {
+      "new": {
+       "s": 692,
+       "d": 376,
+       "r": 242,
+       "l": 4,
+       "f": 312
+      },
+      "follow": {
+       "s": 34,
+       "d": 28,
+       "r": 16,
+       "l": 0,
+       "f": 6
+      },
+      "retry": {
+       "s": 314,
+       "d": 136,
+       "r": 71,
+       "l": 3,
+       "f": 177
+      },
+      "warm": {
+       "s": 135,
+       "d": 109,
+       "r": 79,
+       "l": 4,
+       "f": 19
+      },
+      "wretry": {
+       "s": 12,
+       "d": 7,
+       "r": 2,
+       "l": 0,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 42,
+        "d": 36,
+        "r": 27,
+        "l": 4,
+        "f": 5
+       },
+       "fit_industry_carousel": {
+        "s": 40,
+        "d": 31,
+        "r": 18,
+        "l": 0,
+        "f": 9
+       },
+       "fit_video_nudge": {
+        "s": 2,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 29,
+        "d": 18,
+        "r": 13,
+        "l": 0,
+        "f": 6
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 30,
+        "d": 26,
+        "r": 20,
+        "l": 0,
+        "f": 4
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 3,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 396,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 106,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 17,
+        "retry": false
+       }
+      },
+      "date": "2026-12-01"
+     },
+     "27 Nov": {
+      "new": {
+       "s": 964,
+       "d": 499,
+       "r": 335,
+       "l": 7,
+       "f": 458
+      },
+      "follow": {
+       "s": 53,
+       "d": 45,
+       "r": 33,
+       "l": 0,
+       "f": 8
+      },
+      "retry": {
+       "s": 555,
+       "d": 169,
+       "r": 105,
+       "l": 3,
+       "f": 380
+      },
+      "warm": {
+       "s": 34,
+       "d": 25,
+       "r": 17,
+       "l": 1,
+       "f": 9
+      },
+      "wretry": {
+       "s": 17,
+       "d": 5,
+       "r": 3,
+       "l": 0,
+       "f": 12
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 18,
+        "d": 12,
+        "r": 7,
+        "l": 0,
+        "f": 6
+       },
+       "fit_industry_carousel": {
+        "s": 21,
+        "d": 10,
+        "r": 7,
+        "l": 0,
+        "f": 11
+       },
+       "fit_video_nudge": {
+        "s": 6,
+        "d": 5,
+        "r": 3,
+        "l": 1,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 4,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 706,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 141,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 20,
+        "retry": false
+       }
+      },
+      "date": "2026-11-27"
+     },
+     "06 Dec": {
+      "new": {
+       "s": 387,
+       "d": 187,
+       "r": 136,
+       "l": 1,
+       "f": 200
+      },
+      "follow": {
+       "s": 217,
+       "d": 128,
+       "r": 81,
+       "l": 0,
+       "f": 86
+      },
+      "retry": {
+       "s": 349,
+       "d": 124,
+       "r": 57,
+       "l": 0,
+       "f": 222
+      },
+      "warm": {
+       "s": 51,
+       "d": 33,
+       "r": 20,
+       "l": 1,
+       "f": 17
+      },
+      "wretry": {
+       "s": 27,
+       "d": 8,
+       "r": 2,
+       "l": 0,
+       "f": 18
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 3,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 38,
+        "d": 17,
+        "r": 7,
+        "l": 0,
+        "f": 19
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 6,
+        "d": 4,
+        "r": 3,
+        "l": 0,
+        "f": 2
+       },
+       "fit_subsidy_nudge": {
+        "s": 10,
+        "d": 3,
+        "r": 3,
+        "l": 0,
+        "f": 7
+       },
+       "fit_industry": {
+        "s": 17,
+        "d": 12,
+        "r": 7,
+        "l": 1,
+        "f": 5
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 3,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 489,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 49,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 5,
+        "retry": false
+       }
+      },
+      "date": "2026-12-06"
+     },
+     "16 Nov": {
+      "new": {
+       "s": 158,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 158
+      },
+      "follow": {
+       "s": 72,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 72
+      },
+      "retry": {
+       "s": 41,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 41
+      },
+      "warm": {
+       "s": 8,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 8
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 4,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 4
+       },
+       "fit_industry": {
+        "s": 2,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 2,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       }
+      },
+      "fails": {
+       "Sent too fast for Meta (rate limit), safe to retry (130429)": {
+        "n": 254,
+        "retry": true
+       },
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 2,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 23,
+        "retry": false
+       }
+      },
+      "date": "2026-11-16"
+     },
+     "21 Nov": {
+      "new": {
+       "s": 1213,
+       "d": 719,
+       "r": 504,
+       "l": 9,
+       "f": 487
+      },
+      "follow": {
+       "s": 54,
+       "d": 41,
+       "r": 31,
+       "l": 0,
+       "f": 12
+      },
+      "retry": {
+       "s": 337,
+       "d": 194,
+       "r": 149,
+       "l": 1,
+       "f": 141
+      },
+      "warm": {
+       "s": 10,
+       "d": 9,
+       "r": 8,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 6,
+       "d": 4,
+       "r": 3,
+       "l": 0,
+       "f": 2
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 9,
+        "d": 7,
+        "r": 6,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 5,
+        "d": 4,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 2,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 474,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 150,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 18,
+        "retry": false
+       }
+      },
+      "date": "2026-11-21"
+     },
+     "29 Nov": {
+      "new": {
+       "s": 756,
+       "d": 350,
+       "r": 246,
+       "l": 2,
+       "f": 406
+      },
+      "follow": {
+       "s": 41,
+       "d": 34,
+       "r": 23,
+       "l": 1,
+       "f": 7
+      },
+      "retry": {
+       "s": 476,
+       "d": 144,
+       "r": 94,
+       "l": 3,
+       "f": 329
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 12,
+       "d": 7,
+       "r": 4,
+       "l": 1,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 6,
+        "d": 5,
+        "r": 3,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 3,
+        "d": 2,
+        "r": 1,
+        "l": 1,
+        "f": 1
+       },
+       "fit_industry": {
+        "s": 2,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       },
+       "fit_subsidy_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 631,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 105,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 11,
+        "retry": false
+       }
+      },
+      "date": "2026-11-29"
+     },
+     "26 Nov": {
+      "new": {
+       "s": 1103,
+       "d": 597,
+       "r": 416,
+       "l": 6,
+       "f": 498
+      },
+      "follow": {
+       "s": 53,
+       "d": 40,
+       "r": 25,
+       "l": 1,
+       "f": 13
+      },
+      "retry": {
+       "s": 381,
+       "d": 155,
+       "r": 92,
+       "l": 3,
+       "f": 226
+      },
+      "warm": {
+       "s": 50,
+       "d": 36,
+       "r": 28,
+       "l": 2,
+       "f": 13
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 13,
+        "d": 8,
+        "r": 6,
+        "l": 1,
+        "f": 5
+       },
+       "fit_industry_carousel": {
+        "s": 18,
+        "d": 14,
+        "r": 10,
+        "l": 1,
+        "f": 3
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 6,
+        "d": 6,
+        "r": 6,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 3,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 3,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 7,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 4
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 575,
+        "retry": true
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 24,
+        "retry": false
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 151,
+        "retry": false
+       }
+      },
+      "date": "2026-11-26"
+     },
+     "15 Nov": {
+      "new": {
+       "s": 848,
+       "d": 83,
+       "r": 54,
+       "l": 1,
+       "f": 764
+      },
+      "follow": {
+       "s": 251,
+       "d": 19,
+       "r": 13,
+       "l": 1,
+       "f": 232
+      },
+      "retry": {
+       "s": 225,
+       "d": 13,
+       "r": 6,
+       "l": 0,
+       "f": 212
+      },
+      "warm": {
+       "s": 79,
+       "d": 5,
+       "r": 2,
+       "l": 0,
+       "f": 74
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 45,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 43
+       },
+       "fit_industry": {
+        "s": 29,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 27
+       },
+       "fit_video_nudge": {
+        "s": 5,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 4
+       }
+      },
+      "fails": {
+       "Sent too fast for Meta (rate limit), safe to retry (130429)": {
+        "n": 1130,
+        "retry": true
+       },
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 34,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 117,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 1,
+        "retry": false
+       }
+      },
+      "date": "2026-11-15"
+     },
+     "25 Nov": {
+      "new": {
+       "s": 986,
+       "d": 582,
+       "r": 374,
+       "l": 11,
+       "f": 396
+      },
+      "follow": {
+       "s": 54,
+       "d": 48,
+       "r": 40,
+       "l": 1,
+       "f": 5
+      },
+      "retry": {
+       "s": 559,
+       "d": 257,
+       "r": 146,
+       "l": 7,
+       "f": 300
+      },
+      "warm": {
+       "s": 29,
+       "d": 20,
+       "r": 14,
+       "l": 2,
+       "f": 8
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 6,
+        "d": 4,
+        "r": 3,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry": {
+        "s": 8,
+        "d": 6,
+        "r": 4,
+        "l": 1,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 13,
+        "d": 9,
+        "r": 7,
+        "l": 1,
+        "f": 3
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 554,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 130,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 25,
+        "retry": false
+       }
+      },
+      "date": "2026-11-25"
+     },
+     "30 Nov": {
+      "new": {
+       "s": 894,
+       "d": 510,
+       "r": 341,
+       "l": 10,
+       "f": 383
+      },
+      "follow": {
+       "s": 41,
+       "d": 33,
+       "r": 17,
+       "l": 0,
+       "f": 8
+      },
+      "retry": {
+       "s": 204,
+       "d": 92,
+       "r": 53,
+       "l": 2,
+       "f": 112
+      },
+      "warm": {
+       "s": 9,
+       "d": 7,
+       "r": 5,
+       "l": 1,
+       "f": 2
+      },
+      "wretry": {
+       "s": 14,
+       "d": 6,
+       "r": 5,
+       "l": 2,
+       "f": 8
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 5,
+        "d": 1,
+        "r": 1,
+        "l": 1,
+        "f": 4
+       },
+       "fit_industry": {
+        "s": 7,
+        "d": 5,
+        "r": 4,
+        "l": 1,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 5,
+        "d": 2,
+        "r": 2,
+        "l": 1,
+        "f": 3
+       },
+       "fit_video_nudge": {
+        "s": 4,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 2,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 358,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 145,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 10,
+        "retry": false
+       }
+      },
+      "date": "2026-11-30"
+     },
+     "04 Dec": {
+      "new": {
+       "s": 590,
+       "d": 353,
+       "r": 232,
+       "l": 5,
+       "f": 233
+      },
+      "follow": {
+       "s": 29,
+       "d": 23,
+       "r": 15,
+       "l": 0,
+       "f": 6
+      },
+      "retry": {
+       "s": 281,
+       "d": 125,
+       "r": 65,
+       "l": 2,
+       "f": 154
+      },
+      "warm": {
+       "s": 22,
+       "d": 17,
+       "r": 16,
+       "l": 0,
+       "f": 4
+      },
+      "wretry": {
+       "s": 2,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 2
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 11,
+        "d": 7,
+        "r": 6,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 3,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry": {
+        "s": 5,
+        "d": 5,
+        "r": 5,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 5,
+        "d": 4,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 303,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 81,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 15,
+        "retry": false
+       }
+      },
+      "date": "2026-12-04"
+     },
+     "09 Dec": {
+      "new": {
+       "s": 749,
+       "d": 369,
+       "r": 230,
+       "l": 6,
+       "f": 374
+      },
+      "follow": {
+       "s": 389,
+       "d": 291,
+       "r": 181,
+       "l": 4,
+       "f": 91
+      },
+      "retry": {
+       "s": 713,
+       "d": 182,
+       "r": 98,
+       "l": 2,
+       "f": 525
+      },
+      "warm": {
+       "s": 100,
+       "d": 79,
+       "r": 49,
+       "l": 4,
+       "f": 21
+      },
+      "wretry": {
+       "s": 12,
+       "d": 4,
+       "r": 1,
+       "l": 0,
+       "f": 8
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 9,
+        "d": 6,
+        "r": 4,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 10,
+        "d": 5,
+        "r": 3,
+        "l": 1,
+        "f": 5
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 17,
+        "d": 15,
+        "r": 10,
+        "l": 0,
+        "f": 2
+       },
+       "fit_fact_card · 06-subsidy": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 16,
+        "d": 10,
+        "r": 6,
+        "l": 1,
+        "f": 6
+       },
+       "fit_industry_carousel": {
+        "s": 13,
+        "d": 10,
+        "r": 4,
+        "l": 0,
+        "f": 3
+       },
+       "fit_industry": {
+        "s": 20,
+        "d": 17,
+        "r": 9,
+        "l": 2,
+        "f": 3
+       },
+       "fit_fact_card · 07-oem-belt": {
+        "s": 3,
+        "d": 3,
+        "r": 3,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 23,
+        "d": 16,
+        "r": 10,
+        "l": 0,
+        "f": 7
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 906,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 96,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 17,
+        "retry": false
+       }
+      },
+      "date": "2026-12-09"
+     },
+     "02 Dec": {
+      "new": {
+       "s": 727,
+       "d": 448,
+       "r": 274,
+       "l": 7,
+       "f": 274
+      },
+      "follow": {
+       "s": 39,
+       "d": 32,
+       "r": 27,
+       "l": 0,
+       "f": 6
+      },
+      "retry": {
+       "s": 184,
+       "d": 86,
+       "r": 33,
+       "l": 0,
+       "f": 94
+      },
+      "warm": {
+       "s": 39,
+       "d": 32,
+       "r": 18,
+       "l": 2,
+       "f": 6
+      },
+      "wretry": {
+       "s": 8,
+       "d": 5,
+       "r": 4,
+       "l": 1,
+       "f": 3
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 22,
+        "d": 19,
+        "r": 11,
+        "l": 1,
+        "f": 2
+       },
+       "fit_video_nudge": {
+        "s": 2,
+        "d": 1,
+        "r": 1,
+        "l": 1,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 10,
+        "d": 7,
+        "r": 4,
+        "l": 0,
+        "f": 3
+       },
+       "fit_subsidy_nudge": {
+        "s": 5,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 5,
+        "d": 5,
+        "r": 2,
+        "l": 1,
+        "f": 0
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 278,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 91,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 14,
+        "retry": false
+       }
+      },
+      "date": "2026-12-02"
+     },
+     "19 Nov": {
+      "new": {
+       "s": 1560,
+       "d": 939,
+       "r": 658,
+       "l": 11,
+       "f": 613
+      },
+      "follow": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "retry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warm": {
+       "s": 2,
+       "d": 1,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 461,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 127,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 22,
+        "retry": false
+       },
+       "131000 Something went wrong": {
+        "n": 2,
+        "retry": true
+       },
+       "2 Something went wrong.": {
+        "n": 1,
+        "retry": false
+       }
+      },
+      "date": "2026-11-19"
+     },
+     "08 Dec": {
+      "new": {
+       "s": 816,
+       "d": 388,
+       "r": 243,
+       "l": 6,
+       "f": 422
+      },
+      "follow": {
+       "s": 440,
+       "d": 330,
+       "r": 225,
+       "l": 6,
+       "f": 105
+      },
+      "retry": {
+       "s": 771,
+       "d": 295,
+       "r": 156,
+       "l": 6,
+       "f": 467
+      },
+      "warm": {
+       "s": 33,
+       "d": 22,
+       "r": 19,
+       "l": 1,
+       "f": 10
+      },
+      "wretry": {
+       "s": 7,
+       "d": 2,
+       "r": 1,
+       "l": 0,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 10,
+        "d": 5,
+        "r": 5,
+        "l": 0,
+        "f": 4
+       },
+       "fit_video_nudge": {
+        "s": 6,
+        "d": 5,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry": {
+        "s": 11,
+        "d": 6,
+        "r": 4,
+        "l": 0,
+        "f": 5
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 5,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 7,
+        "d": 5,
+        "r": 5,
+        "l": 0,
+        "f": 2
+       },
+       "fit_subsidy_nudge": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 1,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 836,
+        "retry": true
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 19,
+        "retry": false
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 154,
+        "retry": false
+       }
+      },
+      "date": "2026-12-08"
+     },
+     "07 Dec": {
+      "new": {
+       "s": 1042,
+       "d": 566,
+       "r": 382,
+       "l": 5,
+       "f": 474
+      },
+      "follow": {
+       "s": 445,
+       "d": 262,
+       "r": 181,
+       "l": 1,
+       "f": 177
+      },
+      "retry": {
+       "s": 387,
+       "d": 132,
+       "r": 74,
+       "l": 2,
+       "f": 252
+      },
+      "warm": {
+       "s": 39,
+       "d": 30,
+       "r": 14,
+       "l": 1,
+       "f": 9
+      },
+      "wretry": {
+       "s": 10,
+       "d": 2,
+       "r": 1,
+       "l": 0,
+       "f": 8
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 4,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 13,
+        "d": 7,
+        "r": 2,
+        "l": 0,
+        "f": 6
+       },
+       "fit_fact_card · 06-subsidy": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 4,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry": {
+        "s": 19,
+        "d": 14,
+        "r": 9,
+        "l": 1,
+        "f": 5
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 6,
+        "d": 5,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 784,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 122,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 14,
+        "retry": false
+       }
+      },
+      "date": "2026-12-07"
+     }
+    },
+    "retry": {
+     "waiting": 8673,
+     "dueToday": 5827,
+     "dueTomorrow": 543,
+     "dueLater": 2303,
+     "byDay": {
+      "10 Dec": 5827,
+      "11 Dec": 543,
+      "12 Dec": 548,
+      "13 Dec": 545,
+      "14 Dec": 450,
+      "15 Dec": 405,
+      "16 Dec": 194,
+      "17 Dec": 151,
+      "18 Dec": 10
+     },
+     "gaveUp": 109,
+     "permanent": 3633,
+     "permReasons": {
+      "Number can't receive WhatsApp messages (131026)": 3232,
+      "Meta test group (not delivered) (130472)": 399,
+      "2 Something went wrong.": 1,
+      "Person stopped marketing messages (131050)": 1
+     },
+     "sent": {
+      "s": 8917,
+      "d": 3265,
+      "r": 1930,
+      "l": 57,
+      "f": 5587
+     },
+     "earlier": 802
+    },
+    "warmRetry": {
+     "waiting": 103,
+     "dueToday": 35,
+     "dueTomorrow": 9,
+     "dueLater": 59,
+     "byDay": {
+      "10 Dec": 35,
+      "11 Dec": 9,
+      "12 Dec": 19,
+      "13 Dec": 24,
+      "14 Dec": 8,
+      "15 Dec": 2,
+      "16 Dec": 4,
+      "17 Dec": 2
+     },
+     "gaveUp": 12,
+     "permanent": 3,
+     "permReasons": {
+      "Number can't receive WhatsApp messages (131026)": 2,
+      "Meta test group (not delivered) (130472)": 1
+     },
+     "sent": {
+      "s": 215,
+      "d": 103,
+      "r": 60,
+      "l": 4,
+      "f": 106
+     }
+    },
+    "warm": {
+     "reengage": 365,
+     "visit": 23,
+     "stopped": 510,
+     "total": 898,
+     "sent": {
+      "s": 1167,
+      "d": 758,
+      "r": 506,
+      "l": 35,
+      "f": 380
+     },
+     "neverSent": 65
+    },
+    "readers": {
+     "total": 12174,
+     "hot": 773,
+     "due": 7422,
+     "hotDue": 30,
+     "done": 4563
+    },
+    "gaps": [
+     4,
+     6,
+     8
+    ]
+   },
+   "by": "cos",
+   "at": "2026-12-10T08:38:35.641Z"
+  }
+ ]
+}
