@@ -1,0 +1,27 @@
+{
+ "hook_0_2s": 8,
+ "hook_note": "Strong, counter-intuitive hook that immediately grabs attention.",
+ "text_readable": 9,
+ "text_note": "Text is large, well-contrasted, and easy to read throughout.",
+ "pacing": 8,
+ "pacing_note": "Good flow, information is presented at a digestible speed.",
+ "visual_quality": 7,
+ "looks_generated": true,
+ "generated_note": "The presenter is clearly an AI avatar. There is some lip-sync drift, particularly around 0:09-0:14 and 0:21-0:27.",
+ "payoff_clear": 9,
+ "reason_to_follow": 8,
+ "follow_note": "Clear call to action with a specific tease for the next day's content.",
+ "facts_to_check": [
+  "7 banks raised home loan rates by 0.5% in the specified week.",
+  "RBI circular from 18 Aug 2023 regarding floating-rate EMI choices."
+ ],
+ "biggest_problem": "The graphic at 0:04 displays 'DEC 2026', which is a glaring typo. There is also noticeable lip-sync drift on the avatar.",
+ "fixes": [
+  "Correct the year in the graphic at 0:04 from 2026 to the current/correct year.",
+  "Fix the lip-sync drift on the avatar, specifically between 0:09-0:14 and 0:21-0:27."
+ ],
+ "verdict": "fix",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-11-property-news-2/reel.mp4",
+ "_ran_at": "2026-12-11T02:25Z"
+}
