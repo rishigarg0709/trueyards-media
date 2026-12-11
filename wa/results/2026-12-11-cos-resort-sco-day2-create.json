@@ -1,0 +1,110 @@
+{
+ "at": "2026-12-11 11:10",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-11T05:40:36.899Z#3eb29e",
+    "total": 170,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-11T05:40:36.938Z"
+  },
+  {
+   "ok": true,
+   "op": "audience.build",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "db": {
+     "rows": 408000,
+     "built": "2026-11-11"
+    },
+    "scanned": 408000,
+    "matched": 2337,
+    "optedOutLeftOut": 2608,
+    "byGroup": {
+     "Retail shops & stores": 1328,
+     "Other businesses": 413,
+     "Auto dealers & garages": 147,
+     "Real estate agents & builders": 134,
+     "Hotels, restaurants & banquets": 120,
+     "Professionals (CA, lawyers, consultants)": 62,
+     "Doctors, hospitals & clinics": 51,
+     "Schools, colleges & coaching": 34,
+     "Warehousing & logistics": 22,
+     "Gyms, salons & wellness": 11,
+     "Building materials": 6,
+     "Traders, wholesalers & suppliers": 4,
+     "Industrial property agents (channel partners)": 2,
+     "Other manufacturing": 2,
+     "Pharma & chemicals": 1
+    },
+    "byDistance": {
+     "5-10 km": 261,
+     "<5 km": 2040,
+     "10-20 km": 36
+    },
+    "topCategories": {
+     "Hardware store": 126,
+     "Electronics store": 77,
+     "Clothing store": 68,
+     "Petrol Pump": 53,
+     "Auto parts store": 47,
+     "Paint store": 45,
+     "General store": 44,
+     "Store": 42,
+     "Print shop": 42,
+     "Real estate consultant": 39,
+     "Electrical supply store": 39,
+     "Battery Store": 36,
+     "Cosmetics store": 33,
+     "Dairy store": 32,
+     "Medical supply store": 32,
+     "Electronics repair shop": 25,
+     "Bakery and Cake Shop": 24,
+     "Auto repair shop": 23,
+     "Real Estate Builders & Construction Company": 23,
+     "Grocery store": 23,
+     "Shoe store": 22,
+     "Transportation service": 21,
+     "Tile store": 21,
+     "Furniture store": 19,
+     "Tailor": 18,
+     "Telecommunications service provider": 18,
+     "Interior designer": 18,
+     "Building materials store": 18,
+     "Women's clothing store": 18,
+     "Real estate agency": 17
+    },
+    "selected": 400,
+    "imported": 400,
+    "tag": "Resort SCO cold 3"
+   },
+   "by": "cos",
+   "at": "2026-12-11T05:40:56.622Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-11T05:41:00.895Z#3613b5",
+    "total": 400,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-11T05:41:00.926Z"
+  }
+ ]
+}
