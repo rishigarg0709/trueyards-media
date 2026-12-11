@@ -1,0 +1,115 @@
+{
+ "at": "2026-12-11 16:44",
+ "by": "pf.gads",
+ "results": [
+  {
+   "ok": true,
+   "op": "ai.mock",
+   "changes": false,
+   "result": {
+    "count": 12,
+    "wrongProject": 0,
+    "results": [
+     {
+      "q": "Tell me about Forteasia Flower Valley Yamunanagar",
+      "expected": "fvy",
+      "project": "fvy",
+      "ok": true,
+      "reply": "Hello sir! Forteasia Flower Valley in Sector 25, Jagadhri is Yamunanagar's first fully delivered gated township, spread across 21.52 acres. 🌸 It offers plots (98 to 144 sq m), villas, and shops with ready parks, water fountains, and 24/7 security. Would you like to know more about the available sizes, sir? 😊",
+      "intent": "interested"
+     },
+     {
+      "q": "Yamunanagar wale project mein kya kya hai?",
+      "expected": "fvy",
+      "project": "fvy",
+      "ok": true,
+      "reply": "Forteasia Flower Valley, Yamunanagar mein 98 se 144 sq m ke plots, villas aur independent floors hain ji. Yahan par green parks, water fountains, 24/7 security aur gated community ki suvidha milti hai. Kya aapko iske baare mein aur kuch janna hai? 😊",
+      "intent": "interested"
+     },
+     {
+      "q": "Is there a resale plot in Flower Valley Yamunanagar?",
+      "expected": "fvy",
+      "project": "fvy",
+      "ok": true,
+      "reply": "Hello sir! Yes, Forteasia Flower Valley, Yamunanagar is a fully delivered project where families are already living. For resale plots here or new options nearby, our team can share the best available choices. May I connect you with them on a quick call? 🏡",
+      "intent": "interested"
+     },
+     {
+      "q": "Flower Valley Jind mein shop ka size?",
+      "expected": "jind",
+      "project": "jind",
+      "ok": true,
+      "reply": "Flower Valley, Sector 26, Jind mein hamare paas SCO, DSS aur ek milk/vegetable booth available hain ji. Inka plot area alag-alag sizes mein hai, jaise SCOs ~30-37 sq m aur DSS ~30-35 sq m tak hain. Kya aap apne business ke liye SCO dekh rahe hain ya DSS ji? 😊",
+      "intent": "interested"
+     },
+     {
+      "q": "Are there residential plots in Flower Valley Jind?",
+      "expected": "jind",
+      "project": "jind",
+      "ok": true,
+      "reply": "Yes sir! Forteasia Flower Valley in Sector 26, Jind has residential plots ranging from 81.20 to 144 sq m, along with villas and floors. \n\nThe township is already delivered with a grand entrance, landscaped boulevard, and parks right behind PGI Jind. Would you like to plan a free site visit to see them? 😊",
+      "intent": "interested"
+     },
+     {
+      "q": "Jind SCO ka price list bhejo",
+      "expected": "jind",
+      "project": "jind",
+      "ok": true,
+      "reply": "Namaste ji! SCO ki current price list aur availability humari team call par ya site par share kar degi. Kya aap yeh apke khud ke business ke liye dekh rahe hain ya investment ke liye? 🌿",
+      "intent": "interested"
+     },
+     {
+      "q": "Tell me about Forteasia The Grand",
+      "expected": "grand",
+      "project": "grand",
+      "ok": true,
+      "reply": "Hello sir! *Forteasia The Grand* is a delivered residential township in Sector 35, Bahadurgarh, spread across 14.15 acres with green parks and wide roads. 🏡✨ Would you like to know about the plots or villas available here?",
+      "intent": "interested"
+     },
+     {
+      "q": "I own a plot in The Grand, registry kab hogi?",
+      "expected": "grand",
+      "project": "grand",
+      "ok": true,
+      "reply": "Namaste sir! For registry and other post-sales queries regarding your plot at Forteasia The Grand, please connect with *Harbhajan ji* at 98213 96233 (call or WhatsApp). He will guide you best ji! 🙏",
+      "intent": "human"
+     },
+     {
+      "q": "Tell me about Forteasia Residency Bahadurgarh",
+      "expected": "res",
+      "project": "res",
+      "ok": true,
+      "reply": "Namaste ji! Forteasia Residency is our delivered residential plotted colony in Sectors 28 & 28A, Bahadurgarh. It spans 14.06 acres, featuring Garden Villas and plots with families already living there. \n\nWould you like to know about the location highlights?",
+      "intent": "interested"
+     },
+     {
+      "q": "Residency Bahadurgarh mein plot available hai?",
+      "expected": "res",
+      "project": "res",
+      "ok": true,
+      "reply": "Namaste ji! Forteasia Residency fully delivered project hai aur yahan families reh rahi hain. Plotted colony aur Garden Villas mein current availability aur price list ke liye team aapko call par details share kar degi ji. Kya main aapke liye callback arrange kar dun? 😊",
+      "intent": "interested"
+     },
+     {
+      "q": "Tell me about Forteasia Park View Rohtak",
+      "expected": "pv",
+      "project": "pv",
+      "ok": true,
+      "reply": "Forteasia Park View is a delivered residential plotted colony in Sector 27A, Rohtak, right on the NH-10 Delhi bypass! 😊 It offers independent plots (99 to 150 sq m) and 3BHK floors with stilt parking, plus a high street and lush parks. Would you like to know more about the location or amenities, sir?",
+      "intent": "interested"
+     },
+     {
+      "q": "What is Forteasia Mart Rohtak?",
+      "expected": "mart",
+      "project": "mart",
+      "ok": true,
+      "reply": "Hello sir! *Forteasia Mart* is Rohtak's only organised marketplace, located on Delhi Road in Sectors 26 and 28 inside Omaxe City. 😊 It offers commercial SCO units built for brands, restaurants, and banks. Would you like to know more about the unit sizes available here?",
+      "intent": "interested"
+     }
+    ]
+   },
+   "by": "pf.gads",
+   "at": "2026-12-11T11:15:09.653Z"
+  }
+ ]
+}
