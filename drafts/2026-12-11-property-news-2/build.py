@@ -176,8 +176,10 @@ def chapter(num, words_, t0, t1):
 # hook: big text on frame 0 on the top half (D73), key word on the yellow box
 def hook():
     im = ov(); dr = ImageDraw.Draw(im)
-    for txt, size, y, hi in (("Your EMI didn't go up.", 96, 205, []), ("That's the bad news.", 104, 320, ["bad"])):
-        f = font("InterDisplay-Black.otf", size); x = (W - dr.textlength(txt, font=f)) / 2; cx = x
+    for txt, size, y, hi in (("Your EMI didn't go up.", 96, 215, []), ("That's the bad news.", 104, 330, ["bad"])):
+        f = font("InterDisplay-Black.otf", size)
+        while dr.textlength(txt, font=f) > 940: size -= 2; f = font("InterDisplay-Black.otf", size)
+        x = (W - dr.textlength(txt, font=f)) / 2; cx = x
         for w_ in txt.split(" "):
             ww = dr.textlength(w_, font=f)
             if w_ in hi:

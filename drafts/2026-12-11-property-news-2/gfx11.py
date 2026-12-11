@@ -92,23 +92,23 @@ def paths(dur, W=1080, H=1120):
         im = bgf(M + "1-4k.jpg", t, dur, W, H, (0.5, 0.6), 1.1, 1.18, blur=14).convert("RGBA")
         im = shade(im, 170); d = ImageDraw.Draw(im)
         sf = ImageFont.truetype(PM, 26); hf = font("InterDisplay-ExtraBold.otf", 44); nf = font("InterDisplay-Black.otf", 62)
-        d.text((80, 150), "SAME 0.5% HIKE, TWO WAYS TO PAY", font=sf, fill=YEL + (255,))
+        d.text((80, 235), "SAME 0.5% HIKE, TWO WAYS TO PAY", font=sf, fill=YEL + (255,))
         cols = [("Keep the EMI", "+26 EMIs", "≈ ₹11.1 lakh more", 0.2), ("Raise the EMI", "+₹1,577 / month", "≈ ₹3.8 lakh more", 0.6)]
         for k, (h1, n1, n2, t0) in enumerate(cols):
             p = ease((t - t0) / 0.4)
             if p <= 0: continue
-            x = 70 + k * 480; y = 220 + int(40 * (1 - p)); al = int(255 * p)
+            x = 70 + k * 480; y = 285 + int(40 * (1 - p)); al = int(255 * p)
             box = Image.new("RGBA", im.size, (0, 0, 0, 0)); bd = ImageDraw.Draw(box)
-            bd.rounded_rectangle((x, y, x + 460, y + 330), 28, fill=(255, 255, 255, int(28 * p)), outline=(255, 255, 255, int(90 * p)), width=3)
+            bd.rounded_rectangle((x, y, x + 460, y + 310), 28, fill=(255, 255, 255, int(28 * p)), outline=(255, 255, 255, int(90 * p)), width=3)
             im = Image.alpha_composite(im, box); d = ImageDraw.Draw(im)
             d.text((x + 30, y + 30), h1, font=hf, fill=(255, 255, 255, al))
             d.text((x + 30, y + 110), n1, font=font("InterDisplay-Black.otf", 54 if k else 62), fill=(255, 255, 255, al))
-            d.text((x + 30, y + 210), n2, font=font("Inter-SemiBold.otf", 40), fill=(225, 230, 235, al))
+            d.text((x + 30, y + 200), n2, font=font("Inter-SemiBold.otf", 40), fill=(225, 230, 235, al))
         g = ease((t - HITS.get("seven", dur * 0.7) + 0.2) / 0.4)
         if g > 0:
             f = font("InterDisplay-Black.otf", 70); txt = "Gap: about ₹7 lakh"; x = (W - d.textlength(txt, font=f)) / 2
-            boxed(d, txt, x, 610 + int(30 * (1 - g)), f)
-        d.text((80, 745), "ILLUSTRATION FOR A NEW ₹50 LAKH, 20-YEAR LOAN", font=ImageFont.truetype(PM, 22), fill=(225, 230, 235, 230))
+            boxed(d, txt, x, 635 + int(30 * (1 - g)), f)
+        d.text((80, 755), "ILLUSTRATION FOR A NEW ₹50 LAKH, 20-YEAR LOAN", font=ImageFont.truetype(PM, 22), fill=(225, 230, 235, 230))
         return im.convert("RGB")
     write("paths", fr, round(dur * 30), W, H)
 
