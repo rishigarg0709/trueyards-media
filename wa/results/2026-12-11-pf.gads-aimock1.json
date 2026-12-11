@@ -1,0 +1,241 @@
+{
+ "at": "2026-12-11 15:18",
+ "by": "pf.gads",
+ "results": [
+  {
+   "ok": true,
+   "op": "ai.mock",
+   "changes": false,
+   "result": {
+    "count": 36,
+    "wrongProject": 0,
+    "results": [
+     {
+      "q": "Tell me about Forteasia Resort",
+      "expected": "resort",
+      "project": "resort",
+      "ok": true,
+      "reply": "Namaste ji! Forteasia Resort is a premium 13.72-acre gated plotted township in Sectors 21C & 22A, Rohtak. It offers residential plots and SCO shops at the gate, with 20+ amenities like a clubhouse, gym, sports courts, and parks. \n\nWould you like to book a free site visit to explore the plots? 🏡",
+      "intent": "interested"
+     },
+     {
+      "q": "Resort mein plot ka size kya hai?",
+      "project": "resort",
+      "error": "AI HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+     },
+     {
+      "q": "What amenities are there in Forteasia Resort?",
+      "project": "resort",
+      "error": "AI HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+     },
+     {
+      "q": "Is Forteasia Resort RERA approved?",
+      "expected": "resort",
+      "project": "resort",
+      "ok": true,
+      "reply": "Yes ji, Forteasia Resort is fully RERA approved. Its HRERA registration number is HRERA-PKL-ROH-750-2025, which you can easily verify on the official haryanarera.gov.in portal. Would you like to schedule a free site visit to see the township?",
+      "intent": "interested"
+     },
+     {
+      "q": "What is the price of SCO at Forteasia Resort?",
+      "expected": "resort",
+      "project": "resort",
+      "ok": true,
+      "reply": "Hello sir! Our sales team will gladly share the price and availability details with you on a quick call. Would you like me to have them connect with you?",
+      "intent": "callback"
+     },
+     {
+      "q": "Where exactly is Forteasia Resort in Rohtak?",
+      "expected": "resort",
+      "project": "resort",
+      "ok": true,
+      "reply": "Namaste ji! Forteasia Resort is located in Sectors 21C and 22A, Rohtak, right in the city's planned sector belt near Delhi Road (NH-9) 📍. It is just about 12 minutes from Rohtak Railway Station and 15 minutes from Tilyar Lake. Would you like to plan a free site visit to see the location?",
+      "intent": "interested"
+     },
+     {
+      "q": "Tell me about Forteasia Kingstreet",
+      "expected": "ks",
+      "project": "ks",
+      "ok": true,
+      "reply": "Hello sir! *Forteasia Kingstreet* in Sector 3B, Bahadurgarh is a beautiful residential plotted colony with villas, spread across nearly 6 acres. It features a 10,000+ sq ft clubhouse, lush green parks, and plot sizes ranging from 120 to 177 sq m.\n\nAre you looking for a plot for your own use or for investment? 😊",
+      "intent": "interested"
+     },
+     {
+      "q": "Kingstreet mein clubhouse hai kya?",
+      "expected": "ks",
+      "project": "ks",
+      "ok": true,
+      "reply": "Haan ji! Forteasia Kingstreet mein ek shandar 10,000+ sq ft ka two-storey clubhouse hai, jisme swimming pool, gym, squash, yoga centre aur coffee corner jaise amenities milti hain. 🏊‍♂️\n\nKya aap is project ke liye ek free site visit plan karna chahenge sir?",
+      "intent": "interested"
+     },
+     {
+      "q": "What plot sizes are in Kingstreet?",
+      "expected": "ks",
+      "project": "ks",
+      "ok": true,
+      "reply": "Hello sir! At Forteasia Kingstreet, plot sizes range from 120 to 177 sq m, with villas available on select plots as well. 😊\n\nAre you looking for a plot for your own home or for investment?",
+      "intent": "interested"
+     },
+     {
+      "q": "How far is Kingstreet from Delhi metro?",
+      "expected": "ks",
+      "project": "ks",
+      "ok": true,
+      "reply": "Hello sir! Brigadier Hoshiyar Singh metro station is about 4.6 km away from Forteasia Kingstreet. \n\nWould you like to know about our plot sizes or visit the site?",
+      "intent": "interested"
+     },
+     {
+      "q": "Kingstreet rate kya hai?",
+      "expected": "ks",
+      "project": "ks",
+      "ok": true,
+      "reply": "Namaste sir! Forteasia Kingstreet ke current price list aur availability ke liye hamari team aapko call par details share kar degi ji. Kya aap bata sakte hain ki aapko kis size ka plot ya villa chahiye? 😊",
+      "intent": "interested"
+     },
+     {
+      "q": "Is Kingstreet under DDJAY?",
+      "expected": "ks",
+      "project": "ks",
+      "ok": true,
+      "reply": "Yes, sir! Forteasia Kingstreet is an affordable residential plotted colony under the Deen Dayal Jan Awas Yojana 2016 in Sector 3B, Bahadurgarh. \n\nWould you like to know about the plot sizes available here?",
+      "intent": "interested"
+     },
+     {
+      "q": "What is Forteasia Times Square?",
+      "expected": "ts",
+      "project": "ts",
+      "ok": true,
+      "reply": "Hello sir! Forteasia Times Square is an AC commercial street in Sector 3B, Bahadurgarh, featuring SCO plots from 35 to 55 sq m with video displays and selfie points. 😊 Would you like to know more about its location?",
+      "intent": "none"
+     },
+     {
+      "q": "Is Times Square air conditioned?",
+      "expected": "ts",
+      "project": "ts",
+      "ok": true,
+      "reply": "Yes sir, Forteasia Times Square features an air-conditioned high-end shopping street! 🌟 Would you like to know more about the SCO plot sizes available here?",
+      "intent": "interested"
+     },
+     {
+      "q": "Can I get a shop in Times Square?",
+      "project": "ts",
+      "error": "AI HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+     },
+     {
+      "q": "Tell me about Forteasia Silicon Valley Rohtak",
+      "expected": "sv",
+      "project": "sv",
+      "ok": true,
+      "reply": "Namaste sir! 🙏 Forteasia Silicon Valley in Sector 22D, Rohtak is a delivered, ready township spread across 42.39 acres with families already living here. It features plots, duplex villas, and shops with lush parks and wide roads. 🌳\n\nWould you like to know about the available sizes here?",
+      "intent": "interested"
+     },
+     {
+      "q": "Silicon Valley mein resale plot milega?",
+      "project": "sv",
+      "error": "AI HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+     },
+     {
+      "q": "Is Silicon Valley delivered?",
+      "project": "sv",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "Tell me about Forteasia Flower Valley Yamunanagar",
+      "project": "fvy",
+      "error": "AI HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+     },
+     {
+      "q": "Yamunanagar wale project mein kya kya hai?",
+      "project": "fvy",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "Is there a resale plot in Flower Valley Yamunanagar?",
+      "project": "fvy",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "Flower Valley Jind mein shop ka size?",
+      "project": "jind",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "Are there residential plots in Flower Valley Jind?",
+      "project": "jind",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "Jind SCO ka price list bhejo",
+      "project": "jind",
+      "error": "AI HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+     },
+     {
+      "q": "Tell me about Forteasia The Grand",
+      "project": "grand",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "I own a plot in The Grand, registry kab hogi?",
+      "project": "grand",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "Tell me about Forteasia Residency Bahadurgarh",
+      "project": "res",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "Residency Bahadurgarh mein plot available hai?",
+      "project": "res",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "Tell me about Forteasia Park View Rohtak",
+      "project": "pv",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "What is Forteasia Mart Rohtak?",
+      "project": "mart",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "Tell me about FIT Kalanaur",
+      "expected": "fit",
+      "project": "fit",
+      "ok": true,
+      "reply": "Forteasia Industrial Township (FIT) is a 138+ acre integrated township at Kalanaur, Rohtak, bringing industrial, residential and commercial plots together. It has HRERA registration and DTCP industrial licences, so there's no CLU hassle.\n\nIndustrial plots range from 500 to 4,000 sq yd at ₹19,990 per sq yd, located on wide 18 m and 24 m roads. It features a dedicated electrical substation, worker housing, water supply, and planned common effluent treatment.\n\nHappy to help with any other questions or doubts.",
+      "intent": "interested"
+     },
+     {
+      "q": "Industrial plot sizes in FIT?",
+      "project": "fit",
+      "error": "AI HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+     },
+     {
+      "q": "FIT mein subsidy milegi?",
+      "project": "fit",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "I would like details of Forteasia Kingstreet, Sector 3B, Bahadurgarh.",
+      "project": "ks",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "Hi, I would like price list and availability for Forteasia Resort, Sectors 21C and 22A, Rohtak.",
+      "project": "resort",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     },
+     {
+      "q": "I would like details of Forteasia Flower Valley, Sector 25, Yamunanagar.",
+      "project": "fvy",
+      "error": "AI HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.c"
+     }
+    ]
+   },
+   "by": "pf.gads",
+   "at": "2026-12-11T09:48:55.775Z"
+  }
+ ]
+}
