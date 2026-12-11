@@ -1,5 +1,7 @@
 # 2026-12-12 evening (18:00 IST, teal cover): Why India Looks Like This #23
 
+> BATCH NOTE (planner, 11 Dec 22:40 IST): jobs/prep-2026-12-12.json (13 images) was pushed at 22:32 IST (commit 17ae50b); after about 8 minutes the cloud-media and fetch-images runs were still in progress, so the submit was NOT yet confirmed. Before building, check batches/pending/prep-2026-12-12.json, batches/done or library/media/_last_run.txt for prep-2026-12-12; if it is not there, generate this reel's images the normal way from the prompts in that job file (git show 17ae50b:jobs/prep-2026-12-12.json). Also check library/stock/ty1212-*; if missing, re-push the lines from fetch/2026-12-12.txt (git show 17ae50b:fetch/2026-12-12.txt) in a new fetch/*.txt file.
+
 Written by the nightly planner on 11 Dec 2026, about 23:00 IST.
 
 - Series and episode: **Why India Looks Like This #23** (log.md: #22 kitchen balcony, 11 Dec). Promised by the #22 follow card "Next: why railway colonies look the same in every city"; queue item ranked 5 Dec, marked [~].
