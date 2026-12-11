@@ -38,3 +38,5 @@ Every handled comment: date | platform | comment id | gist | action | reply
 - 2026-12-05 | Instagram | 18132565999883213 | @discovery_euro: promo spam ("Send Post on @HomeyaDecors") on Why India #18 chajja reel | hidden (hide op success) | no reply
 - 2026-12-06 09:21 UTC run: Instagram 0, Facebook 0, Threads 0 new; YouTube 1 new (the other two already answered).
 - 2026-12-06 | YouTube | UgzRsyYW-_6jjNTWnCJ4AaABAg | @tragas8181: link-only comment (another YouTube video URL) on oNDvLADcaAo | skipped as spam (no YouTube hide op) | no reply
+- 2026-12-11 09:14 UTC run: Instagram 0, Facebook 0, Threads 0 new; YouTube 1 new.
+- 2026-12-11 | YouTube | UgxJN3t6VTUhW7qeZmZ4AaABAg | @milkyyy2346: "we all got that one friend who lives in a gurugram tower" (joke) on Hidden Maps #10 Gurugram villages Short ZlcDSkV_HdI | replied (reply UgxJN3t6VTUhW7qeZmZ4AaABAg.AeGsOof8lfxAeGwXHocmSk) | "Haha, so true! And that tower may stand on an old village field. Thanks for watching!"
