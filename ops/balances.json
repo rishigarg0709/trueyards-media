@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-11 10:28",
+ "checked_at": "2026-12-11 10:44",
  "checks": [
   {
    "id": "gemini",
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 6092,
+   "left": 6080,
    "burn_per_day": 896,
    "runway_days": 6.8,
-   "detail": "About INR 6092 left, spending about INR 896 a day"
+   "detail": "About INR 6080 left, spending about INR 896 a day"
   },
   {
    "id": "whatsapp",
@@ -67,11 +67,11 @@
    "unit": "neurons per day",
    "link": "https://dash.cloudflare.com",
    "action": "Nothing to pay: it resets at 05:30 IST. Upgrade to Workers Paid only if the backup is needed every day",
-   "status": "ok",
+   "status": "out",
    "left": null,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "Free allowance available"
+   "detail": "Today's free allowance is used up; resets 05:30 IST"
   }
  ],
  "alerted": {}
