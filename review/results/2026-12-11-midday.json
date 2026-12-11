@@ -1,0 +1,29 @@
+{
+ "hook_0_2s": 7,
+ "hook_note": "Strong opening statement with clear visual contrast.",
+ "text_readable": 7,
+ "text_note": "Large, centered text with good contrast against backgrounds.",
+ "pacing": 6,
+ "pacing_note": "Steady flow of information, keeps the viewer engaged.",
+ "visual_quality": 6,
+ "looks_generated": false,
+ "generated_note": "Visuals appear to be real photos and standard graphics.",
+ "payoff_clear": 6,
+ "reason_to_follow": 7,
+ "follow_note": "Clear CTA with a strong tease for the next video.",
+ "facts_to_check": [
+  "Gurugram's towers stand on about 100 villages.",
+  "Developers could buy farmland straight from farmers from the 1960s.",
+  "About 50 villages still sit inside the city."
+ ],
+ "biggest_problem": "Reliance on static images makes it feel slightly like a slideshow.",
+ "fixes": [
+  "Add subtle zoom or pan effects to static images.",
+  "Use video clips instead of photos for street-level views.",
+  "Speed up the map schematic animation slightly."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-11-hidden-maps-10/reel.mp4",
+ "_ran_at": "2026-12-11T07:28Z"
+}
