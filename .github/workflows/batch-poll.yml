@@ -13,7 +13,19 @@ jobs:
   poll:
     runs-on: ubuntu-latest
     steps:
+      # ref: main, not the commit that triggered this run. A run that waited in the queue behind another batch-poll
+      # used to check out an older commit, save the same batch again and then fail to rebase onto the run that had
+      # already pushed it (all 12 failed runs checked, 30 Nov to 10 Dec). Sparse checkout: only the folders this job uses,
+      # instead of the 9-minute full checkout of the media repo.
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            batches
+            ops
+            library/media
       - name: Check pending batches
         run: |
           ls batches/pending/*.json >/dev/null 2>&1 || { echo "nothing pending"; exit 0; }
@@ -32,4 +44,5 @@ jobs:
           git config user.name "trueyards-bot"; git config user.email "bot@users.noreply.github.com"
           git add -A batches library/media ops
           git commit -m "batch-poll results" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep $((i*5)); done; exit 1
+          git clean -fq -- library/media   # partial 4K files left by a timed-out upscale would block the rebase
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*5)); done; exit 1

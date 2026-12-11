@@ -14,8 +14,16 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      # Only the folders balances.py reads, so the check does not wait on a full checkout of the media repo.
       - uses: actions/checkout@v4
-        with: { fetch-depth: 30 }
+        with:
+          fetch-depth: 30
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            config
+            ops
+            library/gen
       - name: Use the latest main
         run: git pull --rebase -q origin main || true
       - name: Check balances
