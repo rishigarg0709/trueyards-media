@@ -1,0 +1,18 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-11-morning-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Your EMI didn't go up. That's the bad news. Since last Friday, at least seven banks raised home loan rates by half a percent. SBI's new rates start on December fifteenth. When your rate rises, the bank can keep your EMI the same... and add months instead. On a new fifty lakh, twenty-year loan, that half percent means about twenty-six extra EMIs. Pay about sixteen hundred rupees more a month instead, and you pay roughly seven lakh less overall. Since 2023, RBI rules say the choice is yours: higher EMI, longer loan, or both. Send this to the friend paying a home loan right now. Follow TrueYards for more such content about real estate.",
+  "settings": {"stability": 0.45, "similarity_boost": 0.75, "use_speaker_boost": true}
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-11-morning-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Your EMI didn't go up. That's the bad news. Since last Friday, at least seven banks raised home loan rates by half a percent. SBI's new rates start on December fifteenth. When your rate rises, the bank can keep your EMI the same... and add months instead. On a new fifty lakh, twenty-year loan, that half percent means about twenty-six extra EMIs. Pay about sixteen hundred rupees more a month instead, and you pay roughly seven lakh less overall. Since 2023, RBI rules say the choice is yours: higher EMI, longer loan, or both. Send this to the friend paying a home loan right now. Follow TrueYards for more such content about real estate.",
+  "settings": {"stability": 0.45, "similarity_boost": 0.75, "use_speaker_boost": true}
+ }
+]
