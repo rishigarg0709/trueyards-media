@@ -1,0 +1,95 @@
+{
+ "at": "2026-12-12 12:01",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "audience.fromBroadcasts",
+   "changes": true,
+   "result": {
+    "broadcasts": 1,
+    "broadcastNames": [
+     "Resort SCO launch: Resort customers (v2 text)"
+    ],
+    "reached": 143,
+    "delivered": 122,
+    "tappedOrReplied": 43,
+    "skipped": {
+     "test": 1,
+     "optedOut": 0,
+     "alreadyLead": 0,
+     "gotJindVideo": 0,
+     "repliedElsewhere": 0,
+     "salesStatus": 0,
+     "dealerOrPartner": 0,
+     "otherTag": 0
+    },
+    "eligible": 78,
+    "tagged": 0,
+    "dry": true
+   },
+   "by": "cos",
+   "at": "2026-12-12T06:31:54.690Z"
+  },
+  {
+   "ok": true,
+   "op": "audience.fromBroadcasts",
+   "changes": true,
+   "result": {
+    "broadcasts": 1,
+    "broadcastNames": [
+     "Resort SCO cust 1: Forteasia customers"
+    ],
+    "reached": 169,
+    "delivered": 119,
+    "tappedOrReplied": 23,
+    "skipped": {
+     "test": 0,
+     "optedOut": 0,
+     "alreadyLead": 0,
+     "gotJindVideo": 0,
+     "repliedElsewhere": 2,
+     "salesStatus": 0,
+     "dealerOrPartner": 0,
+     "otherTag": 0
+    },
+    "eligible": 94,
+    "tagged": 0,
+    "dry": true
+   },
+   "by": "cos",
+   "at": "2026-12-12T06:31:59.777Z"
+  },
+  {
+   "ok": true,
+   "op": "audience.fromBroadcasts",
+   "changes": true,
+   "result": {
+    "broadcasts": 3,
+    "broadcastNames": [
+     "Resort SCO cold 3: Rohtak businesses",
+     "Resort SCO cold 2: Rohtak businesses",
+     "Resort SCO cold 1: Rohtak businesses"
+    ],
+    "reached": 1200,
+    "delivered": 547,
+    "tappedOrReplied": 14,
+    "skipped": {
+     "test": 0,
+     "optedOut": 0,
+     "alreadyLead": 2,
+     "gotJindVideo": 0,
+     "repliedElsewhere": 8,
+     "salesStatus": 0,
+     "dealerOrPartner": 7,
+     "otherTag": 0
+    },
+    "eligible": 516,
+    "tagged": 0,
+    "dry": true
+   },
+   "by": "cos",
+   "at": "2026-12-12T06:32:03.373Z"
+  }
+ ]
+}
