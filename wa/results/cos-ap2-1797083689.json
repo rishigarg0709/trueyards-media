@@ -1,0 +1,2066 @@
+{
+ "at": "2026-12-12 19:25",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "autopilot",
+   "changes": false,
+   "result": {
+    "cfg": {
+     "on": true,
+     "budgetInr": 1018,
+     "costPerDelivered": 1.02,
+     "maxLeadsPerDay": 25,
+     "minRelValue": 0.3,
+     "followShare": 0.25,
+     "firstOnly": true,
+     "coldRetry": true,
+     "retryMaxShare": 0.3,
+     "coldFollow": "learn",
+     "followLearn": {
+      "floor": 0.05,
+      "lowRatio": 0.3,
+      "max": 0.25,
+      "minDelivered": 300,
+      "minLeads": 15
+     },
+     "maxRetries": 3,
+     "retryGapDays": [
+      4,
+      6,
+      8
+     ],
+     "retryShare": 0.1,
+     "retryPrior": {
+      "ratio": 0.9,
+      "strength": 400,
+      "deliver": 0.4
+     },
+     "explore": 0.2,
+     "maxCellShare": 0.35,
+     "testCellSends": 120,
+     "maxTestCells": 20,
+     "provenTouches": 5,
+     "testTouches": 2,
+     "hotScore": 75,
+     "hotTouches": 4,
+     "slots": [
+      "08:15",
+      "10:00",
+      "11:45",
+      "13:30",
+      "15:15",
+      "17:00",
+      "20:30",
+      "21:15"
+     ],
+     "minSlotShare": 0.08,
+     "slotPrior": {
+      "08:15": [
+       4,
+       550
+      ],
+      "10:00": [
+       8,
+       380
+      ],
+      "11:45": [
+       8,
+       380
+      ],
+      "13:30": [
+       4,
+       550
+      ],
+      "15:15": [
+       4,
+       550
+      ],
+      "17:00": [
+       6,
+       440
+      ],
+      "18:45": [
+       5,
+       470
+      ],
+      "20:30": [
+       5,
+       470
+      ],
+      "21:15": [
+       5,
+       470
+      ]
+     },
+     "sequence": [
+      "fit_industry",
+      "fit_industry_carousel",
+      "fit_video_nudge",
+      "fit_subsidy_nudge"
+     ],
+     "firstTemplates": [
+      "fit_industry",
+      "fit_video_nudge",
+      "fit_subsidy_nudge"
+     ],
+     "learnFirst": true,
+     "followTemplates": [
+      "fit_video_nudge",
+      "fit_industry_carousel",
+      "fit_subsidy_nudge",
+      "fit_industry"
+     ],
+     "videoTemplates": [
+      "fit_video_nudge",
+      "fit_walkthrough_video"
+     ],
+     "points": {
+      "lead": 1,
+      "fu": 4,
+      "sv": 10,
+      "vdone": 25,
+      "stop": -3
+     },
+     "festivalDays": [],
+     "festivalShare": 0.5,
+     "pausedCells": [],
+     "planAt": "07:30",
+     "reportTo": [
+      "[number]"
+     ],
+     "warm": {
+      "on": true,
+      "reengage": {
+       "gapDays": 3,
+       "max": 8,
+       "rotation": [
+        "fit_industry",
+        "fit_industry_carousel",
+        "fit_video_nudge",
+        "fit_subsidy_nudge",
+        "fit_fact_card",
+        "fit_walkthrough_video",
+        "fit_fact_card",
+        "fit_fact_card"
+       ]
+      },
+      "visit": {
+       "gapDays": 4,
+       "max": 6,
+       "rotation": [
+        "fit_fact_card",
+        "fit_subsidy_nudge",
+        "fit_fact_card",
+        "fit_fact_card",
+        "fit_fact_card",
+        "fit_fact_card"
+       ]
+      },
+      "quietDays": 2,
+      "stopAfterUnread": 3
+     },
+     "reportTemplate": "fit_autopilot_daily",
+     "mmApi": false
+    },
+    "pool": {
+     "rows": 136452,
+     "at": "2026-12-04T10:02:48.070Z"
+    },
+    "report": {
+     "broadcasts": [
+      {
+       "id": "C#2026-12-08T09:45:00.000Z#ap155cc1",
+       "n": 30,
+       "slot": "15:15",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-08T02:45:00.000Z#ap77b980",
+       "n": 111,
+       "slot": "08:15",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-08T15:45:00.000Z#apb065fd",
+       "n": 142,
+       "slot": "21:15",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-08T15:00:00.000Z#ap95fdd1",
+       "n": 55,
+       "slot": "20:30",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-08T11:30:00.000Z#ap337fb9",
+       "n": 71,
+       "slot": "17:00",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-08T08:00:00.000Z#ap74824b",
+       "n": 60,
+       "slot": "13:30",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-08T11:30:00.000Z#ap07ac41",
+       "n": 32,
+       "slot": "17:00",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-08T04:30:00.000Z#ap4dd263",
+       "n": 143,
+       "slot": "10:00",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-08T04:30:00.000Z#ap7fba31",
+       "n": 52,
+       "slot": "10:00",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-08T15:45:00.000Z#ap23e72f",
+       "n": 46,
+       "slot": "21:15",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-08T02:45:00.000Z#ap281001",
+       "n": 48,
+       "slot": "08:15",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-08T09:45:00.000Z#ap539118",
+       "n": 30,
+       "slot": "15:15",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-08T09:45:00.000Z#ap637fac",
+       "n": 71,
+       "slot": "15:15",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-08T08:00:00.000Z#ape029aa",
+       "n": 36,
+       "slot": "13:30",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-08T15:45:00.000Z#ap8c554f",
+       "n": 66,
+       "slot": "21:15",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-08T02:45:00.000Z#ap31a211",
+       "n": 70,
+       "slot": "08:15",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-08T15:00:00.000Z#ap68c7a3",
+       "n": 115,
+       "slot": "20:30",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-08T06:15:00.000Z#ap8b066c",
+       "n": 78,
+       "slot": "11:45",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-08T06:15:00.000Z#apfc610b",
+       "n": 44,
+       "slot": "11:45",
+       "template": "fit_subsidy_nudge"
+      },
+      {
+       "id": "C#2026-12-08T04:30:00.000Z#ap101ab0",
+       "n": 78,
+       "slot": "10:00",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-08T15:00:00.000Z#ap7c13c5",
+       "n": 84,
+       "slot": "20:30",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-08T08:00:00.000Z#apa7eda4",
+       "n": 95,
+       "slot": "13:30",
+       "template": "fit_industry"
+      },
+      {
+       "id": "C#2026-12-08T06:15:00.000Z#apfe42dd",
+       "n": 52,
+       "slot": "11:45",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-08T11:30:00.000Z#ap919b04",
+       "n": 47,
+       "slot": "17:00",
+       "template": "fit_video_nudge"
+      },
+      {
+       "id": "C#2026-12-08T08:00:00.000Z#ap84484e",
+       "n": 31,
+       "slot": "13:30",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-08T02:45:00.000Z#ap68ba6f",
+       "n": 58,
+       "slot": "08:15",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-08T15:45:00.000Z#ap8bdc9d",
+       "n": 74,
+       "slot": "21:15",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-08T06:15:00.000Z#apd66e42",
+       "n": 37,
+       "slot": "11:45",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-08T15:00:00.000Z#apcc9c9e",
+       "n": 44,
+       "slot": "20:30",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-08T04:30:00.000Z#ap6b5002",
+       "n": 58,
+       "slot": "10:00",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-08T09:45:00.000Z#ap2626e4",
+       "n": 28,
+       "slot": "15:15",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "id": "C#2026-12-08T11:30:00.000Z#ap3bf8e0",
+       "n": 41,
+       "slot": "17:00",
+       "template": "fit_industry_carousel"
+      },
+      {
+       "card": "08-plots",
+       "id": "C#2026-12-08T02:45:00.000Z#aw3ff956",
+       "n": 1,
+       "slot": "08:15",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "08-plots",
+       "id": "C#2026-12-08T11:30:00.000Z#aw78d583",
+       "n": 2,
+       "slot": "17:00",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T04:30:00.000Z#aw5ac73f",
+       "n": 1,
+       "slot": "10:00",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T15:45:00.000Z#awef0aa0",
+       "n": 1,
+       "slot": "21:15",
+       "template": "fit_subsidy_nudge",
+       "warm": true
+      },
+      {
+       "card": "08-plots",
+       "id": "C#2026-12-08T08:00:00.000Z#aw8e5573",
+       "n": 2,
+       "slot": "13:30",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "02-highways",
+       "id": "C#2026-12-08T02:45:00.000Z#aw1dbca9",
+       "n": 2,
+       "slot": "08:15",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T15:00:00.000Z#aw784d4d",
+       "n": 3,
+       "slot": "20:30",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T06:15:00.000Z#awa1c439",
+       "n": 3,
+       "slot": "11:45",
+       "template": "fit_video_nudge",
+       "warm": true
+      },
+      {
+       "card": "08-plots",
+       "id": "C#2026-12-08T15:45:00.000Z#aw28d1fd",
+       "n": 2,
+       "slot": "21:15",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T09:45:00.000Z#aw15586e",
+       "n": 1,
+       "slot": "15:15",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T04:30:00.000Z#aw686a7b",
+       "n": 2,
+       "slot": "10:00",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T08:00:00.000Z#aw491752",
+       "n": 2,
+       "slot": "13:30",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T02:45:00.000Z#aw6e9bc0",
+       "n": 2,
+       "slot": "08:15",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "02-highways",
+       "id": "C#2026-12-08T04:30:00.000Z#awd3ed39",
+       "n": 1,
+       "slot": "10:00",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "02-highways",
+       "id": "C#2026-12-08T15:45:00.000Z#awbca7a8",
+       "n": 1,
+       "slot": "21:15",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T08:00:00.000Z#awb1f011",
+       "n": 1,
+       "slot": "13:30",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T02:45:00.000Z#aw9e674b",
+       "n": 2,
+       "slot": "08:15",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T15:00:00.000Z#awecdb4a",
+       "n": 2,
+       "slot": "20:30",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T06:15:00.000Z#awe9aa86",
+       "n": 1,
+       "slot": "11:45",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "02-highways",
+       "id": "C#2026-12-08T09:45:00.000Z#awfdd45c",
+       "n": 1,
+       "slot": "15:15",
+       "template": "fit_fact_card",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T04:30:00.000Z#aw0c0387",
+       "n": 2,
+       "slot": "10:00",
+       "template": "fit_video_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T11:30:00.000Z#aw522e38",
+       "n": 2,
+       "slot": "17:00",
+       "template": "fit_industry",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T15:45:00.000Z#awe8f579",
+       "n": 1,
+       "slot": "21:15",
+       "template": "fit_video_nudge",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T09:45:00.000Z#awd7cc36",
+       "n": 1,
+       "slot": "15:15",
+       "template": "fit_industry_carousel",
+       "warm": true
+      },
+      {
+       "card": "",
+       "id": "C#2026-12-08T15:45:00.000Z#awb4239e",
+       "n": 1,
+       "slot": "21:15",
+       "template": "fit_industry_carousel",
+       "warm": true
+      }
+     ],
+     "budgetDeliv": 960,
+     "cells": [
+      {
+       "c": "a.chem.hi",
+       "delivered": 304,
+       "freshLeft": 0,
+       "fu": 3,
+       "label": "Within 30 km, plastics/pharma/chem, score 75+",
+       "leads": 8,
+       "optouts": 0,
+       "proven": true,
+       "q": 5.7,
+       "rate": 2.32,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 3
+      },
+      {
+       "c": "a.oth.hi",
+       "delivered": 1095,
+       "freshLeft": 0,
+       "fu": 8,
+       "label": "Within 30 km, textile/furniture/other mfg, score 75+",
+       "leads": 28,
+       "optouts": 3,
+       "proven": true,
+       "q": 3.8,
+       "rate": 2.52,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 11
+       },
+       "visits": 7
+      },
+      {
+       "c": "a.eng.hi",
+       "delivered": 661,
+       "freshLeft": 0,
+       "fu": 7,
+       "label": "Within 30 km, engineering/auto, score 75+",
+       "leads": 20,
+       "optouts": 2,
+       "proven": true,
+       "q": 3.2,
+       "rate": 2.93,
+       "today": {
+        "first": 0,
+        "follow": 21,
+        "retry": 1
+       },
+       "visits": 4
+      },
+      {
+       "c": "W.eng.lo",
+       "delivered": 488,
+       "freshLeft": 54,
+       "fu": 2,
+       "label": "West cluster, engineering/auto, score <55",
+       "leads": 7,
+       "optouts": 0,
+       "proven": false,
+       "q": 5.8,
+       "rate": 1.45,
+       "today": {
+        "first": 54,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 2
+      },
+      {
+       "c": "a.chem.lo",
+       "delivered": 4,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, plastics/pharma/chem, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 5,
+       "rate": 1.63,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "a.oth.lo",
+       "delivered": 17,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, textile/furniture/other mfg, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.6,
+       "rate": 2.02,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "O.eng.mid",
+       "delivered": 521,
+       "freshLeft": 0,
+       "fu": 3,
+       "label": "Other 51 to 75 km, engineering/auto, score 55-74",
+       "leads": 9,
+       "optouts": 0,
+       "proven": false,
+       "q": 4.2,
+       "rate": 1.73,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 2
+      },
+      {
+       "c": "a.elec.hi",
+       "delivered": 186,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Within 30 km, electrical, score 75+",
+       "leads": 5,
+       "optouts": 0,
+       "proven": true,
+       "q": 3,
+       "rate": 2.35,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "a.eng.lo",
+       "delivered": 4,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, engineering/auto, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.9,
+       "rate": 2.42,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "D.trd.mid",
+       "delivered": 363,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Rest of Delhi, traders/warehousing, score 55-74",
+       "leads": 6,
+       "optouts": 0,
+       "proven": false,
+       "q": 4.3,
+       "rate": 1.54,
+       "today": {
+        "first": 0,
+        "follow": 2,
+        "retry": 2
+       },
+       "visits": 1
+      },
+      {
+       "c": "a.trd.hi",
+       "delivered": 490,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Within 30 km, traders/warehousing, score 75+",
+       "leads": 13,
+       "optouts": 0,
+       "proven": true,
+       "q": 2.6,
+       "rate": 2.5,
+       "today": {
+        "first": 0,
+        "follow": 235,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "a.trd.lo",
+       "delivered": 11,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, traders/warehousing, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.2,
+       "rate": 1.85,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "G.elec.mid",
+       "delivered": 58,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "Gurugram/Manesar, electrical, score 55-74",
+       "leads": 3,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.5,
+       "rate": 2.36,
+       "today": {
+        "first": 0,
+        "follow": 49,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "a.elec.lo",
+       "delivered": 8,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, electrical, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.2,
+       "rate": 1.84,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "W.elec.lo",
+       "delivered": 288,
+       "freshLeft": 0,
+       "fu": 3,
+       "label": "West cluster, electrical, score <55",
+       "leads": 6,
+       "optouts": 0,
+       "proven": false,
+       "q": 3,
+       "rate": 1.96,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 3
+       },
+       "visits": 0
+      },
+      {
+       "c": "a.oth.mid",
+       "delivered": 478,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Within 30 km, textile/furniture/other mfg, score 55-74",
+       "leads": 8,
+       "optouts": 0,
+       "proven": true,
+       "q": 3.2,
+       "rate": 1.81,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "a.trd.mid",
+       "delivered": 463,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "Within 30 km, traders/warehousing, score 55-74",
+       "leads": 6,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.9,
+       "rate": 1.47,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "O.oth.mid",
+       "delivered": 464,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "Other 51 to 75 km, textile/furniture/other mfg, score 55-74",
+       "leads": 7,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.6,
+       "rate": 1.44,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 20
+       },
+       "visits": 1
+      },
+      {
+       "c": "O.elec.mid",
+       "delivered": 87,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Other 51 to 75 km, electrical, score 55-74",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.1,
+       "rate": 1.67,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 7
+       },
+       "visits": 0
+      },
+      {
+       "c": "a.elec.mid",
+       "delivered": 230,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Within 30 km, electrical, score 55-74",
+       "leads": 3,
+       "optouts": 2,
+       "proven": false,
+       "q": 3.3,
+       "rate": 1.56,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "O.elec.lo",
+       "delivered": 637,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Other 51 to 75 km, electrical, score <55",
+       "leads": 7,
+       "optouts": 1,
+       "proven": false,
+       "q": 4.4,
+       "rate": 1.14,
+       "today": {
+        "first": 0,
+        "follow": 119,
+        "retry": 2
+       },
+       "visits": 2
+      },
+      {
+       "c": "a.chem.mid",
+       "delivered": 326,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "Within 30 km, plastics/pharma/chem, score 55-74",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 5.1,
+       "rate": 0.95,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "W.eng.mid",
+       "delivered": 317,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "West cluster, engineering/auto, score 55-74",
+       "leads": 5,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.1,
+       "rate": 1.55,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.chem.lo",
+       "delivered": 58,
+       "freshLeft": 10454,
+       "fu": 1,
+       "label": "75 to 100 km, plastics/pharma/chem, score <55",
+       "leads": 1,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.3,
+       "rate": 1.42,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "W.elec.mid",
+       "delivered": 99,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "West cluster, electrical, score 55-74",
+       "leads": 1,
+       "optouts": 2,
+       "proven": false,
+       "q": 3.2,
+       "rate": 1.44,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "WD.trd.lo",
+       "delivered": 133,
+       "freshLeft": 3,
+       "fu": 1,
+       "label": "West Delhi industrial, traders/warehousing, score <55",
+       "leads": 5,
+       "optouts": 1,
+       "proven": false,
+       "q": 1.5,
+       "rate": 3.06,
+       "today": {
+        "first": 3,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "O.eng.lo",
+       "delivered": 659,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Other 51 to 75 km, engineering/auto, score <55",
+       "leads": 12,
+       "optouts": 1,
+       "proven": false,
+       "q": 2.5,
+       "rate": 1.81,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 118
+       },
+       "visits": 1
+      },
+      {
+       "c": "O.chem.mid",
+       "delivered": 95,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Other 51 to 75 km, plastics/pharma/chem, score 55-74",
+       "leads": 3,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.7,
+       "rate": 2.58,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 30
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.trd.hi",
+       "delivered": 1,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, traders/warehousing, score 75+",
+       "leads": 1,
+       "optouts": 0,
+       "proven": true,
+       "q": 1.9,
+       "rate": 2.26,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.trd.mid",
+       "delivered": 356,
+       "freshLeft": 63,
+       "fu": 3,
+       "label": "31 to 50 km, traders/warehousing, score 55-74",
+       "leads": 7,
+       "optouts": 0,
+       "proven": true,
+       "q": 2.3,
+       "rate": 1.86,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.eng.lo",
+       "delivered": 82,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, engineering/auto, score <55",
+       "leads": 4,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.4,
+       "rate": 2.92,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 10
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.chem.mid",
+       "delivered": 1,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "75 to 100 km, plastics/pharma/chem, score 55-74",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.1,
+       "rate": 1.29,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "NWD.eng.mid",
+       "delivered": 135,
+       "freshLeft": 12,
+       "fu": 2,
+       "label": "North-West Delhi industrial, engineering/auto, score 55-74",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 3.3,
+       "rate": 1.21,
+       "today": {
+        "first": 12,
+        "follow": 0,
+        "retry": 66
+       },
+       "visits": 0
+      },
+      {
+       "c": "G.oth.mid",
+       "delivered": 183,
+       "freshLeft": 525,
+       "fu": 1,
+       "label": "Gurugram/Manesar, textile/furniture/other mfg, score 55-74",
+       "leads": 4,
+       "optouts": 1,
+       "proven": false,
+       "q": 2.1,
+       "rate": 1.87,
+       "today": {
+        "first": 19,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "W.chem.mid",
+       "delivered": 105,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "West cluster, plastics/pharma/chem, score 55-74",
+       "leads": 3,
+       "optouts": 1,
+       "proven": false,
+       "q": 1.8,
+       "rate": 2.14,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 47
+       },
+       "visits": 0
+      },
+      {
+       "c": "O.chem.lo",
+       "delivered": 494,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "Other 51 to 75 km, plastics/pharma/chem, score <55",
+       "leads": 11,
+       "optouts": 1,
+       "proven": true,
+       "q": 1.7,
+       "rate": 2.22,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.chem.mid",
+       "delivered": 136,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, plastics/pharma/chem, score 55-74",
+       "leads": 5,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.3,
+       "rate": 2.84,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 24
+       },
+       "visits": 0
+      },
+      {
+       "c": "WD.trd.mid",
+       "delivered": 19,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "West Delhi industrial, traders/warehousing, score 55-74",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.7,
+       "rate": 2.17,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "D.oth.mid",
+       "delivered": 951,
+       "freshLeft": 73,
+       "fu": 3,
+       "label": "Rest of Delhi, textile/furniture/other mfg, score 55-74",
+       "leads": 17,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.1,
+       "rate": 1.75,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 115
+       },
+       "visits": 1
+      },
+      {
+       "c": "a.eng.mid",
+       "delivered": 277,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Within 30 km, engineering/auto, score 55-74",
+       "leads": 4,
+       "optouts": 2,
+       "proven": true,
+       "q": 1.9,
+       "rate": 1.81,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 83
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.oth.lo",
+       "delivered": 187,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, textile/furniture/other mfg, score <55",
+       "leads": 4,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.8,
+       "rate": 1.86,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 35
+       },
+       "visits": 0
+      },
+      {
+       "c": "G.oth.lo",
+       "delivered": 103,
+       "freshLeft": 2842,
+       "fu": 1,
+       "label": "Gurugram/Manesar, textile/furniture/other mfg, score <55",
+       "leads": 1,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.6,
+       "rate": 1.28,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.oth.mid",
+       "delivered": 545,
+       "freshLeft": 0,
+       "fu": 2,
+       "label": "31 to 50 km, textile/furniture/other mfg, score 55-74",
+       "leads": 7,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.5,
+       "rate": 1.33,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "NWD.chem.mid",
+       "delivered": 124,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "North-West Delhi industrial, plastics/pharma/chem, score 55-74",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.5,
+       "rate": 1.29,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "WD.oth.lo",
+       "delivered": 30,
+       "freshLeft": 1127,
+       "fu": 0,
+       "label": "West Delhi industrial, textile/furniture/other mfg, score <55",
+       "leads": 1,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.7,
+       "rate": 1.87,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "W.chem.lo",
+       "delivered": 187,
+       "freshLeft": 362,
+       "fu": 1,
+       "label": "West cluster, plastics/pharma/chem, score <55",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.4,
+       "rate": 1.32,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "N.oth.mid",
+       "delivered": 365,
+       "freshLeft": 952,
+       "fu": 2,
+       "label": "North cluster, textile/furniture/other mfg, score 55-74",
+       "leads": 7,
+       "optouts": 1,
+       "proven": false,
+       "q": 1.7,
+       "rate": 1.81,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.elec.mid",
+       "delivered": 0,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "75 to 100 km, electrical, score 55-74",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.9,
+       "rate": 1.04,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.trd.mid",
+       "delivered": 1,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "75 to 100 km, traders/warehousing, score 55-74",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.9,
+       "rate": 1.04,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "W.oth.mid",
+       "delivered": 368,
+       "freshLeft": 188,
+       "fu": 1,
+       "label": "West cluster, textile/furniture/other mfg, score 55-74",
+       "leads": 5,
+       "optouts": 2,
+       "proven": false,
+       "q": 2.2,
+       "rate": 1.35,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 1
+      },
+      {
+       "c": "b.oth.hi",
+       "delivered": 10,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, textile/furniture/other mfg, score 75+",
+       "leads": 0,
+       "optouts": 0,
+       "proven": true,
+       "q": 2.1,
+       "rate": 1.41,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "D.trd.lo",
+       "delivered": 257,
+       "freshLeft": 3764,
+       "fu": 0,
+       "label": "Rest of Delhi, traders/warehousing, score <55",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 3,
+       "rate": 0.96,
+       "today": {
+        "first": 36,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "b.eng.hi",
+       "delivered": 8,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "31 to 50 km, engineering/auto, score 75+",
+       "leads": 0,
+       "optouts": 0,
+       "proven": true,
+       "q": 1.6,
+       "rate": 1.76,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.trd.lo",
+       "delivered": 14,
+       "freshLeft": 15138,
+       "fu": 0,
+       "label": "75 to 100 km, traders/warehousing, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.9,
+       "rate": 0.95,
+       "today": {
+        "first": 120,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.elec.lo",
+       "delivered": 15,
+       "freshLeft": 7666,
+       "fu": 0,
+       "label": "75 to 100 km, electrical, score <55",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.9,
+       "rate": 0.95,
+       "today": {
+        "first": 19,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "W.oth.lo",
+       "delivered": 168,
+       "freshLeft": 817,
+       "fu": 0,
+       "label": "West cluster, textile/furniture/other mfg, score <55",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.1,
+       "rate": 1.26,
+       "today": {
+        "first": 19,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "F.eng.mid",
+       "delivered": 9,
+       "freshLeft": 232,
+       "fu": 0,
+       "label": "75 to 100 km, engineering/auto, score 55-74",
+       "leads": 0,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.9,
+       "rate": 0.91,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "N.elec.mid",
+       "delivered": 100,
+       "freshLeft": 0,
+       "fu": 1,
+       "label": "North cluster, electrical, score 55-74",
+       "leads": 1,
+       "optouts": 0,
+       "proven": false,
+       "q": 2.3,
+       "rate": 1.13,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "O.trd.mid",
+       "delivered": 114,
+       "freshLeft": 0,
+       "fu": 0,
+       "label": "Other 51 to 75 km, traders/warehousing, score 55-74",
+       "leads": 2,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.6,
+       "rate": 1.62,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      },
+      {
+       "c": "N.elec.lo",
+       "delivered": 61,
+       "freshLeft": 819,
+       "fu": 0,
+       "label": "North cluster, electrical, score <55",
+       "leads": 1,
+       "optouts": 0,
+       "proven": false,
+       "q": 1.9,
+       "rate": 1.33,
+       "today": {
+        "first": 0,
+        "follow": 0,
+        "retry": 0
+       },
+       "visits": 0
+      }
+     ],
+     "changes": [
+      {
+       "c": "D.trd.mid",
+       "delivered": 363,
+       "fu": 2,
+       "label": "Rest of Delhi, traders/warehousing, score 55-74",
+       "leads": 6,
+       "now": 4,
+       "rate": 1.54,
+       "visits": 1,
+       "was": 242
+      },
+      {
+       "c": "N.oth.lo",
+       "delivered": 119,
+       "fu": 0,
+       "label": "North cluster, textile/furniture/other mfg, score <55",
+       "leads": 1,
+       "now": 238,
+       "rate": 1.23,
+       "visits": 0,
+       "was": 0
+      },
+      {
+       "c": "a.trd.hi",
+       "delivered": 490,
+       "fu": 2,
+       "label": "Within 30 km, traders/warehousing, score 75+",
+       "leads": 13,
+       "now": 235,
+       "rate": 2.5,
+       "visits": 1,
+       "was": 27
+      },
+      {
+       "c": "O.elec.lo",
+       "delivered": 637,
+       "fu": 2,
+       "label": "Other 51 to 75 km, electrical, score <55",
+       "leads": 7,
+       "now": 121,
+       "rate": 1.14,
+       "visits": 2,
+       "was": 0
+      },
+      {
+       "c": "F.chem.lo",
+       "delivered": 58,
+       "fu": 1,
+       "label": "75 to 100 km, plastics/pharma/chem, score <55",
+       "leads": 1,
+       "now": 0,
+       "rate": 1.42,
+       "visits": 0,
+       "was": 120
+      },
+      {
+       "c": "F.oth.lo",
+       "delivered": 63,
+       "fu": 0,
+       "label": "75 to 100 km, textile/furniture/other mfg, score <55",
+       "leads": 0,
+       "now": 0,
+       "rate": 0.56,
+       "visits": 0,
+       "was": 120
+      },
+      {
+       "c": "G.trd.lo",
+       "delivered": 62,
+       "fu": 1,
+       "label": "Gurugram/Manesar, traders/warehousing, score <55",
+       "leads": 0,
+       "now": 120,
+       "rate": 0.38,
+       "visits": 0,
+       "was": 0
+      },
+      {
+       "c": "O.eng.lo",
+       "delivered": 659,
+       "fu": 2,
+       "label": "Other 51 to 75 km, engineering/auto, score <55",
+       "leads": 12,
+       "now": 118,
+       "rate": 1.81,
+       "visits": 1,
+       "was": 0
+      }
+     ],
+     "counts": {
+      "first": 816,
+      "follow": 440,
+      "hot": 201,
+      "retry": 771
+     },
+     "date": "2026-12-08",
+     "dry": false,
+     "expectedCost": 1018,
+     "expectedDelivered": 960,
+     "expectedLeads": 15.6,
+     "festival": false,
+     "firstTemplates": {
+      "D": {
+       "fit_industry": 49,
+       "fit_subsidy_nudge": 25,
+       "fit_video_nudge": 19
+      },
+      "F": {
+       "fit_industry": 47,
+       "fit_subsidy_nudge": 77,
+       "fit_video_nudge": 34
+      },
+      "G": {
+       "fit_industry": 26,
+       "fit_subsidy_nudge": 43,
+       "fit_video_nudge": 127
+      },
+      "N": {
+       "fit_industry": 71,
+       "fit_subsidy_nudge": 75,
+       "fit_video_nudge": 12
+      },
+      "NWD": {
+       "fit_industry": 15,
+       "fit_subsidy_nudge": 69,
+       "fit_video_nudge": 4
+      },
+      "O": {
+       "fit_industry": 4,
+       "fit_subsidy_nudge": 4,
+       "fit_video_nudge": 1
+      },
+      "W": {
+       "fit_industry": 34,
+       "fit_subsidy_nudge": 28,
+       "fit_video_nudge": 11
+      },
+      "WD": {
+       "fit_industry": 26,
+       "fit_subsidy_nudge": 14,
+       "fit_video_nudge": 1
+      }
+     },
+     "followEvidence": {
+      "delivered": 4955,
+      "leads": 79,
+      "proven": true,
+      "ratio": 1.22
+     },
+     "followMode": "learn",
+     "followShare": 0.25,
+     "fuRatio": 1.19,
+     "noteSent": true,
+     "planner": {
+      "budget": 1018,
+      "clamped": false,
+      "from": "2026-12-07",
+      "ok": true,
+      "prev": 1018,
+      "warm": {
+       "cellsPerDay": 1,
+       "leadDays": 4,
+       "waveSize": 400
+      }
+     },
+     "recent": {
+      "all": {
+       "d": 8563,
+       "l": 115,
+       "s": 17345
+      },
+      "calibration": 0.92,
+      "days": 14,
+      "first": {
+       "d": 5940,
+       "l": 76,
+       "s": 11245
+      },
+      "firstDelivery": 0.53,
+      "follow": {
+       "d": 1167,
+       "l": 8,
+       "s": 2192
+      },
+      "followDelivery": 0.55,
+      "retry": {
+       "d": 1456,
+       "l": 31,
+       "s": 3908
+      }
+     },
+     "rescoreNote": "",
+     "rescoredAt": "2026-12-03T02:01:30.467Z",
+     "retryDelivery": 0.37,
+     "retryOn": true,
+     "retryRatio": 1.45,
+     "retryStats": {
+      "delivered": 2016,
+      "leads": 41,
+      "sent": 4898
+     },
+     "sheetSync": {
+      "bulk": false,
+      "changed": 4,
+      "leads": 729,
+      "queued": 0,
+      "rows": 947
+     },
+     "slotShares": {
+      "08:15": 15.3,
+      "10:00": 14.6,
+      "11:45": 11.6,
+      "13:30": 10.2,
+      "15:15": 8.7,
+      "17:00": 10.3,
+      "20:30": 14,
+      "21:15": 15.2
+     },
+     "slotStats": {
+      "08:15": {
+       "d": 2028,
+       "l": 38,
+       "s": 3882
+      },
+      "10:00": {
+       "d": 2255,
+       "l": 28,
+       "s": 4492
+      },
+      "11:45": {
+       "d": 2348,
+       "l": 27,
+       "s": 4690
+      },
+      "13:30": {
+       "d": 1724,
+       "l": 20,
+       "s": 3342
+      },
+      "15:15": {
+       "d": 1864,
+       "l": 28,
+       "s": 3590
+      },
+      "17:00": {
+       "d": 2033,
+       "l": 26,
+       "s": 3950
+      },
+      "18:45": {
+       "d": 259,
+       "l": 2,
+       "s": 591
+      },
+      "20:30": {
+       "d": 2017,
+       "l": 27,
+       "s": 3828
+      },
+      "21:15": {
+       "d": 2258,
+       "l": 37,
+       "s": 4302
+      }
+     },
+     "testCells": 24,
+     "tplStats": {
+      "fit_industry": {
+       "d": 6801,
+       "l": 101,
+       "s": 12649
+      },
+      "fit_industry_carousel": {
+       "d": 412,
+       "l": 5,
+       "s": 842
+      },
+      "fit_subsidy_nudge": {
+       "d": 1079,
+       "l": 15,
+       "s": 1984
+      },
+      "fit_video_nudge": {
+       "d": 3539,
+       "l": 33,
+       "s": 6542
+      }
+     },
+     "warm": {
+      "cost": 39,
+      "reengage": 35,
+      "retry": 7,
+      "total": 40,
+      "visit": 5
+     },
+     "waveHeld": 400,
+     "waveSends": 9,
+     "yesterday": {
+      "cost": 971,
+      "date": "2026-12-07",
+      "delivered": 952,
+      "expectedLeads": 16.8,
+      "fu": 1,
+      "leads": 8,
+      "optouts": 3,
+      "read": 551,
+      "sent": 1874
+     },
+     "zones": {
+      "D": {
+       "delivered": 2998,
+       "fresh": 12901,
+       "fu": 5,
+       "label": "Rest of Delhi",
+       "leads": 36,
+       "numbers": 18064,
+       "sends": 5759,
+       "visits": 2
+      },
+      "F": {
+       "delivered": 185,
+       "fresh": 69537,
+       "fu": 1,
+       "label": "75 to 100 km",
+       "leads": 1,
+       "numbers": 70071,
+       "sends": 374,
+       "visits": 0
+      },
+      "G": {
+       "delivered": 1047,
+       "fresh": 9735,
+       "fu": 4,
+       "label": "Gurugram/Manesar",
+       "leads": 9,
+       "numbers": 11733,
+       "sends": 1949,
+       "visits": 0
+      },
+      "N": {
+       "delivered": 1701,
+       "fresh": 5786,
+       "fu": 4,
+       "label": "North cluster",
+       "leads": 19,
+       "numbers": 9097,
+       "sends": 3300,
+       "visits": 0
+      },
+      "NWD": {
+       "delivered": 700,
+       "fresh": 4435,
+       "fu": 3,
+       "label": "North-West Delhi industrial",
+       "leads": 4,
+       "numbers": 5948,
+       "sends": 1498,
+       "visits": 0
+      },
+      "O": {
+       "delivered": 4240,
+       "fresh": 1320,
+       "fu": 11,
+       "label": "Other 51 to 75 km",
+       "leads": 67,
+       "numbers": 6852,
+       "sends": 7824,
+       "visits": 6
+      },
+      "W": {
+       "delivered": 2516,
+       "fresh": 1639,
+       "fu": 9,
+       "label": "West cluster",
+       "leads": 37,
+       "numbers": 5500,
+       "sends": 4929,
+       "visits": 4
+      },
+      "WD": {
+       "delivered": 621,
+       "fresh": 1652,
+       "fu": 2,
+       "label": "West Delhi industrial",
+       "leads": 10,
+       "numbers": 3226,
+       "sends": 1262,
+       "visits": 0
+      },
+      "a": {
+       "delivered": 4554,
+       "fresh": 0,
+       "fu": 28,
+       "label": "Within 30 km",
+       "leads": 97,
+       "numbers": 3379,
+       "sends": 8042,
+       "visits": 19
+      },
+      "b": {
+       "delivered": 1879,
+       "fresh": 63,
+       "fu": 5,
+       "label": "31 to 50 km",
+       "leads": 31,
+       "numbers": 2582,
+       "sends": 3537,
+       "visits": 1
+      }
+     }
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-12T13:55:01.437Z"
+  }
+ ]
+}
