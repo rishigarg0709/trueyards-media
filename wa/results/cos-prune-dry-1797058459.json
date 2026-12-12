@@ -1,0 +1,282 @@
+{
+ "at": "2026-12-12 12:24",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "autopilot.prune",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "dry": true,
+    "poolRows": 136452,
+    "withType": 128511,
+    "remove": 18867,
+    "keep": 117585,
+    "byCell": {
+     "a.eng.hi": 19,
+     "a.oth.hi": 45,
+     "a.trd.hi": 88,
+     "a.chem.hi": 28,
+     "a.elec.hi": 8,
+     "b.oth.hi": 1,
+     "a.oth.mid": 118,
+     "a.chem.mid": 113,
+     "a.eng.mid": 65,
+     "a.trd.mid": 116,
+     "a.elec.mid": 31,
+     "b.eng.mid": 23,
+     "b.oth.mid": 102,
+     "b.trd.mid": 133,
+     "G.eng.mid": 11,
+     "N.eng.mid": 6,
+     "W.eng.mid": 4,
+     "D.eng.mid": 10,
+     "N.oth.mid": 16,
+     "b.chem.mid": 23,
+     "W.oth.mid": 10,
+     "N.chem.mid": 3,
+     "D.oth.mid": 17,
+     "NWD.trd.mid": 4,
+     "O.eng.mid": 1,
+     "NWD.oth.mid": 6,
+     "G.oth.mid": 6,
+     "b.elec.mid": 5,
+     "O.trd.mid": 32,
+     "W.trd.mid": 8,
+     "N.trd.mid": 12,
+     "G.trd.mid": 6,
+     "WD.eng.mid": 1,
+     "O.oth.mid": 24,
+     "O.elec.mid": 1,
+     "N.elec.mid": 1,
+     "NWD.eng.mid": 5,
+     "D.trd.mid": 11,
+     "NWD.elec.mid": 1,
+     "O.chem.mid": 1,
+     "G.chem.mid": 1,
+     "W.chem.mid": 1,
+     "WD.elec.mid": 1,
+     "WD.oth.mid": 1,
+     "D.elec.mid": 1,
+     "NWD.chem.mid": 1,
+     "a.oth.lo": 4,
+     "b.trd.lo": 54,
+     "b.oth.lo": 79,
+     "b.eng.lo": 34,
+     "b.chem.lo": 20,
+     "b.elec.lo": 7,
+     "O.trd.lo": 444,
+     "W.trd.lo": 143,
+     "W.oth.lo": 198,
+     "O.eng.lo": 173,
+     "O.oth.lo": 332,
+     "G.oth.lo": 402,
+     "D.eng.lo": 438,
+     "D.oth.lo": 634,
+     "G.trd.lo": 348,
+     "O.elec.lo": 97,
+     "WD.oth.lo": 111,
+     "W.eng.lo": 121,
+     "NWD.eng.lo": 125,
+     "N.trd.lo": 136,
+     "W.elec.lo": 55,
+     "NWD.trd.lo": 196,
+     "N.eng.lo": 153,
+     "D.chem.lo": 488,
+     "D.trd.lo": 599,
+     "D.elec.lo": 286,
+     "N.oth.lo": 199,
+     "W.chem.lo": 115,
+     "N.elec.lo": 80,
+     "G.eng.lo": 370,
+     "O.chem.lo": 200,
+     "NWD.oth.lo": 181,
+     "N.chem.lo": 181,
+     "NWD.chem.lo": 118,
+     "NWD.elec.lo": 62,
+     "G.elec.lo": 209,
+     "G.chem.lo": 288,
+     "WD.eng.lo": 69,
+     "WD.trd.lo": 85,
+     "a.chem.lo": 2,
+     "a.eng.lo": 1,
+     "WD.chem.lo": 53,
+     "a.elec.lo": 1,
+     "WD.elec.lo": 10,
+     "F.eng.lo": 2436,
+     "F.eng.mid": 10,
+     "F.elec.lo": 1026,
+     "F.oth.lo": 2548,
+     "F.chem.lo": 2254,
+     "F.trd.lo": 1570,
+     "F.chem.mid": 1
+    },
+    "topTypes": [
+     [
+      "Pharmacy",
+      1292
+     ],
+     [
+      "Electrician",
+      1257
+     ],
+     [
+      "Digital printing service",
+      1220
+     ],
+     [
+      "Plywood supplier",
+      1099
+     ],
+     [
+      "Security system supplier",
+      732
+     ],
+     [
+      "Scrap metal dealer",
+      532
+     ],
+     [
+      "Dairy farm",
+      501
+     ],
+     [
+      "Painter",
+      473
+     ],
+     [
+      "HVAC contractor",
+      448
+     ],
+     [
+      "Electrical installation service",
+      377
+     ],
+     [
+      "Catering food and drink supplier",
+      344
+     ],
+     [
+      "Tent House Supplier",
+      327
+     ],
+     [
+      "Beauty product supplier",
+      316
+     ],
+     [
+      "Marble supplier",
+      313
+     ],
+     [
+      "Kabadiwala & Scrap Merchant",
+      312
+     ],
+     [
+      "Cement Supplier",
+      306
+     ],
+     [
+      "Engineering consultant",
+      269
+     ],
+     [
+      "Carpenter",
+      267
+     ],
+     [
+      "Building materials store",
+      242
+     ],
+     [
+      "Welder",
+      240
+     ],
+     [
+      "Mechanical engineer",
+      240
+     ],
+     [
+      "Poultry farm",
+      218
+     ],
+     [
+      "Hardware store",
+      212
+     ],
+     [
+      "Brick Manufacturer",
+      208
+     ],
+     [
+      "Contractor",
+      206
+     ],
+     [
+      "Air conditioning contractor",
+      173
+     ],
+     [
+      "Invitation printing service",
+      158
+     ],
+     [
+      "3D printing service",
+      156
+     ],
+     [
+      "Beauty Products Wholesaler",
+      151
+     ],
+     [
+      "Clothing store",
+      147
+     ],
+     [
+      "Painting",
+      140
+     ],
+     [
+      "Advertising agency",
+      136
+     ],
+     [
+      "Store",
+      132
+     ],
+     [
+      "Wholesale bakery",
+      120
+     ],
+     [
+      "Interior construction contractor",
+      116
+     ],
+     [
+      "Consultant",
+      114
+     ],
+     [
+      "Chauffeur service",
+      110
+     ],
+     [
+      "Farm",
+      106
+     ],
+     [
+      "Caterer",
+      105
+     ],
+     [
+      "Computer Hardware Company",
+      104
+     ]
+    ]
+   },
+   "by": "cos",
+   "at": "2026-12-12T06:54:37.249Z"
+  }
+ ]
+}
