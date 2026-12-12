@@ -1,0 +1,273 @@
+{
+ "at": "2026-12-12 11:50",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "audience.size",
+   "changes": false,
+   "result": {
+    "ok": true,
+    "db": {
+     "rows": 408000,
+     "built": "2026-11-11"
+    },
+    "scanned": 408000,
+    "matched": 1937,
+    "optedOutLeftOut": 3008,
+    "byGroup": {
+     "Retail shops & stores": 1156,
+     "Other businesses": 316,
+     "Auto dealers & garages": 120,
+     "Real estate agents & builders": 115,
+     "Hotels, restaurants & banquets": 79,
+     "Professionals (CA, lawyers, consultants)": 43,
+     "Doctors, hospitals & clinics": 37,
+     "Schools, colleges & coaching": 29,
+     "Warehousing & logistics": 22,
+     "Building materials": 6,
+     "Gyms, salons & wellness": 5,
+     "Traders, wholesalers & suppliers": 4,
+     "Industrial property agents (channel partners)": 2,
+     "Other manufacturing": 2,
+     "Pharma & chemicals": 1
+    },
+    "byDistance": {
+     "5-10 km": 247,
+     "<5 km": 1654,
+     "10-20 km": 36
+    },
+    "topCategories": {
+     "Hardware store": 123,
+     "Electronics store": 69,
+     "Clothing store": 57,
+     "Auto parts store": 46,
+     "Petrol Pump": 44,
+     "General store": 44,
+     "Paint store": 40,
+     "Store": 38,
+     "Electrical supply store": 35,
+     "Real estate consultant": 34,
+     "Print shop": 32,
+     "Dairy store": 32,
+     "Medical supply store": 32,
+     "Cosmetics store": 32,
+     "Battery Store": 30,
+     "Electronics repair shop": 25,
+     "Transportation service": 21,
+     "Bakery and Cake Shop": 21,
+     "Real Estate Builders & Construction Company": 20,
+     "Shoe store": 19,
+     "Grocery store": 19,
+     "Tailor": 18,
+     "Telecommunications service provider": 18,
+     "Building materials store": 18,
+     "Tile store": 17,
+     "Women's clothing store": 17,
+     "Furniture store": 17,
+     "Real estate agency": 16,
+     "Agricultural Seed Store": 16,
+     "Auto repair shop": 15
+    },
+    "selected": 50,
+    "imported": 0,
+    "tag": ""
+   },
+   "by": "cos",
+   "at": "2026-12-12T06:20:33.347Z"
+  },
+  {
+   "ok": true,
+   "op": "audience.size",
+   "changes": false,
+   "result": {
+    "ok": true,
+    "db": {
+     "rows": 408000,
+     "built": "2026-11-11"
+    },
+    "scanned": 408000,
+    "matched": 1825,
+    "optedOutLeftOut": 2805,
+    "byGroup": {
+     "Retail shops & stores": 1099,
+     "Other businesses": 264,
+     "Auto dealers & garages": 116,
+     "Real estate agents & builders": 103,
+     "Hotels, restaurants & banquets": 70,
+     "Professionals (CA, lawyers, consultants)": 42,
+     "Doctors, hospitals & clinics": 35,
+     "Schools, colleges & coaching": 26,
+     "Government & public": 22,
+     "Warehousing & logistics": 17,
+     "Religious & community": 11,
+     "Building materials": 6,
+     "Gyms, salons & wellness": 5,
+     "Traders, wholesalers & suppliers": 4,
+     "Industrial property agents (channel partners)": 2,
+     "Other manufacturing": 2,
+     "Pharma & chemicals": 1
+    },
+    "byDistance": {
+     "5-10 km": 140,
+     "<5 km": 1685
+    },
+    "topCategories": {
+     "Hardware store": 117,
+     "Electronics store": 64,
+     "Clothing store": 56,
+     "Auto parts store": 46,
+     "General store": 42,
+     "Paint store": 40,
+     "Store": 38,
+     "Electrical supply store": 35,
+     "Print shop": 32,
+     "Real estate consultant": 32,
+     "Medical supply store": 32,
+     "Cosmetics store": 32,
+     "Dairy store": 31,
+     "Battery Store": 27,
+     "Electronics repair shop": 25,
+     "Bakery and Cake Shop": 20,
+     "Grocery store": 19,
+     "Shoe store": 17,
+     "Tile store": 17,
+     "Tailor": 17,
+     "Real Estate Builders & Construction Company": 17,
+     "Women's clothing store": 17,
+     "Furniture store": 17,
+     "Transportation service": 16,
+     "Building materials store": 16,
+     "Petrol Pump": 15,
+     "Telecommunications service provider": 15,
+     "Real estate agency": 14,
+     "Jewelry store": 14,
+     "Auto repair shop": 13
+    },
+    "selected": 50,
+    "imported": 0,
+    "tag": ""
+   },
+   "by": "cos",
+   "at": "2026-12-12T06:20:36.699Z"
+  },
+  {
+   "ok": true,
+   "op": "audience.size",
+   "changes": false,
+   "result": {
+    "ok": true,
+    "db": {
+     "rows": 408000,
+     "built": "2026-11-11"
+    },
+    "scanned": 408000,
+    "matched": 102,
+    "optedOutLeftOut": 42,
+    "byGroup": {
+     "Real estate agents & builders": 93,
+     "Building materials": 3,
+     "Traders, wholesalers & suppliers": 3,
+     "Industrial property agents (channel partners)": 2,
+     "Pharma & chemicals": 1
+    },
+    "byDistance": {
+     "<5 km": 71,
+     "5-10 km": 27,
+     "10-20 km": 4
+    },
+    "topCategories": {
+     "Real estate consultant": 34,
+     "Real Estate Builders & Construction Company": 20,
+     "Real estate agency": 16,
+     "Real estate agent": 6,
+     "Real estate developer": 4,
+     "Building materials supplier": 3,
+     "Cement Supplier": 2,
+     "Industrial real estate agency": 2,
+     "Commercial real estate agency": 2,
+     "Building materials store": 2,
+     "Property management company": 2,
+     "Home builder": 1,
+     "Building materials market": 1,
+     "Bus company": 1,
+     "Software company": 1,
+     "Real estate school": 1,
+     "School bus service": 1,
+     "Wholesaler": 1,
+     "Iron & Steel Store": 1,
+     "Real estate rental agency": 1
+    },
+    "selected": 50,
+    "imported": 0,
+    "tag": ""
+   },
+   "by": "cos",
+   "at": "2026-12-12T06:20:40.006Z"
+  },
+  {
+   "ok": true,
+   "op": "audience.size",
+   "changes": false,
+   "result": {
+    "ok": true,
+    "db": {
+     "rows": 408000,
+     "built": "2026-11-11"
+    },
+    "scanned": 408000,
+    "matched": 324,
+    "optedOutLeftOut": 381,
+    "byGroup": {
+     "Retail shops & stores": 239,
+     "Hotels, restaurants & banquets": 68,
+     "Doctors, hospitals & clinics": 10,
+     "Gyms, salons & wellness": 3,
+     "Other businesses": 3,
+     "Auto dealers & garages": 1
+    },
+    "byDistance": {
+     "<5 km": 291,
+     "5-10 km": 33
+    },
+    "topCategories": {
+     "Electronics store": 67,
+     "General store": 43,
+     "Dairy store": 32,
+     "Electronics repair shop": 25,
+     "Bakery and Cake Shop": 20,
+     "Grocery store": 19,
+     "Internet cafe": 14,
+     "Sweet shop": 8,
+     "Cosmetics store": 8,
+     "Restaurant": 7,
+     "Optician": 7,
+     "Medical supply store": 6,
+     "Dental clinic": 5,
+     "Fast food restaurant": 4,
+     "Tailor": 4,
+     "Mobile phone repair shop": 4,
+     "Medical clinic": 3,
+     "Beauty Parlour": 3,
+     "Print shop": 3,
+     "Pharmacy": 2,
+     "Supermarket": 2,
+     "Electrical supply store": 2,
+     "Gourmet grocery store": 2,
+     "Furniture store": 2,
+     "Health and beauty shop": 2,
+     "Fertility clinic": 1,
+     "Doctor": 1,
+     "Gym": 1,
+     "Vegetarian restaurant": 1,
+     "Dessert shop": 1
+    },
+    "selected": 50,
+    "imported": 0,
+    "tag": ""
+   },
+   "by": "cos",
+   "at": "2026-12-12T06:20:43.430Z"
+  }
+ ]
+}
