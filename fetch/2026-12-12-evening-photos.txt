@@ -1,3 +1,0 @@
-ty1212-commons-adra-quarters https://commons.wikimedia.org/wiki/Special:FilePath/Adra_Railway_Quarters_(14677402329).jpg?width=2400
-ty1212-commons-jamalpur-1887 https://commons.wikimedia.org/wiki/Special:FilePath/Jamalpur_workshop_in_1887.jpg?width=2400
-ty1212-commons-lic https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata|size&titles=File:Adra_Railway_Quarters_(14677402329).jpg|File:Jamalpur_workshop_in_1887.jpg
