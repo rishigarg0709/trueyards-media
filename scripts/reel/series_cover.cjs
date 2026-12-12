@@ -1,6 +1,6 @@
 // Series reel cover (Directive D88, Rishi 30 Nov 2026: one cover template per series so the grid reads as three shows).
 // usage: node series_cover.cjs <spec.json> <out.jpg>
-// spec: {"series":"why"|"sign"|"maps"|"news"|"tested"|"built", "ep":14, "image":"/abs/path.jpg", "focus":"50% 40%",
+// spec: {"series":"why"|"sign"|"maps"|"news"|"tested"|"built"|"scam"|"battle"|"billion"|"math"|"infra"|"myth"|"disasters"|"different", "slot_colour":"morning"|"evening", "ep":14, "image":"/abs/path.jpg", "focus":"50% 40%",
 //        "title":"Why do metros run<br>on <mark>pillars</mark>?"}
 // Output: <out> at 2160x3840 (4K master, YouTube) and <out>-ig.jpg at 1440x2560 (Instagram, Facebook, Threads).
 // Everything that matters sits inside the 3:4 grid crop (y 240 to 1680 of 1920) so profile tiles line up.
@@ -13,11 +13,20 @@ const SERIES = {
   tested: { name: 'We Tested It',           color: '#FFD23F', ink: '#1A1400', slot: 'Every Saturday · 8:30 am', tint: 'rgba(9,6,14,' },
   built: { name: 'How They Built It',       color: '#FFD23F', ink: '#1A1400', slot: 'Wed and Sun · 8:30 am', tint: 'rgba(14,9,4,' },
   maps: { name: "India's Hidden Maps",      color: '#FF4B3E', ink: '#FFFFFF', slot: 'Every afternoon · 1:30 pm', tint: 'rgba(10,9,7,' },
+  // 8-series calendar from 14 Dec 2026 (Directive D127). Colour follows the slot: pass "slot_colour":"morning" (yellow) or "evening" (teal).
+  scam:      { name: 'Scam Alert',             color: '#FFD23F', ink: '#1A1400', slot: 'New episode every week', tint: 'rgba(12,6,6,' },
+  battle:    { name: 'Property Battle',        color: '#FFD23F', ink: '#1A1400', slot: 'New episode every week', tint: 'rgba(6,8,14,' },
+  billion:   { name: 'Billion Dollar Property', color: '#FFD23F', ink: '#1A1400', slot: 'New episode every week', tint: 'rgba(12,10,4,' },
+  math:      { name: 'Property Math',          color: '#FFD23F', ink: '#1A1400', slot: 'New episode every week', tint: 'rgba(5,10,12,' },
+  infra:     { name: 'Infrastructure Effect',  color: '#FFD23F', ink: '#1A1400', slot: 'New episode every week', tint: 'rgba(6,9,12,' },
+  myth:      { name: 'Property Mythbusters',   color: '#FFD23F', ink: '#1A1400', slot: 'New episode every week', tint: 'rgba(10,6,12,' },
+  disasters: { name: 'Real Estate Disasters',  color: '#FFD23F', ink: '#1A1400', slot: 'New episode every week', tint: 'rgba(12,7,5,' },
+  different: { name: 'Built Different',        color: '#FFD23F', ink: '#1A1400', slot: 'New episode every week', tint: 'rgba(6,10,9,' },
 };
 (async () => {
   const [specF, out] = process.argv.slice(2);
   const S = JSON.parse(fs.readFileSync(specF));
-  let C = SERIES[S.series]; if (!C) throw new Error('series must be why, sign, maps, news, tested or built');
+  let C = SERIES[S.series]; if (!C) throw new Error('series must be one of: ' + Object.keys(SERIES).join(', '));
   // One yellow, one red, one green cover every day (Rishi, 4 Dec 2026): the colour belongs to the SLOT, not the series.
   // A reel that goes out in another slot (for example a news reel that takes midday) passes "slot_colour" and wears that slot's colour.
   const SLOT = { morning: ['#FFD23F', '#1A1400'], midday: ['#FF4B3E', '#FFFFFF'], evening: ['#28C39D', '#06120E'] };

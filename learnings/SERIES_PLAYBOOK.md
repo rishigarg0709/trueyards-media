@@ -1,4 +1,62 @@
-# SERIES PLAYBOOK: three reels a day (Directive D88, Rishi, 30 Nov 2026)
+# SERIES PLAYBOOK: 8-series calendar, two reels a day (Directive D127, Rishi, 12 Dec 2026, from Mon 14 Dec)
+
+Every reel run and the nightly planner read this first. It overrides older slot, carousel and language rules where they conflict. The D127 section below replaces the D88 three-slot plan, the D95 morning rotation and the old series list from 14 Dec 2026. The rules for every reel, hooks, face reels, covers and AI disclosure further down still apply.
+
+## D127: the 8-series calendar (from Monday 14 Dec 2026)
+
+Why (Rishi, 12 Dec 19:08 to 19:15, after the Real Estate Media OS blueprint): the page is not growing (471 Instagram followers, about 0.57 follows per 1,000 reach, no reel above about 2,800 reach). Fewer, stronger reels; series people recognise; topics that are personal, debatable or about famous money, places and scams; all 12 blueprint themes (A to L) fed through a few named formats. Instagram drops from 3 reels a day to 2.
+
+| Slot | Publish | Face | Notes |
+|---|---|---|---|
+| morning | 08:30 IST | YES, Rishi's AI avatar (same build as before) | cover colour yellow #FFD23F ("slot_colour":"morning") |
+| evening | 18:00 IST | NO, faceless (Jessa, Tara or George) | cover colour teal #28C39D ("slot_colour":"evening") |
+| midday | 13:30 IST | faceless | **YouTube Shorts only** from 14 Dec: India's Hidden Maps continues there (it works on YouTube, 1,002 views in a day for #10, and dies on Instagram). Never posted to Instagram, Facebook, Threads, X or LinkedIn. |
+
+Weekly calendar by IST weekday:
+
+| Day | Morning 08:30 (face) | Evening 18:00 (faceless) |
+|---|---|---|
+| Mon | Scam Alert (H) | Billion Dollar Property (B, I) |
+| Tue | Property Battle (C, A) | Property Math (A, F, G) |
+| Wed | Infrastructure Effect (D) | Real Estate Disasters (J) |
+| Thu | Property Mythbusters (G, L) | Billion Dollar Property (B) |
+| Fri | Scam Alert (H) | Built Different (E, K) |
+| Sat | Property Battle (C) | Property Math (A, L) |
+| Sun | Best of the week, remade with a new hook | Real Estate Disasters (J) |
+
+Letters are the blueprint themes: A investment, B global luxury, C Indian markets, D infrastructure and future cities, E architecture and construction, F developer business, G economics, H legal and buyer protection, I news, J stories and unusual real estate, K technology, L homeownership and lifestyle. Every week covers all 12.
+
+Numbering: every new series starts at #1 and is numbered on frame 0, the cover, caption line 1 ("<Series> #N: <hook>") and the follow card. Cover keys for scripts/reel/series_cover.cjs: scam, battle, billion, math, infra, myth, disasters, different (always pass "slot_colour" with the slot). Two different cover colours every day (one yellow, one teal); this replaces the one-yellow-one-red-one-green rule of 4 Dec.
+
+### The 8 series
+
+**Scam Alert #N (H; Mon and Fri mornings, face).** One real scam or trap, how it worked, the warning sign, and a 3-point check. Topics: fake RERA numbers; double-sold plots; assured-return schemes; the power of attorney trap; super area tricks; unapproved colonies with fake approvals; fake allotment letters; token money scams. Hook pattern: "This one document cost a Noida family ₹40 lakh." Only real, sourced cases (court records, regulator orders or at least 2 reputable reports); otherwise a clearly labelled common case without invented numbers. Any reel naming a company or person goes to the human review gate first: write HOLD-REVIEW at the top of the plan and add a NeedsRishi row; it does not publish without his yes. Caption: "General information, not legal advice."
+
+**Property Battle #N (C, A; Tue and Sat mornings, face).** Two options head to head on 4 or 5 rounds (price, rent, growth, connectivity, risk), scoreboard on screen, clear verdict at the end. Topics: Gurgaon vs Noida; plot vs flat; rent vs buy at ₹1 lakh a month; Dwarka Expressway vs Golf Course Extension Road; Bengaluru vs Hyderabad; builder floor vs society flat; ready vs under construction; Mumbai vs Pune. Face opens and gives the verdict; the scoreboard graphics carry the middle. Every number dated and sourced; the verdict is about the stated criteria, never "buy here".
+
+**Infrastructure Effect #N (D; Wed mornings, face).** What a new airport, metro, expressway or corridor really changes, and what it cannot guarantee. Topics: Jewar airport; Dwarka Expressway; Delhi-Mumbai Expressway; RRTS; Navi Mumbai airport; a metro line before and after. Map-led. State what is planned vs built vs proven; no price forecasts presented as fact.
+
+**Property Mythbusters #N (G, L; Thu mornings, face).** One common belief tested against data or the rule book: corner plots always cost more; ground floor is a bad buy; property never falls in price; Vastu changes resale value; higher floor always better; rent is wasted money. Verdict: true, false or "it depends" with the reason.
+
+**Billion Dollar Property #N (B, I; Mon and Thu evenings, faceless).** One extraordinary property or record deal: what it is, who paid (only public, reported facts), why it is worth that, one surprising detail. Topics: Antilia; India's costliest flat deals this year; costliest streets in India and the world; island homes; record land auctions; branded residences. Monday may be the verified deal of the week (I). Visuals: licensed photos or Gemini images of buildings and places only, never photos of owners or any real person.
+
+**Property Math #N (A, F, G, L; Tue and Sat evenings, faceless).** One money question worked out on screen in about 40 s, answer first. Topics: ₹50 lakh plot vs FD over 10 years; what a ₹1 crore home loan really costs; rent vs EMI at ₹40,000 a month; how much a builder earns on one flat; what 8% appreciation means after stamp duty and interest; renovation payback. Every assumption (rate, tenure, tax) shown on screen; never a promised return; caption "Illustration with stated assumptions, not investment advice."
+
+**Real Estate Disasters #N (J; Wed and Sun evenings, faceless).** Failed and unusual projects: Lavasa; Supertech twin towers; ghost cities; abandoned malls; stalled mega-projects; artificial islands that sank. Facts only from court records, regulator orders and reputable reports; on collapses state only what is on record. These topics also feed the weekly YouTube documentary.
+
+**Built Different #N (E, K; Fri evenings, faceless).** Architecture, engineering and construction tech: how the Burj stands; what it costs to build a house in India; 3D-printed homes; why some buildings sway; robots on site; green buildings. Real photos and clear diagrams.
+
+**Sunday morning: Best of the week (face).** Take the reel of the last 7 days with the most follows per 1,000 reach (from learnings/data, tie-break sends per 1,000) and remake it with a new hook and a tighter edit; same series name and number with "Remix" on the label line of the caption. If no reel has 72 h data yet, run Property Mythbusters.
+
+### Names under D127
+Rule 6 below (no project or developer names) still holds for projects on sale now. Exception: Real Estate Disasters, Billion Dollar Property and Scam Alert may name a company, a completed or failed project or a public deal as a matter of public record (court, regulator, filings, reputable reports), never as a buy or avoid recommendation and never with current prices of a project on sale. Scam Alert reels that name anyone go through the HOLD-REVIEW gate above. Never a photo of a real person.
+
+### Judge and rebalance (analytics run)
+After 14 days (28 Instagram reels): rank the 8 series by follows per 1,000 reach, then sends per 1,000. The bottom 2 lose their slots to the top 2 (planner moves them; record the change here with the date). Kill rule: any series averaging under 1,000 reach over its first 4 reels changes its hook style or is replaced (spare series: Global Property Watch, Developer Files, Real Estate 101, Land of Opportunity). Targets: follows 2+ per 1,000 by day 14, 3 to 5 by day 30.
+
+---
+
+# Older plan (D88, D95, D99): retired from 14 Dec 2026, kept for reference
 
 Every reel run and the nightly planner read this first. It overrides older slot, carousel and language rules where they conflict. Source: the 30 Nov deep research (growth themes and follow conversion) plus our own 20 to 30 Nov data.
 
@@ -41,6 +99,8 @@ Why: Before You Sign reels reach 5 to 10 times fewer people than curiosity reels
 **India's Hidden Maps #N (midday, faceless).** Visual history and land stories WITH an anomaly or a mystery (a place with no puzzle flops: Ahmedabad pols 116, Dharavi 171). Topics: Chandigarh's missing Sector 13 (done, remix later); Bengaluru lakes that became bus stands and stadiums; why Connaught Place is a circle; why Lutyens' bungalows are protected; how Mumbai's mill lands became towers; why Gurugram floods; how Navi Mumbai was planned; why Kolkata still has trams; why every city has an MG Road. Maps, archival photos and before/after satellite views carry it.
 
 **Why India Looks Like This #N (evening, face, flagship).** Everyday-object mysteries with a property or urban rule as the answer (side walls 1,408 reach, wires 1,093, refuge floor 1,081, balcony grill 879). Cite the bylaw, code or plan on screen.
+
+# Still in force for every reel under D127
 
 ## Rules for every reel
 
