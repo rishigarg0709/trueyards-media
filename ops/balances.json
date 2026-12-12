@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12 15:39",
+ "checked_at": "2026-12-12 16:15",
  "checks": [
   {
    "id": "gemini",
@@ -21,21 +21,22 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 4859,
+   "left": 4843,
    "burn_per_day": 896,
    "runway_days": 5.4,
-   "detail": "About INR 4859 left, spending about INR 896 a day"
+   "detail": "About INR 4843 left, spending about INR 896 a day"
   },
   {
    "id": "whatsapp",
-   "name": "whatsapp",
+   "name": "WhatsApp wallet (autopilot, broadcasts, alerts)",
+   "unit": "INR",
+   "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
+   "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "check",
    "left": null,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "check failed: TimeoutError",
-   "action": "",
-   "link": ""
+   "detail": "Bot answered HTTP 500"
   },
   {
    "id": "elevenlabs",
