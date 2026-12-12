@@ -39,7 +39,10 @@ def smallcaps(d, txt, y, W, size=24, col=(235, 240, 245)):
 HERO = os.environ.get("HERO", M + "2026-12-12-evening-1-4k.jpg"); HFOC = tuple(float(v) for v in os.environ.get("HFOC", "0.5,0.5").split(","))
 def hooktop(dur=6.0, W=1080, H=1120):
     def fr(t):
-        if t < 1.5: return crop(HERO, W, H, HFOC[0], HFOC[1], 1.05 + 0.10 * t / 1.5)
+        if t < 1.5:
+            im = crop(HERO, W, H, HFOC[0], HFOC[1], 1.05 + 0.10 * t / 1.5)
+            if "adra" in HERO: smallcaps(ImageDraw.Draw(im), "Photo: Paul Hamilton, CC BY-SA 2.0", 905, W, 16)
+            return im
         u = (t - 1.5) / (dur - 1.5); return crop(M + "2026-12-12-evening-2-4k.jpg", W, H, 0.5, 0.55, 1.10 + 0.12 * u)
     write("hooktop", fr, dur)
 

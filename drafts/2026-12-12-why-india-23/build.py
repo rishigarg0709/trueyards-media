@@ -171,10 +171,13 @@ def chapter(num, words_, t0, t1):
 # hook: big text on frame 0 on the top half (D73), key word on the yellow box
 def hook():
     im = ov(); dr = ImageDraw.Draw(im)
-    for txt, size, y, hi in (("Same houses, 1,000 km apart.", 100, 225, []), ("On purpose.", 120, 345, ["On", "purpose."])):
+    for txt, size, y, hi in (("Same houses, 1,000 km apart.", 100, 225, []), ("On purpose.", 120, 345, ["ALL"])):
         f = font("InterDisplay-Black.otf", size)
         while dr.textlength(txt, font=f) > 940: size -= 2; f = font("InterDisplay-Black.otf", size)
         x = (W - dr.textlength(txt, font=f)) / 2; cx = x
+        if hi == ["ALL"]:
+            bb = dr.textbbox((x, y), txt, font=f); dr.rounded_rectangle((bb[0] - 22, bb[1] - 14, bb[2] + 22, bb[3] + 18), 22, fill=YEL + (255,))
+            dr.text((x, y), txt, font=f, fill=INK + (255,)); continue
         for w_ in txt.split(" "):
             ww = dr.textlength(w_, font=f)
             if w_ in hi:
