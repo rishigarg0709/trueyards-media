@@ -1,0 +1,5 @@
+{"by":"cos","ops":[
+{"op":"audience.fromBroadcasts","args":{"match":"Resort SCO launch: Resort customers (v2","leadTag":"FR SCO","dry":true}},
+{"op":"audience.fromBroadcasts","args":{"match":"Resort SCO cust 1:","leadTag":"FR SCO","dry":true}},
+{"op":"audience.fromBroadcasts","args":{"match":"Resort SCO cold","leadTag":"FR SCO","dry":true}}
+]}
