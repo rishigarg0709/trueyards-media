@@ -1,0 +1,30 @@
+{
+ "hook_0_2s": 9,
+ "hook_note": "Strong, curiosity-inducing hook comparing advertised price vs actual price.",
+ "text_readable": 9,
+ "text_note": "Text is large, well-contrasted, and easy to read.",
+ "pacing": 8,
+ "pacing_note": "Fast and efficient, keeps the viewer engaged with quick cuts to graphics.",
+ "visual_quality": 8,
+ "looks_generated": true,
+ "generated_note": "Presenter is an AI avatar, but lip-sync and movements are acceptable with no obvious glitches.",
+ "payoff_clear": 9,
+ "reason_to_follow": 7,
+ "follow_note": "Standard CTA, could be more specific to the value provided.",
+ "facts_to_check": [
+  "5% GST on under-construction flats",
+  "7% stamp duty in Haryana cities",
+  "40,000 INR registration fee for 70-80 lakh slab in Haryana",
+  "5% stamp duty for women buyers in Haryana",
+  "No GST on flats with a completion certificate"
+ ],
+ "biggest_problem": "The call to action is slightly generic.",
+ "fixes": [
+  "Make the CTA more specific, e.g., 'Follow to uncover more hidden real estate costs.'",
+  "Add a brief summary graphic showing the final calculation right before the CTA."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-12-we-tested-it-1/reel.mp4",
+ "_ran_at": "2026-12-12T02:15Z"
+}
