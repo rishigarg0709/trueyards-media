@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-12 11:58",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "switches",
+   "changes": false,
+   "result": {
+    "autoRetry": {
+     "on": true,
+     "plan": {
+      "days": [
+       1,
+       2,
+       4,
+       7,
+       10
+      ],
+      "hours": [
+       10,
+       15,
+       19,
+       11,
+       16
+      ],
+      "batch": 25
+     }
+    },
+    "jindVideo": {
+     "on": false,
+     "by": "Agent: cos",
+     "at": "2026-11-23T05:30:16.639Z",
+     "pk": "SET",
+     "template": "fv_jind_video_v2",
+     "sk": "JIND_VIDEO"
+    },
+    "pause": {
+     "until": ""
+    },
+    "nurture": {
+     "on": true
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-12T06:28:49.883Z"
+  }
+ ]
+}
