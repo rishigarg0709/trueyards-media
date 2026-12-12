@@ -1,7 +1,0 @@
-ty1213-jsr-avenue https://images.unsplash.com/photo-1673374033979-c249bc24be52?crop=entropy&cs=srgb&fm=jpg&q=85&w=2400
-ty1213-goa-lane https://images.unsplash.com/photo-1656155316674-d8fab9e65eab?crop=entropy&cs=srgb&fm=jpg&q=85&w=2400
-ty1213-goa-green https://images.unsplash.com/photo-1638797841332-1e5210f670d9?crop=entropy&cs=srgb&fm=jpg&q=85&w=2400
-ty1213-plane-towers https://images.unsplash.com/photo-1592394675778-4239b838fb2c?crop=entropy&cs=srgb&fm=jpg&q=85&w=2400
-ty1213-airliner-city https://images.unsplash.com/photo-1553612080-569aa0b50bd3?crop=entropy&cs=srgb&fm=jpg&q=85&w=2400
-ty1213-commons-jsr https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srsearch=Jubilee%20Park%20Jamshedpur&srlimit=20&format=json
-ty1213-commons-fontainhas https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srsearch=Fontainhas%20Panaji&srlimit=20&format=json
