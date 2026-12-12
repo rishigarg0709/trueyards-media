@@ -1,0 +1,2658 @@
+{
+ "at": "2026-12-12 19:14",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "autopilot.summary",
+   "changes": false,
+   "result": {
+    "days": {
+     "25 Nov": {
+      "new": {
+       "s": 986,
+       "d": 582,
+       "r": 374,
+       "l": 11,
+       "f": 396
+      },
+      "follow": {
+       "s": 54,
+       "d": 48,
+       "r": 40,
+       "l": 1,
+       "f": 5
+      },
+      "retry": {
+       "s": 559,
+       "d": 257,
+       "r": 146,
+       "l": 7,
+       "f": 300
+      },
+      "warm": {
+       "s": 29,
+       "d": 20,
+       "r": 14,
+       "l": 2,
+       "f": 8
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 6,
+        "d": 4,
+        "r": 3,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry": {
+        "s": 8,
+        "d": 6,
+        "r": 4,
+        "l": 1,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 13,
+        "d": 9,
+        "r": 7,
+        "l": 1,
+        "f": 3
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 554,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 130,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 25,
+        "retry": false
+       }
+      },
+      "date": "2026-11-25"
+     },
+     "30 Nov": {
+      "new": {
+       "s": 894,
+       "d": 510,
+       "r": 341,
+       "l": 10,
+       "f": 383
+      },
+      "follow": {
+       "s": 41,
+       "d": 33,
+       "r": 17,
+       "l": 0,
+       "f": 8
+      },
+      "retry": {
+       "s": 204,
+       "d": 92,
+       "r": 54,
+       "l": 2,
+       "f": 112
+      },
+      "warm": {
+       "s": 9,
+       "d": 7,
+       "r": 5,
+       "l": 1,
+       "f": 2
+      },
+      "wretry": {
+       "s": 14,
+       "d": 6,
+       "r": 5,
+       "l": 2,
+       "f": 8
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 5,
+        "d": 1,
+        "r": 1,
+        "l": 1,
+        "f": 4
+       },
+       "fit_industry": {
+        "s": 7,
+        "d": 5,
+        "r": 4,
+        "l": 1,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 5,
+        "d": 2,
+        "r": 2,
+        "l": 1,
+        "f": 3
+       },
+       "fit_video_nudge": {
+        "s": 4,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 2,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 358,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 145,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 10,
+        "retry": false
+       }
+      },
+      "date": "2026-11-30"
+     },
+     "07 Dec": {
+      "new": {
+       "s": 1042,
+       "d": 566,
+       "r": 389,
+       "l": 6,
+       "f": 474
+      },
+      "follow": {
+       "s": 445,
+       "d": 262,
+       "r": 183,
+       "l": 1,
+       "f": 177
+      },
+      "retry": {
+       "s": 387,
+       "d": 132,
+       "r": 76,
+       "l": 2,
+       "f": 252
+      },
+      "warm": {
+       "s": 39,
+       "d": 30,
+       "r": 14,
+       "l": 1,
+       "f": 9
+      },
+      "wretry": {
+       "s": 10,
+       "d": 2,
+       "r": 1,
+       "l": 0,
+       "f": 8
+      },
+      "warmTpl": {
+       "fit_subsidy_nudge": {
+        "s": 4,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 2
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 6,
+        "d": 5,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 13,
+        "d": 7,
+        "r": 2,
+        "l": 0,
+        "f": 6
+       },
+       "fit_industry": {
+        "s": 19,
+        "d": 14,
+        "r": 9,
+        "l": 1,
+        "f": 5
+       },
+       "fit_video_nudge": {
+        "s": 4,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       },
+       "fit_fact_card · 06-subsidy": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 784,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 122,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 14,
+        "retry": false
+       }
+      },
+      "date": "2026-12-07"
+     },
+     "11 Dec": {
+      "new": {
+       "s": 198,
+       "d": 116,
+       "r": 75,
+       "l": 0,
+       "f": 80
+      },
+      "follow": {
+       "s": 77,
+       "d": 60,
+       "r": 41,
+       "l": 0,
+       "f": 17
+      },
+      "retry": {
+       "s": 42,
+       "d": 12,
+       "r": 3,
+       "l": 0,
+       "f": 28
+      },
+      "warm": {
+       "s": 15,
+       "d": 11,
+       "r": 5,
+       "l": 1,
+       "f": 3
+      },
+      "wretry": {
+       "s": 3,
+       "d": 2,
+       "r": 2,
+       "l": 0,
+       "f": 1
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry": {
+        "s": 4,
+        "d": 4,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 4,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 5,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 3,
+        "d": 2,
+        "r": 1,
+        "l": 1,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 94,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 33,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 2,
+        "retry": false
+       }
+      },
+      "date": "2026-12-11"
+     },
+     "04 Dec": {
+      "new": {
+       "s": 590,
+       "d": 353,
+       "r": 235,
+       "l": 5,
+       "f": 233
+      },
+      "follow": {
+       "s": 29,
+       "d": 23,
+       "r": 16,
+       "l": 0,
+       "f": 6
+      },
+      "retry": {
+       "s": 281,
+       "d": 125,
+       "r": 65,
+       "l": 2,
+       "f": 154
+      },
+      "warm": {
+       "s": 22,
+       "d": 17,
+       "r": 16,
+       "l": 0,
+       "f": 4
+      },
+      "wretry": {
+       "s": 2,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 2
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 11,
+        "d": 7,
+        "r": 6,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 3,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry": {
+        "s": 5,
+        "d": 5,
+        "r": 5,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 5,
+        "d": 4,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 303,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 81,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 15,
+        "retry": false
+       }
+      },
+      "date": "2026-12-04"
+     },
+     "28 Nov": {
+      "new": {
+       "s": 1197,
+       "d": 645,
+       "r": 457,
+       "l": 8,
+       "f": 546
+      },
+      "follow": {
+       "s": 54,
+       "d": 36,
+       "r": 26,
+       "l": 1,
+       "f": 17
+      },
+      "retry": {
+       "s": 359,
+       "d": 134,
+       "r": 74,
+       "l": 2,
+       "f": 222
+      },
+      "warm": {
+       "s": 2,
+       "d": 1,
+       "r": 1,
+       "l": 0,
+       "f": 1
+      },
+      "wretry": {
+       "s": 11,
+       "d": 6,
+       "r": 0,
+       "l": 0,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_fact_card · 02-highways": {
+        "s": 5,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 3
+       },
+       "fit_industry_carousel": {
+        "s": 4,
+        "d": 4,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 633,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 136,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 22,
+        "retry": false
+       }
+      },
+      "date": "2026-11-28"
+     },
+     "15 Nov": {
+      "new": {
+       "s": 848,
+       "d": 83,
+       "r": 54,
+       "l": 1,
+       "f": 764
+      },
+      "follow": {
+       "s": 251,
+       "d": 19,
+       "r": 13,
+       "l": 1,
+       "f": 232
+      },
+      "retry": {
+       "s": 225,
+       "d": 13,
+       "r": 6,
+       "l": 0,
+       "f": 212
+      },
+      "warm": {
+       "s": 79,
+       "d": 5,
+       "r": 2,
+       "l": 0,
+       "f": 74
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 29,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 27
+       },
+       "fit_industry_carousel": {
+        "s": 45,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 43
+       },
+       "fit_video_nudge": {
+        "s": 5,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 4
+       }
+      },
+      "fails": {
+       "Sent too fast for Meta (rate limit), safe to retry (130429)": {
+        "n": 1130,
+        "retry": true
+       },
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 34,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 117,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 1,
+        "retry": false
+       }
+      },
+      "date": "2026-11-15"
+     },
+     "26 Nov": {
+      "new": {
+       "s": 1103,
+       "d": 597,
+       "r": 416,
+       "l": 6,
+       "f": 498
+      },
+      "follow": {
+       "s": 53,
+       "d": 40,
+       "r": 25,
+       "l": 1,
+       "f": 13
+      },
+      "retry": {
+       "s": 381,
+       "d": 155,
+       "r": 92,
+       "l": 3,
+       "f": 226
+      },
+      "warm": {
+       "s": 50,
+       "d": 36,
+       "r": 28,
+       "l": 2,
+       "f": 13
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_fact_card · 02-highways": {
+        "s": 6,
+        "d": 6,
+        "r": 6,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry": {
+        "s": 13,
+        "d": 8,
+        "r": 6,
+        "l": 1,
+        "f": 5
+       },
+       "fit_industry_carousel": {
+        "s": 18,
+        "d": 14,
+        "r": 10,
+        "l": 1,
+        "f": 3
+       },
+       "fit_subsidy_nudge": {
+        "s": 3,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 3,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 7,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 4
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 575,
+        "retry": true
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 24,
+        "retry": false
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 151,
+        "retry": false
+       }
+      },
+      "date": "2026-11-26"
+     },
+     "06 Dec": {
+      "new": {
+       "s": 387,
+       "d": 187,
+       "r": 137,
+       "l": 1,
+       "f": 200
+      },
+      "follow": {
+       "s": 217,
+       "d": 128,
+       "r": 81,
+       "l": 0,
+       "f": 86
+      },
+      "retry": {
+       "s": 349,
+       "d": 124,
+       "r": 58,
+       "l": 0,
+       "f": 222
+      },
+      "warm": {
+       "s": 51,
+       "d": 33,
+       "r": 20,
+       "l": 1,
+       "f": 17
+      },
+      "wretry": {
+       "s": 27,
+       "d": 8,
+       "r": 2,
+       "l": 0,
+       "f": 18
+      },
+      "warmTpl": {
+       "fit_subsidy_nudge": {
+        "s": 10,
+        "d": 3,
+        "r": 3,
+        "l": 0,
+        "f": 7
+       },
+       "fit_industry_carousel": {
+        "s": 38,
+        "d": 17,
+        "r": 7,
+        "l": 0,
+        "f": 19
+       },
+       "fit_video_nudge": {
+        "s": 3,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry": {
+        "s": 17,
+        "d": 12,
+        "r": 7,
+        "l": 1,
+        "f": 5
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 6,
+        "d": 4,
+        "r": 3,
+        "l": 0,
+        "f": 2
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 3,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 489,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 49,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 5,
+        "retry": false
+       }
+      },
+      "date": "2026-12-06"
+     },
+     "13 Nov": {
+      "new": {
+       "s": 1010,
+       "d": 592,
+       "r": 428,
+       "l": 10,
+       "f": 415
+      },
+      "follow": {
+       "s": 273,
+       "d": 206,
+       "r": 159,
+       "l": 2,
+       "f": 66
+      },
+      "retry": {
+       "s": 245,
+       "d": 95,
+       "r": 53,
+       "l": 0,
+       "f": 148
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {},
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 436,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 177,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 16,
+        "retry": false
+       }
+      },
+      "date": "2026-11-13"
+     },
+     "22 Nov": {
+      "new": {
+       "s": 1292,
+       "d": 834,
+       "r": 583,
+       "l": 8,
+       "f": 450
+      },
+      "follow": {
+       "s": 54,
+       "d": 44,
+       "r": 35,
+       "l": 0,
+       "f": 9
+      },
+      "retry": {
+       "s": 179,
+       "d": 96,
+       "r": 62,
+       "l": 5,
+       "f": 82
+      },
+      "warm": {
+       "s": 27,
+       "d": 24,
+       "r": 21,
+       "l": 4,
+       "f": 3
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 10,
+        "d": 10,
+        "r": 10,
+        "l": 2,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry_carousel": {
+        "s": 7,
+        "d": 6,
+        "r": 4,
+        "l": 1,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 6,
+        "d": 4,
+        "r": 3,
+        "l": 1,
+        "f": 2
+       },
+       "fit_video_nudge": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 391,
+        "retry": true
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 16,
+        "retry": false
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 137,
+        "retry": false
+       }
+      },
+      "date": "2026-11-22"
+     },
+     "27 Nov": {
+      "new": {
+       "s": 964,
+       "d": 499,
+       "r": 337,
+       "l": 7,
+       "f": 458
+      },
+      "follow": {
+       "s": 53,
+       "d": 45,
+       "r": 33,
+       "l": 0,
+       "f": 8
+      },
+      "retry": {
+       "s": 555,
+       "d": 170,
+       "r": 106,
+       "l": 3,
+       "f": 380
+      },
+      "warm": {
+       "s": 34,
+       "d": 25,
+       "r": 17,
+       "l": 1,
+       "f": 9
+      },
+      "wretry": {
+       "s": 17,
+       "d": 5,
+       "r": 3,
+       "l": 0,
+       "f": 12
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 21,
+        "d": 10,
+        "r": 7,
+        "l": 0,
+        "f": 11
+       },
+       "fit_industry": {
+        "s": 18,
+        "d": 12,
+        "r": 7,
+        "l": 0,
+        "f": 6
+       },
+       "fit_video_nudge": {
+        "s": 6,
+        "d": 5,
+        "r": 3,
+        "l": 1,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 4,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 706,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 141,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 20,
+        "retry": false
+       }
+      },
+      "date": "2026-11-27"
+     },
+     "24 Nov": {
+      "new": {
+       "s": 1177,
+       "d": 516,
+       "r": 365,
+       "l": 10,
+       "f": 654
+      },
+      "follow": {
+       "s": 52,
+       "d": 41,
+       "r": 28,
+       "l": 0,
+       "f": 11
+      },
+      "retry": {
+       "s": 267,
+       "d": 88,
+       "r": 71,
+       "l": 3,
+       "f": 175
+      },
+      "warm": {
+       "s": 52,
+       "d": 36,
+       "r": 28,
+       "l": 3,
+       "f": 12
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 32,
+        "d": 23,
+        "r": 18,
+        "l": 1,
+        "f": 6
+       },
+       "fit_industry_carousel": {
+        "s": 10,
+        "d": 7,
+        "r": 6,
+        "l": 1,
+        "f": 3
+       },
+       "fit_industry": {
+        "s": 8,
+        "d": 6,
+        "r": 4,
+        "l": 1,
+        "f": 2
+       },
+       "fit_subsidy_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 728,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 113,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 9,
+        "retry": false
+       },
+       "131000 Something went wrong": {
+        "n": 2,
+        "retry": true
+       }
+      },
+      "date": "2026-11-24"
+     },
+     "20 Nov": {
+      "new": {
+       "s": 763,
+       "d": 448,
+       "r": 322,
+       "l": 5,
+       "f": 313
+      },
+      "follow": {
+       "s": 259,
+       "d": 195,
+       "r": 144,
+       "l": 4,
+       "f": 59
+      },
+      "retry": {
+       "s": 445,
+       "d": 176,
+       "r": 102,
+       "l": 3,
+       "f": 264
+      },
+      "warm": {
+       "s": 2,
+       "d": 2,
+       "r": 1,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 54,
+       "d": 36,
+       "r": 27,
+       "l": 0,
+       "f": 14
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 21,
+        "d": 11,
+        "r": 9,
+        "l": 0,
+        "f": 7
+       },
+       "fit_industry_carousel": {
+        "s": 32,
+        "d": 24,
+        "r": 18,
+        "l": 0,
+        "f": 7
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 520,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 115,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 15,
+        "retry": false
+       }
+      },
+      "date": "2026-11-20"
+     },
+     "02 Dec": {
+      "new": {
+       "s": 727,
+       "d": 448,
+       "r": 277,
+       "l": 7,
+       "f": 274
+      },
+      "follow": {
+       "s": 39,
+       "d": 32,
+       "r": 27,
+       "l": 0,
+       "f": 6
+      },
+      "retry": {
+       "s": 184,
+       "d": 86,
+       "r": 33,
+       "l": 0,
+       "f": 94
+      },
+      "warm": {
+       "s": 39,
+       "d": 32,
+       "r": 18,
+       "l": 2,
+       "f": 6
+      },
+      "wretry": {
+       "s": 8,
+       "d": 5,
+       "r": 4,
+       "l": 1,
+       "f": 3
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 10,
+        "d": 7,
+        "r": 4,
+        "l": 0,
+        "f": 3
+       },
+       "fit_industry": {
+        "s": 22,
+        "d": 19,
+        "r": 11,
+        "l": 1,
+        "f": 2
+       },
+       "fit_video_nudge": {
+        "s": 2,
+        "d": 1,
+        "r": 1,
+        "l": 1,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 5,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 5,
+        "d": 5,
+        "r": 2,
+        "l": 1,
+        "f": 0
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 278,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 91,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 14,
+        "retry": false
+       }
+      },
+      "date": "2026-12-02"
+     },
+     "03 Dec": {
+      "new": {
+       "s": 240,
+       "d": 97,
+       "r": 65,
+       "l": 0,
+       "f": 143
+      },
+      "follow": {
+       "s": 29,
+       "d": 17,
+       "r": 12,
+       "l": 0,
+       "f": 11
+      },
+      "retry": {
+       "s": 345,
+       "d": 68,
+       "r": 41,
+       "l": 2,
+       "f": 277
+      },
+      "warm": {
+       "s": 32,
+       "d": 26,
+       "r": 9,
+       "l": 0,
+       "f": 5
+      },
+      "wretry": {
+       "s": 1,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 1
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 7,
+        "d": 5,
+        "r": 1,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 9,
+        "d": 7,
+        "r": 4,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry": {
+        "s": 9,
+        "d": 7,
+        "r": 3,
+        "l": 0,
+        "f": 2
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       },
+       "fit_subsidy_nudge": {
+        "s": 5,
+        "d": 5,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 402,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 29,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 6,
+        "retry": false
+       }
+      },
+      "date": "2026-12-03"
+     },
+     "14 Nov": {
+      "new": {
+       "s": 975,
+       "d": 586,
+       "r": 402,
+       "l": 11,
+       "f": 384
+      },
+      "follow": {
+       "s": 273,
+       "d": 224,
+       "r": 159,
+       "l": 4,
+       "f": 44
+      },
+      "retry": {
+       "s": 299,
+       "d": 117,
+       "r": 83,
+       "l": 3,
+       "f": 180
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {},
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 391,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 194,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 23,
+        "retry": false
+       }
+      },
+      "date": "2026-11-14"
+     },
+     "16 Nov": {
+      "new": {
+       "s": 158,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 158
+      },
+      "follow": {
+       "s": 72,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 72
+      },
+      "retry": {
+       "s": 41,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 41
+      },
+      "warm": {
+       "s": 8,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 8
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 4,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 4
+       },
+       "fit_industry": {
+        "s": 2,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       },
+       "fit_industry_carousel": {
+        "s": 2,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       }
+      },
+      "fails": {
+       "Sent too fast for Meta (rate limit), safe to retry (130429)": {
+        "n": 254,
+        "retry": true
+       },
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 2,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 23,
+        "retry": false
+       }
+      },
+      "date": "2026-11-16"
+     },
+     "23 Nov": {
+      "new": {
+       "s": 1192,
+       "d": 623,
+       "r": 442,
+       "l": 7,
+       "f": 559
+      },
+      "follow": {
+       "s": 53,
+       "d": 47,
+       "r": 44,
+       "l": 2,
+       "f": 6
+      },
+      "retry": {
+       "s": 285,
+       "d": 137,
+       "r": 99,
+       "l": 1,
+       "f": 146
+      },
+      "warm": {
+       "s": 23,
+       "d": 14,
+       "r": 11,
+       "l": 1,
+       "f": 9
+      },
+      "wretry": {
+       "s": 10,
+       "d": 4,
+       "r": 4,
+       "l": 0,
+       "f": 6
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 7,
+        "d": 6,
+        "r": 5,
+        "l": 1,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 8,
+        "d": 4,
+        "r": 3,
+        "l": 0,
+        "f": 4
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 10,
+        "d": 5,
+        "r": 4,
+        "l": 0,
+        "f": 5
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 7,
+        "d": 3,
+        "r": 3,
+        "l": 0,
+        "f": 4
+       },
+       "fit_video_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 530,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 173,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 23,
+        "retry": false
+       }
+      },
+      "date": "2026-11-23"
+     },
+     "12 Nov": {
+      "new": {
+       "s": 988,
+       "d": 627,
+       "r": 460,
+       "l": 12,
+       "f": 355
+      },
+      "follow": {
+       "s": 273,
+       "d": 218,
+       "r": 175,
+       "l": 6,
+       "f": 54
+      },
+      "retry": {
+       "s": 279,
+       "d": 55,
+       "r": 46,
+       "l": 2,
+       "f": 223
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {},
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 452,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 159,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 21,
+        "retry": false
+       }
+      },
+      "date": "2026-11-12"
+     },
+     "05 Dec": {
+      "new": {
+       "s": 490,
+       "d": 218,
+       "r": 154,
+       "l": 0,
+       "f": 271
+      },
+      "follow": {
+       "s": 199,
+       "d": 124,
+       "r": 94,
+       "l": 2,
+       "f": 74
+      },
+      "retry": {
+       "s": 99,
+       "d": 33,
+       "r": 20,
+       "l": 0,
+       "f": 65
+      },
+      "warm": {
+       "s": 126,
+       "d": 95,
+       "r": 62,
+       "l": 3,
+       "f": 30
+      },
+      "wretry": {
+       "s": 5,
+       "d": 4,
+       "r": 2,
+       "l": 0,
+       "f": 1
+      },
+      "warmTpl": {
+       "fit_subsidy_nudge": {
+        "s": 29,
+        "d": 17,
+        "r": 7,
+        "l": 0,
+        "f": 12
+       },
+       "fit_industry_carousel": {
+        "s": 36,
+        "d": 24,
+        "r": 17,
+        "l": 2,
+        "f": 12
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 24,
+        "d": 23,
+        "r": 19,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 18,
+        "d": 14,
+        "r": 8,
+        "l": 1,
+        "f": 3
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry": {
+        "s": 15,
+        "d": 13,
+        "r": 7,
+        "l": 0,
+        "f": 2
+       },
+       "fit_video_nudge": {
+        "s": 4,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_fact_card · 06-subsidy": {
+        "s": 3,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 378,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 60,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 3,
+        "retry": false
+       }
+      },
+      "date": "2026-12-05"
+     },
+     "18 Nov": {
+      "new": {
+       "s": 773,
+       "d": 441,
+       "r": 304,
+       "l": 4,
+       "f": 328
+      },
+      "follow": {
+       "s": 405,
+       "d": 337,
+       "r": 279,
+       "l": 4,
+       "f": 64
+      },
+      "retry": {
+       "s": 248,
+       "d": 118,
+       "r": 70,
+       "l": 2,
+       "f": 128
+      },
+      "warm": {
+       "s": 36,
+       "d": 24,
+       "r": 20,
+       "l": 0,
+       "f": 12
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 6,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 4
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 18,
+        "d": 12,
+        "r": 10,
+        "l": 0,
+        "f": 6
+       },
+       "fit_subsidy_nudge": {
+        "s": 2,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_industry": {
+        "s": 5,
+        "d": 4,
+        "r": 2,
+        "l": 0,
+        "f": 1
+       },
+       "fit_video_nudge": {
+        "s": 5,
+        "d": 4,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 416,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 104,
+        "retry": false
+       },
+       "Person stopped marketing messages (131050)": {
+        "n": 1,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 11,
+        "retry": false
+       }
+      },
+      "date": "2026-11-18"
+     },
+     "10 Dec": {
+      "new": {
+       "s": 601,
+       "d": 333,
+       "r": 206,
+       "l": 4,
+       "f": 263
+      },
+      "follow": {
+       "s": 217,
+       "d": 165,
+       "r": 105,
+       "l": 1,
+       "f": 50
+      },
+      "retry": {
+       "s": 204,
+       "d": 89,
+       "r": 40,
+       "l": 3,
+       "f": 114
+      },
+      "warm": {
+       "s": 25,
+       "d": 16,
+       "r": 11,
+       "l": 2,
+       "f": 8
+      },
+      "wretry": {
+       "s": 13,
+       "d": 8,
+       "r": 3,
+       "l": 0,
+       "f": 4
+      },
+      "warmTpl": {
+       "fit_industry": {
+        "s": 8,
+        "d": 8,
+        "r": 6,
+        "l": 1,
+        "f": 0
+       },
+       "fit_industry_carousel": {
+        "s": 10,
+        "d": 8,
+        "r": 4,
+        "l": 1,
+        "f": 2
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 5,
+        "d": 2,
+        "r": 2,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_video_nudge": {
+        "s": 8,
+        "d": 3,
+        "r": 1,
+        "l": 0,
+        "f": 4
+       },
+       "fit_subsidy_nudge": {
+        "s": 6,
+        "d": 2,
+        "r": 0,
+        "l": 0,
+        "f": 3
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 359,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 72,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 8,
+        "retry": false
+       }
+      },
+      "date": "2026-12-10"
+     },
+     "01 Dec": {
+      "new": {
+       "s": 692,
+       "d": 376,
+       "r": 242,
+       "l": 4,
+       "f": 312
+      },
+      "follow": {
+       "s": 34,
+       "d": 28,
+       "r": 16,
+       "l": 0,
+       "f": 6
+      },
+      "retry": {
+       "s": 314,
+       "d": 136,
+       "r": 71,
+       "l": 3,
+       "f": 177
+      },
+      "warm": {
+       "s": 135,
+       "d": 109,
+       "r": 79,
+       "l": 4,
+       "f": 19
+      },
+      "wretry": {
+       "s": 12,
+       "d": 7,
+       "r": 2,
+       "l": 0,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 40,
+        "d": 31,
+        "r": 18,
+        "l": 0,
+        "f": 9
+       },
+       "fit_industry": {
+        "s": 42,
+        "d": 36,
+        "r": 27,
+        "l": 4,
+        "f": 5
+       },
+       "fit_subsidy_nudge": {
+        "s": 29,
+        "d": 18,
+        "r": 13,
+        "l": 0,
+        "f": 6
+       },
+       "fit_video_nudge": {
+        "s": 2,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 30,
+        "d": 26,
+        "r": 20,
+        "l": 0,
+        "f": 4
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 3,
+        "d": 3,
+        "r": 2,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 396,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 106,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 17,
+        "retry": false
+       }
+      },
+      "date": "2026-12-01"
+     },
+     "21 Nov": {
+      "new": {
+       "s": 1213,
+       "d": 719,
+       "r": 504,
+       "l": 9,
+       "f": 487
+      },
+      "follow": {
+       "s": 54,
+       "d": 41,
+       "r": 31,
+       "l": 0,
+       "f": 12
+      },
+      "retry": {
+       "s": 337,
+       "d": 194,
+       "r": 149,
+       "l": 1,
+       "f": 141
+      },
+      "warm": {
+       "s": 10,
+       "d": 9,
+       "r": 8,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 6,
+       "d": 4,
+       "r": 3,
+       "l": 0,
+       "f": 2
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 5,
+        "d": 4,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry": {
+        "s": 9,
+        "d": 7,
+        "r": 6,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 2,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 474,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 150,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 18,
+        "retry": false
+       }
+      },
+      "date": "2026-11-21"
+     },
+     "29 Nov": {
+      "new": {
+       "s": 756,
+       "d": 350,
+       "r": 248,
+       "l": 2,
+       "f": 406
+      },
+      "follow": {
+       "s": 41,
+       "d": 34,
+       "r": 24,
+       "l": 1,
+       "f": 7
+      },
+      "retry": {
+       "s": 476,
+       "d": 144,
+       "r": 96,
+       "l": 3,
+       "f": 329
+      },
+      "warm": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 12,
+       "d": 7,
+       "r": 4,
+       "l": 1,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 6,
+        "d": 5,
+        "r": 3,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry_carousel": {
+        "s": 3,
+        "d": 2,
+        "r": 1,
+        "l": 1,
+        "f": 1
+       },
+       "fit_industry": {
+        "s": 2,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 2
+       },
+       "fit_subsidy_nudge": {
+        "s": 1,
+        "d": 0,
+        "r": 0,
+        "l": 0,
+        "f": 1
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 631,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 105,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 11,
+        "retry": false
+       }
+      },
+      "date": "2026-11-29"
+     },
+     "19 Nov": {
+      "new": {
+       "s": 1560,
+       "d": 939,
+       "r": 661,
+       "l": 11,
+       "f": 613
+      },
+      "follow": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "retry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warm": {
+       "s": 2,
+       "d": 1,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "wretry": {
+       "s": 0,
+       "d": 0,
+       "r": 0,
+       "l": 0,
+       "f": 0
+      },
+      "warmTpl": {
+       "fit_fact_card · 08-plots": {
+        "s": 2,
+        "d": 1,
+        "r": 0,
+        "l": 0,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 461,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 127,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 22,
+        "retry": false
+       },
+       "131000 Something went wrong": {
+        "n": 2,
+        "retry": true
+       },
+       "2 Something went wrong.": {
+        "n": 1,
+        "retry": false
+       }
+      },
+      "date": "2026-11-19"
+     },
+     "09 Dec": {
+      "new": {
+       "s": 749,
+       "d": 370,
+       "r": 239,
+       "l": 6,
+       "f": 374
+      },
+      "follow": {
+       "s": 389,
+       "d": 292,
+       "r": 195,
+       "l": 4,
+       "f": 91
+      },
+      "retry": {
+       "s": 713,
+       "d": 182,
+       "r": 101,
+       "l": 2,
+       "f": 525
+      },
+      "warm": {
+       "s": 100,
+       "d": 79,
+       "r": 51,
+       "l": 6,
+       "f": 21
+      },
+      "wretry": {
+       "s": 12,
+       "d": 4,
+       "r": 2,
+       "l": 0,
+       "f": 8
+      },
+      "warmTpl": {
+       "fit_video_nudge": {
+        "s": 9,
+        "d": 6,
+        "r": 4,
+        "l": 1,
+        "f": 3
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 10,
+        "d": 5,
+        "r": 3,
+        "l": 1,
+        "f": 5
+       },
+       "fit_fact_card · 01-rera": {
+        "s": 17,
+        "d": 15,
+        "r": 10,
+        "l": 0,
+        "f": 2
+       },
+       "fit_fact_card · 06-subsidy": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 0,
+        "f": 0
+       },
+       "fit_subsidy_nudge": {
+        "s": 16,
+        "d": 10,
+        "r": 6,
+        "l": 1,
+        "f": 6
+       },
+       "fit_industry_carousel": {
+        "s": 13,
+        "d": 10,
+        "r": 5,
+        "l": 0,
+        "f": 3
+       },
+       "fit_industry": {
+        "s": 20,
+        "d": 17,
+        "r": 11,
+        "l": 3,
+        "f": 3
+       },
+       "fit_fact_card · 07-oem-belt": {
+        "s": 3,
+        "d": 3,
+        "r": 3,
+        "l": 0,
+        "f": 0
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 23,
+        "d": 16,
+        "r": 10,
+        "l": 0,
+        "f": 7
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 906,
+        "retry": true
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 96,
+        "retry": false
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 17,
+        "retry": false
+       }
+      },
+      "date": "2026-12-09"
+     },
+     "08 Dec": {
+      "new": {
+       "s": 816,
+       "d": 389,
+       "r": 246,
+       "l": 6,
+       "f": 422
+      },
+      "follow": {
+       "s": 440,
+       "d": 330,
+       "r": 233,
+       "l": 6,
+       "f": 105
+      },
+      "retry": {
+       "s": 771,
+       "d": 295,
+       "r": 160,
+       "l": 6,
+       "f": 467
+      },
+      "warm": {
+       "s": 33,
+       "d": 22,
+       "r": 19,
+       "l": 1,
+       "f": 10
+      },
+      "wretry": {
+       "s": 7,
+       "d": 2,
+       "r": 2,
+       "l": 0,
+       "f": 5
+      },
+      "warmTpl": {
+       "fit_industry_carousel": {
+        "s": 10,
+        "d": 5,
+        "r": 5,
+        "l": 0,
+        "f": 4
+       },
+       "fit_video_nudge": {
+        "s": 6,
+        "d": 5,
+        "r": 4,
+        "l": 0,
+        "f": 1
+       },
+       "fit_industry": {
+        "s": 11,
+        "d": 6,
+        "r": 5,
+        "l": 0,
+        "f": 5
+       },
+       "fit_fact_card · 02-highways": {
+        "s": 5,
+        "d": 2,
+        "r": 1,
+        "l": 0,
+        "f": 3
+       },
+       "fit_fact_card · 08-plots": {
+        "s": 7,
+        "d": 5,
+        "r": 5,
+        "l": 0,
+        "f": 2
+       },
+       "fit_subsidy_nudge": {
+        "s": 1,
+        "d": 1,
+        "r": 1,
+        "l": 1,
+        "f": 0
+       }
+      },
+      "fails": {
+       "Meta's limit on marketing messages to this person (131049)": {
+        "n": 836,
+        "retry": true
+       },
+       "Meta test group (not delivered) (130472)": {
+        "n": 19,
+        "retry": false
+       },
+       "Number can't receive WhatsApp messages (131026)": {
+        "n": 154,
+        "retry": false
+       }
+      },
+      "date": "2026-12-08"
+     }
+    },
+    "retry": {
+     "waiting": 8782,
+     "dueToday": 6762,
+     "dueTomorrow": 545,
+     "dueLater": 1475,
+     "byDay": {
+      "12 Dec": 6762,
+      "13 Dec": 545,
+      "14 Dec": 565,
+      "15 Dec": 470,
+      "16 Dec": 227,
+      "17 Dec": 159,
+      "18 Dec": 44,
+      "19 Dec": 10
+     },
+     "gaveUp": 118,
+     "permanent": 3694,
+     "permReasons": {
+      "Number can't receive WhatsApp messages (131026)": 3288,
+      "Meta test group (not delivered) (130472)": 404,
+      "2 Something went wrong.": 1,
+      "Person stopped marketing messages (131050)": 1
+     },
+     "sent": {
+      "s": 9073,
+      "d": 3323,
+      "r": 1977,
+      "l": 60,
+      "f": 5684
+     },
+     "earlier": 801
+    },
+    "warmRetry": {
+     "waiting": 104,
+     "dueToday": 54,
+     "dueTomorrow": 24,
+     "dueLater": 26,
+     "byDay": {
+      "12 Dec": 54,
+      "13 Dec": 24,
+      "14 Dec": 13,
+      "15 Dec": 5,
+      "16 Dec": 5,
+      "17 Dec": 3
+     },
+     "gaveUp": 12,
+     "permanent": 4,
+     "permReasons": {
+      "Meta test group (not delivered) (130472)": 2,
+      "Number can't receive WhatsApp messages (131026)": 2
+     },
+     "sent": {
+      "s": 224,
+      "d": 110,
+      "r": 66,
+      "l": 4,
+      "f": 108
+     }
+    },
+    "warm": {
+     "reengage": 380,
+     "visit": 24,
+     "stopped": 561,
+     "total": 965,
+     "sent": {
+      "s": 1204,
+      "d": 784,
+      "r": 526,
+      "l": 39,
+      "f": 391
+     },
+     "neverSent": 76
+    },
+    "readers": {
+     "total": 12430,
+     "hot": 773,
+     "due": 8353,
+     "hotDue": 167,
+     "done": 3738
+    },
+    "gaps": [
+     4,
+     6,
+     8
+    ]
+   },
+   "by": "cos",
+   "at": "2026-12-12T13:44:48.930Z"
+  }
+ ]
+}
