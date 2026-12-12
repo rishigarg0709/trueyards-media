@@ -1,0 +1,1 @@
+{"by":"cos","ops":[{"op":"audience.size","args":{"q":{"lat":28.8955,"lng":76.6066,"maxKm":50,"fresh":true,"exclude":["FR SCO","Resort"],"groups":"Retail shops|Hotels, restaurants|Doctors, hospitals|Professionals|Gyms, salons","notCats":"real estate|property|builder|school|temple|gurudwara|government","limit":50}}}]}
