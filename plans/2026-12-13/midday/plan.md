@@ -1,5 +1,7 @@
 # 2026-12-13 midday (13:30 IST, red cover): India's Hidden Maps #12
 
+> BATCH NOTE (planner, 12 Dec 23:05 IST): jobs/prep-2026-12-13.json (14 images) and fetch/2026-12-13.txt were pushed at about 22:58 IST (commit b883408); after about 5 minutes the cloud-media and fetch-images runs were still in progress, so the batch submit was NOT yet confirmed. Before building, check batches/pending/prep-2026-12-13.json, batches/done or library/media/_last_run.txt for prep-2026-12-13; if it is not there, generate this reel's images the normal way from the prompts in that job file (git show b883408:jobs/prep-2026-12-13.json). Also check library/stock/ty1213-*; if missing, re-push the lines from fetch/2026-12-13.txt (git show b883408:fetch/2026-12-13.txt) in a new fetch/*.txt file.
+
 Written by the nightly planner on 12 Dec 2026, about 23:00 IST. Last Hidden Maps on the Instagram grid: from Mon 14 Dec (D127) the series goes to YouTube Shorts only. Today it still publishes everywhere as before.
 
 - Series and episode: **India's Hidden Maps #12** (log.md: #11 Lavasa, 12 Dec). Promised by the #11 follow card "Next: the Goa street that was once a swamp"; queue item ranked 10 Dec (X20 travel arm), marked [~].

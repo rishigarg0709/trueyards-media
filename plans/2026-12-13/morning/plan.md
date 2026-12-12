@@ -1,5 +1,7 @@
 # 2026-12-13 morning (08:30 IST, yellow cover): How They Built It #1
 
+> BATCH NOTE (planner, 12 Dec 23:05 IST): jobs/prep-2026-12-13.json (14 images) and fetch/2026-12-13.txt were pushed at about 22:58 IST (commit b883408); after about 5 minutes the cloud-media and fetch-images runs were still in progress, so the batch submit was NOT yet confirmed. Before building, check batches/pending/prep-2026-12-13.json, batches/done or library/media/_last_run.txt for prep-2026-12-13; if it is not there, generate this reel's images the normal way from the prompts in that job file (git show b883408:jobs/prep-2026-12-13.json). Also check library/stock/ty1213-*; if missing, re-push the lines from fetch/2026-12-13.txt (git show b883408:fetch/2026-12-13.txt) in a new fetch/*.txt file.
+
 Written by the nightly planner on 12 Dec 2026, about 23:00 IST. D127 (8-series calendar) starts Mon 14 Dec, so this Sunday still runs the D95 rotation (Sunday = How They Built It).
 
 - Series and episode: **How They Built It #1** (first episode; log.md has none yet). Promised by the We Tested It #1 follow card "Tomorrow: How They Built It #1". Topic added to queue/reel-topics.md from the SERIES_PLAYBOOK list idea "how a city builder started", marked [~].
