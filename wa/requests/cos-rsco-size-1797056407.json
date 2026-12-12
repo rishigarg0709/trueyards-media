@@ -1,0 +1,6 @@
+{"by":"cos","ops":[
+{"op":"audience.size","args":{"q":{"lat":28.8955,"lng":76.6066,"maxKm":12,"fresh":true,"exclude":["FR SCO","Resort"],"notGroups":"Government|Religious","limit":50}}},
+{"op":"audience.size","args":{"q":{"lat":28.8955,"lng":76.6066,"maxKm":6,"fresh":true,"exclude":["FR SCO","Resort"],"limit":50}}},
+{"op":"audience.size","args":{"q":{"lat":28.8955,"lng":76.6066,"maxKm":12,"fresh":true,"exclude":["FR SCO","Resort"],"cats":"real estate|property|estate agent|builder|realtor|dealer in property","limit":50}}},
+{"op":"audience.size","args":{"q":{"lat":28.8955,"lng":76.6066,"maxKm":8,"fresh":true,"exclude":["FR SCO","Resort"],"cats":"grocery|kirana|supermarket|general store|chemist|pharmacy|medical store|clinic|doctor|dentist|salon|beauty|parlour|bakery|sweet|dairy|mobile phone|electronics|optical|boutique|cafe|restaurant|gym","limit":50}}}
+]}
