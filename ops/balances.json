@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-12 12:09",
+ "checked_at": "2026-12-12 12:27",
  "checks": [
   {
    "id": "gemini",
@@ -8,11 +8,11 @@
    "link": "https://ai.studio/projects",
    "action": "Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets",
    "status": "ok",
-   "left": 8068,
+   "left": 8011,
    "burn_per_day": 300,
-   "runway_days": 26.9,
-   "detail": "About INR 8068 left of the INR 10000 top-up on 2026-12-03",
-   "spent_today": 0
+   "runway_days": 26.7,
+   "detail": "About INR 8011 left of the INR 10000 top-up on 2026-12-03",
+   "spent_today": 56
   },
   {
    "id": "meta",
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 5084,
+   "left": 5066,
    "burn_per_day": 896,
    "runway_days": 5.7,
-   "detail": "About INR 5084 left, spending about INR 896 a day"
+   "detail": "About INR 5066 left, spending about INR 896 a day"
   },
   {
    "id": "whatsapp",
@@ -44,10 +44,10 @@
    "link": "https://elevenlabs.io/app/subscription",
    "action": "Buy extra credits or upgrade the ElevenLabs plan, or wait for the monthly reset",
    "status": "ok",
-   "left": 14683,
+   "left": 14097,
    "burn_per_day": 5000,
-   "runway_days": 2.9,
-   "detail": "14,683 credits left, resets 2026-12-16 11:59 IST"
+   "runway_days": 2.8,
+   "detail": "14,097 credits left, resets 2026-12-16 11:59 IST"
   },
   {
    "id": "apify",
