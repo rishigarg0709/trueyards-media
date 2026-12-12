@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "batch_submit",
+  "name": "prep-2026-12-13",
+  "model": "gemini-3-pro-image",
+  "images": [
+   {
+    "name": "2026-12-13-morning-1",
+    "prompt": "A 1904 survey camp in eastern India: three canvas tents, a wooden tripod survey instrument and a theodolite on a riverbank where two rivers meet, dense sal forest and low hills behind, morning light, no people visible. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-morning-2",
+    "prompt": "An early 1900s handwritten letter on thick paper lying on a teak desk beside a fountain pen, an inkwell and a red wax seal, the handwriting soft and unreadable, warm window light. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-morning-3",
+    "prompt": "A 1910s steel works under construction in a forest clearing: a tall riveted blast furnace, brick chimney stacks with white smoke, timber scaffolding and rail wagons, wide view, no people's faces. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-morning-4",
+    "prompt": "A hand-drawn early 1900s town plan on large paper spread on a table: wide tree-lined avenues drawn as double lines with little tree circles, green park blocks and playing fields, a river curving along one edge, all labels soft and unreadable, brass weights holding the corners. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-morning-5",
+    "prompt": "A set of house keys on a ring resting on a stapled maintenance agreement on a wooden desk, a small model of a gated township with trees and a water tower beside it, the paper text soft and unreadable, warm light. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-midday-1",
+    "prompt": "An old lime-plastered wall of an Indo-Portuguese style house being freshly painted bright yellow: a paint roller resting on the wall mid-stroke, a bucket of yellow paint and a ladder below, half the wall faded and half fresh, red clay roof tiles at the top, after-rain puddles, no person. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-midday-2",
+    "prompt": "A tidal creek in coastal western India in the 1700s: tall coconut palms in neat plantation rows along a muddy creek bank, mangroves, a green hill behind, calm water reflecting the palms, no buildings. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-midday-3",
+    "prompt": "An 18th-century wooden sailing ship with furled sails anchored at a palm-lined tropical harbour on the Indian west coast, small rowing boat near the shore, calm water, no people's faces. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-midday-4",
+    "prompt": "An old laterite stone spring and well with a carved bird motif on its stone panel, clear water trickling into a stone basin, ferns and moss around it, a narrow lane with colourful houses softly out of focus behind. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. photorealistic National Geographic style photograph, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-evening-1",
+    "prompt": "Low-angle view of a modern Indian residential high-rise in bright sun with a tall rooftop mast painted in alternating red and white bands and a red obstacle lamp at its tip, a passenger jet small and high in a clear blue sky above, generic building with no signs. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, photorealistic, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-evening-2",
+    "prompt": "Close-up of a red aircraft obstacle warning lamp mounted on the corner of a rooftop parapet of an Indian apartment tower, the lamp glowing red in daylight, a red and white banded pipe beside it, blue sky and other towers in the background. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, photorealistic, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-evening-3",
+    "prompt": "Aerial view of an airport runway with a dense Indian city of mid-rise and high-rise buildings spreading around it, a plane on the runway, bright clear day, wide composition. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, photorealistic, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-evening-4",
+    "prompt": "A concrete residential tower in an Indian city with its top three floors wrapped in green net and bamboo scaffolding being dismantled, small excavator on the roof, debris chute down the side, bright clear day, no people's faces. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, photorealistic, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-13-evening-5",
+    "prompt": "A passenger jet on final approach flying low over the rooftops of mid-rise Indian apartment blocks with water tanks and dish antennas, landing gear down, bright clear sky. Vertical 9:16 at 2K, wide framing so 2 to 3 crops can be cut, main subject in the middle third, empty calmer area in the lower third for captions, top 300 px slightly darker for the logo, no people's faces, no signage, no brand names, no readable text. bright natural daylight, clean and crisp, true colours, high key with clear subjects, teal and green tints in the grade, never murky, photorealistic, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   }
+  ]
+ }
+]
