@@ -1,0 +1,30 @@
+{
+ "hook_0_2s": 9,
+ "hook_note": "The opening statement 'This hill city has been bankrupt for 8 years' is very strong and immediately creates curiosity.",
+ "text_readable": 9,
+ "text_note": "The text is large, bold, and has good contrast against the background, making it very easy to read.",
+ "pacing": 8,
+ "pacing_note": "The pacing is steady and keeps the viewer engaged while delivering the timeline of events clearly.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "Several visuals, such as the overgrown ruined building, the 3D map, and the stacks of paper, look obviously AI-generated and detract from the documentary feel.",
+ "payoff_clear": 8,
+ "reason_to_follow": 9,
+ "follow_note": "The CTA is clear, and the teaser for the next video ('the Goa street that was once a swamp') provides a strong, specific reason to follow.",
+ "facts_to_check": [
+  "Lavasa insolvency admitted in 2018",
+  "Environment ministry ordered work to stop in 2010",
+  "Rescue deal approved in 2023 and collapsed in 2024",
+  "837 home buyers are still waiting"
+ ],
+ "biggest_problem": "The heavy reliance on obvious AI-generated imagery makes the video feel less authentic and factual.",
+ "fixes": [
+  "Replace the AI-generated ruined building with actual photos of stalled construction in Lavasa.",
+  "Replace the AI-generated 3D map with a real satellite view or a professionally designed 2D map.",
+  "Replace the AI-generated stacks of paper with real documents or simpler, less distracting graphics."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-12-hidden-maps-11/reel.mp4",
+ "_ran_at": "2026-12-12T07:23Z"
+}
