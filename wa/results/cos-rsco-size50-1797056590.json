@@ -1,0 +1,73 @@
+{
+ "at": "2026-12-12 11:53",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "audience.size",
+   "changes": false,
+   "result": {
+    "ok": true,
+    "db": {
+     "rows": 408000,
+     "built": "2026-11-11"
+    },
+    "scanned": 408000,
+    "matched": 10729,
+    "optedOutLeftOut": 822,
+    "byGroup": {
+     "Retail shops & stores": 8666,
+     "Hotels, restaurants & banquets": 982,
+     "Professionals (CA, lawyers, consultants)": 511,
+     "Doctors, hospitals & clinics": 481,
+     "Gyms, salons & wellness": 89
+    },
+    "byDistance": {
+     "30-50 km": 8562,
+     "20-30 km": 743,
+     "5-10 km": 130,
+     "<5 km": 1178,
+     "10-20 km": 85,
+     "50+ km": 31
+    },
+    "topCategories": {
+     "Hardware store": 837,
+     "Electronics store": 732,
+     "Clothing store": 331,
+     "Print shop": 322,
+     "Battery Store": 279,
+     "Bakery and Cake Shop": 255,
+     "Electrical supply store": 237,
+     "Paint store": 236,
+     "General store": 232,
+     "Electronics repair shop": 226,
+     "Store": 209,
+     "Furniture store": 196,
+     "Taxi service": 194,
+     "Auto parts store": 179,
+     "Dairy store": 171,
+     "Medical supply store": 166,
+     "Computer store": 147,
+     "Grocery store": 147,
+     "Cosmetics store": 140,
+     "Diagnostic center": 126,
+     "Tile store": 115,
+     "Shoe store": 110,
+     "Jewelry store": 107,
+     "Building materials store": 101,
+     "Chicken & Mutton Shop": 98,
+     "Hospital": 96,
+     "Internet cafe": 92,
+     "Sweet shop": 90,
+     "Cake shop": 90,
+     "Iron & Steel Store": 90
+    },
+    "selected": 50,
+    "imported": 0,
+    "tag": ""
+   },
+   "by": "cos",
+   "at": "2026-12-12T06:23:34.544Z"
+  }
+ ]
+}
