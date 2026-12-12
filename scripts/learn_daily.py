@@ -83,6 +83,9 @@ M = {
  "18134207269928352": dict(key="2026-12-09-midday", title="India's Hidden Maps #8 Kolkata Maidan cleared for cannons", fmt="reel", hook="impossible fact on a famous place", story="history with an anomaly (park was a firing range)", look="D Archive Sepia", voice="Tara", shot="impossible-real (Maidan cannons)", geo="India", length_s=45.6, slot="midday", trial="no", followcard="voiced outro (D89)", send="friend who walks on the Maidan", lang="English", series="India's Hidden Maps", face="faceless", noai="yes", craft="D115"),
  "18123638866785944": dict(key="2026-12-09-evening", title="Why India Looks Like This #20 Indore removed 1,400 dustbins", fmt="reel", hook="hidden rule behind something everyone sees", story="why does X look like this (civic rule), D99 control", look="F Tokyo Neutral", voice="TY Rishi (avatar)", shot="split, street bins", geo="India", length_s=43.7, slot="evening", trial="no", followcard="voiced outro (D89)", send="", lang="English", series="Why India Looks Like This", face="avatar", noai="yes", craft="D115"),
  "17922581415538776": dict(key="2026-12-10-morning", title="Before You Sign #8 top floor is not the roof", fmt="reel", hook="story-first buyer case", story="buyer case first, check as payoff (D95)", look="B Emerald Doc", voice="TY Rishi (avatar)", shot="real photo, Old Delhi rooftops", geo="India", length_s=40.9, slot="morning", trial="no", followcard="voiced outro (D89)", send="", lang="English", series="Before You Sign", face="avatar", noai="yes", craft="D115"),
+ "17909588931350357": dict(key="2026-12-11-midday", title="India's Hidden Maps #10 Gurugram towers on 100 villages' fields", fmt="reel", hook="impossible fact with a number on a famous place", story="hidden in plain sight / land history", look="C Midnight Gold", voice="Tara", shot="real photo Gurugram daylight", geo="India", length_s=46.0, slot="midday", trial="no", followcard="voiced outro (D89)", send="friend who works in a Gurugram glass tower", series="India's Hidden Maps", face="faceless", noai="yes", craft="D115"),
+ "17924785398454949": dict(key="2026-12-11-evening", title="Why India Looks Like This #22 kitchen balcony not counted", fmt="reel", hook="hidden rule behind something everyone sees", story="weird / hidden in plain sight (building rule)", look="F Tokyo Neutral", voice="TY Rishi (avatar)", shot="real photo balcony building", geo="India", length_s=39.9, slot="evening", trial="no", followcard="voiced outro (D89)", send="friend comparing two flats by size", series="Why India Looks Like This", face="avatar", noai="yes", craft="D115"),
+ "18110680517379047": dict(key="2026-12-12-morning", title="We Tested It #1 Rs 75 lakh flat costs Rs 84 lakh", fmt="reel", hook="money you lose without knowing", story="We Tested It (our own sum, money maths)", look="E Blueprint", voice="TY Rishi (avatar)", shot="real photo tower, price flip", geo="India", length_s=44.2, slot="morning", trial="no", followcard="voiced outro (D89)", send="friend who budgeted only the price", series="We Tested It", face="avatar", noai="yes", craft="D115"),
 }
 
 _prev = {}
@@ -105,7 +108,7 @@ for m in ins["instagram_media"]:
     i = m["insights"]; meta = M.get(m["id"], dict(key="", title=(m.get("caption") or "")[:50], fmt=m["media_product_type"].lower()))
     ts = datetime.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z"); age = (now - ts).total_seconds() / 3600
     reach = i.get("reach") or 0
-    per = lambda v: round(100 * v / reach, 2) if reach and v is not None else ""
+    per = lambda v: round(1000 * v / reach, 2) if reach and v is not None else ""
     L = meta.get("length_s"); aw = i.get("ig_reels_avg_watch_time")
     fol = i.get("follows"); pv = i.get("profile_visits")
     rows.append(dict(media_id=m["id"], key=meta.get("key", ""), date_utc=m["timestamp"][:16], age_h=round(age, 1), final="yes" if age >= 72 else "no",
@@ -115,10 +118,10 @@ for m in ins["instagram_media"]:
         series=meta.get("series", "Why India Looks Like This" if "Why India looks like this" in meta.get("title","") else "pre-series"), face=meta.get("face", "faceless" if meta.get("fmt")=="reel" else ""), slot=meta.get("slot", ""), follow_card=meta.get("followcard", ""), no_ai_line=meta.get("noai", "no"), craft=meta.get("craft", "D115" if meta.get("key")=="2026-12-07-morning" else ""), send_test=meta.get("send", ""),
         reach=reach, views=i.get("views"), likes=i.get("likes"), comments=i.get("comments"), shares=i.get("shares"), saves=i.get("saved"),
         follows=fol if fol is not None else "", profile_visits=pv if pv is not None else "",
-        follows_per_1k_reach=round(1000 * fol / reach, 2) if fol is not None and reach else "",
-        profile_visits_per_reach_pct=per(pv) if pv is not None else "",
+        follows_per_1k_reach=round(1000 * fol / reach, 2) if fol is not None and reach else "not returned",
+        profile_visits_per_1k=per(pv) if pv is not None else "not returned",
         avg_watch_s=round(aw / 1000, 1) if aw else "", skip_rate=i.get("reels_skip_rate") if i.get("reels_skip_rate") is not None else "",
-        sends_per_reach_pct=per(i.get("shares") or 0), saves_per_reach_pct=per(i.get("saved") or 0), likes_per_reach_pct=per(i.get("likes") or 0),
+        shares_per_1k=per(i.get("shares") or 0), saves_per_1k=per(i.get("saved") or 0), likes_per_1k=per(i.get("likes") or 0), comments_per_1k=per(i.get("comments") or 0),
         hold_ratio_pct=round(100 * aw / 1000 / L, 1) if L and aw else "", views_per_reach=round(i["views"] / reach, 2) if reach else ""))
 
 org = [x for x in rows if x["exclude"] == "no"]
@@ -127,7 +130,7 @@ def pct(v, pool):
     return "" if v in ("", None) or not pool else round(100 * sum(1 for p in pool if p <= v) / len(pool))
 for x in rows:
     pool = [y for y in org if y["format"] == x["format"]]
-    for k in ("reach", "sends_per_reach_pct", "saves_per_reach_pct", "hold_ratio_pct", "views_per_reach", "likes_per_reach_pct"):
+    for k in ("reach", "shares_per_1k", "saves_per_1k", "hold_ratio_pct", "views_per_reach", "likes_per_1k"):
         x[f"pctl_{k}"] = pct(x[k], [y[k] for y in pool])
     sk = [y["skip_rate"] for y in pool if y["skip_rate"] != ""]
     x["pctl_low_skip"] = round(100 * sum(1 for s in sk if s >= x["skip_rate"]) / len(sk)) if x["skip_rate"] != "" and sk else ""
@@ -137,7 +140,7 @@ for x in rows:
     else:
         if x["boosted"] == "yes": flag.append("boosted from 18 Nov 05:14 UTC (IG post insights are organic only; ad numbers in BOOST_LOG)")
         if x["final"] == "no":
-            if med and x["reach"] >= 3 * med and (x["sends_per_reach_pct"] or 0) >= 1: flag.append("BREAKOUT")
+            if med and x["reach"] >= 3 * med and (x["shares_per_1k"] or 0) >= 10: flag.append("BREAKOUT")
             elif med and x["reach"] >= 3 * med: flag.append("reach breakout, sends under 1%")
             if x["format"] == "reel" and x["skip_rate"] != "" and x["skip_rate"] >= 60: flag.append("dud signal: skip 60%+")
         if x["trial"] == "yes" and x["age_h"] >= 24 and x["skip_rate"] != "" and x["skip_rate"] < 35 and (x["hold_ratio_pct"] or 0) >= 45 and 1000 * (x["shares"] or 0) / max(1, x["reach"]) >= 2:
@@ -200,7 +203,7 @@ with open(f"learnings/data/{day}-cross.csv", "w", newline="") as f:
 
 for x in rows:
     if x["exclude"] == "no":
-        print(x["title"][:34].ljust(35), x["age_h"], x["reach"], "skip", x["skip_rate"], "hold", x["hold_ratio_pct"], "send", x["sends_per_reach_pct"], "save", x["saves_per_reach_pct"], "like", x["likes_per_reach_pct"], "v/r", x["views_per_reach"], "pv", x["profile_visits"], x["flag"])
+        print(x["title"][:34].ljust(35), x["age_h"], x["reach"], "skip", x["skip_rate"], "hold", x["hold_ratio_pct"], "sh/1k", x["shares_per_1k"], "sv/1k", x["saves_per_1k"], "lk/1k", x["likes_per_1k"], "v/r", x["views_per_reach"], "pv", x["profile_visits"], x["flag"])
 print("--- cross")
 for k in sorted(cross):
     c = cross[k]; print(k, *[f"{p}:{c.get(p+'_views','')}/{c.get(p+'_eng','')} p{c.get(p+'_views_pct','')}" for p in plats])
