@@ -1,0 +1,32 @@
+MUSIC-ONLY REEL, 12 Dec 2026: How high is this train running? (the Chenab Bridge, 359 m above the river, 35 m taller than the Eiffel Tower)
+Test: does a trending song lift reach vs our usual voiceover reels? Post manually in the Instagram app. Do not use the API.
+
+FILES
+- reel-silent.mp4  (21.9 s, no audio track; upload this and add the song in the app)
+- reel-guide.mp4   (same video with a quiet music bed at 110 BPM; fallback, see option 3)
+- cover.jpg / cover-ig.jpg (set as the cover)
+- caption.txt (paste as is)
+
+TIMING GRID
+Every cut sits on a steady 110 BPM grid: one card every 4 beats (2.18 s). Cuts at 0.0, 2.2, 4.4, 6.5, 8.7, 10.9, 13.1, 15.3, 17.5 s; follow card from 20.2 s. Any song from about 100 to 120 BPM with a steady beat fits; a 55 to 60 BPM ballad hits every other beat. The big reveal ("359 m", counting up) slams in at 13.1 s (60%), so a drop or chorus near there helps. The 10.9 s card ("Taller or shorter?") is the tease right before it.
+
+3 SONG OPTIONS (top pick first)
+1) Dilruba Dilnasheen, Rito Riba and Siddhant Kaushal  [TOP PICK]
+   Why: still the No. 1 sound on Instagram in India (about 52 lakh reels, Tracygram India chart 11 Dec) and in Virlo's worldwide top 5 for new reels this week. Using it again keeps the test clean: same known sound, a different kind of story (a guess-the-number reveal instead of "why does X look like this").
+   Start: at Instagram's suggested highlight (the clip the trend uses); drag so a beat lands on the very first frame. Licensed track: shows for creator accounts; a business account may not see it.
+2) Aeroplane (From "Think Indie"), Paal Dabba
+   Why: rising on both charts this week (No. 3 in India on Tracygram, 11 Dec; in Virlo's 7-day top 10). A light, upbeat Indian indie track, and the title suits a "how high is this?" reel.
+   Start: at the suggested highlight; set it so a beat falls on 0:00 and the bigger lift lands near 13 s (the "359 m" card).
+3) Royalty-free / business-safe: our own track (reel-guide.mp4, upload it with its sound and keep it as original audio), or any upbeat track from the Royalty-free section of the app's music picker (Meta Sound Collection)
+   Why: always available on a business account and never muted later. Our bed is an epic hybrid trailer groove at 110 BPM, already cut to the grid.
+   Start: 0:00 (pre-aligned). If you pick a library track instead, choose one marked 100 to 120 BPM and start on a downbeat.
+
+Note: no trend list publishes song start points or BPM, and none confirms business-account availability for options 1 and 2 (Tracygram and Virlo both say business accounts get a smaller library); check the song shows in your picker and that the cuts feel on the beat in the preview. Christmas songs lead the global charts this week but do not fit this story.
+
+HOW TO POST
+Open Instagram > + > Reel > upload reel-silent.mp4 > Add audio (option 1, else 2, else 3) > set the start as above > Next > paste caption.txt > Edit cover > Add from camera roll > cover.jpg > Share as a normal reel on the main grid (D54: no Trial).
+Best time: about 8 pm IST today. Today's evening reel goes out at 6 pm, so 8 pm keeps a 2 h gap and stays in the evening window. If you post another day, about 7 pm.
+
+Sources for the song data: tracygram.com/instagram-trending-audio (India chart, 11 Dec 2026), virlo.ai/data/trending-songs-on-instagram (11 Dec 2026), creatordb.app/free-tools/trending-instagram-audio (9 Dec 2026), later.com/blog/instagram-reels-trends (4 Dec 2026, business-account and royalty-free note), metricool.com/trending-instagram-songs (2 Dec 2026).
+Sources for the story: PIB, Ministry of Railways, PRID 1910926 (26 Mar 2023): 359 m above the river, 35 m taller than the Eiffel Tower, winds up to 260 km/h, 120-year life, project approved 2003; Wikipedia, Chenab Rail Bridge: main arch span 467 m, length 1,315 m, about 28,660 t of steel, opened for rail traffic 6 Jun 2025; Free Press Journal (9 Apr 2025): 1,315 m, over 28,000 t of steel; The Tribune (6 Jun 2025): 35 m taller than the Eiffel Tower.
+Photos: Konkan Railway Corporation Limited, GODL-India, Wikimedia Commons (2023); Ojhayogesh, CC BY-SA 4.0, Wikimedia Commons (Jan 2017, date stamp cropped); Pedro Gandra / Unsplash (Eiffel Tower). Other shots are illustrations made from the Konkan Railway photo, labelled "Illustration".
