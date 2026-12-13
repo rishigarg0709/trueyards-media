@@ -1,0 +1,161 @@
+{
+ "at": "2026-12-13 11:22",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-13T05:47:22.406Z#aa686b",
+     "name": "Resort SCO cust 3: Forteasia customers (poster A)",
+     "audience": "Resort SCO cust 3",
+     "template": "resort_sco_launch",
+     "language": "en",
+     "state": "running",
+     "total": 169,
+     "cursor": 5,
+     "sent": 5,
+     "delivered": 0,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 0,
+     "createdAt": "2026-12-13T05:47:22.410Z",
+     "lastRunAt": "2026-12-13T05:53:09.493Z",
+     "nextAt": "2026-12-13T05:54:09.475Z",
+     "note": "Next batch at 11:24 am (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 59965
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-13T05:53:09.520Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-13T05:47:41.709Z#d2e7a6",
+     "name": "Resort SCO cust 4: Forteasia customers (poster A)",
+     "audience": "Resort SCO cust 4",
+     "template": "resort_sco_launch",
+     "language": "en",
+     "state": "running",
+     "total": 170,
+     "cursor": 11,
+     "sent": 11,
+     "delivered": 4,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 0,
+     "createdAt": "2026-12-13T05:47:41.724Z",
+     "lastRunAt": "2026-12-13T05:53:35.167Z",
+     "nextAt": "2026-12-13T05:54:54.367Z",
+     "note": "Next batch at 11:24 am (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 79184
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-13T05:53:35.194Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-13T05:50:19.357Z#767f4c",
+     "name": "Resort SCO launch f1: customers who did not tap (poster A)",
+     "audience": "Resort SCO launch f1",
+     "template": "resort_sco_followup",
+     "language": "en",
+     "state": "running",
+     "total": 78,
+     "cursor": 10,
+     "sent": 10,
+     "delivered": 2,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 2,
+     "createdAt": "2026-12-13T05:50:19.360Z",
+     "lastRunAt": "2026-12-13T05:54:00.820Z",
+     "nextAt": "2026-12-13T05:55:12.819Z",
+     "note": "Next batch at 11:25 am (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 71982
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-13T05:54:00.850Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-13T05:51:17.970Z#d0dc44",
+     "name": "Resort SCO cust 1 f1: customers who did not tap (poster A)",
+     "audience": "Resort SCO cust 1 f1",
+     "template": "resort_sco_followup",
+     "language": "en",
+     "state": "running",
+     "total": 97,
+     "cursor": 10,
+     "sent": 10,
+     "delivered": 1,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 3,
+     "createdAt": "2026-12-13T05:51:17.990Z",
+     "lastRunAt": "2026-12-13T05:54:26.748Z",
+     "nextAt": "2026-12-13T05:55:38.748Z",
+     "note": "Next batch at 11:25 am (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 71983
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-13T05:54:26.776Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-13T05:52:24.794Z#a56f07",
+     "name": "Resort SCO cold 5: shop owners within 50 km (poster A)",
+     "audience": "Resort SCO cold 5",
+     "template": "resort_sco_cold",
+     "language": "en",
+     "state": "running",
+     "total": 330,
+     "cursor": 12,
+     "sent": 12,
+     "delivered": 2,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 5,
+     "createdAt": "2026-12-13T05:52:24.810Z",
+     "lastRunAt": "2026-12-13T05:54:52.027Z",
+     "nextAt": "2026-12-13T05:56:18.426Z",
+     "note": "Next batch at 11:26 am (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 86380
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-13T05:54:52.059Z"
+  }
+ ]
+}
