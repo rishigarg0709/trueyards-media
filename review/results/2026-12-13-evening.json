@@ -1,0 +1,28 @@
+{
+ "hook_0_2s": 8,
+ "hook_note": "Strong, surprising statement that immediately creates curiosity.",
+ "text_readable": 9,
+ "text_note": "Large, bold text with good contrast. Easy to read on mobile.",
+ "pacing": 8,
+ "pacing_note": "Fast-paced, good use of B-roll to break up the talking head.",
+ "visual_quality": 8,
+ "looks_generated": true,
+ "generated_note": "Presenter is an AI avatar, but movements and lip-sync are acceptable within the given constraints. No major glitches.",
+ "payoff_clear": 9,
+ "reason_to_follow": 8,
+ "follow_note": "Clear, actionable CTA (share with a friend) followed by a brand CTA.",
+ "facts_to_check": [
+  "20km radius for height clearance",
+  "45m cap near runway",
+  "Bombay High Court 2022 order for 48 buildings"
+ ],
+ "biggest_problem": "The small chapter markers (e.g., '01 / 03 THE STRIPES') at the top left are too small for mobile viewing and add clutter.",
+ "fixes": [
+  "Remove the small chapter markers at the top left to declutter the screen.",
+  "Add a slow zoom-in on the presenter during the final CTA to emphasize the message."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-13-why-india-24/reel.mp4",
+ "_ran_at": "2026-12-13T11:57Z"
+}
