@@ -1,0 +1,32 @@
+[
+ {
+  "kind": "usage",
+  "name": "el-usage-1213-midday"
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-13-midday-vo-t1",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "text": "Here, painting your house was once the law. ... This is Fontainhas, the old Latin Quarter of Panaji, Goa. Its name comes from a spring, Fonte Phoenix. In the 1770s, it was a coconut plantation beside a tidal creek. A Goan who came home rich from Mozambique laid it out. Locals called him Mossmikar. In the early 1800s, the Portuguese turned it into lanes of tiled-roof houses. And under Portuguese rule, every resident had to repaint after the monsoon. The rule ended. The habit didn't. Yellow, blue and green... every year. Send this to the friend planning a Goa trip. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-13-midday-vo-t2",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "text": "Here, painting your house was once the law. ... This is Fontainhas, the old Latin Quarter of Panaji, Goa. Its name comes from a spring, Fonte Phoenix. In the 1770s, it was a coconut plantation beside a tidal creek. A Goan who came home rich from Mozambique laid it out. Locals called him Mossmikar. In the early 1800s, the Portuguese turned it into lanes of tiled-roof houses. And under Portuguese rule, every resident had to repaint after the monsoon. The rule ended. The habit didn't. Yellow, blue and green... every year. Send this to the friend planning a Goa trip. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ }
+]
