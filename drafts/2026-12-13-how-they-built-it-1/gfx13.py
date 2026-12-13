@@ -90,17 +90,17 @@ def steel(dur, W=1080, H=1120):
     h1, h2 = HITS.get("y1912", 0.8), HITS.get("y1919", 2.5)
     def fr(t):
         im = bgf(M + "3-4k.jpg", t, dur, W, H, (0.5, 0.4), 1.0, 1.08).convert("RGBA")
-        im = shade(im, 200, (120, 120, 960, 440), 30); d = ImageDraw.Draw(im)
+        im = shade(im, 200, (120, 250, 960, 570), 30); d = ImageDraw.Draw(im)
         q1 = ease((t - h1 + 0.1) / 0.3); q2 = ease((t - h2 + 0.1) / 0.3)
         if q2 <= 0 and q1 > 0:
-            ctext(d, "FIRST STEEL INGOT", 160, ImageFont.truetype(PM, 32), YEL + (int(255 * q1),))
-            ctext(d, "1912", 210, font("InterDisplay-Black.otf", 180), (255, 255, 255, int(255 * q1)))
+            ctext(d, "FIRST STEEL INGOT", 290, ImageFont.truetype(PM, 32), YEL + (int(255 * q1),))
+            ctext(d, "1912", 340, font("InterDisplay-Black.otf", 180), (255, 255, 255, int(255 * q1)))
         if q2 > 0:
-            ctext(d, "RENAMED IN 1919", 160, ImageFont.truetype(PM, 32), YEL + (int(255 * q2),))
+            ctext(d, "RENAMED IN 1919", 290, ImageFont.truetype(PM, 32), YEL + (int(255 * q2),))
             f = font("InterDisplay-Black.otf", 92)
-            ctext(d, "Sakchi", 215, f, (200, 205, 210, int(255 * q2)))
+            ctext(d, "Sakchi", 345, f, (200, 205, 210, int(255 * q2)))
             fb = font("InterDisplay-Black.otf", 92); tx = "→ Jamshedpur"
-            boxed(d, tx, (W - d.textlength(tx, font=fb)) / 2, 325, fb)
+            boxed(d, tx, (W - d.textlength(tx, font=fb)) / 2, 455, fb)
         return im.convert("RGB")
     write("steel", fr, round(dur * 30), W, H)
 
