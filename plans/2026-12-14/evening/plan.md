@@ -1,5 +1,7 @@
 # 2026-12-14 evening (18:00 IST, teal cover): Billion Dollar Property #1
 
+> BATCH NOTE (planner, 13 Dec 22:35 IST): jobs/prep-2026-12-14.json (14 images) and fetch/2026-12-14.txt were pushed at about 22:29 IST (commit c4e23a1); after about 5 minutes the cloud-media and fetch-images runs were still in progress, so the batch submit was NOT yet confirmed. Before building, check batches/pending/prep-2026-12-14*.json, batches/done or library/media/_last_run.txt for prep-2026-12-14; if it is not there, generate this reel's images the normal way from the prompts in that job file (git show c4e23a1:jobs/prep-2026-12-14.json). Also check library/stock/ty1214-*; if missing, re-push the lines from fetch/2026-12-14.txt in a new fetch/*.txt file.
+
 Written by the nightly planner on 13 Dec 2026, about 22:45 IST. D127 day 1: the evening slot is FACELESS from today (no [FACE] or [SPLIT] lines).
 
 - Series and episode: **Billion Dollar Property #1** (new series under D127). Queue item "Antilia, Altamount Road" (ranked 13 Dec), marked [~].

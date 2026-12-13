@@ -1,5 +1,7 @@
 # 2026-12-14 morning (08:30 IST, yellow cover): Scam Alert #1
 
+> BATCH NOTE (planner, 13 Dec 22:35 IST): jobs/prep-2026-12-14.json (14 images) and fetch/2026-12-14.txt were pushed at about 22:29 IST (commit c4e23a1); after about 5 minutes the cloud-media and fetch-images runs were still in progress, so the batch submit was NOT yet confirmed. Before building, check batches/pending/prep-2026-12-14*.json, batches/done or library/media/_last_run.txt for prep-2026-12-14; if it is not there, generate this reel's images the normal way from the prompts in that job file (git show c4e23a1:jobs/prep-2026-12-14.json). Also check library/stock/ty1214-*; if missing, re-push the lines from fetch/2026-12-14.txt in a new fetch/*.txt file.
+
 Written by the nightly planner on 13 Dec 2026, about 22:45 IST. First day of the D127 8-series calendar (Monday: morning Scam Alert, face; evening Billion Dollar Property, faceless). Series starts at #1.
 
 - Series and episode: **Scam Alert #1** (new series under D127; promised by the How They Built It #1 follow card "Tomorrow: Scam Alert #1"). Queue item "fake RERA number on a brochure" (ranked 13 Dec), marked [~]; tonight it is told through a real, sourced case instead of a composite.
