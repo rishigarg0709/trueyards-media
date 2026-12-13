@@ -8,6 +8,7 @@ HITS = json.load(open("hits.json")) if os.path.exists("hits.json") else {}
 M = "/home/claude/trueyards-media/library/media/2026-12-13-morning-"
 AVE = "/home/claude/trueyards-media/library/stock/ty1213-jsr-avenue.jpg"
 LT = (225, 230, 235)
+BAND1 = os.path.abspath("img/m1band.jpg"); BAND5 = os.path.abspath("img/m5band.jpg")
 
 def shade(im, a=150, box=None, r=36):
     ov = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
@@ -53,7 +54,7 @@ def y1904(dur, W=1080, H=1920):
     """Survey camp at a river bend; year slam 1904 on 'nineteen-oh-four'."""
     h = HITS.get("y1904", 1.0)
     def fr(t):
-        im = bgf(M + "1-4k.jpg", t, dur, W, H, (0.5, 0.5), 1.55, 1.70).convert("RGBA"); d = ImageDraw.Draw(im)
+        im = bgf(BAND1, t, dur, W, H, (0.5, 0.5), 1.0, 1.08).convert("RGBA"); d = ImageDraw.Draw(im)
         q = ease((t - h + 0.1) / 0.25)
         if q > 0:
             s = int(260 + 80 * (1 - q)); f = font("InterDisplay-Black.otf", s)
@@ -118,15 +119,16 @@ def utility(dur, W=1080, H=1920):
         return im.convert("RGB")
     write("utility", fr, round(dur * 30), W, H)
 
-def township(dur, W=1080, H=1120):
-    """Keys on a maintenance agreement; the question."""
+def township(dur, W=1080, H=1920):
+    """Keys on a maintenance agreement; the question (full-frame visual)."""
+    o = 190
     def fr(t):
-        im = bgf(M + "5-4k.jpg", t, dur, W, H, (0.6, 0.5), 1.45, 1.55).convert("RGBA")
-        p = ease((t - 0.3) / 0.4); im = shade(im, int(200 * p), (110, 140, 970, 420), 30); d = ImageDraw.Draw(im)
+        im = bgf(BAND5, t, dur, W, H, (0.5, 0.5), 1.0, 1.06).convert("RGBA")
+        p = ease((t - 0.3) / 0.4); im = shade(im, int(200 * p), (110, 140 + o, 970, 420 + o), 30); d = ImageDraw.Draw(im)
         if p > 0:
-            ctext(d, "BEFORE YOU BUY IN A TOWNSHIP", 170, ImageFont.truetype(PM, 30), YEL + (int(255 * p),))
-            ctext(d, "Who runs it after", 225, font("InterDisplay-Black.otf", 76), (255, 255, 255, int(255 * p)))
-            ctext(d, "the builder?", 315, font("InterDisplay-Black.otf", 76), (255, 255, 255, int(255 * p)))
+            ctext(d, "BEFORE YOU BUY IN A TOWNSHIP", 170 + o, ImageFont.truetype(PM, 30), YEL + (int(255 * p),))
+            ctext(d, "Who runs it after", 225 + o, font("InterDisplay-Black.otf", 76), (255, 255, 255, int(255 * p)))
+            ctext(d, "the builder?", 315 + o, font("InterDisplay-Black.otf", 76), (255, 255, 255, int(255 * p)))
         return im.convert("RGB")
     write("township", fr, round(dur * 30), W, H)
 
