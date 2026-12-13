@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-13-evening-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  },
+  "text": "An airport can cut floors off your building. See those red and white bands on a tower top? They're for pilots. Near an airport, every tall thing is a possible obstacle. So obstacles get painted in red or orange and white bands, and lit red at night. Within twenty kilometres of an airport, every building needs a height clearance. Near the runway, the cap can be about forty-five metres. Roughly fifteen floors. In 2022, the Bombay High Court ordered the extra floors of forty-eight buildings near Mumbai's airport demolished. Send this to the friend buying a flat near an airport. Follow TrueYards for more such content about real estate."
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-13-evening-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  },
+  "text": "An airport can cut floors off your building. See those red and white bands on a tower top? They're for pilots. Near an airport, every tall thing is a possible obstacle. So obstacles get painted in red or orange and white bands, and lit red at night. Within twenty kilometres of an airport, every building needs a height clearance. Near the runway, the cap can be about forty-five metres. Roughly fifteen floors. In 2022, the Bombay High Court ordered the extra floors of forty-eight buildings near Mumbai's airport demolished. Send this to the friend buying a flat near an airport. Follow TrueYards for more such content about real estate."
+ }
+]
