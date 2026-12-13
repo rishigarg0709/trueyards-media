@@ -1,0 +1,7 @@
+ty1214-mum-oldbldg https://images.unsplash.com/photo-1784748197527-24f095a3902c?crop=entropy&cs=srgb&fm=jpg&q=85
+ty1214-mum-towers https://images.unsplash.com/photo-1768807842143-d1493bde6931?crop=entropy&cs=srgb&fm=jpg&q=85
+ty1214-mum-walkeshwar https://images.unsplash.com/photo-1751104901730-df63a9cad133?crop=entropy&cs=srgb&fm=jpg&q=85
+ty1214-mum-night https://images.unsplash.com/photo-1592199353960-70fcf38bc66e?crop=entropy&cs=srgb&fm=jpg&q=85
+ty1214-goa-se https://images.unsplash.com/photo-1654966786372-b28379e56b23?crop=entropy&cs=srgb&fm=jpg&q=85
+ty1214-goa-bomjesus https://images.unsplash.com/photo-1669386680727-811dadbcb63f?crop=entropy&cs=srgb&fm=jpg&q=85
+ty1214-goa-church https://images.unsplash.com/photo-1768728678060-598c3b983b3f?crop=entropy&cs=srgb&fm=jpg&q=85
