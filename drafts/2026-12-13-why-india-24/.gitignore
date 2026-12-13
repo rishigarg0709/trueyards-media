@@ -1,0 +1,7 @@
+chk/
+seg/
+ov/
+gfx/*/
+mix.m4a
+video.mp4
+__pycache__/
