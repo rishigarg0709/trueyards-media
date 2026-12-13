@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-13 00:40",
+ "checked_at": "2026-12-13 07:28",
  "checks": [
   {
    "id": "gemini",
@@ -21,10 +21,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 4499,
+   "left": 4447,
    "burn_per_day": 896,
    "runway_days": 5.0,
-   "detail": "About INR 4499 left, spending about INR 896 a day"
+   "detail": "About INR 4447 left, spending about INR 896 a day"
   },
   {
    "id": "whatsapp",
@@ -33,10 +33,10 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "ok",
-   "left": 4474,
+   "left": 4473,
    "burn_per_day": 1018,
    "runway_days": 4.4,
-   "detail": "About INR 4474 left at INR 1018 a day"
+   "detail": "About INR 4473 left at INR 1018 a day"
   },
   {
    "id": "elevenlabs",
@@ -45,10 +45,10 @@
    "link": "https://elevenlabs.io/app/subscription",
    "action": "Buy extra credits or upgrade the ElevenLabs plan, or wait for the monthly reset",
    "status": "ok",
-   "left": 13549,
+   "left": 12957,
    "burn_per_day": 5000,
-   "runway_days": 2.7,
-   "detail": "13,549 credits left, resets 2026-12-16 11:59 IST"
+   "runway_days": 2.6,
+   "detail": "12,957 credits left, resets 2026-12-16 11:59 IST"
   },
   {
    "id": "apify",
@@ -68,11 +68,11 @@
    "unit": "neurons per day",
    "link": "https://dash.cloudflare.com",
    "action": "Nothing to pay: it resets at 05:30 IST. Upgrade to Workers Paid only if the backup is needed every day",
-   "status": "out",
+   "status": "ok",
    "left": null,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "Today's free allowance is used up; resets 05:30 IST"
+   "detail": "Free allowance available"
   }
  ],
  "alerted": {}
