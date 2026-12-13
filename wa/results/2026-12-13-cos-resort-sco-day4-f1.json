@@ -1,0 +1,50 @@
+{
+ "at": "2026-12-13 11:19",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "audience.fromBroadcasts",
+   "changes": true,
+   "result": {
+    "broadcasts": 3,
+    "broadcastNames": [
+     "Resort SCO launch: Resort customers (v2 text)",
+     "Resort SCO launch: TEST to one number",
+     "Resort SCO launch: Resort customers"
+    ],
+    "reached": 144,
+    "delivered": 123,
+    "tappedOrReplied": 43,
+    "skipped": {
+     "test": 2,
+     "optedOut": 0,
+     "alreadyLead": 0,
+     "gotJindVideo": 0,
+     "repliedElsewhere": 0,
+     "salesStatus": 0,
+     "dealerOrPartner": 0,
+     "otherTag": 0,
+     "notRead": 0
+    },
+    "eligible": 78,
+    "tagged": 78,
+    "dry": false,
+    "readOnly": false,
+    "tag": "Resort SCO launch f1"
+   },
+   "by": "cos",
+   "at": "2026-12-13T05:49:35.841Z"
+  },
+  {
+   "ok": false,
+   "op": "broadcast.create",
+   "changes": true,
+   "error": "This audience has no contacts (opted-out contacts are excluded)",
+   "by": "cos",
+   "at": "2026-12-13T05:49:37.002Z",
+   "http": 400
+  }
+ ],
+ "stopped": "Step 2 failed, the remaining 2 were not run"
+}
