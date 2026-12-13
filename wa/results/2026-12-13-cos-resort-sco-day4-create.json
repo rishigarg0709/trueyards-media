@@ -1,0 +1,42 @@
+{
+ "at": "2026-12-13 11:17",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-13T05:47:22.406Z#aa686b",
+    "total": 169,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-13T05:47:22.437Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-13T05:47:41.709Z#d2e7a6",
+    "total": 170,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-13T05:47:41.753Z"
+  },
+  {
+   "error": "Internal Server Error",
+   "ok": false,
+   "http": 502
+  }
+ ],
+ "stopped": "Step 3 failed, the remaining 4 were not run"
+}
