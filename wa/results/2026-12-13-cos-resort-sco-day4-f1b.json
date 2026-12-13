@@ -1,0 +1,53 @@
+{
+ "at": "2026-12-13 11:20",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-13T05:50:19.357Z#767f4c",
+    "total": 78,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-13T05:50:19.386Z"
+  },
+  {
+   "ok": true,
+   "op": "audience.fromBroadcasts",
+   "changes": true,
+   "result": {
+    "broadcasts": 1,
+    "broadcastNames": [
+     "Resort SCO cust 1: Forteasia customers"
+    ],
+    "reached": 169,
+    "delivered": 124,
+    "tappedOrReplied": 25,
+    "skipped": {
+     "test": 0,
+     "optedOut": 0,
+     "alreadyLead": 0,
+     "gotJindVideo": 0,
+     "repliedElsewhere": 2,
+     "salesStatus": 0,
+     "dealerOrPartner": 0,
+     "otherTag": 0,
+     "notRead": 0
+    },
+    "eligible": 97,
+    "tagged": 97,
+    "dry": false,
+    "readOnly": false,
+    "tag": "Resort SCO cust 1 f1"
+   },
+   "by": "cos",
+   "at": "2026-12-13T05:50:42.293Z"
+  }
+ ]
+}
