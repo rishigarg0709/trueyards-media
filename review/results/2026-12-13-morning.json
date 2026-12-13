@@ -1,0 +1,31 @@
+{
+ "hook_0_2s": 6,
+ "hook_note": "Intriguing stat-based hook.",
+ "text_readable": 7,
+ "text_note": "Large, high contrast, easy to read.",
+ "pacing": 6,
+ "pacing_note": "Fast and engaging.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "Presenter is AI, lip-sync is acceptable.",
+ "payoff_clear": 6,
+ "reason_to_follow": 6,
+ "follow_note": "Clear CTA linked to real estate.",
+ "facts_to_check": [
+  "Jamshedpur population 13 lakh",
+  "No municipal corporation",
+  "Jamsetji Tata died 1904",
+  "First steel 1912",
+  "Sakchi renamed 1919"
+ ],
+ "biggest_problem": "Abrupt pivot from history to modern real estate advice.",
+ "fixes": [
+  "Add transition visual before township advice",
+  "Shorten history segment slightly",
+  "Make CTA text larger"
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/e9d226a/drafts/2026-12-13-how-they-built-it-1/reel.mp4",
+ "_ran_at": "2026-12-13T02:20Z"
+}
