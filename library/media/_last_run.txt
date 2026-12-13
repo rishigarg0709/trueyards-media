@@ -1,3 +1,4 @@
-2026-12-13 01:47 UTC
-2026-12-13-morning-vo-t1 [voice]: voice ok
-2026-12-13-morning-vo-t2 [voice]: voice ok
+2026-12-13 06:53 UTC
+el-usage-1213-midday [usage]: usage ok
+2026-12-13-midday-vo-t1 [voice]: voice ok
+2026-12-13-midday-vo-t2 [voice]: voice ok
