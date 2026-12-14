@@ -1,0 +1,36 @@
+{
+ "at": "2026-12-14 15:32",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-14T10:03:07.935Z#59afca",
+    "total": 274,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-14T10:03:07.999Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-14T10:03:29.626Z#406c97",
+    "total": 75,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-14T10:03:29.668Z"
+  }
+ ]
+}
