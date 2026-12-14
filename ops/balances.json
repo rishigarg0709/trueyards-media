@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14 10:27",
+ "checked_at": "2026-12-14 10:54",
  "checks": [
   {
    "id": "gemini",
@@ -57,10 +57,10 @@
    "link": "https://console.apify.com/billing",
    "action": "Upgrade the Apify plan or skip the comment mining in the weekly scan until the month resets",
    "status": "ok",
-   "left": 3.55,
+   "left": 3.44,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "USD 1.45 used of USD 5.00 this month"
+   "detail": "USD 1.56 used of USD 5.00 this month"
   },
   {
    "id": "cloudflare",

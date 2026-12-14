@@ -1,4 +1,4 @@
-# Balances (checked 2026-12-14 10:27 IST; runs about every 2 hours and after every image job)
+# Balances (checked 2026-12-14 10:54 IST; runs about every 2 hours and after every image job)
 
 | Service | Status | Left | Per day | Days left | Detail | Fix |
 |---|---|---|---|---|---|---|
@@ -7,7 +7,7 @@
 | Meta ad account (prepaid) | Check |  |  |  | Meta answered HTTP 400 | Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it) |
 | Gemini images | OK | 7,853 INR | 300 | 26.2 | About INR 7853 left of the INR 10000 top-up on 2026-12-03 | Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets |
 | ElevenLabs voice and music | OK | 11,235 credits | 5000 | 2.2 | 11,235 credits left, resets 2026-12-16 11:59 IST | Buy extra credits or upgrade the ElevenLabs plan, or wait for the monthly reset |
-| Apify (trend scan) | OK | 3.55 USD |  |  | USD 1.45 used of USD 5.00 this month | Upgrade the Apify plan or skip the comment mining in the weekly scan until the month resets |
+| Apify (trend scan) | OK | 3.44 USD |  |  | USD 1.56 used of USD 5.00 this month | Upgrade the Apify plan or skip the comment mining in the weekly scan until the month resets |
 
 X API prepaid credit has no balance API: check developer.x.com when posts start failing.
 Thresholds and Gemini top-ups: config/balances.json.
