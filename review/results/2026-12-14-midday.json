@@ -1,0 +1,32 @@
+{
+ "hook_0_2s": 9,
+ "hook_note": "Strong, intriguing statistical hook that immediately creates a mystery.",
+ "text_readable": 9,
+ "text_note": "Large, well-contrasted text, easy to read throughout.",
+ "pacing": 8,
+ "pacing_note": "Good momentum, visuals change frequently to keep attention.",
+ "visual_quality": 7,
+ "looks_generated": true,
+ "generated_note": "The historical illustrations of the ruined city (0:14-0:19, 0:25) look like AI generations.",
+ "payoff_clear": 8,
+ "reason_to_follow": 8,
+ "follow_note": "Clear CTA with a specific tease for the next video ('why Kolkata kept its trams').",
+ "facts_to_check": [
+  "Old Goa population 2 lakh in 1543",
+  "Called Rome of the East",
+  "Cholera/malaria caused abandonment in 1600s",
+  "Viceroy moved to Panjim in 1759",
+  "Population 1500 by 1775",
+  "Panjim capital in 1843",
+  "UNESCO site since 1986"
+ ],
+ "biggest_problem": "The AI-generated images of the ruins look a bit too stylized and slightly detract from the documentary feel.",
+ "fixes": [
+  "Consider replacing the stylized AI ruin images with more realistic historical sketches or photos of actual non-church ruins if available.",
+  "The transition at 0:14 is a bit abrupt, maybe add a slight fade or sound effect."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-14-hidden-maps-13/reel-yt.mp4",
+ "_ran_at": "2026-12-14T07:33Z"
+}
