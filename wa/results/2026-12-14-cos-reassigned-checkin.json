@@ -1,0 +1,16 @@
+{
+ "at": "2026-12-14 13:54",
+ "by": "cos",
+ "results": [
+  {
+   "ok": false,
+   "op": "broadcast.create",
+   "changes": true,
+   "error": "This audience has no contacts (opted-out contacts are excluded)",
+   "by": "cos",
+   "at": "2026-12-14T08:24:19.235Z",
+   "http": 400
+  }
+ ],
+ "stopped": "Step 1 failed, the remaining 1 were not run"
+}
