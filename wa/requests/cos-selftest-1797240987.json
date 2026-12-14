@@ -1,0 +1,4 @@
+{"by":"cos","ops":[
+{"op":"broadcast.create","args":{"name":"TEST to Rishi: fit_update_checkin","template":"fit_update_checkin","language":"en","audience":"Resort SCO test 1","params":{"headerUrl":"https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/wa/media/fit-grow-one-address-hq.jpg"}}},
+{"op":"broadcast.create","args":{"name":"TEST to Rishi: resort_sco_update_checkin","template":"resort_sco_update_checkin","language":"en","audience":"Resort SCO test 1","params":{"headerUrl":"https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/wa/media/resort-sco-g2-plots-hq.jpg"}}}
+]}
