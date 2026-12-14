@@ -1,0 +1,4 @@
+{"by":"cos","ops":[
+{"op":"broadcast.create","args":{"name":"FIT check-in: leads reassigned 14 Dec","template":"fit_checkin","language":"en","audience":"FIT reassigned 14 Dec"}},
+{"op":"broadcast.create","args":{"name":"Resort SCO check-in: leads reassigned 14 Dec","template":"resort_sco_checkin","language":"en","audience":"Resort SCO reassigned 14 Dec"}}
+]}
