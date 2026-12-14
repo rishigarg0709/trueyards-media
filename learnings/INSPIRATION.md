@@ -59,3 +59,18 @@ For each shared post: what it is, why it works, what we can borrow, and status (
 - Seen: "Part 1: Delimitation EXPLAINED" 0.89x, "Part 2" 0.44x, while a standalone take on the same topic the same week hit 2.3x.
 - Borrow: in Before You Sign and Why India Looks Like This, never lean on "Part 2" as the hook; each episode opens with its own question and pays off on its own, and the series name stays in the end card and cover only.
 - Status: proposed (source: weekly scan).
+
+## 2026-12-14 | weekly scan | expensive property, told from the viewer's wallet | instagram.com/p/Dg1qiNRBJpa, instagram.com/p/Dgu7SShgnck
+- Seen: the same creator's Bengaluru affordability reel (80,000 unsold homes, share of launches under Rs 1 crore then vs now) ran 2.0x his median plays, while his Dubai luxury amenities reel sat at 0.56x. On the week's biggest luxury reel (37x), the comments were "Price??", jokes and salary anger, not admiration.
+- Borrow: when a Billion Dollar Property or Property Math episode covers an expensive home, the payoff answers "who can afford this and why does it cost this much" with verified numbers (salary, per sq ft, stamp duty, share of homes by price band), never a lifestyle showcase. Our own words, our own sources, no buy or rent advice.
+- Status: proposed (source: weekly scan).
+
+## 2026-12-14 | weekly scan | on news, one why-question beats a numbers rundown | instagram.com/p/Dg1wiQpEXmT, instagram.com/p/Dgz6k6RN_Wp
+- Seen: on the same IPO news, a 32 s clip built on one contradiction and "so why did it choose India?" ran 4.3x its creator's median, while a 3 minute review of the financials ran 1.17x.
+- Borrow: a property news reel opens on the contradiction inside the story and asks one why-question, then answers it in under 45 s. Adds to the 7 Dec "lead with the consequence" entry; together they are the fix to test for news.
+- Status: proposed (source: weekly scan).
+
+## 2026-12-14 | weekly scan | a 10 to 15 s recognition reel | instagram.com/p/DgxM67gI0Eg
+- Seen: a 13 s skit of a moment every IPO applicant has lived (apply, get a refund) ran 7.6x its creator's median plays (387K), well above her longer explainers (0.5x to 1x).
+- Borrow: test one short kinetic or avatar reel built on a property moment buyers recognise (the possession date that moves again, the booking refund that takes months), ending on one verified fact. A test only (one changed variable: length), never replacing an education slot. No skit copying, no persona borrowing.
+- Status: proposed (source: weekly scan).
