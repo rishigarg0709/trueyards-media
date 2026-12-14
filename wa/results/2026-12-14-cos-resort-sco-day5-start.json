@@ -1,0 +1,68 @@
+{
+ "at": "2026-12-14 11:16",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-14T05:43:11.005Z#82fedd",
+     "name": "Resort SCO cust 5: Forteasia customers (poster A)",
+     "audience": "Resort SCO cust 5",
+     "template": "resort_sco_launch",
+     "language": "en",
+     "state": "running",
+     "total": 170,
+     "cursor": 0,
+     "sent": 0,
+     "delivered": 0,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 0,
+     "createdAt": "2026-12-14T05:43:11.022Z",
+     "lastRunAt": "2026-12-14T05:47:02.135Z",
+     "nextAt": "2026-12-14T05:48:02.135Z",
+     "note": "Next batch at 11:18 am (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 59978
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-14T05:47:02.172Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-14T05:46:10.535Z#f66f32",
+     "name": "Resort SCO cust 2 f1: customers who did not tap (poster A)",
+     "audience": "Resort SCO cust 2 f1",
+     "template": "resort_sco_followup",
+     "language": "en",
+     "state": "running",
+     "total": 113,
+     "cursor": 0,
+     "sent": 0,
+     "delivered": 0,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 0,
+     "createdAt": "2026-12-14T05:46:10.539Z",
+     "lastRunAt": "2026-12-14T05:47:27.153Z",
+     "nextAt": "2026-12-14T05:48:27.153Z",
+     "note": "Next batch at 11:18 am (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 59981
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-14T05:47:27.185Z"
+  }
+ ]
+}
