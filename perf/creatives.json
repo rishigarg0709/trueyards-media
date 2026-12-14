@@ -62,25 +62,25 @@
   "updated": "2026-11-23"
  },
  "P12 reel A1: factory ka address": {
-  "metric": "chats",
+  "metric": "qualified",
   "p_best": 1.0,
-  "results": 91,
-  "spend": 4053,
-  "updated": "2026-12-07"
+  "results": 98,
+  "spend": 6795,
+  "updated": "2026-12-14"
  },
  "R10 reel Hinglish HQ: mil gaya": {
-  "metric": "chats",
-  "p_best": 0.311,
+  "metric": "qualified",
+  "p_best": 0.393,
   "results": 1,
   "spend": 245,
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
  },
  "R10b reel Hinglish: mil gayi": {
-  "metric": "chats",
-  "p_best": 0.367,
+  "metric": "qualified",
+  "p_best": 0.212,
   "results": 0,
   "spend": 69,
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
  },
  "R11 reel 3 things HQ": {
   "metric": "qualified",
@@ -90,25 +90,25 @@
   "updated": "2026-11-23"
  },
  "R12 reel A1: factory ka address": {
-  "metric": "chats",
-  "p_best": 0.321,
+  "metric": "qualified",
+  "p_best": 0.396,
   "results": 1,
   "spend": 245,
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
  },
  "T13 walkthrough full 96s": {
-  "metric": "chats",
-  "p_best": 0.546,
-  "results": 5,
-  "spend": 312,
-  "updated": "2026-12-07"
+  "metric": "qualified",
+  "p_best": 0.261,
+  "results": 20,
+  "spend": 2521,
+  "updated": "2026-12-14"
  },
  "T14 Factory Files 1: 5 checks": {
-  "metric": "chats",
-  "p_best": 0.454,
-  "results": 3,
-  "spend": 198,
-  "updated": "2026-12-07"
+  "metric": "qualified",
+  "p_best": 0.739,
+  "results": 11,
+  "spend": 907,
+  "updated": "2026-12-14"
  },
  "U10 reel Hinglish HQ: mil gaya": {
   "metric": "chats",
@@ -118,11 +118,11 @@
   "updated": "2026-12-07"
  },
  "U10b reel Hinglish: mil gayi": {
-  "metric": "chats",
+  "metric": "qualified",
   "p_best": 0.76,
   "results": 0,
-  "spend": 65,
-  "updated": "2026-12-07"
+  "spend": 106,
+  "updated": "2026-12-14"
  },
  "U11 reel 3 things HQ": {
   "metric": "qualified",
@@ -145,18 +145,18 @@
   "updated": "2026-11-23"
  },
  "W10 reel Hinglish HQ: mil gaya": {
-  "metric": "chats",
-  "p_best": 0.33,
+  "metric": "qualified",
+  "p_best": 0.336,
   "results": 0,
   "spend": 0,
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
  },
  "W10b reel Hinglish: mil gayi": {
-  "metric": "chats",
-  "p_best": 0.337,
+  "metric": "qualified",
+  "p_best": 0.344,
   "results": 0,
   "spend": 0,
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
  },
  "W11 reel 3 things HQ": {
   "metric": "qualified",
@@ -166,10 +166,10 @@
   "updated": "2026-11-23"
  },
  "W12 reel A1: factory ka address": {
-  "metric": "chats",
-  "p_best": 0.334,
+  "metric": "qualified",
+  "p_best": 0.32,
   "results": 0,
   "spend": 0,
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
  }
 }
