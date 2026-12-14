@@ -1,0 +1,30 @@
+{
+ "at": "2026-12-14 14:06",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.stop",
+   "changes": true,
+   "result": {
+    "ok": true
+   },
+   "by": "cos",
+   "at": "2026-12-14T08:36:49.251Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.stop",
+   "changes": true,
+   "result": {
+    "ok": true
+   },
+   "by": "cos",
+   "at": "2026-12-14T08:36:49.748Z"
+  },
+  {
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
+  }
+ ]
+}
