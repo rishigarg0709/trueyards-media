@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14 17:13",
+ "at": "2026-12-14 17:38",
  "rows": [
   {
    "id": "120255645738970547",
@@ -11,8 +11,8 @@
    "spend_inr": 17756,
    "spend_today_inr": 237,
    "impressions": 120833,
-   "reach": 36266,
-   "clicks": 530,
+   "reach": 36439,
+   "clicks": 531,
    "chats": 272,
    "chats_today": 5
   },
