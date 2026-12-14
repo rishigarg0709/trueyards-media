@@ -89,6 +89,9 @@ M = {
  "18135094069844729": dict(key="2026-12-12-midday", title="India's Hidden Maps #11 Lavasa hill city bankrupt 8 years", fmt="reel", hook="impossible fact with a number on a real place", story="failed project / land history", look="B Emerald Doc", voice="Jessa", shot="photoreal AI hill town", geo="India", length_s=50.0, slot="midday", trial="no", followcard="voiced outro", send="friend who wanted a hill home", lang="English", series="India's Hidden Maps", face="faceless", noai="yes", craft="D115"),
  "18610661902069773": dict(key="2026-12-12-evening", title="Why India Looks Like This #23 railway quarters same everywhere", fmt="reel", hook="hidden rule behind something everyone sees", story="weird / hidden in plain sight (building types rule)", look="T TrueYards Brand", voice="TY Rishi (avatar)", shot="split, real photo quarters", geo="India", length_s=42.9, slot="evening", trial="no", followcard="silent card", send="anyone who grew up in railway quarters", lang="English", series="Why India Looks Like This", face="avatar", noai="yes", craft="D115"),
  "18158208373527296": dict(key="2026-12-13-morning", title="How They Built It #1 Jamshedpur city with no municipality", fmt="reel", hook="impossible fact with a number on a real place", story="founder / city-building history", look="D Archive Sepia", voice="TY Rishi (avatar)", shot="split, archive photo", geo="India", length_s=45.0, slot="morning", trial="no", followcard="silent card", send="anyone from Jamshedpur", lang="English", series="How They Built It", face="avatar", noai="yes", craft="D115"),
+ "17914247517670492": dict(key="2026-12-13-midday", title="India's Hidden Maps #12 Goa painting your house was law", fmt="reel", hook="hidden rule behind a famous look", story="hidden rule / heritage land history", look="B Emerald Doc", voice="Tara", shot="real photo Goa lane", geo="India", length_s=48.1, slot="midday", trial="no", followcard="voiced outro", send="friend planning a Goa trip", lang="English", series="India's Hidden Maps", face="faceless", noai="yes", craft="D115"),
+ "17981771763166838": dict(key="2026-12-13-evening", title="Why India Looks Like This #24 airport cuts floors", fmt="reel", hook="money or safety fact to forward", story="hidden rule + court case", look="T TrueYards Brand", voice="TY Rishi (avatar)", shot="split, AI tower with banded mast", geo="India", length_s=41.1, slot="evening", trial="no", followcard="voiced outro", send="friend buying a flat near an airport", lang="English", series="Why India Looks Like This", face="avatar", noai="yes", craft="D115"),
+ "17997685392062010": dict(key="2026-12-14-morning", title="Scam Alert #1 RERA number didn't save 6,500 families", fmt="reel", hook="money or safety fact to forward", story="Scam Alert (court case + 3 checks)", look="A Newsroom Red", voice="TY Rishi (avatar)", shot="split, AI demolition hero", geo="India", length_s=44.2, slot="morning", trial="no", followcard="voiced outro", send="friend paying a token this month", lang="English", series="Scam Alert", face="avatar", noai="yes", craft="D115"),
 }
 
 _prev = {}
@@ -153,8 +156,11 @@ for x in rows:
 with open(f"learnings/data/{day}-media.csv", "w", newline="") as f:
     w = csv.DictWriter(f, list(rows[0].keys())); w.writeheader(); w.writerows(rows)
 
-reach = {v["end_time"][:10]: v["value"] for v in acct["daily"]["data"][0]["values"]}
-newf = {v["end_time"][:10]: v["value"] for v in acct["daily"]["data"][1]["values"]}
+if "data" in acct.get("daily", {}):
+    reach = {v["end_time"][:10]: v["value"] for v in acct["daily"]["data"][0]["values"]}
+    newf = {v["end_time"][:10]: v["value"] for v in acct["daily"]["data"][1]["values"]}
+else:  # Meta returned an error for account daily insights (often transient); keep the snapshot only
+    print("account daily insights not returned:", str(acct.get("daily"))[:200]); reach, newf = {}, {}
 with open(f"learnings/data/{day}-account.csv", "w", newline="") as f:
     w = csv.writer(f); w.writerow(["day_end_utc", "reach", "new_followers"])
     for d in sorted(reach): w.writerow([d, reach[d], newf.get(d, "")])
