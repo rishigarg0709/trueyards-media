@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-14-morning-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "A RERA number didn't save six thousand five hundred families. Near Mumbai, about sixty-five buildings got Maha RERA registration. The city said it never issued their permissions. Forged. In November twenty twenty-four, the Bombay High Court ordered the buildings demolished. Later, the court said: RERA registration doesn't make a building legal. So check three things before you pay a token. One, search the number on the state RERA site. Match name and address. Two, confirm the approved plan with the city's building department. Three, get a lawyer's title and permission report. Send this to the friend paying a token this month. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-14-morning-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "A RERA number didn't save six thousand five hundred families. Near Mumbai, about sixty-five buildings got Maha RERA registration. The city said it never issued their permissions. Forged. In November twenty twenty-four, the Bombay High Court ordered the buildings demolished. Later, the court said: RERA registration doesn't make a building legal. So check three things before you pay a token. One, search the number on the state RERA site. Match name and address. Two, confirm the approved plan with the city's building department. Three, get a lawyer's title and permission report. Send this to the friend paying a token this month. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ }
+]
