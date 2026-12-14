@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14 23:04",
+ "checked_at": "2026-12-14 23:43",
  "checks": [
   {
    "id": "gemini",
@@ -8,11 +8,11 @@
    "link": "https://ai.studio/projects",
    "action": "Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets",
    "status": "ok",
-   "left": 7819,
+   "left": 7746,
    "burn_per_day": 300,
-   "runway_days": 26.1,
-   "detail": "About INR 7819 left of the INR 10000 top-up on 2026-12-03",
-   "spent_today": 34
+   "runway_days": 25.8,
+   "detail": "About INR 7746 left of the INR 10000 top-up on 2026-12-03",
+   "spent_today": 107
   },
   {
    "id": "meta",
@@ -21,21 +21,22 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1101758352688996",
    "action": "Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it)",
    "status": "ok",
-   "left": 2227,
+   "left": 2189,
    "burn_per_day": 904,
-   "runway_days": 2.5,
-   "detail": "About INR 2227 left, spending about INR 904 a day"
+   "runway_days": 2.4,
+   "detail": "About INR 2189 left, spending about INR 904 a day"
   },
   {
    "id": "whatsapp",
-   "name": "whatsapp",
-   "status": "check",
-   "left": null,
-   "burn_per_day": null,
-   "runway_days": null,
-   "detail": "check failed: TimeoutError",
-   "action": "",
-   "link": ""
+   "name": "WhatsApp wallet (autopilot, broadcasts, alerts)",
+   "unit": "INR",
+   "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
+   "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
+   "status": "low",
+   "left": 1105,
+   "burn_per_day": 1018,
+   "runway_days": 1.1,
+   "detail": "About INR 1105 left at INR 1018 a day"
   },
   {
    "id": "elevenlabs",
@@ -74,5 +75,7 @@
    "detail": "Today's free allowance is used up; resets 05:30 IST"
   }
  ],
- "alerted": {}
+ "alerted": {
+  "whatsapp": "2026-12-14T18:13:29.710100+00:00"
+ }
 }
