@@ -1,0 +1,31 @@
+{
+ "hook_0_2s": 6,
+ "hook_note": "Stats are interesting but lack immediate visual impact.",
+ "text_readable": 7,
+ "text_note": "Large, clear fonts with good contrast.",
+ "pacing": 6,
+ "pacing_note": "Steady, but could be slightly faster.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "Visuals are explicitly labeled as illustrations and look AI-generated.",
+ "payoff_clear": 6,
+ "reason_to_follow": 6,
+ "follow_note": "Clear CTA with a preview of next content.",
+ "facts_to_check": [
+  "Antilia height 173m",
+  "4 lakh sq ft area",
+  "168 car parking",
+  "600 staff capacity",
+  "Cost 6000-12000 crore"
+ ],
+ "biggest_problem": "AI illustrations reduce authenticity for a real building.",
+ "fixes": [
+  "Use real photos of Antilia instead of illustrations.",
+  "Speed up narration by 10%.",
+  "Add a hook question like 'What does a billion-dollar home look like?'"
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-14-billion-dollar-1/reel.mp4",
+ "_ran_at": "2026-12-14T11:52Z"
+}
