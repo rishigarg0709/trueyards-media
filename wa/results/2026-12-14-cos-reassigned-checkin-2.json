@@ -1,0 +1,118 @@
+{
+ "at": "2026-12-14 13:59",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "audience.size",
+   "changes": false,
+   "result": {
+    "ok": true,
+    "db": {
+     "rows": 408000,
+     "built": "2026-11-11"
+    },
+    "scanned": 408000,
+    "matched": 407948,
+    "optedOutLeftOut": 52,
+    "byGroup": {
+     "Retail shops & stores": 100467,
+     "Other businesses": 36857,
+     "Traders, wholesalers & suppliers": 33066,
+     "Other manufacturing": 32215,
+     "Engineering & metal": 30813,
+     "Pharma & chemicals": 20256,
+     "Electrical & electronics": 20236,
+     "Real estate agents & builders": 15692,
+     "Food & agro processing": 14573,
+     "Plastics, rubber & packaging": 13003,
+     "Warehousing & logistics": 10731,
+     "Textile & apparel": 9419,
+     "Hotels, restaurants & banquets": 9416,
+     "Furniture & wood": 9276,
+     "Auto & auto components": 8170,
+     "Auto dealers & garages": 7282,
+     "Building materials": 6868,
+     "Doctors, hospitals & clinics": 6161,
+     "Professionals (CA, lawyers, consultants)": 4962,
+     "Industrial (govt / association list)": 4190,
+     "Schools, colleges & coaching": 2728,
+     "Toys, sports & consumer goods": 2573,
+     "Agro, poultry & farm businesses": 1951,
+     "Government & public": 1794,
+     "Footwear & leather": 1564
+    },
+    "byDistance": {
+     "no location": 407948
+    },
+    "topCategories": {
+     "Manufacturer": 31954,
+     "Hardware store": 9377,
+     "Electronics store": 6781,
+     "Wholesaler": 5767,
+     "Transportation service": 5737,
+     "Corporate office": 5402,
+     "Pharmaceutical company": 5025,
+     "Print shop": 4903,
+     "Real estate consultant": 4456,
+     "Petrol Pump": 3716,
+     "Real Estate Builders & Construction Company": 3672,
+     "Bakery and Cake Shop": 3616,
+     "Software company": 3481,
+     "Furniture Manufacturer": 3460,
+     "Battery Store": 3426,
+     "Packaging company": 3232,
+     "Electrical supply store": 3164,
+     "Clothing store": 3010,
+     "Auto parts store": 3006,
+     "Paint store": 2817,
+     "Dairy store": 2816,
+     "C: association member": 2793,
+     "Medical supply store": 2755,
+     "Furniture store": 2623,
+     "Pharmacy": 2449,
+     "Real estate agency": 2303,
+     "Solar Energy Company": 2269,
+     "Logistics service": 2244,
+     "Industrial equipment supplier": 2157,
+     "Electrician": 2112
+    },
+    "selected": 200,
+    "imported": 0,
+    "tag": ""
+   },
+   "by": "cos",
+   "at": "2026-12-14T08:29:28.612Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-14T08:29:30.585Z#f5b6ef",
+    "total": 274,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-14T08:29:30.613Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-14T08:29:50.205Z#01d1b2",
+    "total": 75,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-14T08:29:50.240Z"
+  }
+ ]
+}
