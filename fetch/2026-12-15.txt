@@ -1,5 +1,0 @@
-ty1215-kol-vintage https://images.unsplash.com/photo-1646983418757-207420381a5b?ixlib=rb-4.1.0&fm=jpg&q=85&w=2160
-ty1215-kol-street https://images.unsplash.com/photo-1720195343674-e20e1dcfadf5?ixlib=rb-4.1.0&fm=jpg&q=85&w=2160
-ty1215-flats-windows https://images.unsplash.com/photo-1663231659579-b28d7e2b924b?ixlib=rb-4.1.0&fm=jpg&q=85&w=2160
-ty1215-flats-tower https://images.unsplash.com/photo-1559998852-f8ab898d889e?ixlib=rb-4.1.0&fm=jpg&q=85&w=2160
-ty1215-flats-scaffold https://images.unsplash.com/photo-1632398461363-741a64493ab6?ixlib=rb-4.1.0&fm=jpg&q=85&w=2160
