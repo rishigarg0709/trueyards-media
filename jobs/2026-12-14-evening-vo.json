@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-14-evening-vo-1",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_v3",
+  "text": "Twenty-seven floors... As tall as a sixty-storey tower. This is Antilia, on Altamount Road in Mumbai, the Ambani family's home. It rises one hundred seventy-three metres, because many floors are double or triple height. Inside: about four lakh square feet, on a plot just over one acre. There's parking for one hundred sixty-eight cars. Room for six hundred staff, nine lifts and a fifty-seat theatre. Cost? Estimates run from about six thousand to twelve thousand crore rupees. It was finished in twenty ten. The odd part: three rooftop helipads, reported as not operational. Send this to the friend who thinks his flat is big. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-14-evening-vo-2",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_v3",
+  "text": "Twenty-seven floors... As tall as a sixty-storey tower. This is Antilia, on Altamount Road in Mumbai, the Ambani family's home. It rises one hundred seventy-three metres, because many floors are double or triple height. Inside: about four lakh square feet, on a plot just over one acre. There's parking for one hundred sixty-eight cars. Room for six hundred staff, nine lifts and a fifty-seat theatre. Cost? Estimates run from about six thousand to twelve thousand crore rupees. It was finished in twenty ten. The odd part: three rooftop helipads, reported as not operational. Send this to the friend who thinks his flat is big. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ }
+]
