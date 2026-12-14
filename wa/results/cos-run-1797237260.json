@@ -1,0 +1,68 @@
+{
+ "at": "2026-12-14 14:04",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-14T08:29:30.585Z#f5b6ef",
+     "name": "FIT check-in: leads reassigned 14 Dec",
+     "audience": "FIT reassigned 14 Dec",
+     "template": "fit_checkin",
+     "language": "en",
+     "state": "running",
+     "total": 274,
+     "cursor": 2,
+     "sent": 2,
+     "delivered": 0,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 0,
+     "createdAt": "2026-12-14T08:29:30.589Z",
+     "lastRunAt": "2026-12-14T08:35:01.333Z",
+     "nextAt": "2026-12-14T08:36:01.330Z",
+     "note": "Next batch at 2:06 pm (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 59980
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-14T08:35:01.361Z"
+  },
+  {
+   "ok": true,
+   "op": "broadcast.run",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "broadcast": {
+     "id": "C#2026-12-14T08:29:50.205Z#01d1b2",
+     "name": "Resort SCO check-in: leads reassigned 14 Dec",
+     "audience": "Resort SCO reassigned 14 Dec",
+     "template": "resort_sco_checkin",
+     "language": "en",
+     "state": "running",
+     "total": 75,
+     "cursor": 7,
+     "sent": 7,
+     "delivered": 1,
+     "read": 0,
+     "failed": 0,
+     "failedLater": 0,
+     "createdAt": "2026-12-14T08:29:50.226Z",
+     "lastRunAt": "2026-12-14T08:35:26.529Z",
+     "nextAt": "2026-12-14T08:36:26.528Z",
+     "note": "Next batch at 2:06 pm (paced to avoid Meta limits)",
+     "by": "Agent: cos",
+     "waitMs": 59985
+    }
+   },
+   "by": "cos",
+   "at": "2026-12-14T08:35:26.553Z"
+  }
+ ]
+}
