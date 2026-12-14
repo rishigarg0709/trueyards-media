@@ -1,0 +1,90 @@
+[
+ {
+  "kind": "batch_submit",
+  "name": "prep-2026-12-15",
+  "model": "gemini-3-pro-image",
+  "images": [
+   {
+    "name": "2026-12-15-morning-1",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. An empty walled residential plot of bare earth on the left and a bright modern apartment tower on the right, side by side on the same street in an Indian suburb, clear blue sky. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K",
+    "hero": true
+   },
+   {
+    "name": "2026-12-15-morning-2",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. An empty residential plot with a locked iron gate, low boundary wall and wild grass, quiet Indian residential lane, soft morning light. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-15-morning-3",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A tidy bank loan desk with a closed loan file, a pen and a desk lamp, blurred bank interior behind, no readable text. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-15-morning-4",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. Income tax papers with blank fields, a calculator and reading glasses on a wooden desk, no readable text. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-15-morning-5",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A two-storey house under construction on a residential plot in India, red brick walls, concrete columns with steel bars sticking up, scaffolding, bright day, no workers' faces visible. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, subtle teal and green tints in the grade, never murky, no text, no logos, no watermarks",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-15-evening-1",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A small white architectural house model standing on top of a very tall neat stack of paper files, plain light background. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels",
+    "aspect": "9:16",
+    "size": "2K",
+    "hero": true
+   },
+   {
+    "name": "2026-12-15-evening-2",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A wall calendar with many thick pages on a clean light wall, pages slightly fanned, soft side light. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-15-evening-3",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A glass hourglass with sand running, a pile of Indian rupee coins beside it on a clean surface. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-15-evening-4",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A modern Indian apartment tower at dusk with warm lit windows and balconies, shown with a subtle cutaway of one floor. photorealistic engineering cutaway render, clean studio light, technical section view, subtle cyan accent light, high detail, no text labels",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-15-midday-1",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. An antique hand-drawn style map of British India on aged paper with small round city markers, compass rose, no readable text. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-15-midday-2",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A horse-drawn tramcar on rails on a wide 19th-century Calcutta street with colonial buildings, small distant figures only. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K",
+    "hero": true
+   },
+   {
+    "name": "2026-12-15-midday-3",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A tram depot with long rows of old single-deck electric tramcars under overhead wires, 1960s Calcutta. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+    "aspect": "9:16",
+    "size": "2K"
+   },
+   {
+    "name": "2026-12-15-midday-4",
+    "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A modern Kolkata street where old steel tram tracks disappear under a fresh layer of black asphalt, overhead tram wires above, bright day. photorealistic documentary photograph with a slightly faded warm archival grade, soft paper texture, slight vignette, no text, no logos",
+    "aspect": "9:16",
+    "size": "2K"
+   }
+  ]
+ }
+]
