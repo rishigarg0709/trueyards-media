@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-14 13:24",
+ "checked_at": "2026-12-14 13:50",
  "checks": [
   {
    "id": "gemini",
@@ -32,11 +32,11 @@
    "unit": "INR",
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
-   "status": "ok",
-   "left": 2072,
+   "status": "low",
+   "left": 1884,
    "burn_per_day": 1018,
-   "runway_days": 2.0,
-   "detail": "About INR 2072 left at INR 1018 a day"
+   "runway_days": 1.9,
+   "detail": "About INR 1884 left at INR 1018 a day"
   },
   {
    "id": "elevenlabs",
@@ -75,5 +75,7 @@
    "detail": "Today's free allowance is used up; resets 05:30 IST"
   }
  ],
- "alerted": {}
+ "alerted": {
+  "whatsapp": "2026-12-14T08:20:00.855724+00:00"
+ }
 }
