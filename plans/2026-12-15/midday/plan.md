@@ -1,5 +1,7 @@
 # 2026-12-15 midday (13:30 IST): India's Hidden Maps #14, YOUTUBE SHORTS ONLY
 
+> BATCH NOTE (planner, 14 Dec 22:33 IST): jobs/prep-2026-12-15.json (13 images, a JSON list with one batch_submit task; morning-1, evening-1 and midday-2 flagged hero) and fetch/2026-12-15.txt were pushed at about 22:27 IST (commit 0c0bea9); after about 4 minutes the cloud-media and fetch-images runs were still in progress, so the batch submit was NOT yet confirmed. Before building, check batches/pending/prep-2026-12-15*.json, batches/done or library/media/_last_run.txt for prep-2026-12-15; if it is not there, generate this reel's images the normal way from the prompts in that job file (git show 0c0bea9:jobs/prep-2026-12-15.json). Also check library/stock/ty1215-*; if missing, re-push fetch/2026-12-15.txt from that commit.
+
 **YOUTUBE SHORTS ONLY (D127): post to YouTube only. Never to Instagram, Facebook, Threads, X or LinkedIn.**
 
 Written by the nightly planner on 14 Dec 2026, about 22:50 IST.

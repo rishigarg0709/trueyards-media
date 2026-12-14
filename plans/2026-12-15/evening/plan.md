@@ -1,5 +1,7 @@
 # 2026-12-15 evening (18:00 IST, teal cover): Property Math #1
 
+> BATCH NOTE (planner, 14 Dec 22:33 IST): jobs/prep-2026-12-15.json (13 images, a JSON list with one batch_submit task; morning-1, evening-1 and midday-2 flagged hero) and fetch/2026-12-15.txt were pushed at about 22:27 IST (commit 0c0bea9); after about 4 minutes the cloud-media and fetch-images runs were still in progress, so the batch submit was NOT yet confirmed. Before building, check batches/pending/prep-2026-12-15*.json, batches/done or library/media/_last_run.txt for prep-2026-12-15; if it is not there, generate this reel's images the normal way from the prompts in that job file (git show 0c0bea9:jobs/prep-2026-12-15.json). Also check library/stock/ty1215-*; if missing, re-push fetch/2026-12-15.txt from that commit.
+
 Written by the nightly planner on 14 Dec 2026, about 22:50 IST. D127 evening slot is FACELESS (no [FACE] or [SPLIT] lines).
 
 - Series and episode: **Property Math #1** (new series under D127; promised by the Billion Dollar Property #1 follow card "Tomorrow: Property Math #1, what a ₹1 crore home loan really costs"). Queue item ranked 13 Dec, marked [~].
