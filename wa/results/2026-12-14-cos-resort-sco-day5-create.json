@@ -1,0 +1,62 @@
+{
+ "at": "2026-12-14 11:13",
+ "by": "cos",
+ "results": [
+  {
+   "ok": true,
+   "op": "broadcast.create",
+   "changes": true,
+   "result": {
+    "ok": true,
+    "id": "C#2026-12-14T05:43:11.005Z#82fedd",
+    "total": 170,
+    "held": false,
+    "note": "",
+    "askedOwner": false
+   },
+   "by": "cos",
+   "at": "2026-12-14T05:43:11.048Z"
+  },
+  {
+   "ok": true,
+   "op": "audience.fromBroadcasts",
+   "changes": true,
+   "result": {
+    "broadcasts": 1,
+    "broadcastNames": [
+     "Resort SCO cust 2: Forteasia customers"
+    ],
+    "reached": 170,
+    "delivered": 133,
+    "tappedOrReplied": 19,
+    "skipped": {
+     "test": 0,
+     "optedOut": 0,
+     "alreadyLead": 0,
+     "gotJindVideo": 0,
+     "repliedElsewhere": 1,
+     "salesStatus": 0,
+     "dealerOrPartner": 0,
+     "otherTag": 0,
+     "notRead": 0
+    },
+    "eligible": 113,
+    "tagged": 113,
+    "dry": false,
+    "readOnly": false,
+    "tag": "Resort SCO cust 2 f1"
+   },
+   "by": "cos",
+   "at": "2026-12-14T05:43:30.205Z"
+  },
+  {
+   "ok": false,
+   "op": "broadcast.create",
+   "changes": true,
+   "error": "This audience has no contacts (opted-out contacts are excluded)",
+   "by": "cos",
+   "at": "2026-12-14T05:43:30.953Z",
+   "http": 400
+  }
+ ]
+}
