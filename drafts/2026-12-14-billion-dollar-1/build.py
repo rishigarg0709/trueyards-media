@@ -92,7 +92,7 @@ def bright(src, out, c=1.12, b=1.06, box=None, ct=1.05):
     im = ImageEnhance.Color(im).enhance(c); im = ImageEnhance.Brightness(im).enhance(b); im = ImageEnhance.Contrast(im).enhance(ct)
     im.save(out, quality=95); return out
 # generated (look C Midnight Gold, blue hour): 1 stacked tower over a sea drive, 2 private car park, 3 rooftop helipad, 4 home theatre, 5 triple-height room
-TOWER = bright(M % 1, "gfx/tower.jpg", 1.08, float(os.environ.get("HB", "1.32")), ct=1.02)
+TOWER = bright(M % 1, "gfx/tower.jpg", 1.08, float(os.environ.get("HB", "1.5")), ct=1.02)
 PARK = bright(M % 2, "gfx/park.jpg", 1.05, 1.15, box=(0, 900, 3072, 5504))
 HELI = bright(M % 3, "gfx/heli.jpg", 1.06, 1.22)
 THEA = bright(M % 4, "gfx/thea.jpg", 1.05, 1.22)
