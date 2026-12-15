@@ -1,0 +1,29 @@
+{
+ "hook_0_2s": 8,
+ "hook_note": "Strong, counter-intuitive statement ('Plots grew twice as fast. The flat still won.') immediately grabs attention and sets up a clear comparison.",
+ "text_readable": 9,
+ "text_note": "Captions and on-screen graphics are large, high-contrast, and very easy to read on mobile.",
+ "pacing": 8,
+ "pacing_note": "Fast and engaging. Moves through the 5 rounds quickly without losing clarity or dragging.",
+ "visual_quality": 8,
+ "looks_generated": true,
+ "generated_note": "The presenter is an AI avatar. Movements are slightly stiff, but lip-sync is acceptable and there are no major glitches or frozen frames.",
+ "payoff_clear": 9,
+ "reason_to_follow": 8,
+ "follow_note": "Clear CTA at the end, plus a specific teaser for tomorrow's topic ('Infrastructure Effect #1') provides a strong reason to follow.",
+ "facts_to_check": [
+  "Plots rose 50-70% vs Flats 20-30% in 2 years (cited Livemint)",
+  "Loan LTV: Flats up to 90%, Plots 60-70%",
+  "Tax deduction rules for plots vs flats"
+ ],
+ "biggest_problem": "The transitions between the rounds are a bit abrupt, and the visual feedback for who wins each round could be slightly more pronounced.",
+ "fixes": [
+  "Add a subtle 'ding' or whoosh sound effect when transitioning between rounds to improve audio flow.",
+  "Add a brief visual highlight (like a glowing border or a checkmark) to the winning side's box in each round's graphic.",
+  "Make the final 'FLAT WINS 3:2' graphic slightly larger or add a subtle animation to emphasize the conclusion."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-15-property-battle-1/reel.mp4",
+ "_ran_at": "2026-12-15T02:38Z"
+}
