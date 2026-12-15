@@ -279,6 +279,7 @@ def op_ig_scan(req):
     j = http(f"https://api.apify.com/v2/acts/apify~instagram-scraper/run-sync-get-dataset-items?token={E('APIFY_TOKEN')}&timeout=280", inp, timeout=320)
     if isinstance(j, dict): return {"error": j}
     keep = ("ownerUsername", "url", "type", "productType", "timestamp", "caption", "likesCount", "commentsCount", "videoViewCount", "videoPlayCount", "videoDuration", "hashtags", "musicInfo", "ownerFullName")
+    if req.get("with_media"): keep = keep + ("videoUrl", "displayUrl")  # short-lived CDN links, for an immediate gemini-review
     rows = [{k: it.get(k) for k in keep} for it in j]
     for r in rows:
         if r.get("caption") and not req.get("post_urls"): r["caption"] = r["caption"][:600]
