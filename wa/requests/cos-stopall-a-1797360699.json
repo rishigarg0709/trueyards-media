@@ -1,0 +1,1 @@
+{"by":"cos","ops":[{"op":"autopilot.config","args":{"cfg":{"on":false}}},{"op":"jindap.config","args":{"cfg":{"on":false}}},{"op":"autoretry.set","args":{"on":false}},{"op":"broadcasts","args":{"days":3}}]}
