@@ -1,0 +1,9 @@
+# build intermediates (kept out of the repo: size)
+gfx/
+ov/
+seg/
+*.wav
+face.mp4
+mix.m4a
+reel-master.mp4
+video.mp4
