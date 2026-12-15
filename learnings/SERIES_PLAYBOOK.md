@@ -39,7 +39,7 @@ The 40 to 47 s rule is retired: length follows the format. At least one format B
 - **Recurring tracker (keeps people watching):** a slim panel on the right edge that lights up point by point. Scam Alert: the checklist. Property Battle: the running score. Property Math: the running total. Verdict lists: the two columns filling up. Infrastructure Effect: built / planned / promised. Disasters: a timeline.
 - **Avatar framing (morning):** chest-up, warm office behind, switching FULL FACE / SPLIT (visual top, twin bottom, hard edge) / FULL VISUAL as in FF1.
 - **Motion and sound:** smooth eased moves, whip cuts with motion blur between points, nothing bouncy. A quiet modern beat around 95 to 100 BPM under the voice, a soft tick when the tracker lights up, a whoosh on whips.
-- **Frame 0:** the hook already on screen in big type, bright image, the claim visible (D1, 28 Nov rule).
+- **Frame 0:** the hook already on screen in big type over BRIGHT real footage (D1 still holds: first 2 s average brightness at least 90), the claim visible. The charcoal world starts after the hook, never on frame 0.
 - Build every reel from the shared template reels/_explainer/ once it exists (see "Template" below); until then copy the FF1 look from ads/creatives/fit-ff1/FIT-FF1-v6.mp4 frame by frame.
 
 ### 5. One reason to comment, every reel
