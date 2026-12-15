@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-15-midday-vo-t1",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_v3",
+  "text": "Every other Indian city scrapped its trams. Kolkata never did. Chennai, Delhi and Mumbai shut theirs decades ago. Kolkata's started in eighteen seventy-three with horses, and went electric in nineteen oh-two. By nineteen sixty-seven, hundreds of trams ran daily, and the state took over the company. When others called them slow, the state kept them running. Today, only two routes are left. When the city began shutting more, the High Court stepped in, in January twenty twenty-five. It called trams part of the city's cultural ethos. Send this to the friend who has never ridden one. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-15-midday-vo-t2",
+  "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_v3",
+  "text": "Every other Indian city scrapped its trams. Kolkata never did. Chennai, Delhi and Mumbai shut theirs decades ago. Kolkata's started in eighteen seventy-three with horses, and went electric in nineteen oh-two. By nineteen sixty-seven, hundreds of trams ran daily, and the state took over the company. When others called them slow, the state kept them running. Today, only two routes are left. When the city began shutting more, the High Court stepped in, in January twenty twenty-five. It called trams part of the city's cultural ethos. Send this to the friend who has never ridden one. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ }
+]
