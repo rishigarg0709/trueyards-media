@@ -1,0 +1,26 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-15-morning-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Plots grew twice as fast. The flat still won. Plot versus flat, five rounds. Round one, growth. Plots rose fifty to seventy percent in two years. Flats, twenty to thirty. Plot. Round two, rent. An empty plot earns nothing. Flat. Round three, loan. Up to ninety percent for a flat, often seventy for a plot. Flat. Round four, tax. No loan deduction on a plot until you build. Flat. Round five, freedom. Build what you want, when you want. Plot. Flat wins, three to two. If rent and a loan don't matter, growth decides it. Send this to the friend stuck between a plot and a flat. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-15-morning-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Plots grew twice as fast. The flat still won. Plot versus flat, five rounds. Round one, growth. Plots rose fifty to seventy percent in two years. Flats, twenty to thirty. Plot. Round two, rent. An empty plot earns nothing. Flat. Round three, loan. Up to ninety percent for a flat, often seventy for a plot. Flat. Round four, tax. No loan deduction on a plot until you build. Flat. Round five, freedom. Build what you want, when you want. Plot. Flat wins, three to two. If rent and a loan don't matter, growth decides it. Send this to the friend stuck between a plot and a flat. Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  }
+ }
+]
