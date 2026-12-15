@@ -1,0 +1,32 @@
+{
+ "topic": "Deceptive sample flats in real estate and buyer rights under RERA Section 12.",
+ "length_s": 36,
+ "hook_words": "Sample flat dekh ke dil khush ho gaya na? Ab sach suno.",
+ "hook_visual": "An older, authoritative Indian man sitting in a chair on a lush lawn, with bold red text 'THE FLAT YOU SAW ISN'T THE FLAT YOU GET' at the top of the screen.",
+ "hook_type": "Problem-Agitation / Curiosity",
+ "cuts_per_10s": 0,
+ "on_screen_text": "THE FLAT YOU SAW ISN'T THE FLAT YOU GET; THE STAGING TRICKS: 3 TRICKS THAT SHRINK THE TRUTH (SMALLER FURNITURE, WALLS REMOVED, CEILING LIT HIGHER); THE REVEAL: THE REAL FLAT IS DIFFERENT; THE LAW: RERA S12: DEMAND COMPENSATION; GET THE VERIFIED KIT: COMMENT 'VERIFY' villow.in",
+ "voice": "face",
+ "story_shape": "Hook (The illusion) -> Explanation (The staging tricks used by builders) -> Solution (RERA Section 12 law) -> CTA (Comment for a free guide).",
+ "payoff": "Learning that you are legally entitled to compensation if the delivered flat doesn't match the sample flat, and getting a tool to measure it.",
+ "series_or_follow_prompt": "Comment 'VERIFY' to get a 12-minute guide.",
+ "why_it_works": "It tackles a universal pain point for Indian homebuyers (feeling cheated by sample flats) using a highly trustworthy 'uncle' persona. It backs up the claim with a specific legal section (RERA S12), making it highly actionable and authoritative.",
+ "what_trueyards_can_copy": [
+  "Using a premium AI avatar of an older, experienced-looking person to instantly build trust and authority.",
+  "Structuring videos around a specific, little-known real estate law or loophole that empowers the buyer.",
+  "Using a 'Comment [Keyword]' CTA to distribute a free guide, which is excellent for lead generation and boosting algorithm engagement."
+ ],
+ "language_mix": "Hinglish. The audio is spoken in Hindi mixed with English real estate and legal terms (sample flat, furniture, lighting, ceiling, compensation). Captions are in Roman Hindi. Quotes: 'Sample flat dekh ke dil khush ho gaya na?', 'tum compensation maang sakte ho'.",
+ "made_with_ai": "Yes. The video uses a premium AI avatar (likely HeyGen or similar). Signs include slightly unnatural lip-syncing, stiff and repetitive hand gestures, and a perfectly static background. The voice is also AI-generated (likely ElevenLabs), featuring a consistent, slightly robotic but highly professional cadence. Despite this, it looks very premium and trustworthy.",
+ "visual_system": "Authoritative and premium. Uses dark green and gold/yellow info-boxes that resemble legal plaques. The hook text is in urgent, bold red. Dynamic, word-by-word captions in white and yellow keep the viewer's eyes moving. The background is a static image of a wealthy estate, reinforcing the real estate theme.",
+ "voice_and_pace": "Authoritative, calm, and educational 'uncle' persona. Moderate pace of about 2 to 2.5 words per second, with deliberate pauses before revealing the tricks and the law.",
+ "first_3_seconds": "Words: 'Sample flat dekh ke dil khush ho gaya na? Ab sach suno.' Visual: AI avatar of an older Indian man sitting in a chair, bold red text 'THE FLAT YOU SAW ISN'T THE FLAT YOU GET', and dynamic captions appearing over his chest.",
+ "structure_timeline": "00:00-00:03: Hook (Illusion of sample flats); 00:03-00:15: The Staging Tricks (Furniture, walls, lighting); 00:15-00:26: The Law (RERA Section 12 & Compensation); 00:26-00:36: CTA (Comment 'VERIFY' for guide).",
+ "cta": "Comment 'VERIFY'",
+ "emotion": "Outrage (at being tricked by builders) and Empowerment (knowing your legal rights).",
+ "why_it_got_these_views": "It addresses a very common fear among homebuyers. The combination of a trustworthy face, a specific legal solution, and a clear, low-friction CTA (commenting a single word) drives saves, shares, and comments, pushing it in the algorithm.",
+ "how_trueyards_can_make_one_like_it": "Create a high-quality AI avatar of a seasoned real estate expert. Script a 30-40 second video exposing a common builder tactic. Example topic: 'The hidden PLC (Preferential Location Charges) scam builders use, and how to legally fight it.' Use dark, premium colors for text boxes and end with 'Comment PLC for a free negotiation script'.",
+ "_model": "gemini-pro-latest",
+ "_video": "https://scontent-mia5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNH-wVjxQjJB5PlABp7B33TYnOx-dBiIu0xiZmyhr9bUw-sd1Dwv7nFKKehwnBV6Fp_HKpSeSVNuMEHdp-_gZ23cChtLh5MFYOco-0.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_ohc=T_oTCK0AL4IQ7kNvwGlPSef&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjA1MzI1MDgwODkwOTY2OSwiYXNzZXRfYWdlX2RheXMiOjE2NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=41f0a53ac046a848&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80MzRDRjQwQ0VBNEFCRkEwNTIxOURDOTM3QjYzRDQ5RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzBDNDg3MTJBODg5MTMwMjkxNkMyRjA5REIyOTMwOEJDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKvczR9tqlBxUCKAJDMywXQEHd0vGp--cYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=ggIul66LCqLXxTeD0YNosA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxCy7-UxH86fl2tgIgFpIVh4pQ0so1q_wFw_JSV4WNzgG-9YwLUl7QlLpamdi7Urw1zp9qHEt8LQSQ71894cQIC0Yoqf03KtBhb-MCdvCAWhrUj36lB2jO67u9M&oh=00_AQUB_bjxy-D5FP4d_XJRcez6Es4l_BXbgMdmn8EcF4nQUg&oe=6B2357E9",
+ "_ran_at": "2026-12-15T19:26Z"
+}

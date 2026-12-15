@@ -1,0 +1,39 @@
+{
+ "topic": "Real estate fraud: Double selling of plots and how to prevent it using an Encumbrance Certificate.",
+ "length_s": 45,
+ "hook_words": "Ek hi plot, do logon ko bika. Tumhe lagta hai registry ho gayi, plot tumhara?",
+ "hook_visual": "A trustworthy-looking older Indian man sitting at a desk with a book and tea, with bold red text overlay: 'ONE PLOT, SOLD TO TWO BUYERS'.",
+ "hook_type": "Fear-inducing question challenging a common assumption.",
+ "cuts_per_10s": 0,
+ "on_screen_text": "ONE PLOT, SOLD TO TWO BUYERS; EK PLOT. DO REGISTRY. DONO VALID.; BELIEF FLIP: SUPREME COURT: REGISTRATION ≠ OWNERSHIP; THE GAP NOBODY TELLS YOU: REGISTRAR OWNERSHIP CHECK NAHI KARTA; CONSEQUENCE: HAARTA WO HAI JO BAAD MEIN AAYA; THE FIX: ₹100 — ENCUMBRANCE CERTIFICATE; VALUE: ₹100 vs LAAKHON KI JUNG; GET THE FREE CHECKLIST: COMMENT 'VERIFY'; YAAD RAKHO: RECEIPT ≠ SABOOT",
+ "voice": "face",
+ "story_shape": "Hook (Problem) -> Myth Busting (Registry isn't ownership) -> Explanation (Registrar's role) -> Consequence -> Solution (Encumbrance Certificate) -> Value Prop -> Multiple CTAs.",
+ "payoff": "Learning that a simple ₹100 Encumbrance Certificate can save you from losing lakhs in a property scam.",
+ "series_or_follow_prompt": "Main roz ek aisi chori kholta hoon, follow karo.",
+ "why_it_works": "It leverages the 'trustworthy uncle' archetype to deliver high-stakes information. It shatters a widely held belief (registry = safe) and immediately provides a low-cost, highly effective solution, making the viewer feel empowered.",
+ "what_trueyards_can_copy": [
+  "Using a 'Belief Flip' text overlay to immediately challenge viewer assumptions.",
+  "Structuring the video as a 'secret' or 'gap nobody tells you' to increase perceived value.",
+  "Offering a specific, low-cost solution (like a specific document) to a high-cost problem."
+ ],
+ "language_mix": "Hinglish. The base language is Hindi, heavily peppered with English real estate and legal terms to sound authoritative yet accessible. Quotes: 'Ek hi plot, do logon ko bika.', 'Tumhe lagta hai registry ho gayi, plot tumhara?'",
+ "made_with_ai": "Yes, this is an AI-generated avatar. Signs include slightly unnatural lip-sync, stiff facial micro-expressions, lack of natural breathing movements, and repetitive hand gestures that don't perfectly align with the speech emphasis. However, the visual quality, lighting, and setting make it look very premium and convincing at first glance.",
+ "visual_system": "Static camera shot of a talking head in a warm, study-like environment (books, lamp, map) to establish authority. The text overlays are highly structured, using a consistent dark green and gold color scheme, resembling official plaques or file labels, which reinforces the legal/authoritative tone.",
+ "voice_and_pace": "Authoritative, calm, and slightly gravelly older male voice. The pace is deliberate, around 2.5 words per second, with strategic pauses before delivering key facts (e.g., before 'Supreme Court saaf keh chuka hai').",
+ "first_3_seconds": "Visual: AI avatar of an older man at a desk. Text pops up: 'ONE PLOT, SOLD TO TWO BUYERS' then changes to 'EK PLOT. DO REGISTRY. DONO VALID.' Audio: 'Ek hi plot, do logon ko bika. Tumhe lagta hai registry ho gayi...'",
+ "structure_timeline": [
+  "00:00-00:04: Hook - The scenario of one plot sold twice.",
+  "00:04-00:15: Myth Busting - Explaining that registration does not equal ownership and the registrar's actual limited role.",
+  "00:15-00:21: Consequence - Explaining who loses in this scenario.",
+  "00:21-00:30: Solution - Introducing the Encumbrance Certificate and title chain check.",
+  "00:30-00:34: Value Proposition - Contrasting the ₹100 cost with the risk of losing lakhs.",
+  "00:34-00:45: CTAs - Comment for checklist, share with buyers, follow for daily tips, final takeaway."
+ ],
+ "cta": "Comment 'VERIFY' for a free checklist, share the reel with someone looking for a plot, and follow the account.",
+ "emotion": "Fear (of losing life savings), Curiosity (how is this legal?), Relief/Empowerment (knowing the simple fix).",
+ "why_it_got_these_views": "Property fraud is a massive fear in India. The video uses a highly effective hook, debunks a dangerous myth, and provides a tangible, cheap solution. The AI persona is perfectly designed to look like a seasoned, trustworthy expert.",
+ "how_trueyards_can_make_one_like_it": "Create a video debunking the 'Super Built-up Area' myth. Hook: 'Builder says 1500 sq ft, but you only get 1000. Is it a scam?' Explain the difference between Super Built-up and RERA Carpet Area. Solution: 'Always ask for the RERA Carpet Area document before paying a token.' CTA: 'Comment CARPET for a guide on how to measure your actual flat size.'",
+ "_model": "gemini-pro-latest",
+ "_video": "https://scontent-ord5-2.cdninstagram.com/o1/v/t2/f2/m86/AQOfawqzoWPbKyMHKK1BMdKXlS1C3LzPVMuaPyWGEbGpAsYdB1McyqIwuIwXFb4tJpY99WhWgCIkxS9v3rtJfDkwmAvSSA-NKM3n6Uk.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_ohc=DuoFmpNKye0Q7kNvwH7dg6k&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTAzNjk3Mzk3MjUxMzIyMywiYXNzZXRfYWdlX2RheXMiOjExOSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQ1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a20a84e0cafb1e49&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNDQzQkI4RjZFRkQ1QTM5MDE4NUM0ODhDODc3MkQ4NV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzkwNDMyQjc2QTM4NjM5NkZEMjYzMkQ5QjA1RUExRjk1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOh6-U6sfXAxUCKAJDMywXQEaIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=KVaGaZIksjn97OIhQNM5Uw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uw7D4PpF0_jweesSDHu5J2bhK7c7IGhbCt8ZQyYsXGkTaLrterzRVHY8MurvwoaVJ5EsdSArPaW5saCqU7_e6WxpWVgDThzmFxv_iw9ZMIrqJCnfPkU8g99QaAc&oh=00_AQXQntidRubJ37-g-WBlkjwr9iK_BEBr3yTrhYQLrgAKqg&oe=6B236801",
+ "_ran_at": "2026-12-15T19:27Z"
+}

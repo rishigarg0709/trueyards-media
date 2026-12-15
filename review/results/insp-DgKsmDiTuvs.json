@@ -1,0 +1,41 @@
+{
+ "topic": "How railway signaling, block systems, and interlocking work to prevent train accidents.",
+ "length_s": 138,
+ "hook_words": "Train outer pe ruk gayi. Tum bag leke gate pe khade ho. Station saamne hai. Platform khaali hai. Par 40 minute se signal laal hai. Kyun?",
+ "hook_visual": "First-person perspective from inside a train, holding the door handle, looking out at a red signal labeled 'OUTER SIGNAL' with an empty railway station in the distance.",
+ "hook_type": "Relatable Scenario + Curiosity Question",
+ "cuts_per_10s": 3,
+ "on_screen_text": "Yes, frequent use of bold, boxed text to highlight key terms (e.g., 'OUTER SIGNAL', '40 MIN', 'POORA RAASTA', 'BLOCK', 'INTERLOCKING', 'MUTEX').",
+ "voice": "voiceover",
+ "story_shape": "Relatable Problem -> Common Misconception -> Technical Explanation (Block System) -> Station Mechanics (Interlocking) -> Historical Context (Token System) -> Modern Tech Analogy (Mutex) -> Interactive Dilemma -> Outro",
+ "payoff": "The viewer finally understands the complex, hidden logic behind a frustrating everyday occurrence (trains stopping outside stations) and learns a computer science concept (Mutex) along the way.",
+ "series_or_follow_prompt": "Implied follow at the end: 'This is Few Shot Studio. Big ideas, one example at a time.'",
+ "why_it_works": "It takes a universally experienced frustration in India (waiting at the outer signal) and explains the 'why' using incredibly clear, low-poly 3D animations. It simplifies complex engineering concepts without dumbing them down, and the inclusion of a software engineering analogy broadens its appeal. The ending dilemma forces engagement in the comments.",
+ "what_trueyards_can_copy": [
+  "Use clean, low-poly 3D animations to visualize abstract or complex processes (like legal workflows or financial transactions in real estate).",
+  "Start with a highly relatable, frustrating scenario that the target audience experiences.",
+  "End with a scenario-based question that has no single right answer to drive massive comment engagement."
+ ],
+ "language_mix": "Hinglish. The core narration is in conversational Hindi, seamlessly integrating English technical terms and everyday words. \nQuote 1: 'Train outer pe ruk gayi.'\nQuote 2: 'Blinkit ke ek interview mein poocha gaya tha, BookMyShow jaisa ticket booking system design karo.'",
+ "made_with_ai": "The visuals are custom 3D animations (likely Blender, Unity, or Unreal Engine), not generative AI video. However, the voiceover sounds like a high-quality, well-tuned AI voice (like ElevenLabs) due to its consistent, slightly unnatural perfection in pacing and tone. The overall production looks very premium and educational.",
+ "visual_system": "Low-poly 3D animation style. Bright, clear colors. Smooth camera pans and zooms instead of hard cuts. Text is bold, sans-serif, usually in a dark box with light text or vice versa, tracking with objects in the 3D space. No real footage is used.",
+ "voice_and_pace": "Calm, authoritative, yet conversational and accessible. The pace is moderate, allowing the viewer time to process the visual information alongside the explanation. Strategic pauses are used before revealing key concepts.",
+ "first_3_seconds": "Audio: 'Train outer pe ruk gayi. Tum bag leke gate pe khade ho.' Visual: A first-person view of a hand holding a train door rail, looking out at a red signal with a text box 'OUTER SIGNAL' pointing to it.",
+ "structure_timeline": [
+  "00:00 - 00:08: The Hook - The relatable frustration of stopping at the outer signal.",
+  "00:08 - 00:28: The Physics - Explaining train braking distance and why a clear platform isn't enough.",
+  "00:28 - 00:40: The Solution - Introduction of the 'Block' system.",
+  "00:40 - 01:05: The Station - Explaining 'Interlocking' and track points.",
+  "01:05 - 01:27: History - How the physical 'Token' system worked.",
+  "01:27 - 01:44: Analogy - Connecting the railway lock to 'Mutex' in software engineering (ticket booking).",
+  "01:44 - 02:13: The Dilemma - Introducing the Station Master's role and posing a question (Passenger vs Rajdhani) to the audience.",
+  "02:13 - 02:18: Outro - Channel branding."
+ ],
+ "cta": "Comment pe batao (Tell me in the comments).",
+ "emotion": "Curiosity, leading to an 'Aha!' moment of realization.",
+ "why_it_got_these_views": "It answers a question almost every Indian train traveler has asked themselves. The visual explanation is incredibly satisfying to watch. The pivot to a software engineering interview question makes it highly shareable among tech workers, and the final question guarantees a high comment rate, boosting the algorithm.",
+ "how_trueyards_can_make_one_like_it": "Topic: Why does a home loan take so long to disburse even after it's 'approved'? Hook: 'Loan approve ho gaya, par builder ko paise nahi mile. Kyun?' (Show a 3D animation of a buyer holding an 'Approved' document, but a progress bar to the builder is stuck). Body: Use 3D blocks to explain the hidden steps: Legal checks (title search), Technical valuation (checking the property's actual worth), and the concept of 'Tranches' (money released only as floors are built). Analogy: Compare it to paying a freelance web developer—you don't pay 100% upfront, you pay at milestones. CTA: 'If you were the bank, would you release funds for a delayed project? Comment below.'",
+ "_model": "gemini-pro-latest",
+ "_video": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQO37MxjWUEmqLvy485hcQV9ctNGrNPvCgpTcJf_OTEJEJNzcYHykWXVb4_qHRjomTappsxY3jw-3Qxt-APJUt__VwaGvi0fH_EMT3I.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=veOe8czYsTwQ7kNvwFXV7TF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjcxNjAzMTAxMzY5OTkyNzUsImFzc2V0X2FnZV9kYXlzIjoyMCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEzOCwid2F0Y2hfdGltZV9zIjozMTI4MzcwMTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=50569b9256cd26e4&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yRUY5MkMzNEMzQTE0N0I0OERCRDVEOENEMjVDQkYyMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdCRDAwRkFDQzIxRDQyMDg4MEMxMDI4RjBGNDU4MTgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbWtaTbj4q_YBUCKAJDMywXQGFAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=3_WflWeB7IAZBEoVIpUe_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4FshlGvNMeHUOkSeKb2ZqnWuDuPXPMXDmJ0UsW7RizsEaEvEr7ymAHfztK-BujFziZE-t0KMy29EHHxh4Y2GnFRpi4ltmIU89J_NWvESQ6L2AIdiyg4MfZqsuM&oh=00_AQX3nD0Ay5LpwPSfSANXayGOGE9Bzk4AaDcyU11rsPY3eQ&oe=6B235E5D",
+ "_ran_at": "2026-12-15T19:37Z"
+}

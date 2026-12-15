@@ -1,0 +1,32 @@
+{
+ "topic": "Real estate investment strategy (focusing on macro decisions over micro details)",
+ "length_s": 35,
+ "hook_words": "Remember, 80% of your returns will be the result of just 5 decisions and not 50.",
+ "hook_visual": "Medium close-up of an authoritative man in a turban and glasses speaking directly to the camera, with bold yellow text '80% OF YOUR RETURNS COME FROM JUST 5 DECISIONS.' anchored at the top.",
+ "hook_type": "Statistical / Contrarian (Applying the 80/20 rule to real estate)",
+ "cuts_per_10s": 1,
+ "on_screen_text": "80% OF YOUR RETURNS COME FROM JUST 5 DECISIONS. STOP OBSESSING OVER CLUBHOUSES, MARBLE & FLOOR PLANS. CHOOSE THE RIGHT MICRO-MARKET. ENTER AT THE RIGHT TIME. BACK THE RIGHT DEVELOPER. BUY THE RIGHT PRODUCT FOR THAT LOCATION. KNOW YOUR EXIT BEFORE YOU ENTER. EVERYTHING ELSE IS DETAIL. Follow @thepawankohli FOR INSTITUTIONAL REAL ESTATE INSIGHTS.",
+ "voice": "face",
+ "story_shape": "Hook (The 80/20 rule) -> The Common Mistake (Focusing on amenities) -> The Solution (The 5 actual decisions that matter) -> Conclusion (Everything else is detail)",
+ "payoff": "A clear, actionable checklist of the 5 macro factors that actually drive real estate returns.",
+ "series_or_follow_prompt": "Follow @thepawankohli FOR INSTITUTIONAL REAL ESTATE INSIGHTS. (Visual end screen)",
+ "why_it_works": "It cuts through the noise of typical real estate marketing (which focuses on luxury and amenities) and offers a simplified, institutional-grade framework. The listicle format is highly digestible, and the speaker's tone is highly authoritative.",
+ "what_trueyards_can_copy": [
+  "Using the 80/20 rule as a hook for real estate investments.",
+  "Contrarian positioning: telling buyers to stop looking at trivial details (like marble/clubhouses) and focus on macro factors.",
+  "The clean, bold, static top-text combined with dynamic bottom captions to ensure the core message is always visible."
+ ],
+ "language_mix": "100% English. The video uses a professional, institutional English vocabulary. (N/A for Hinglish quotes as none are used).",
+ "made_with_ai": "Highly likely a premium AI avatar (e.g., HeyGen). Signs include slightly unnatural lip-sync, repetitive subtle head movements, lack of breathing pauses, and a perfectly static background. However, it looks very premium, professional, and easily passes as real at first glance.",
+ "visual_system": "Static background (looks like a luxury patio). Bold yellow and white all-caps text at the top (Impact-style font) that changes with each point. Dynamic white captions with black outlines at the bottom. Simple digital zoom-ins/zoom-outs to simulate camera cuts and keep visual interest. End screen is a static graphic with a blue wave design and a professional headshot.",
+ "voice_and_pace": "Authoritative, calm, and educational. Pace is moderate, around 3.7 words per second. Clear, deliberate pauses between listing each of the 5 points.",
+ "first_3_seconds": "Words: 'Remember, 80% of your returns will be the result of just 5 decisions...' Visual: Medium close-up of the speaker looking directly at the camera, with bold yellow text '80% OF YOUR RETURNS COME FROM JUST 5 DECISIONS.' at the top and dynamic captions at the bottom.",
+ "structure_timeline": "0:00-0:05: Hook (80/20 rule of returns); 0:05-0:12: The Mistake (obsessing over amenities/marble); 0:12-0:26: The Core Value (Listing the 5 key decisions); 0:26-0:32: Conclusion (Everything else is detail); 0:32-0:35: Outro/CTA screen.",
+ "cta": "Follow",
+ "emotion": "Aspiration (maximizing returns) and Relief (simplifying a complex process).",
+ "why_it_got_these_views": "It provides high-value, 'insider' institutional knowledge in a very simple, easy-to-understand format. The contrarian take on ignoring luxury amenities sparks engagement and shares among serious investors.",
+ "how_trueyards_can_make_one_like_it": "Topic: '3 Decisions that dictate 90% of your plot's appreciation in Gurgaon.' Script: 'Stop worrying about the exact facing of the plot or the boundary wall height. Focus on these 3 things: 1. Master plan proximity, 2. Developer's delivery history, 3. Entry price vs market average.' Use a clean, authoritative talking head (or premium AI avatar) with bold top-text and dynamic captions.",
+ "_model": "gemini-pro-latest",
+ "_video": "https://instagram.fmkc1-1.fna.fbcdn.net/o1/v/t2/f2/m86/AQNWLbJdvK4UrnzgPjz48fAa9ZHLt12A43k4nKu_IrCk2GV8pFbvuXqZouqkZXk917QVoBq0JgYWIn0iSvGSZWoD-61Y86HtNj9gHMA.mp4?_nc_cat=102&_nc_oc=AdrshaTUpZ7jodkx0al2lRSN8wD28IUlKHn4RuA0n8Be26yxLalxw1egcOkx_-RfkYg&_nc_sid=5e9851&_nc_ht=instagram.fmkc1-1.fna.fbcdn.net&_nc_ohc=uCfpzm9VdScQ7kNvwEhw_Gb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTM1MTQ5MjExMDIzMDA3OSwiYXNzZXRfYWdlX2RheXMiOjYxLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e32bf71d609c956&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NDYwRTY3MDg2NjY0MjczODhCQkI5NjFCRTFGQ0E3MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzkxQUY1NEQ4MTM2MjRBRURBNTNENDkyQUI2OEFBMEJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-iK3ymMvmBBUCKAJDMywXQEHZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=ypqkX96pmXxcDO2JKm0YvA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2RnffwxjtyaP3m8d9FqmSLU-2P0GXRb-HGZbq01dyUWQ9zXbeD-vX08S_ih8rId9t8y1iUSFkpZ7TGCOiLeOee0q66CZk7PndFC5lWTvBce3vGk-gDRTqkiWFg&oh=00_AQW0GyMkNnSoAWXHG0eiKqV3mfKUNapEZUnPm9grQt3KSQ&oe=6B235C53",
+ "_ran_at": "2026-12-15T19:28Z"
+}

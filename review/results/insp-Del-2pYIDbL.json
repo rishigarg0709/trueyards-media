@@ -1,0 +1,40 @@
+{
+ "topic": "The Decoy Effect in marketing, explained using Tesla's Roadster pricing strategy.",
+ "length_s": 68,
+ "hook_words": "Tesla ki flying car koi kharidega hi nahi",
+ "hook_visual": "An animated white car hovering with blue thrusters in the rain, with a red 'NOT FOR SALE' stamp appearing.",
+ "hook_type": "Counter-intuitive statement / Curiosity gap",
+ "cuts_per_10s": 4,
+ "on_screen_text": "Captions matching the voiceover, UI elements showing pricing tiers (Rocket, Thrust, Performance), labels like 'DECOY', 'ANCHOR', 'BEST SELLER', and examples for 'Cake Shop' and 'Freelancer'.",
+ "voice": "voiceover",
+ "story_shape": "Hook (The unsellable car) -> The Setup (3 pricing tiers) -> The Reveal (2 Jobs: Attention & Anchor) -> The Concept (Decoy Effect) -> Practical Application (Cake/Freelancer) -> The Rule -> CTA.",
+ "payoff": "Understanding how to use an extremely high-priced 'show-off' product to make your main product look like a reasonable, smart choice.",
+ "series_or_follow_prompt": "aisi aur marketing tricks chahiye? comment karo kuch bhi aur follow karna mat bhoolna",
+ "why_it_works": "It takes a complex psychological pricing concept and explains it using a highly recognizable brand (Tesla) with sleek, engaging motion graphics. It then bridges the gap by showing how small businesses can apply the exact same trick.",
+ "what_trueyards_can_copy": [
+  "Use high-quality, dark-themed motion graphics to explain real estate concepts visually rather than just talking to the camera.",
+  "Break down psychological pricing strategies used by big real estate developers.",
+  "Structure videos with a high-profile example first, followed by a practical application for the viewer."
+ ],
+ "language_mix": "Hinglish. The voiceover seamlessly blends Hindi grammar with English marketing and automotive terms. Captions are in Hinglish written in Latin script. Quotes: \"Tesla ki flying car koi kharidega hi nahi\", \"aur Tesla ko yeh pata hai\".",
+ "made_with_ai": "The voiceover sounds like a high-quality AI voice clone (calm, perfectly paced, consistent tone). The visuals are not generative AI (like Midjourney); they are custom-made, premium 2D motion graphics (likely After Effects) designed to look like a sleek app interface.",
+ "visual_system": "Dark background with a subtle grid, neon orange and white typography (sans-serif), minimalist vector illustrations (car, UI cards), smooth easing animations, progress bars, and stamp effects. No real footage or stock images.",
+ "voice_and_pace": "Deep, calm, authoritative male voiceover. Moderate pace (around 2.5 words per second) with strategic pauses before revealing key terms like 'attention', 'anchor', and 'decoy'.",
+ "first_3_seconds": "Visual: A white car hovers on blue thrusters against a dark, rainy background. A red 'NOT FOR SALE' stamp slams onto it. Audio: 'Tesla ki flying car koi kharidega hi nahi, aur Tesla ko yeh pata hai.'",
+ "structure_timeline": [
+  "00:00-00:03: Hook - The unsellable flying car.",
+  "00:04-00:20: Setup - Explaining the 3 versions of the Tesla Roadster and their outrageous prices.",
+  "00:21-00:31: Concept Part 1 - The first job of the car is to grab 'Attention' (free marketing).",
+  "00:32-00:42: Concept Part 2 - The second job is to act as an 'Anchor' to make the $50k car look reasonable (The Decoy).",
+  "00:43-00:58: Application - Showing how a cake shop and a freelancer can use the same decoy pricing trick.",
+  "00:59-01:02: The Rule - Place a 'show-off' item next to your best seller.",
+  "01:03-01:08: CTA - Prompt to comment and follow for more tricks."
+ ],
+ "cta": "Comment 'decoy!' (or anything) and follow the page.",
+ "emotion": "Curiosity, enlightenment (the 'aha' moment of understanding a trick), and aspiration (wanting to apply it to one's own business).",
+ "why_it_got_these_views": "The combination of Elon Musk/Tesla (high interest), a genuinely useful business/marketing lesson, and incredibly polished, satisfying motion graphics that keep retention high.",
+ "how_trueyards_can_make_one_like_it": "Create a video explaining 'How Builders Trick You Into Buying 3BHKs'. Hook: 'Why do builders build 10 Crore penthouses they know won't sell?' Visuals: Dark UI showing a building. Show the penthouse as the 'Decoy/Anchor' that makes the 2 Crore 3BHK look like a 'Smart Choice'. End with a CTA to follow for more real estate secrets.",
+ "_model": "gemini-pro-latest",
+ "_video": "https://scontent-atl3-1.cdninstagram.com/o1/v/t16/f2/m84/AQO9nfPYBBkxSVco27izJpQu8MBWBkJMBWKJ5Cq09hrEuWIqQVLlImCy1kc8CYSaVDXJB5O8bBeTG7YtxA8zjllfBq8ruDvC0g6cX5Q.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_ohc=WlDN6RPaoLgQ7kNvwEOGNAT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTgzNjMwMDU0MTI5NTgxLCJhc3NldF9hZ2VfZGF5cyI6NTksInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjo2OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=58fd0b72f42a69b3&_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CQzVDRDlGQjlCRjQ0MERGOTQ5RDk2QTU1NkQ5N0VCMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm2v67_-amvwMVAigCQzMsF0BRBDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2WWqQEA&_nc_gid=3bq56JlFfKOFpPF1obJERw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyKa8XD6R07gsEny7iYN8qvgQ2ib7W7E-5fL_EfJd_fCZf8Q0EHVHefG2UtSRwhsRoitsF-uEf6mDKvD265V3JRz0lGPbAX8TeCzIud2DJK9ip0JpFuZPNnzTFE&oh=00_AQUhZKj2jv7c90a8cIQztIZTEPrkJ_TdEM2av7N_F0yMiw&oe=6B2388FE",
+ "_ran_at": "2026-12-15T19:28Z"
+}

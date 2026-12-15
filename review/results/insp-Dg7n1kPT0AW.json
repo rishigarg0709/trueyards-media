@@ -1,0 +1,39 @@
+{
+ "topic": "System Design of FASTag (Asynchronous Processing, Caching, Idempotency)",
+ "length_s": 150,
+ "hook_words": "Toll pe gaadi dheemi hui, ek second, do second aur barrier khul gaya.",
+ "hook_visual": "A 3D animation of a white car approaching a toll booth, slowing down, and the barrier opening seamlessly with floating text counting the seconds.",
+ "hook_type": "Relatable Observation + Curiosity",
+ "cuts_per_10s": 3,
+ "on_screen_text": "SYSTEM DESIGN - 044, 1 SEC, 2 SEC, ₹95 cut, 1.2 CRORE, ALL UNPAID?, YES, NOT A BUG, DESIGN, PAY FIRST, WAIT..., SLOW SERVER, THE LINE WAITS, NO WAITING, ENTRY, QUEUE, MONEY CUT NOW, ASYNCHRONOUS PROCESSING, CAR FIRST, MONEY LATER, CANCELLED, IDEMPOTENCY, BALANCE ₹0, SHUT, THE LIST, UNDER THE LIMIT, LOW BALANCE, DENYLIST, FAR FROM THE CITY, NO INTERNET, TOLL'S OWN COPY, CACHE, STILL MOVING, BANK'S LOSS, TOLL'S LOSS, FAST PAYMENT, NO PAYMENT, TRUSTED YOU, YOUR SMS: WHEN?",
+ "voice": "voiceover",
+ "story_shape": "Hook (everyday scenario) -> The Paradox (how do 1.2 crore cars pass without waiting?) -> The Flawed Alternative (synchronous payment) -> The Real Solution (Asynchronous processing) -> Edge Cases (No balance, No internet) -> Climax (Who takes the loss?) -> Conclusion & CTA.",
+ "payoff": "The realization that the toll booth doesn't actually process your payment on the spot; it operates on a trust-based system and settles the money later to keep traffic moving.",
+ "series_or_follow_prompt": "This is Few Shot Studio. Big ideas, one example at a time.",
+ "why_it_works": "It takes highly complex software engineering concepts (system design, caching, idempotency) and explains them using a universally understood physical experience (driving through a toll booth). The 3D visuals perfectly map abstract digital processes to physical spaces.",
+ "what_trueyards_can_copy": [
+  "Using high-quality 3D animations to visualize abstract financial or legal processes.",
+  "Integrating bold, dynamic text directly into the 3D environment (tracking with objects) rather than using standard 2D captions.",
+  "Explaining complex industry mechanics by starting with a relatable, everyday consumer experience."
+ ],
+ "language_mix": "Hinglish. The grammar and conversational flow are Hindi, but technical terms and key concepts are in English. Quote 1: 'Toll pe gaadi dheemi hui, ek second, do second aur barrier khul gaya.' Quote 2: 'Ise asynchronous processing kehte hain. Gaadi pehle, hisaab baad mein.'",
+ "made_with_ai": "The visuals are premium 3D renders (likely Unreal Engine or Blender), not AI-generated video, though AI might have been used for textures or scripting. The voiceover sounds like a highly realistic, premium AI voice (like ElevenLabs) due to its flawless pacing and consistent studio quality.",
+ "visual_system": "Fully 3D animated environment. Uses bold, sans-serif typography (mostly white and yellow) that exists within the 3D space (spatial UI). Clean, isometric and dynamic camera angles. No real footage.",
+ "voice_and_pace": "Calm, authoritative, and conversational. Moderate pace of about 2.5 words per second, with strategic pauses to let the visual text and concepts sink in.",
+ "first_3_seconds": "Visual: A white car approaches a toll booth. The text '1 SEC' and '2 SEC' pops up as the car slows down, and the barrier opens. Audio: 'Toll pe gaadi dheemi hui, ek second, do second aur barrier khul gaya.'",
+ "structure_timeline": [
+  "00:00 - 00:15: Hook and problem statement (1.2 crore cars, do they leave unpaid?).",
+  "00:15 - 00:40: Explaining why 'Pay First' (synchronous) design fails and causes traffic.",
+  "00:40 - 01:05: The actual solution: Asynchronous processing and Idempotency.",
+  "01:05 - 01:30: Handling edge case 1: Zero balance and the 'Denylist'.",
+  "01:30 - 02:05: Handling edge case 2: No internet, using a 'Cache', and risk management.",
+  "02:05 - 02:30: Summary of the trust system and a comment-based CTA."
+ ],
+ "cta": "Comment mein batao (Tell us in the comments: when do you get your SMS?)",
+ "emotion": "Curiosity and Epiphany (the 'Aha!' moment of understanding a hidden system).",
+ "why_it_got_these_views": "It answers a question everyone has subconsciously wondered about but never researched. It makes the viewer feel smart by teaching them high-level engineering concepts in a simple, visually satisfying way.",
+ "how_trueyards_can_make_one_like_it": "Create a 3D animated video explaining the 'hidden system' of real estate transactions. Topic Example: 'What actually happens in the 30 days between paying a token amount and getting the keys?' Visualize the money moving asynchronously between the buyer's bank, the builder's escrow, and the registry office, explaining concepts like 'Escrow' and 'Title Search' using physical 3D metaphors.",
+ "_model": "gemini-pro-latest",
+ "_video": "https://scontent-dfw5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNULVDh446rne_qAuaw2d6DKen4QEhEqgq3yBSda41KDGH_Pcb6KXCZ3dMdlXYRVOFjGCgx-YtF1qtuTosHjDtfiW7edQODuOizkMs.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-dfw5-1.cdninstagram.com&_nc_ohc=l3GbFDiRFGwQ7kNvwFFwwYR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTg5NDEwNzI3MzI2NDQzLCJhc3NldF9hZ2VfZGF5cyI6MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE1MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=59e70a8d522d75ba&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85RTcwRkMxMjdEOEQ0NUQ0ODRFRkZBNkE1N0ExMEU2M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0FDRDgyQzlDMEE3RjRBRkY5NkEzNzFENUExMTJCQ0YwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbWy4OvpPfBAxUCKAJDMywXQGLJmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=52B-qTFCFOKCESdEAtfUAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0D75Jzu35Zbrh7Y2dmFmUH4xeSakt7XbwUOq1Ha6ogI_EJeSnT9M-VTU2k0-MgwNzJSCKruAqIgki1Rho6y3HET26cgjM4bceZWaffWpsmHx8pG-hLh1ir2odE&oh=00_AQUZb2Ah5Uvn2jT4L1JfZ9HOGS0X-la7mslLfQ17ECUQWw&oe=6B2382D0",
+ "_ran_at": "2026-12-15T19:36Z"
+}

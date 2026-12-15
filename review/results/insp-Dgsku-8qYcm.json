@@ -1,0 +1,41 @@
+{
+ "topic": "Real estate legal battle where a homebuyer won against a major developer for forfeiting a 50 lakh token amount, and the rules around cancellation charges.",
+ "length_s": 159,
+ "hook_words": "Congratulations to Rama Kaushik. Itni lambi ladai itne bade developer ke saath lad ke finally aa gayi hai.",
+ "hook_visual": "Creator clapping hands, looking directly at the camera, with a static text box at the top reading '₹50 lakh gone. Court said NO!...BUT Rama Kaushik vs Oberoi Realty'.",
+ "hook_type": "Storytelling / David vs Goliath / Curiosity",
+ "cuts_per_10s": 1.5,
+ "on_screen_text": "₹50 lakh gone. Court said NO!...BUT Rama Kaushik vs Oberoi Realty, dynamic yellow and white captions, news article screenshots.",
+ "voice": "face",
+ "story_shape": "Hook (The Win) -> Context (The Booking) -> Conflict (The Cancellation & Forfeiture) -> Action (The 10-year Court Battle) -> Resolution (The Verdict & Refund) -> Educational Value (Cancellation Rules) -> CTA.",
+ "payoff": "Learning the exact Maharashtra model agreement rules for cancellation charges (0% to 2% max) so viewers know their rights if they ever need to cancel a booking.",
+ "series_or_follow_prompt": "Accha laga to follow karo warna swipe up.",
+ "why_it_works": "It combines a highly relatable fear (losing token money) with a satisfying underdog victory. It uses real news clippings for credibility and transitions smoothly from a specific story into broad, actionable educational advice that viewers will want to save and share.",
+ "what_trueyards_can_copy": [
+  "Use real-life RERA/consumer court cases to teach real estate laws.",
+  "Include a static 'headline' box at the top of the video to instantly communicate the stakes.",
+  "End story-based videos with a concrete breakdown of the applicable law or rule."
+ ],
+ "language_mix": "Hinglish. Predominantly Hindi conversational flow with English real estate and legal terminology (developer, financial conditions, forfeit, pre-RERA, refund, interest). Quote 1: 'Itni lambi ladai itne bade developer ke saath lad ke finally aa gayi hai.' Quote 2: 'Aur is case mein 50 lakh pura forfeit hota. Par Kaushik madam ne kahan haar manni.'",
+ "made_with_ai": "No signs of AI generation for the video itself. It is real footage of a human creator. Captions are likely generated using an AI tool like Captions app. Looks authentic and trustworthy rather than highly polished/premium.",
+ "visual_system": "Simple talking head setup. Static white text box at the top with red/black text for the hook. Dynamic word-by-word captions in the lower third (yellow for emphasis, white for standard). Occasional pop-ups of news articles (Times of India, PropNewsTime) to provide visual proof.",
+ "voice_and_pace": "Authoritative, conversational, and empathetic. Moderate pace (around 2.5 words per second) with deliberate pauses for dramatic effect, especially when revealing numbers or verdicts.",
+ "first_3_seconds": "Audio: 'Congratulations to Rama Kaushik. Itni lambi ladai itne...' Visual: Creator clapping, wearing a black t-shirt, static text box at the top '₹50 lakh gone. Court said NO!...BUT Rama Kaushik vs Oberoi Realty'.",
+ "structure_timeline": [
+  "0:00-0:06: Hook & Introduction of the winner",
+  "0:07-0:21: Background of the case (2016 booking, 50 Lakh token)",
+  "0:22-0:45: The conflict (Financial trouble, cancellation, builder forfeiting 100% token)",
+  "0:46-1:11: The legal battle (Pre-RERA, Consumer Court, 10 years)",
+  "1:12-1:38: The Verdict (Refund 47.5L + 9% interest = 72L)",
+  "1:39-1:55: The reality check (Getting the money is another battle)",
+  "1:56-2:23: Educational takeaway (Maharashtra model agreement cancellation rules)",
+  "2:24-2:39: CTA (Comment similar cases, follow)"
+ ],
+ "cta": "Comment similar cases, follow",
+ "emotion": "Outrage (at the builder), Aspiration/Justice (for the buyer), Curiosity (about the rules)",
+ "why_it_got_these_views": "It addresses a massive pain point for Indian homebuyers—fear of losing hard-earned token money to powerful builders. The David vs Goliath narrative keeps retention high, and the specific percentage rules at the end make it highly savable and shareable.",
+ "how_trueyards_can_make_one_like_it": "Find a recent, high-profile RERA judgment where a buyer won against a builder. Start with the dramatic outcome ('How this buyer forced Builder X to pay back 1 Crore'). Tell the story of the dispute, then pivot to the specific RERA section that made it possible. Example topic: 'Builder delayed your flat by 3 years? Here is how one buyer used RERA Section 18 to get a 100% refund + interest, and how you can too.'",
+ "_model": "gemini-pro-latest",
+ "_video": "https://instagram.frkh1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQOiOoPvyDLx4uSb9DwR0Rz0HVaQn5Ujo2fADoIH9-GRRaQlWRjXjr_lgrhtNhFiYUO_04dk5CXT5ptfuQ64mx1y-KEubRi6JUwMtK8.mp4?_nc_cat=100&_nc_oc=AdolpeIUiVaCqeBBGp_7xf38BWcYsDFnrTPDFRY9wwBVU6bpHRzi4xTPBrgZ9Kasmg_usehipvSeHM9PjTJdym3Z&_nc_sid=9ca052&_nc_ht=instagram.frkh1-1.fna.fbcdn.net&_nc_ohc=zpTWVy5Pv00Q7kNvwHbs8aG&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJldmV2cDktcjFnZW4ydnA5LWhmcl9xOTAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTQ5MDMwNDA2NTg4Mzc2NCwiYXNzZXRfYWdlX2RheXMiOjcsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoxNTksImJpdHJhdGUiOjE5NzA4NjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=cfsgBRAxMfPKuJJW-HdXgA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uy3Qc18gCaJYOn9SXvyc7dgveyuMImau5Zlep5IAdB0Q4s1yyd4lTzNpSr3LtBqo_Zsh9hcZnndq1Kdq1GN1redsmV5Dh7M5gLZDRN6ee2EAboE5binWS0DVqJ4&oh=00_AQWRh4oCZg5ykruOs5b3yC27Q7eII4FIXYDdYKFpgjiRSA&oe=6B274BA5",
+ "_ran_at": "2026-12-15T19:40Z"
+}

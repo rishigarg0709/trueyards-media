@@ -1,0 +1,40 @@
+{
+ "topic": "Property registry fraud and the importance of Encumbrance Certificates",
+ "length_s": 48,
+ "hook_words": "Ek hi plot do logon ko bika",
+ "hook_visual": "Speaker at a desk, quickly transitioning to a graphic showing 'One Plot, Two Buyers' with faces of Modi and Rahul Gandhi.",
+ "hook_type": "Fear/Curiosity",
+ "cuts_per_10s": 2.5,
+ "on_screen_text": "PROPERTY UNCLE, One Plot, Two Buyers, SAME PLOT - SAME PAPERS, MODI JI, RAHUL, What The Supreme Court Said, Registry != Ownership, The Registry Babu, Does he verify the real owner? NO, He Only Checks This, Property papers, Your ID, Sold Again. And Again., 1x, 2x, 3x, And Then? YOUR ONLY OPTION, COURT CASE, Before You Pay, 01 Get the proper information, 02 Then pay the money, One Document, Encumbrance Certificate, Old registries, Ongoing loans, SHOWS EVERYTHING, For Big Deals, 1996 RECORD FROM, 30-YEAR RECORD, NOW TITLE CHAIN, The Real Math, PAPERWORK ₹100, MONEY SAVED ₹ CRORES, + ZERO TENSION, Want The Checklist? COMMENT CHECKLIST",
+ "voice": "face",
+ "story_shape": "Hook (Problem) -> Complication (Registry isn't enough) -> Explanation (Why it happens) -> Solution (Encumbrance Certificate) -> Value Proposition -> CTA",
+ "payoff": "Viewers learn a concrete step (getting an EC) to avoid a massive financial scam.",
+ "series_or_follow_prompt": "Comment 'CHECKLIST' for a full list straight to DMs.",
+ "why_it_works": "It tackles a high-stakes, common fear in Indian real estate with a calm, authoritative tone. The visual system is incredibly clean, using UI-like elements to make complex legal concepts easy to digest. The use of famous politicians in the hook grabs immediate attention.",
+ "what_trueyards_can_copy": [
+  "Use clean, minimalist UI-style graphics (like checklists and progress bars) to explain complex real estate processes.",
+  "Adopt a 'myth-busting' approach (e.g., 'Registry does not equal ownership').",
+  "Use a strong, automated CTA (Comment X to get Y) to drive engagement."
+ ],
+ "language_mix": "Predominantly Hindi with key English real estate and legal terms (Hinglish). English is used for emphasis and technical terms. Quotes: 'Aapko lagta hai ki registry ho gayi, ab tension free hain.', 'Ek encumbrance certificate nikalwao, purani registry, ongoing loan sab kuch dikha dega.'",
+ "made_with_ai": "The speaker appears to be an AI avatar generated from a real person's likeness (stiff head movements, slightly unnatural lip sync). The visuals are high-quality motion graphics, not AI-generated images. Overall, it looks very premium and professional.",
+ "visual_system": "Grid paper background, circular mask for the speaker, clean sans-serif typography, UI-inspired elements (checkboxes, toggle switches, pop-up cards), minimalist color palette (beige, black, white, red for warnings/errors, green for success).",
+ "voice_and_pace": "Authoritative, calm, educational tone. Moderate pace, allowing time for the viewer to read the on-screen graphics. Clear pauses between distinct points.",
+ "first_3_seconds": "Audio: 'Ek hi plot do logon ko bika. Aapko lagta hai ki registry ho gayi...' Visual: Man sitting at a desk, cuts to a graphic titled 'One Plot, Two Buyers' showing a plot being sold to both 'Modi Ji' and 'Rahul'.",
+ "structure_timeline": [
+  "00:00 - 00:04: Hook - The scenario of double selling a plot.",
+  "00:04 - 00:08: Myth bust - Supreme Court says registry isn't ownership.",
+  "00:08 - 00:17: Explanation - The registry office only checks basic papers, not real ownership.",
+  "00:17 - 00:25: Consequence - The property gets sold multiple times, leading to court cases.",
+  "00:25 - 00:40: Solution - Get an Encumbrance Certificate and check 30-year records.",
+  "00:40 - 00:45: Value - Spending ₹100 on paperwork saves crores and tension.",
+  "00:45 - 00:48: CTA - Comment 'CHECKLIST' for a step-by-step guide."
+ ],
+ "cta": "Comment 'CHECKLIST'",
+ "emotion": "Fear (of losing money/scams) transitioning to Empowerment (knowing how to prevent it).",
+ "why_it_got_these_views": "Real estate fraud is a massive pain point in India. The video offers a simple, actionable solution (EC) to a complex problem, presented in a highly engaging, easy-to-understand visual format. The 'comment for checklist' CTA artificially boosts engagement, pushing it further in the algorithm.",
+ "how_trueyards_can_make_one_like_it": "Topic: Hidden charges in under-construction properties. Hook: 'Builder ne possession de diya, par ab 5 lakh extra maang raha hai?' Visuals: Use the same grid background and UI cards. Show a 'Builder Demand Letter' vs 'Actual Agreement'. Solution: Explain what charges are legal (maintenance, corpus) vs illegal. CTA: 'Comment HIDDEN to get a checklist of legal charges before taking possession.'",
+ "_model": "gemini-pro-latest",
+ "_video": "https://scontent-phl2-1.cdninstagram.com/o1/v/t16/f2/m84/AQPTYZrjgMbfYM6wpCmHui8mlPggB3mkKc4PaGBhQ4xUyGUc45ZGnBu05I5RjuoSixjAR8cyiJsPr31r5XfV7usmp6beHSosTK3T21I.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-phl2-1.cdninstagram.com&_nc_ohc=dSe7t2m8w0AQ7kNvwHpxPa1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQ0MjcyNDUzMjY1NDY2MSwiYXNzZXRfYWdlX2RheXMiOjI1LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6NDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f4b1be0c740137c5&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC83MzJCMzAyQzM0RjM0OTExQjFDQzM3MDk2NjM5RUE2OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0QyNDQ1MTgzNzc2MzRBNjZBNjhDRTE2MzgwNzI2M0Q3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKydSZzajkDxUCKAJDMywXQEgu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=BXOxld4F5Z5KcOONEQAerA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U91uEVXu3gTL-_uwD6w75IqrB72ZLC3GcbmpqB8-Pl9wRivxoJe0L4tVgbjqD2xpg77_gssgVFGyGAr2_K4QByMPUN-o2yJeaqYNc2bBqNRYjvlYxj9RuJEYS18&oh=00_AQUGY3GtDquRktS8LCwUWI8H6WRiu3B4osmmzvonmrSgIA&oe=6B23854E",
+ "_ran_at": "2026-12-15T19:30Z"
+}

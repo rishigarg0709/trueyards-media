@@ -1,0 +1,43 @@
+{
+ "topic": "How data travels across the internet explained through the OSI model.",
+ "length_s": 155,
+ "hook_words": "Is waqt samandar ki satah se lagbhag 3 km neeche...",
+ "hook_visual": "A glowing fiber optic cable lying on the dark, sandy ocean floor.",
+ "hook_type": "Curiosity/Scale",
+ "cuts_per_10s": 2,
+ "on_screen_text": "Extensive use of dynamic text labels, numbers, and technical terms tracking the process.",
+ "voice": "voiceover",
+ "story_shape": "A physical journey of a digital object (a photo) from sender to receiver, revealing the hidden layers of technology.",
+ "payoff": "The photo successfully arrives, and the entire complex journey is summarized as the 7 layers of the OSI model.",
+ "series_or_follow_prompt": "Comment mein batao",
+ "why_it_works": "It takes an abstract, invisible, and highly technical concept (internet protocols) and makes it tangible, visual, and relatable by tracking a simple everyday action (sending a Diwali photo).",
+ "what_trueyards_can_copy": [
+  "Using high-quality 3D visualizations to explain abstract or complex processes.",
+  "Structuring an educational video as a continuous, step-by-step journey.",
+  "Summarizing the entire process visually at the end to reinforce learning."
+ ],
+ "language_mix": "Hinglish. The narrative is in conversational Hindi, while all technical terms are retained in English (encryption, packets, TCP, server, IP address, router, MAC address, Wi-Fi, encapsulation, routing, acknowledgement, OSI model). This makes it accessible yet accurate. Quotes: 'Send dabate hi tumhari app is photo ko lock kar deti hai', 'Ab har packet pe London ke server ka pata likha jata hai. Ise kehte hain IP address.'",
+ "made_with_ai": "The visuals are high-end 3D animations (likely Blender/C4D/Unreal), possibly aided by AI for textures or concepts. The voiceover is exceptionally smooth and consistent, strongly indicating a premium AI voice generator (like ElevenLabs). The overall production value is extremely high, resembling a premium documentary.",
+ "visual_system": "Dark mode aesthetic (deep blues/blacks) with high-contrast glowing elements (yellow/gold) representing data and light. Uses clean sans-serif fonts for labels and monospace fonts for data/code. Smooth, continuous 3D camera movements rather than hard cuts. Entirely 3D rendered, no real footage.",
+ "voice_and_pace": "Calm, authoritative, and storytelling male voiceover. The pace is deliberate and measured, allowing the viewer time to absorb the complex visuals and technical concepts.",
+ "first_3_seconds": "Words: 'Is waqt samandar ki satah se lagbhag 3 km neeche...' Visual: A glowing cable on a rippled ocean floor with the text '~3 km deep Arabian Sea floor'.",
+ "structure_timeline": [
+  "00:00-00:14: Hook - Underwater cable and the speed of light.",
+  "00:14-00:27: Sending the photo & Encryption (Application/Presentation layers).",
+  "00:27-00:38: Breaking into packets & TCP (Transport layer).",
+  "00:38-00:49: Session creation & IP Address (Session/Network layers).",
+  "00:49-01:02: Home router, MAC Address & Wi-Fi (Data Link/Physical layers).",
+  "01:02-01:19: Encapsulation and conversion to light signals.",
+  "01:19-01:34: Network routing across servers.",
+  "01:34-01:52: The physical journey through submarine cables.",
+  "01:52-02:11: Arrival at the destination server, Acknowledgement, and Decryption.",
+  "02:11-02:35: Summary of the 7 layers (OSI Model) and CTA."
+ ],
+ "cta": "Comment mein batao",
+ "emotion": "Curiosity, awe, and a sense of discovery.",
+ "why_it_got_these_views": "It perfectly executes 'edutainment'. It answers a question people didn't know they had in a visually stunning way, making viewers feel smarter after watching.",
+ "how_trueyards_can_make_one_like_it": "Create a 3D visual journey explaining a complex real estate process. Topic: 'The hidden journey of your property registration.' Visuals: A glowing 'title deed' traveling from a buyer's hands, breaking down into 'legal checks', routing through 'government servers', 'stamp duty calculation nodes', and finally arriving as a 'registered property'. Use the same dark aesthetic with glowing accents and a calm Hinglish voiceover.",
+ "_model": "gemini-pro-latest",
+ "_video": "https://scontent-lga3-1.cdninstagram.com/o1/v/t2/f2/m86/AQOAWB7cCtUGxAD0b1HPmhHodOrzuCfQZIMvX_D2X0HBIYysDntBoHj6k8hz-vZoccUnBpebe9IvsEVHs-pylBF7qUBmSlL96LbJ6i0.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_ohc=in_AD8u1NwAQ7kNvwHipjOA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4Nzg5MTkwOTE1NTA1NSwiYXNzZXRfYWdlX2RheXMiOjU1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTU0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=97e4430846f8b1ad&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BMDI1QzczMEIwM0U0MEFEQjg2MkY5NzA2NDQ0OTIwN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNENDlDMTFCNDMwNzRENTZBNzhDRERCOTQ4NkEyMDAzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbe46LigIWtBhUCKAJDMywXQGNSHKwIMScYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=Fnww4O2kOxa54vugUYfc7A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uy1I-R33Tvfd22WZiZluG0VlWCkPPFG8GBSX3t-Qbh5AhnGDy5QTw2ZO1dsQdTfe7cVhz531Itjr0LVjwPhSuLCHzHWuem48OGIf8Ip01Ri-nj_yTQzwvmDWZmk&oh=00_AQVvt1wbZu03wJzPIWdMPD7fJYefsRtVL-5lFU_XWOodLw&oe=6B2376B9",
+ "_ran_at": "2026-12-15T19:29Z"
+}

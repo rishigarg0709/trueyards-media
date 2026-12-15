@@ -1,0 +1,41 @@
+{
+ "topic": "Real Estate Investment Categorization (What to buy vs what to avoid)",
+ "length_s": 18,
+ "hook_words": "High rise flats?",
+ "hook_visual": "An older, authoritative-looking Indian man sitting in a chair. A title card 'Invest or Don't Invest in Real Estate' appears, immediately followed by a green and red split-screen grid.",
+ "hook_type": "Rapid-fire Q&A / Visual Sorting",
+ "cuts_per_10s": 5,
+ "on_screen_text": "Invest or Don't Invest in Real Estate, INVEST, DON'T INVEST, HIGH RISE FLATS, BUILDER FLOOR, AGRICULTURAL LAND, RESIDENTIAL PLOTS / KOTHIS, COMMERCIAL SPACE, SHOP IN A MALL, WAREHOUSE, INDUSTRIAL PLOT",
+ "voice": "face and voiceover",
+ "story_shape": "Rapid-fire categorization of 8 different property types into two distinct columns.",
+ "payoff": "A completed visual grid showing 4 recommended and 4 rejected real estate investment types, giving the viewer a definitive cheat sheet.",
+ "series_or_follow_prompt": "None",
+ "why_it_works": "Extremely fast-paced with a highly engaging visual sorting mechanic. It provides definitive, controversial opinions (e.g., rejecting high-rise flats and mall shops) which drives high retention and massive comment engagement from people disagreeing.",
+ "what_trueyards_can_copy": [
+  "The rapid-fire 'this or that' visual sorting format",
+  "The Green/Red categorization grid that fills up over time",
+  "Giving definitive, opinionated 1-word answers to spark debate"
+ ],
+ "language_mix": "Almost entirely English. Uses one Indian real estate term to localize it. Quote 1: 'Residential plots and kothis'. (Note: There is no second Hinglish line in this specific 18-second clip).",
+ "made_with_ai": "Yes. The man is an AI avatar (likely HeyGen or similar). Signs: Unnatural, repetitive head micro-movements, stiff shoulders, lip-sync doesn't perfectly match the plosives, and the voice has a synthetic, monotonous cadence. It looks premium enough for social media scrolling but is clearly AI upon close inspection.",
+ "visual_system": "Static AI avatar background. Dynamic foreground overlay with a 2-column grid (Green 'INVEST', Red 'DON'T INVEST'). Stock images of properties pop up in the center and slide into their respective columns. Bold sans-serif fonts with yellow/white text on black/red/green backgrounds.",
+ "voice_and_pace": "Female AI voice asks questions, Male AI voice answers. Very fast pace, approximately 2 words per second. Zero pauses between the question and the answer, creating a hypnotic rapid-fire rhythm.",
+ "first_3_seconds": "Visual: Title 'Invest or Don't Invest in Real Estate' above an older man. A split screen appears. Female voice: 'High rise flats?' Male voice: 'Don't invest.' Visual: Image of a high rise moves to the red 'DON'T INVEST' column.",
+ "structure_timeline": [
+  "00:00-00:02: High rise flats (Don't invest)",
+  "00:02-00:04: Builder floors (Don't invest)",
+  "00:04-00:06: Agricultural land (Invest)",
+  "00:06-00:09: Residential plots / Kothis (Invest)",
+  "00:09-00:11: Commercial space (Don't invest)",
+  "00:11-00:13: Shop in a mall (Don't invest)",
+  "00:13-00:15: Warehouse (Invest)",
+  "00:15-00:18: Industrial plots (Invest)"
+ ],
+ "cta": "None",
+ "emotion": "Curiosity, aspiration, and outrage/debate (for those who own the 'Don't Invest' properties).",
+ "why_it_got_these_views": "The video is highly opinionated and goes against common middle-class investments (flats, shops), sparking massive debate in the comments. The rapid visual sorting keeps retention high, and the AI avatar provides a false sense of traditional authority.",
+ "how_trueyards_can_make_one_like_it": "Create a 'Good ROI vs Bad ROI' rapid-fire video. Use a split screen. Have a voiceover ask about specific Gurgaon/Noida micro-markets or property types (e.g., 'Studio apartments?', 'Pre-leased commercial?', 'Dwarka Expressway?'). Give definitive 1-word answers to fill the grid.",
+ "_model": "gemini-pro-latest",
+ "_video": "https://scontent-lax3-2.cdninstagram.com/o1/v/t2/f2/m86/AQP60tpg6Ea-qpG5uBI2jLq3Ywe49zO2WypC0nykkV60QRT3Cv5zzo6qlchrkImym50TEwhoNhY2whPQCJtZ4zrfg7xmB7TBT86bv0I.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_ohc=ye17RMy4lL4Q7kNvwFsg9_O&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc3MjIzODE0NzMzODcwNCwiYXNzZXRfYWdlX2RheXMiOjM2LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=774d53416d462c3f&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zODU3REJEOTBDNEU0QjQ1OEJGOEY1RjVDMTQxMkJEOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JBNjBBNEYwMkYzNDQ2Q0RBNEM2RTM1M0VDOUU2MTFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACagh9aT6_WlBhUCKAJDMywXQDLu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iTgUYY7HDk1_vdOSFO-vWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3snBJO2TmHMhPBVPyEjQmO90lzEaBZXss6GXyCosc5IYryW1atJ4MmLFaVXkS3eZiqgfC6EY9cyKniMM0XhTbificf8eCZgum9KoWdlx3JvhQJ4KoLJBcVWECU&oh=00_AQUZ9dCe5RnoU8HIbKyvDaodsKGVJNg-qR_66AU_1tGMtw&oe=6B2372C2",
+ "_ran_at": "2026-12-15T19:33Z"
+}
