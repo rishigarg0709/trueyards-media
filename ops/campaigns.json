@@ -1,21 +1,6 @@
 {
- "at": "2026-12-16 00:26",
+ "at": "2026-12-16 00:44",
  "rows": [
-  {
-   "id": "120255645738970547",
-   "name": "FIT CTWA Leads v2",
-   "status": "active",
-   "objective": "OUTCOME_LEADS",
-   "created": "2026-11-17",
-   "budget_day_inr": 896,
-   "spend_inr": 19498,
-   "spend_today_inr": 3,
-   "impressions": 135145,
-   "reach": 39719,
-   "clicks": 566,
-   "chats": 280,
-   "chats_today": 0
-  },
   {
    "id": "120255647260270547",
    "name": "FIT Warm v1",
@@ -44,6 +29,21 @@
    "reach": 2624,
    "clicks": 32,
    "chats": 0,
+   "chats_today": 0
+  },
+  {
+   "id": "120255645738970547",
+   "name": "FIT CTWA Leads v2",
+   "status": "paused",
+   "objective": "OUTCOME_LEADS",
+   "created": "2026-11-17",
+   "budget_day_inr": 0,
+   "spend_inr": 19500,
+   "spend_today_inr": 6,
+   "impressions": 135164,
+   "reach": 39825,
+   "clicks": 566,
+   "chats": 280,
    "chats_today": 0
   },
   {

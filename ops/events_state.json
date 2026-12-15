@@ -1,5 +1,5 @@
 {
- "last_sha": "e96298fad07998d9a929232201663767ab11e462",
+ "last_sha": "0a51c2a193a808f38d4a7d3bc8559c8ab026376c",
  "meta": {
   "campaign:120255720333370547": {
    "name": "FIT Business Meet 29 Nov",
@@ -33,7 +33,7 @@
   },
   "campaign:120255645738970547": {
    "name": "FIT CTWA Leads v2",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "budget": "",
    "camp": ""
   },
@@ -45,7 +45,7 @@
   },
   "adset:120255979117000547": {
    "name": "FIT T - Founder and walkthrough test",
-   "status": "ACTIVE",
+   "status": "CAMPAIGN_PAUSED",
    "budget": "40000",
    "camp": "FIT CTWA Leads v2"
   },
@@ -147,7 +147,7 @@
   },
   "adset:120255647397480547": {
    "name": "FIT U - Unreachable on WhatsApp",
-   "status": "ACTIVE",
+   "status": "CAMPAIGN_PAUSED",
    "budget": "9600",
    "camp": "FIT CTWA Leads v2"
   },
@@ -159,7 +159,7 @@
   },
   "adset:120255645739620547": {
    "name": "FIT P - Advantage+ prospecting, NCR and Haryana belts",
-   "status": "ACTIVE",
+   "status": "CAMPAIGN_PAUSED",
    "budget": "40000",
    "camp": "FIT CTWA Leads v2"
   },
