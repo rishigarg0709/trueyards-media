@@ -1,0 +1,12 @@
+{
+ "op": "private_reply",
+ "ran_at": "2026-12-15T20:06:55.798123Z",
+ "result": {
+  "error": {
+   "message": "(#100) Invalid comment_id parameter",
+   "type": "OAuthException",
+   "code": 100,
+   "fbtrace_id": "AYc2AeVxwKQbJiY897eJa30"
+  }
+ }
+}
