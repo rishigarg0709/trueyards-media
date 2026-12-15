@@ -1,0 +1,14 @@
+{
+ "op": "yt_short",
+ "ran_at": "2026-12-15T08:10:54.583646Z",
+ "result": {
+  "video_id": "3nq0vx3tMAk",
+  "url": "https://youtube.com/shorts/3nq0vx3tMAk",
+  "privacy": "public",
+  "thumbnail": {
+   "thumb_set": true,
+   "processing": "succeeded",
+   "waited_s": 43
+  }
+ }
+}
