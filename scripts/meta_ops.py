@@ -599,10 +599,19 @@ def op_follow_spread(req):
         out["old_follow_paused"] = call(old["id"], {"status": "PAUSED"}, "POST")
     return out
 
+def op_private_reply(req):
+    """{comment_id, text} : one private DM to the person who wrote an Instagram comment (Instagram private replies,
+    Messenger Platform; allowed once per comment within 7 days). Used for comment-keyword kits (D128).
+    Needs instagram_manage_messages on the page token; a permission error is returned as-is."""
+    p = page()
+    if not p: return {"error": "no page token"}
+    body = {"recipient": json.dumps({"comment_id": req["comment_id"]}), "message": json.dumps({"text": req["text"][:1000]})}
+    return call(f"{p['id']}/messages", body, "POST", token=p["access_token"])
+
 OPS = {"test": op_test, "insights": op_insights, "boost_status": op_boost_status,
        "boost_setup": op_boost_setup, "boost_post": op_boost_post, "pause_ad": op_pause_ad, "pause_all": op_pause_all, "set_budget": op_set_budget, "ad_breakdown": op_ad_breakdown, "follow_setup": op_follow_setup, "follow_spread": op_follow_spread, "follow_warm": op_follow_warm,
        "ig_reel": op_ig_reel, "ig_carousel": op_ig_carousel, "ig_story": op_ig_story, "fb_reel": op_fb_reel, "fb_photos": op_fb_photos,
-       "comments": op_comments, "fb_posts": op_fb_posts, "fb_delete": op_fb_delete, "ig_delete": op_ig_delete, "reply": op_reply, "hide": op_hide, "brand": op_brand}
+       "comments": op_comments, "fb_posts": op_fb_posts, "fb_delete": op_fb_delete, "ig_delete": op_ig_delete, "reply": op_reply, "private_reply": op_private_reply, "hide": op_hide, "brand": op_brand}
 # Deliberately absent: any op that changes budget, billing or creates other campaigns.
 
 def main():
