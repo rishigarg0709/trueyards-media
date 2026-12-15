@@ -80,7 +80,7 @@ def rent(dur, W=1080, H=1920):
         if t < hw - 0.05:
             im = grade(bgf(M + "2-4k.jpg", t, dur, W, H, (0.5, 0.45), 1.0, 1.10)).convert("RGBA")
         else:
-            im = bgf(WIN, t - hw, 1.5, W, H, (0.5, 0.4), 1.0, 1.04).convert("RGBA")
+            im = bgf(TOW, t - hw, 1.5, W, H, (0.5, 0.35), 1.0, 1.04).convert("RGBA")
         im = shade(im, 200, (80, 480, 1000, 900), 34); d = ImageDraw.Draw(im)
         fl = ease((t - hw) / 0.25)
         score(d, 1, 1 if fl > 0 else 0, flash="flat", fl=fl)
@@ -92,7 +92,7 @@ def rent(dur, W=1080, H=1920):
             d.text((130, 510), "FLAT", font=ImageFont.truetype(PM, 32), fill=YEL + (255,))
             d.text((130, 580), "Can earn rent", font=font("InterDisplay-Black.otf", 90), fill=WHITE + (255,))
             d.text((130, 690), "from the day it's ready", font=font("Inter-SemiBold.otf", 48), fill=LT + (255,))
-            d.text((60, H - 60), "PHOTO: TSI / UNSPLASH", font=ImageFont.truetype(PM, 18), fill=LT + (200,))
+            d.text((60, H - 60), "PHOTO: OMKAR JADHAV / UNSPLASH", font=ImageFont.truetype(PM, 18), fill=LT + (200,))
         return im.convert("RGB")
     write("rent", fr, round(dur * 30), W, H)
 
