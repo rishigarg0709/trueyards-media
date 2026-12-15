@@ -1,6 +1,70 @@
-# SERIES PLAYBOOK: 8-series calendar, two reels a day (Directive D127, Rishi, 12 Dec 2026, from Mon 14 Dec)
+# SERIES PLAYBOOK: D128 growth rules on the D127 calendar (Hinglish, explainer look, two reels a day)
 
 Every reel run and the nightly planner read this first. It overrides older slot, carousel and language rules where they conflict. The D127 section below replaces the D88 three-slot plan, the D95 morning rotation and the old series list from 14 Dec 2026. The rules for every reel, hooks, face reels, covers and AI disclosure further down still apply.
+
+## D128: grow like the fast growers (Rishi, 16 Dec 2026 01:22, from Thu 17 Dec 2026)
+
+Rishi: "Apply all the learnings ... from tomorrow ensure you are following all these instructions ... I really want to grow like all these channels which grew really quick in the last 5 to 6 months." The evidence is in learnings/scans/2026-12-16-inspiration-deep-dive.md (19 pages, 421 posts, 23 Gemini breakdowns). Role models: thepropertyuncle (0 to 103K in under 6 months, 58 posts), fewshot.studio (2 to 300K in about 70 days, 42 posts), therajeshchityal, unknownempiree. D128 sits on top of the D127 calendar: the slots, series and weekdays stay; HOW every reel is made changes. Where D128 and an older rule disagree, D128 wins.
+
+### 1. Language: Hinglish, every Instagram reel
+- Hindi sentence, English words for property, legal and money terms, the way NCR people talk: "Registry ho gayi, phir bhi maalik nahi." "Builder ne parking bechi jo uski thi hi nahi." Polite "aap" by default; "tum" only when it hits harder in a hook.
+- Numbers spoken the Indian way ("pachaas lakh", "ek crore") or in English, whichever sounds natural; on screen always ₹ with lakh and crore.
+- Spoken captions on screen are Roman-script Hinglish, word for word as said. Never Devanagari. The big hook line and the point labels may be short English when that is punchier ("REGISTRY ≠ OWNERSHIP").
+- Caption line 1 in Hinglish, then 2 to 4 short lines, the source line, at most 5 topic hashtags.
+- Voice: Rishi's cloned ElevenLabs voice for BOTH slots (avatar in the morning, voice-only in the evening), the same settings as brand/rishi/VOICE.md, model eleven_v4, Hinglish text. Two-voice verdict lists add a second voice for the questions (Jessa), Rishi's voice answers.
+- Voiced outro, Hinglish: "TrueYards ko follow karo, real estate ki aisi aur baatein ke liye." (replaces the English line of 30 Nov for Instagram reels).
+- This replaces the 30 Nov "100% English" rule for Instagram reels. YouTube long-form and LinkedIn stay English.
+
+### 2. Topic filter (every reel must pass at least two)
+1. **Money pain:** someone has lost, or could lose, real money or a home over this (parking sold, token forfeited, registry not ownership, EMI mostly interest, loading factor).
+2. **Proof on screen:** a court and year, a RERA section, a government rule, a news report, or our own worked numbers.
+3. **Debate:** people will argue in the comments (buy vs rent, flat vs plot, your PIN code shows your class, don't invest in shops).
+4. **Famous anchor:** a name everyone knows, used honestly as public record (Mannat, Antilia, DLF Camellias, Lutyens' Delhi, Supertech, Dubai, Tesla). Never a photo of a real person.
+5. **Aspiration:** dream homes, record deals, future cities (Dholera, Jewar).
+Pure trivia with no money angle is dropped (chajjas, speed breakers, pillars were our weakest reels for growth).
+
+### 3. Four formats (pick the one that fits the series and the day)
+| Format | Length | Model | Series it serves |
+|---|---|---|---|
+| A. Buyer trap + law + keyword kit | 40 to 60 s | thepropertyuncle parking, registry, EC | Scam Alert, Property Mythbusters |
+| B. Two-voice rapid verdict list (question voice, Rishi answers, items slide into INVEST / DON'T or tier columns) | 15 to 20 s | "High rise flats? Don't invest" 6.5M; Delhi PIN codes 1.04M | Property Battle, Billion Dollar Property, Sunday best-of |
+| C. Money maths with a twist, ends "Aap kya karoge? Comment mein batao" | 60 to 90 s | unknownempiree rent vs buy 221K | Property Math |
+| D. "Kyun" explainer of an everyday Indian thing or big project, told like a scene | 60 to 150 s | fewshot.studio 5 to 8M; therajeshchityal 3 to 4M | Infrastructure Effect, Built Different, Real Estate Disasters |
+The 40 to 47 s rule is retired: length follows the format. At least one format B reel every week (it is the cheapest reach).
+
+### 4. House style: the "explainer world" (the Factory Files look, FIT-FF1, Rishi 16 Dec)
+- **World:** charcoal #111315 background, off-white #F4F1EA type, ONE accent per reel. Accent by series: Scam Alert and Real Estate Disasters RED #FF4B3E; the other morning series YELLOW #FFD23F; the other evening series TEAL #28C39D (Rishi 16 Dec 01:22: "red was also good"). The cover uses the same accent (series_cover.cjs "slot_colour": "midday" gives red, "morning" yellow, "evening" teal). Every day still has two different cover colours.
+- **Type:** Inter Display. Spoken captions word by word, large Light/Regular weight in off-white, the one key word in Black weight on a solid accent block with a soft shadow. Captions sit in the upper-middle band, never in the bottom 35%. A small spaced-caps eyebrow above them for each point: "02 / 05 · HIGHWAY CONNECTIVITY". No other fonts, no stacked yellow boxes, no card collages.
+- **Visual sources, in this order:** (1) real stock VIDEO from Pexels or Pixabay (never AI video), (2) real photos (Wikimedia, Unsplash, news), (3) code-drawn graphics in the same world: 2.5D line drawings (a plot that extrudes into a building), dark maps with a glowing route, recreated government website screens (RERA search, Bhulekh), documents with the key line highlighted, (4) Gemini images only to fill a gap. At least half of every reel's screen time is real footage. Grade: neutral cool for explainer parts, warm for real places; light grain on footage only.
+- **Recurring tracker (keeps people watching):** a slim panel on the right edge that lights up point by point. Scam Alert: the checklist. Property Battle: the running score. Property Math: the running total. Verdict lists: the two columns filling up. Infrastructure Effect: built / planned / promised. Disasters: a timeline.
+- **Avatar framing (morning):** chest-up, warm office behind, switching FULL FACE / SPLIT (visual top, twin bottom, hard edge) / FULL VISUAL as in FF1.
+- **Motion and sound:** smooth eased moves, whip cuts with motion blur between points, nothing bouncy. A quiet modern beat around 95 to 100 BPM under the voice, a soft tick when the tracker lights up, a whoosh on whips.
+- **Frame 0:** the hook already on screen in big type, bright image, the claim visible (D1, 28 Nov rule).
+- Build every reel from the shared template reels/_explainer/ once it exists (see "Template" below); until then copy the FF1 look from ads/creatives/fit-ff1/FIT-FF1-v6.mp4 frame by frame.
+
+### 5. One reason to comment, every reel
+- Format A ends with a keyword kit: "Comment PARKING, main aapko builder ko bhejne wala letter DM kar dunga." Only use a keyword when its kit exists in kits/ (the nightly planner makes the kit, a one-page PDF in the explainer style, kits/<KEYWORD>.pdf, the night before). The comment-replies task sends the kit by Instagram private reply (meta_ops private_reply, one DM per comment) and logs it.
+- Other formats end with a real question tied to the debate ("BUY ya RENT? Comment mein batao").
+- Never "like for part 2", never fake urgency.
+
+### 6. Re-post winners
+Any reel in our top 10% by follows per 1,000 reach or sends per 1,000 comes back 3 to 6 weeks later: same story, new hook, new first frame, format B if it fits. The Sunday morning best-of slot is the first place for it; a second remake may take any slot once a week.
+
+### 7. Honesty lines (do not copy these from the role models)
+- No invented persona or backstory ("35 years in real estate"). Authority comes from proof on screen.
+- Every fact from 2 reputable sources; court cases only as recorded; "about" when it is an average.
+- No project names or prices for projects on sale, no buy or sell advice, no AI mention, no photos of real people.
+
+### Template
+reels/_explainer/ (to be built first): the caption system, eyebrow, tracker panel, 2.5D drawing helpers, map helper, website-screen helper and sound bed, so every reel task uses the same look. Owner: Creative Studio (cs.render).
+
+### How we learn (the loop)
+- **Every day (analytics run):** per reel, follows per 1,000 reach (headline), sends, saves and comments per 1,000, keyword comments and DMs sent, skip rate; split by format (A to D), language (Hinglish from 17 Dec vs English before) and series.
+- **Every Monday (trend scan):** the core role-model pages in config/competitors.json plus the watch list; flag any post at 3x its page median; Gemini breaks down the top 3 outliers (review requests, mode competitor); new principles go to learnings/INSPIRATION.md and new topics to the queue.
+- **Every 2 weeks:** D127 rebalance plus a format verdict (which of A to D earns the most follows per 1,000).
+- **Every month:** repeat the full deep-dive (all role-model pages, fresh Gemini breakdowns) and update this section.
+- **Targets (judge on 14 Jan 2027):** median Instagram reach per reel 5,000+, at least one reel above 100,000, follows 3+ per 1,000 reach, 2,000+ Instagram followers.
+
 
 ## D127: the 8-series calendar (from Monday 14 Dec 2026)
 
@@ -9,7 +73,7 @@ Why (Rishi, 12 Dec 19:08 to 19:15, after the Real Estate Media OS blueprint): th
 | Slot | Publish | Face | Notes |
 |---|---|---|---|
 | morning | 08:30 IST | YES, Rishi's AI avatar (same build as before) | cover colour yellow #FFD23F ("slot_colour":"morning") |
-| evening | 18:00 IST | NO, faceless (Jessa, Tara or George) | cover colour teal #28C39D ("slot_colour":"evening") |
+| evening | 18:00 IST | NO, faceless (Rishi's cloned voice from 17 Dec, D128) | cover colour teal #28C39D ("slot_colour":"evening") |
 | midday | 13:30 IST | faceless | **YouTube Shorts only** from 14 Dec: India's Hidden Maps continues there (it works on YouTube, 1,002 views in a day for #10, and dies on Instagram). Never posted to Instagram, Facebook, Threads, X or LinkedIn. |
 
 Weekly calendar by IST weekday:
