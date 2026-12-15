@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-15-morning-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-15-property-battle-1/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-15-property-battle-1/cover-ig.jpg",
+  "caption": "Property Battle #1: Plots grew twice as fast. The flat still won.\n\nPlot vs flat, five rounds:\n1. Growth: reported plot prices rose 50 to 70% in the two years to 2024, flats 20 to 30%. Plot.\n2. Rent: an empty plot earns nothing. Flat.\n3. Loan: home loans go up to 90% of value on smaller loans; plot loans are often 60 to 70%. Flat.\n4. Tax: no home loan deduction on a plot until the house is built. Flat.\n5. Freedom: build what you want, when you want. Plot.\nScore: flat 3, plot 2, on these five criteria. Change the criteria and the winner can change.\n\nSend this to the friend stuck between a plot and a flat.\n\nFollow @trueyards.in for real estate explained every morning at 8:30. Tomorrow: Infrastructure Effect #1, what Jewar airport really changes.\nGeneral information, not investment advice.\nSources: Livemint (Aug 2024); ANAROCK Research; BankBazaar; Housing.com; Business Today (Oct 2026). Photo: TSI, Unsplash.\n#PlotVsFlat #PropertyBattle #HomeBuying #RealEstateIndia #TrueYards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-15-morning-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-15-property-battle-1/reel.mp4",
+  "description": "Property Battle #1: plot or flat? We scored them on five rounds.\n\nGrowth goes to the plot. Reports in 2024 put plotted project prices up 50 to 70% over two years, against 20 to 30% for apartments.\nRent goes to the flat. An empty plot earns nothing until something is built on it.\nThe loan round goes to the flat too. Banks can lend up to 90% of value on smaller home loans, while plot loans are often capped around 60 to 70%.\nTax goes to the flat. The home loan interest deduction doesn't apply to a plot until the house is built.\nFreedom goes to the plot: you build what you want, when you want.\n\nFinal score on these five rounds: flat 3, plot 2. If rent and a loan don't matter to you, growth decides it.\n\nWhich side is your family on? Share this with someone choosing right now.\nGeneral information, not investment advice.\nSources: Livemint (Aug 2024); ANAROCK Research; BankBazaar; Housing.com; Business Today (Oct 2026)."
+ },
+ "social/requests/2026-12-15-morning-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-15-property-battle-1/reel-yt.mp4",
+  "title": "Plots grew twice as fast. The flat still won | Property Battle #1",
+  "description": "Property Battle #1: plot vs flat in five rounds, growth, rent, loan, tax and freedom, with a scoreboard.\n\nPlots grew faster: reported plotted project prices rose 50 to 70% in the two years to 2024, flats 20 to 30%. But an empty plot earns no rent, banks lend less on plots (home loans up to 90% on smaller loans, plot loans often 60 to 70%), and there's no home loan tax deduction on a plot until you build. Final score: flat 3, plot 2, on these criteria.\n\nReal estate explained, every morning: https://trueyards.in\nGeneral information, not investment advice.\nSources: Livemint (Aug 2024); ANAROCK Research; BankBazaar; Housing.com; Business Today (Oct 2026). Photo: TSI (Unsplash).",
+  "tags": [
+   "plot vs flat",
+   "property investment",
+   "home loan",
+   "real estate India",
+   "property battle"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-15-property-battle-1/cover-ig.jpg"
+ },
+ "social/requests/2026-12-15-morning-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-15-property-battle-1/reel.mp4",
+  "text": "Plot vs flat, five rounds. Plots won on growth (50 to 70% in two years to 2024, per reports) and on freedom. Flats won on rent, loan size and the tax deduction. 3 to 2 to the flat. But if you never plan to rent or borrow, does the plot win? #PlotVsFlat"
+ },
+ "social/requests/2026-12-15-morning-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-15-property-battle-1/reel-x.mp4",
+  "text": "Plots grew twice as fast. The flat still won. Plot vs flat on growth, rent, loan, tax and freedom: 3 to 2 to the flat. Change the criteria and the winner can change."
+ },
+ "social/requests/2026-12-15-morning-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-15-property-battle-1/reel.mp4",
+  "title": "Property Battle #1: plot vs flat in five rounds",
+  "text": "Property Battle #1: plot vs flat, scored on five criteria.\nPlots led on price growth: reported plotted project prices rose 50 to 70% in the two years to 2024, against 20 to 30% for apartments. They also win on flexibility.\nFlats led on cash flow and financing: rental income from day one, home loans of up to 90% of value on smaller tickets versus plot loans often at 60 to 70%, and the home loan interest deduction, which a plot only gets once construction is complete.\nResult on these criteria: flat 3, plot 2. For a buyer who needs neither rent nor leverage, growth may decide it.\nSources: Livemint 2024; ANAROCK; BankBazaar; Housing.com; Business Today 2026. General information, not investment advice.\nWhich criterion matters most to you when choosing?"
+ }
+}
