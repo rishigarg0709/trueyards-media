@@ -1,10 +1,10 @@
-# Balances (checked 2026-12-15 07:53 IST; runs about every 2 hours and after every image job)
+# Balances (checked 2026-12-15 08:15 IST; runs about every 2 hours and after every image job)
 
 | Service | Status | Left | Per day | Days left | Detail | Fix |
 |---|---|---|---|---|---|---|
-| WhatsApp wallet (autopilot, broadcasts, alerts) | LOW | 1,101 INR | 1018 | 1.1 | About INR 1101 left at INR 1018 a day | Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box) |
+| WhatsApp wallet (autopilot, broadcasts, alerts) | LOW | 1,100 INR | 1018 | 1.1 | About INR 1100 left at INR 1018 a day | Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box) |
 | Gemini images | OK | 7,746 INR | 300 | 25.8 | About INR 7746 left of the INR 10000 top-up on 2026-12-03 | Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets |
-| Meta ad account (prepaid) | OK | 2,038 INR | 896 | 2.3 | About INR 2038 left, spending about INR 896 a day | Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it) |
+| Meta ad account (prepaid) | OK | 2,018 INR | 896 | 2.3 | About INR 2018 left, spending about INR 896 a day | Add prepaid funds in Meta Billing for the TrueYards ad account (FIT ads, Jind ads and the TrueYards boost all draw on it) |
 | ElevenLabs voice and music | OK | 9,433 credits | 5000 | 1.9 | 9,433 credits left, resets 2026-12-16 11:59 IST | Buy extra credits or upgrade the ElevenLabs plan, or wait for the monthly reset |
 | Apify (trend scan) | OK | 3.44 USD |  |  | USD 1.56 used of USD 5.00 this month | Upgrade the Apify plan or skip the comment mining in the weekly scan until the month resets |
 | Cloudflare free images (backup) | OK |  |  |  | Free allowance available | Nothing to pay: it resets at 05:30 IST. Upgrade to Workers Paid only if the backup is needed every day |
