@@ -2,7 +2,7 @@
 
 Every reel run and the nightly planner read this first. It overrides older slot, carousel and language rules where they conflict. The D127 section below replaces the D88 three-slot plan, the D95 morning rotation and the old series list from 14 Dec 2026. The rules for every reel, hooks, face reels, covers and AI disclosure further down still apply.
 
-## D128: grow like the fast growers (Rishi, 16 Dec 2026 01:22, from Thu 17 Dec 2026)
+## D128: grow like the fast growers (Rishi, 16 Dec 2026 01:22, from the 16 Dec 2026 evening reel)
 
 Rishi: "Apply all the learnings ... from tomorrow ensure you are following all these instructions ... I really want to grow like all these channels which grew really quick in the last 5 to 6 months." The evidence is in learnings/scans/2026-12-16-inspiration-deep-dive.md (19 pages, 421 posts, 23 Gemini breakdowns). Role models: thepropertyuncle (0 to 103K in under 6 months, 58 posts), fewshot.studio (2 to 300K in about 70 days, 42 posts), therajeshchityal, unknownempiree. D128 sits on top of the D127 calendar: the slots, series and weekdays stay; HOW every reel is made changes. Where D128 and an older rule disagree, D128 wins.
 
@@ -59,7 +59,7 @@ Any reel in our top 10% by follows per 1,000 reach or sends per 1,000 comes back
 reels/_explainer/ (to be built first): the caption system, eyebrow, tracker panel, 2.5D drawing helpers, map helper, website-screen helper and sound bed, so every reel task uses the same look. Owner: Creative Studio (cs.render).
 
 ### How we learn (the loop)
-- **Every day (analytics run):** per reel, follows per 1,000 reach (headline), sends, saves and comments per 1,000, keyword comments and DMs sent, skip rate; split by format (A to D), language (Hinglish from 17 Dec vs English before) and series.
+- **Every day (analytics run):** per reel, follows per 1,000 reach (headline), sends, saves and comments per 1,000, keyword comments and DMs sent, skip rate; split by format (A to D), language (Hinglish from the 16 Dec evening reel vs English before) and series.
 - **Every Monday (trend scan):** the core role-model pages in config/competitors.json plus the watch list; flag any post at 3x its page median; Gemini breaks down the top 3 outliers (review requests, mode competitor); new principles go to learnings/INSPIRATION.md and new topics to the queue.
 - **Every 2 weeks:** D127 rebalance plus a format verdict (which of A to D earns the most follows per 1,000).
 - **Every month:** repeat the full deep-dive (all role-model pages, fresh Gemini breakdowns) and update this section.
@@ -73,7 +73,7 @@ Why (Rishi, 12 Dec 19:08 to 19:15, after the Real Estate Media OS blueprint): th
 | Slot | Publish | Face | Notes |
 |---|---|---|---|
 | morning | 08:30 IST | YES, Rishi's AI avatar (same build as before) | cover colour yellow #FFD23F ("slot_colour":"morning") |
-| evening | 18:00 IST | NO, faceless (Rishi's cloned voice from 17 Dec, D128) | cover colour teal #28C39D ("slot_colour":"evening") |
+| evening | 18:00 IST | NO, faceless (Rishi's cloned voice from 16 Dec evening, D128) | cover colour teal #28C39D ("slot_colour":"evening") |
 | midday | 13:30 IST | faceless | **YouTube Shorts only** from 14 Dec: India's Hidden Maps continues there (it works on YouTube, 1,002 views in a day for #10, and dies on Instagram). Never posted to Instagram, Facebook, Threads, X or LinkedIn. |
 
 Weekly calendar by IST weekday:
