@@ -1,0 +1,46 @@
+{
+ "by": "Evening reel",
+ "queries": [
+  {
+   "q": "delhi traffic",
+   "n": 3,
+   "prefix": "ty1216e-delhi",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "india residential street houses",
+   "n": 3,
+   "prefix": "ty1216e-street",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "signing document stamp",
+   "n": 3,
+   "prefix": "ty1216e-sign",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "india aerial city buildings",
+   "n": 3,
+   "prefix": "ty1216e-aerial",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  },
+  {
+   "q": "farmland aerial india",
+   "n": 2,
+   "prefix": "ty1216e-farm",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60
+  }
+ ]
+}
