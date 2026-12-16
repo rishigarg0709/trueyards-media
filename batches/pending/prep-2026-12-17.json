@@ -1,0 +1,45 @@
+{
+ "batch": "batches/j7ace8kqp1crccvjvvwhm99hei1bh6bxej8g",
+ "name": "prep-2026-12-17",
+ "model": "gemini-3-pro-image",
+ "submitted": "2026-12-16T17:11Z",
+ "images": [
+  {
+   "name": "2026-12-17-morning-1",
+   "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A bright government land record room in an Indian tehsil office: tall steel shelves of thick cloth-bound land registers and tied paper files, one large register lying open on a wooden table, sunlight from a window. No readable writing. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, never murky, no text, no logos, no watermarks",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-17-morning-2",
+   "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. Top-down view of an office desk by a bright window: a stamped Indian property sale deed on green stamp paper with a round rubber stamp mark, next to a printed property tax bill and a pen, all text blurred and unreadable. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, never murky, no text, no logos, no watermarks",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-17-evening-1",
+   "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A wide, bright green golf course fairway with a row of tall modern luxury residential towers rising behind the trees, generic Indian city, clear blue sky, no logos or signage. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, never murky, no text, no logos, no watermarks",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-17-evening-2",
+   "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. An enormous empty bare-shell luxury apartment floor high in a tower: polished grey concrete floor, very high ceiling, floor-to-ceiling glass walls looking out over a green golf course and city towers, bright daylight. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, never murky, no text, no logos, no watermarks",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-17-midday-1",
+   "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. A colonial-era stone hill bungalow with a sloping tiled roof and a wide verandah among tall forest trees on a hilltop in the Indian Western Ghats, early 1900s. aged archival photograph look, sepia split-tone, soft paper texture, slight vignette and dust, period-accurate details, no modern objects, no text",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-17-midday-2",
+   "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. An empty old wooden hand-pulled rickshaw with large spoked wheels parked on a red laterite earth path in a dense green hill forest in India, misty light, nobody in the frame. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, never murky, no text, no logos, no watermarks",
+   "aspect": "9:16",
+   "size": "2K"
+  }
+ ],
+ "fallback_after_utc": null
+}
