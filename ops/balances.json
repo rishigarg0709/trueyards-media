@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16 23:15",
+ "checked_at": "2026-12-16 23:40",
  "checks": [
   {
    "id": "gemini",
@@ -8,11 +8,11 @@
    "link": "https://ai.studio/projects",
    "action": "Top up prepaid credits in Google AI Studio (TrueYards Autopilot project, Billing), then tell any project chat the amount so the estimate resets",
    "status": "ok",
-   "left": 7655,
+   "left": 7621,
    "burn_per_day": 300,
-   "runway_days": 25.5,
-   "detail": "About INR 7655 left of the INR 10000 top-up on 2026-12-03",
-   "spent_today": 90
+   "runway_days": 25.4,
+   "detail": "About INR 7621 left of the INR 10000 top-up on 2026-12-03",
+   "spent_today": 124
   },
   {
    "id": "meta",
