@@ -1,0 +1,205 @@
+{
+ "by": "Evening reel",
+ "at": "2026-12-16T11:18Z",
+ "source": "Pixabay (Pixabay Content License)",
+ "queries": [
+  {
+   "q": "delhi traffic",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1216e-delhi-1.mp4",
+     "id": 206068,
+     "page": "https://pixabay.com/videos/id-206068/",
+     "author": "InOldNews",
+     "tags": "India Gate, New Delhi, India, monument, landmark, auto rickshaw, rickshaw, traffic, street, pedestrian, tourist, crowd, street vendor, road, car, minibus, arch, urban, daylight, Kartavya Path, barrier",
+     "duration": 34,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 38593796,
+     "thumb": "https://cdn.pixabay.com/video/2024/03/29/206068_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1216e-delhi-2.mp4",
+     "id": 206066,
+     "page": "https://pixabay.com/videos/id-206066/",
+     "author": "InOldNews",
+     "tags": "Rashtrapati Bhavan, presidential palace, government building, New Delhi, India, Indian flag, architecture, dome, sandstone, landmark, capital, avenue, car, traffic, bird, tree, symmetry, historic, exterior, government",
+     "duration": 37,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 26517779,
+     "thumb": "https://cdn.pixabay.com/video/2024/03/29/206066_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1216e-delhi-3.mp4",
+     "id": 206063,
+     "page": "https://pixabay.com/videos/id-206063/",
+     "author": "InOldNews",
+     "tags": "India Gate, New Delhi, Delhi, India, South Asia, Monument, Landmark, Auto rickshaw, Tuk-tuk, Bus, Car, Traffic, Roundabout, Road, Public transport, Urban, Travel, Daytime, Park, Tree, Moving vehicle",
+     "duration": 14,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 16565939,
+     "thumb": "https://cdn.pixabay.com/video/2024/03/29/206063_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "india residential street houses",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1216e-street-1.mp4",
+     "id": 212726,
+     "page": "https://pixabay.com/videos/id-212726/",
+     "author": "Shinjan",
+     "tags": "rain, street, Kolkata, India, monsoon, rainy-day, rainfall, wet-road, puddle, water, car, white-car, vehicle, residential-area, house, curb, sidewalk, tree, tropical-plant, urban, overcast, passing",
+     "duration": 12,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 40110832,
+     "thumb": "https://cdn.pixabay.com/video/2024/05/20/212726_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1216e-street-2.mp4",
+     "id": 14476,
+     "page": "https://pixabay.com/videos/id-14476/",
+     "author": "wastedgeneration",
+     "tags": "stone house, stone, architecture, facade, street, scooter, rider, person, residential, window, chimney, tile roof, shrub, evergreen, blue sky, cloud, sunlight, uphill, travel, town",
+     "duration": 11,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 16124828,
+     "thumb": "https://cdn.pixabay.com/video/2018/02/24/14476-257440741_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1216e-street-3.mp4",
+     "id": 1643,
+     "page": "https://pixabay.com/videos/id-1643/",
+     "author": "Coverr-Free-Footage",
+     "tags": "India, street market, narrow street, pedestrian, crowd, shopping, storefront, shop, vendor, vegetable cart, produce, bicycle, motorcycle, urban, alley, market stall, awning, street sign, city life, walking",
+     "duration": 14,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 7817203,
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "signing document stamp",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1216e-sign-1.mp4",
+     "id": 80314,
+     "page": "https://pixabay.com/videos/id-80314/",
+     "author": "Kathanhero",
+     "tags": "office, desk, meeting, consultation, paperwork, document, signing, writing, pen, laptop, calculator, finance, insurance, business, advisor, client, teamwork, discussion, professional, indoor",
+     "duration": 10,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 6220356,
+     "thumb": "https://cdn.pixabay.com/video/2021/07/05/80314-572395729_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1216e-sign-2.mp4",
+     "id": 198888,
+     "page": "https://pixabay.com/videos/id-198888/",
+     "author": "Roque_dg",
+     "tags": "real estate, property, home, key, handshake, contract, signing, agreement, sale, hello, transaction, business, office, document, pen, gavel, legal, buyer, seller, ownership, deal, laptop",
+     "duration": 10,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 5963207,
+     "thumb": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1216e-sign-3.mp4",
+     "id": 198890,
+     "page": "https://pixabay.com/videos/id-198890/",
+     "author": "Roque_dg",
+     "tags": "lawyer, contract, document, signature, pen, gavel, scales of justice, law, legal, agreement, office, business, negotiation, legal advice, clipboard, desk, suit, paperwork, justice, balance, signing",
+     "duration": 11,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 7029444,
+     "thumb": "https://cdn.pixabay.com/video/2024/02/02/198890-909564521_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "india aerial city buildings",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1216e-aerial-1.mp4",
+     "id": 200435,
+     "page": "https://pixabay.com/videos/id-200435/",
+     "author": "Hemanth28",
+     "tags": "Hyderabad, India, cable-stayed bridge, bridge, lake, cityscape, skyline, drone, aerial view, architecture, building, water, shoreline, urban, infrastructure, modern, landscape, daylight, haze, office building, reservoir, Durgam Cheruvu, Telangana, India, Hyderabad",
+     "duration": 21,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 36920563,
+     "thumb": "https://cdn.pixabay.com/video/2024/02/13/200435-912684337_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1216e-aerial-2.mp4",
+     "id": 200434,
+     "page": "https://pixabay.com/videos/id-200434/",
+     "author": "Hemanth28",
+     "tags": "drone, aerial-view, coastline, beach, ocean, bay, coastal-road, highway, city, urban, hillside, hill, building, shoreline, India, Visakhapatnam, Andhra-Pradesh, landscape, overcast, seaside",
+     "duration": 9,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 7962182,
+     "thumb": "https://cdn.pixabay.com/video/2024/02/13/200434-912684326_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1216e-aerial-3.mp4",
+     "id": 97919,
+     "page": "https://pixabay.com/videos/id-97919/",
+     "author": "abhitoshniwal69",
+     "tags": "Pushkar, India, Rajasthan, aerial-view, drone, town, cityscape, lake, Pushkar-Lake, mountain, architecture, building, rooftop, urban, travel, pilgrimage, landscape, purple, daylight, aerial-video",
+     "duration": 12,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 21448684,
+     "thumb": "https://cdn.pixabay.com/video/2021/11/15/97919-649320929_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "farmland aerial india",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1216e-farm-1.mp4",
+     "id": 175816,
+     "page": "https://pixabay.com/videos/id-175816/",
+     "author": "vikashkr50",
+     "tags": "monastery, Ladakh, Himalaya, India, mountain, valley, aerial, drone, Buddhist, village, hillside, rocky, landscape, road, river, greenery, farmland, terrace, architecture, blue-sky, heritage",
+     "duration": 26,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 46451189,
+     "thumb": "https://cdn.pixabay.com/video/2023/08/13/175816-854238861_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1216e-farm-2.mp4",
+     "id": 175815,
+     "page": "https://pixabay.com/videos/id-175815/",
+     "author": "vikashkr50",
+     "tags": "mountain, valley, Ladakh, India, Himalaya, aerial, drone, landscape, erosion, badlands, desert, rock, river, road, village, farmland, field, greenery, remote, travel, high-altitude, scenic",
+     "duration": 24,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 41072395,
+     "thumb": "https://cdn.pixabay.com/video/2023/08/13/175815-854238855_tiny.jpg"
+    }
+   ]
+  }
+ ]
+}
