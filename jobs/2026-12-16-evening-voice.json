@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-16-evening-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Delhi mein ghar ki registry ab mehengi ho gayi hai. [short pause] Kal Delhi Cabinet ne circle rates badha diye. Twenty fourteen ke baad pehli baar. Colony category A se G tak, residential land... twenty percent upar. Category H... ten percent. Aapko kyun farak padta hai? Delhi mein stamp duty aapki deal price ya circle rate, jo bhi zyada ho, uspe lagti hai. Maan lo, category G colony mein sau square metre ka plot. Uski circle value chhiyaalis lakh se badh kar, lagbhag saadhe pachpan lakh ho jaati hai. Six percent stamp duty, plus one percent registration... matlab lagbhag painsath hazaar rupaye zyada. Aur category A mein? Wahi plot... lagbhag gyaarah lakh zyada. Twist yeh hai: registry mahila ke naam pe ho, toh stamp duty six nahi, sirf four percent. Abhi yeh interim hai. Colony-wise rates, six mahine ke survey ke baad aayenge. Delhi mein jo bhi registry karwane wala hai, unko yeh bhejo. Aapki colony kaunsi category mein hai? Comment mein batao. TrueYards ko follow karo, real estate ki aisi aur baatein ke liye.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-16-evening-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "text": "Delhi mein ghar ki registry ab mehengi ho gayi hai. [short pause] Kal Delhi Cabinet ne circle rates badha diye. Twenty fourteen ke baad pehli baar. Colony category A se G tak, residential land... twenty percent upar. Category H... ten percent. Aapko kyun farak padta hai? Delhi mein stamp duty aapki deal price ya circle rate, jo bhi zyada ho, uspe lagti hai. Maan lo, category G colony mein sau square metre ka plot. Uski circle value chhiyaalis lakh se badh kar, lagbhag saadhe pachpan lakh ho jaati hai. Six percent stamp duty, plus one percent registration... matlab lagbhag painsath hazaar rupaye zyada. Aur category A mein? Wahi plot... lagbhag gyaarah lakh zyada. Twist yeh hai: registry mahila ke naam pe ho, toh stamp duty six nahi, sirf four percent. Abhi yeh interim hai. Colony-wise rates, six mahine ke survey ke baad aayenge. Delhi mein jo bhi registry karwane wala hai, unko yeh bhejo. Aapki colony kaunsi category mein hai? Comment mein batao. TrueYards ko follow karo, real estate ki aisi aur baatein ke liye.",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ }
+]
