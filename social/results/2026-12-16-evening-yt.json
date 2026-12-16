@@ -1,0 +1,14 @@
+{
+ "op": "yt_short",
+ "ran_at": "2026-12-16T12:53:31.101941Z",
+ "result": {
+  "video_id": "tJEVtDLsNPY",
+  "url": "https://youtube.com/shorts/tJEVtDLsNPY",
+  "privacy": "public",
+  "thumbnail": {
+   "thumb_set": true,
+   "processing": "succeeded",
+   "waited_s": 43
+  }
+ }
+}
