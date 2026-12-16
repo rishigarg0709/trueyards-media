@@ -1,0 +1,29 @@
+{
+ "hook_0_2s": 6,
+ "hook_note": "Strong stat-based hook, grabs attention quickly.",
+ "text_readable": 7,
+ "text_note": "Large, clear fonts with good contrast.",
+ "pacing": 6,
+ "pacing_note": "Moves efficiently through data points.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "Avatar lip-sync is slightly stiff.",
+ "payoff_clear": 6,
+ "reason_to_follow": 6,
+ "follow_note": "Clear CTA for real estate content.",
+ "facts_to_check": [
+  "Jewar land up 38%",
+  "94% of 3500 plots undeveloped",
+  "Flights start June 15, 2026"
+ ],
+ "biggest_problem": "Avatar lip-sync is slightly unnatural, though acceptable.",
+ "fixes": [
+  "Add sound effects to text pop-ups.",
+  "Use more dynamic transitions between B-roll.",
+  "Shorten the CTA slightly for better retention."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-16-infrastructure-effect-1/reel.mp4",
+ "_ran_at": "2026-12-16T02:41Z"
+}
