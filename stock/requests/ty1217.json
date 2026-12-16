@@ -1,0 +1,12 @@
+{"by": "Nightly planner", "queries": [
+ {"q": "india street houses daytime", "n": 3, "prefix": "ty1217-m-street", "min_width": 1920, "min_duration": 4},
+ {"q": "signing documents hands", "n": 3, "prefix": "ty1217-m-sign", "min_width": 1920, "min_duration": 4},
+ {"q": "office files papers shelves", "n": 3, "prefix": "ty1217-m-office", "min_width": 1920, "min_duration": 4},
+ {"q": "house keys new home", "n": 3, "prefix": "ty1217-m-keys", "min_width": 1920, "min_duration": 4},
+ {"q": "gurgaon", "n": 3, "prefix": "ty1217-e-gurgaon", "min_width": 1920, "min_duration": 4},
+ {"q": "golf course aerial", "n": 3, "prefix": "ty1217-e-golf", "min_width": 1920, "min_duration": 4},
+ {"q": "luxury apartment interior", "n": 3, "prefix": "ty1217-e-interior", "min_width": 1920, "min_duration": 4},
+ {"q": "city skyline skyscrapers day", "n": 2, "prefix": "ty1217-e-skyline", "min_width": 1920, "min_duration": 4},
+ {"q": "toy train mountain", "n": 3, "prefix": "ty1217-d-toytrain", "min_width": 1920, "min_duration": 4},
+ {"q": "horse riding forest trail", "n": 2, "prefix": "ty1217-d-horse", "min_width": 1920, "min_duration": 4}
+]}
