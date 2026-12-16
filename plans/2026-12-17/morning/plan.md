@@ -1,3 +1,5 @@
+> BATCH CHECK FIRST: jobs/prep-2026-12-17.json was pushed 16 Dec 17:01 UTC; the cloud-media and fetch-images runs were still in progress at 17:08 UTC, so submission of batch prep-2026-12-17 and the Unsplash downloads (library/stock/2026-12-17-*) were not yet confirmed. Before building, check batches/done/prep-2026-12-17.json or library/media for 2026-12-17-morning-*; if missing, generate this slot's images the normal way. Stock video (library/stockvideo/ty1217-*) is downloaded (25 clips, credits in stock/results/ty1217.json).
+
 # 2026-12-17 morning (Thu 08:30 IST, avatar face reel, yellow cover): Property Mythbusters #1
 
 Written by the nightly planner on 16 Dec 2026, about 22:45 IST. D128 applies (first D128 day): Hinglish, Rishi's cloned voice, explainer world look, format A with a keyword kit.

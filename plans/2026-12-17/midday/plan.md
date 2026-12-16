@@ -1,3 +1,5 @@
+> BATCH CHECK FIRST: jobs/prep-2026-12-17.json was pushed 16 Dec 17:01 UTC; the cloud-media and fetch-images runs were still in progress at 17:08 UTC, so submission of batch prep-2026-12-17 and the Unsplash downloads (library/stock/2026-12-17-*) were not yet confirmed. Before building, check batches/done/prep-2026-12-17.json or library/media for 2026-12-17-midday-*; if missing, generate this slot's images the normal way. Stock video (library/stockvideo/ty1217-*) is downloaded (25 clips, credits in stock/results/ty1217.json).
+
 # 2026-12-17 midday (13:30 IST): India's Hidden Maps #16 · YOUTUBE SHORTS ONLY
 
 **YOUTUBE SHORTS ONLY (D127): post only to YouTube. Never to Instagram, Facebook, Threads, X or LinkedIn.** English (D128 keeps the midday YouTube reel in English). Faceless.
