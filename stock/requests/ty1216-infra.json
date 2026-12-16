@@ -1,6 +1,0 @@
-{"by": "Morning reel", "queries": [
- {"q": "airplane takeoff runway", "n": 3, "prefix": "ty1216-takeoff", "min_width": 1920, "min_duration": 4, "max_duration": 40},
- {"q": "airport terminal aerial", "n": 2, "prefix": "ty1216-airport", "min_width": 1920, "min_duration": 4, "max_duration": 40},
- {"q": "empty land field aerial drone", "n": 3, "prefix": "ty1216-emptyland", "min_width": 1920, "min_duration": 4, "max_duration": 40},
- {"q": "metro train city", "n": 2, "prefix": "ty1216-metro", "min_width": 1920, "min_duration": 4, "max_duration": 40}
-]}
