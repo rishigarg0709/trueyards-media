@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-16-morning-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-16-infrastructure-effect-1/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-16-infrastructure-effect-1/cover-ig.jpg",
+  "caption": "Infrastructure Effect #1: Land near Jewar rose 38%. 94% of the plots sat empty.\n\nWhat Jewar airport (Noida International Airport) really changes, in four boxes:\nBuilt: commercial flights since 15 June 2026. One runway, one terminal, 12 million passengers a year.\nPlanned: up to 70 million a year, in phases that run into the 2040s (phase 2 is listed for FY31 to FY32).\nNot built yet: no direct metro to the airport; the Ghaziabad to Jewar rapid rail is still a plan.\nProven: a 2025 Invest UP survey found over 94% of about 3,500 industrial plots near the expressway undeveloped.\nANAROCK measured Yamuna Expressway plot rates up 38% from 2019 to 2022, before a single flight.\n\nAn airport moves land prices first. Jobs, metro and neighbours come years later. Before you buy near one, ask what's built, not what's promised.\n\nSend this to the friend who just got a Jewar plot pitch.\n\nGeneral information, not investment advice.\nSources: Wikipedia (Noida International Airport, YEIDA phasing); ANAROCK via Business Today (Jul 2022); Business Today (Nov 2025, Invest UP survey); Pulse of Noida (Jun 2026). Footage: Pixabay (not the Jewar site).\n#JewarAirport #NoidaAirport #YamunaExpressway #RealEstateIndia #TrueYards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-16-morning-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-16-infrastructure-effect-1/reel.mp4",
+  "description": "Infrastructure Effect #1: what Jewar airport really changes, and what it can't.\n\nBuilt: Noida International Airport has run commercial flights since 15 June 2026, with one runway, one terminal and room for 12 million passengers a year.\nPlanned: up to 70 million passengers a year, but in phases that run into the 2040s.\nNot built yet: there is no direct metro to the airport, and the rapid rail line is still a plan.\nProven: ANAROCK measured Yamuna Expressway plot rates up 38% from 2019 to 2022, yet a 2025 Invest UP survey found over 94% of about 3,500 industrial plots in the area undeveloped.\n\nAn airport moves land prices first. Jobs, metro and neighbours come years later. Ask what's built, not what's promised.\n\nKnow someone being pitched a Jewar plot? Share this with them.\nGeneral information, not investment advice.\nSources: Wikipedia (Noida International Airport, YEIDA phasing); ANAROCK via Business Today (Jul 2022); Business Today (Nov 2025, Invest UP survey); Pulse of Noida (Jun 2026). Footage: Pixabay (not the Jewar site)."
+ },
+ "social/requests/2026-12-16-morning-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-16-infrastructure-effect-1/reel-yt.mp4",
+  "title": "Jewar land rose 38%. 94% of plots sat empty | Infrastructure Effect #1",
+  "description": "Infrastructure Effect #1: what Jewar airport (Noida International Airport) really changes, sorted into built, planned, not built yet and proven.\n\nFlights since 15 June 2026 on one runway (12 million passengers a year). 70 million is planned in phases into the 2040s. No direct metro yet; rapid rail is still a plan. Plot rates on the Yamuna Expressway rose 38% from 2019 to 2022 (ANAROCK), while a 2025 survey found over 94% of about 3,500 industrial plots undeveloped.\n\nReal estate explained, every morning: https://trueyards.in\nGeneral information, not investment advice.\nSources: Wikipedia (Noida International Airport, YEIDA phasing); ANAROCK via Business Today (Jul 2022); Business Today (Nov 2025, Invest UP survey); Pulse of Noida (Jun 2026). Footage: Pixabay (not the Jewar site).",
+  "tags": [
+   "jewar airport",
+   "noida international airport",
+   "yamuna expressway",
+   "real estate India",
+   "infrastructure effect"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-16-infrastructure-effect-1/cover-ig.jpg"
+ },
+ "social/requests/2026-12-16-morning-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-16-infrastructure-effect-1/reel.mp4",
+  "text": "Jewar airport has flown since June. But land near it rose 38% (2019 to 2022) while a 2025 survey found over 94% of about 3,500 industrial plots undeveloped. No direct metro yet. Should you price in what's promised, or only what's built? #JewarAirport"
+ },
+ "social/requests/2026-12-16-morning-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-16-infrastructure-effect-1/reel-x.mp4",
+  "text": "Land near Jewar airport rose 38%. 94% of the industrial plots stayed empty. What the airport really changes: built, planned, not built yet, proven."
+ },
+ "social/requests/2026-12-16-morning-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-16-infrastructure-effect-1/reel.mp4",
+  "title": "Infrastructure Effect #1: what Jewar airport really changes",
+  "text": "Infrastructure Effect #1: Noida International Airport at Jewar, sorted by status.\nBuilt: commercial flights since 15 June 2026; one runway, one terminal, 12 million passengers a year.\nPlanned: up to 70 million passengers a year, in phases running into the 2040s.\nNot built yet: no direct metro; the Ghaziabad to Jewar rapid rail is still a plan.\nProven: Yamuna Expressway plot rates rose 38% from 2019 to 2022 (ANAROCK), while a 2025 Invest UP survey found over 94% of about 3,500 industrial plots undeveloped.\nInfrastructure moves land prices first; jobs, transit and occupancy follow years later.\nSources: Wikipedia (Noida International Airport, YEIDA phasing); ANAROCK via Business Today (Jul 2022); Business Today (Nov 2025, Invest UP survey); Pulse of Noida (Jun 2026). Footage: Pixabay (not the Jewar site). General information, not investment advice.\nHow do you weigh planned infrastructure when valuing land?"
+ }
+}

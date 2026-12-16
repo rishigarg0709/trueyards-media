@@ -185,8 +185,9 @@ chapter("02", "Planned", S["D"][2], S["D"][3])
 chapter("03", "Not built yet", S["E"][2], S["E"][3])
 chapter("04", "Proven", S["F"][2], S["F"][3])
 chapter("05", "The lesson", S["G"][2], S["G"][3])
-smallcaps("Sources: Wikipedia (NIA, YEIDA) · ANAROCK via Business Today 2022 · Invest UP survey via Business Today 2025", 1800, "src1", S["C"][2], S["G"][3], 19)
-smallcaps("Stock footage: Pixabay · not the Jewar site", 1840, "legal1", S["C"][2], S["G"][3], 19)
+smallcaps("Sources: Wikipedia (NIA, YEIDA) · ANAROCK via Business Today 2022", 1790, "src1", S["C"][2], S["G"][3], 19)
+smallcaps("Invest UP survey via Business Today 2025", 1820, "src2", S["C"][2], S["G"][3], 19)
+smallcaps("Stock footage: Pixabay · not the Jewar site", 1850, "legal1", S["B"][2], S["G"][3], 19)
 def bignum(name, txt, sub, t0, t1, y=560):
     im = ov(); dr = ImageDraw.Draw(im); f = font("InterDisplay-Black.otf", 260); x = (W - dr.textlength(txt, font=f)) / 2
     bb = dr.textbbox((x, y), txt, font=f); dr.rounded_rectangle((bb[0] - 30, bb[1] - 24, bb[2] + 30, bb[3] + 30), 30, fill=YEL + (255,))

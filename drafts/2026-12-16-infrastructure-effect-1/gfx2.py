@@ -16,16 +16,16 @@ def capacity(W=1080, H=1120, dur=6.0):
     rows = [("PHASE 1 · OPEN JUN 2026", 12, WHITE), ("PHASE 2 · FY31 TO FY32", 30, (150, 160, 156)), ("FULL BUILD · 2040s", 70, YEL)]
     def fr(t):
         im = Image.new("RGB", (W, H), (17, 19, 21)); d = ImageDraw.Draw(im)
-        d.text((80, 240), "PASSENGERS A YEAR", font=ImageFont.truetype(PM, 32), fill=YEL)
+        d.text((80, 225), "PASSENGERS A YEAR", font=ImageFont.truetype(PM, 32), fill=YEL)
         for k, (lab, v, col) in enumerate(rows):
-            y = 320 + k * 190; p = ease((t - 0.2 - k * 0.9) / 0.7)
+            y = 280 + k * 150; p = ease((t - 0.2 - k * 0.9) / 0.7)
             d.text((80, y), lab, font=font("Inter-SemiBold.otf", 34), fill=(225, 228, 226))
-            bw = int(900 * v / 70 * p); d.rounded_rectangle((80, y + 52, 80 + max(bw, 1), y + 140), 18, fill=col)
+            bw = int(900 * v / 70 * p); d.rounded_rectangle((80, y + 48, 80 + max(bw, 1), y + 128), 18, fill=col)
             if p > 0.05:
-                tf = font("InterDisplay-Black.otf", 72); num = f"{round(v*p)} mn"
+                tf = font("InterDisplay-Black.otf", 64); num = f"{round(v*p)} mn"
                 tx = 80 + bw - d.textlength(num, font=tf) - 20 if bw > 330 else 80 + bw + 20
-                d.text((tx, y + 56), num, font=tf, fill=(INK if bw > 330 else WHITE))
-        d.text((80, 900), "Planned, not built. Source: YEIDA phasing, via Wikipedia", font=font("Inter-SemiBold.otf", 26), fill=(150, 160, 156))
+                d.text((tx, y + 50), num, font=tf, fill=(INK if bw > 330 else WHITE))
+        d.text((80, 745), "Phases 2+ planned, not built. Source: YEIDA phasing, via Wikipedia", font=font("Inter-SemiBold.otf", 26), fill=(150, 160, 156))
         return im
     write("capacity", fr, int(dur * 30), W, H)
 
