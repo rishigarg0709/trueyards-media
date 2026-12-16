@@ -1,0 +1,366 @@
+{
+ "by": "Nightly planner",
+ "at": "2026-12-16T17:01Z",
+ "source": "Pixabay (Pixabay Content License)",
+ "queries": [
+  {
+   "q": "india street houses daytime",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1217-m-street-1.mp4",
+     "id": 1643,
+     "page": "https://pixabay.com/videos/id-1643/",
+     "author": "Coverr-Free-Footage",
+     "tags": "India, street market, narrow street, pedestrian, crowd, shopping, storefront, shop, vendor, vegetable cart, produce, bicycle, motorcycle, urban, alley, market stall, awning, street sign, city life, walking",
+     "duration": 14,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 7817203,
+     "thumb": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-m-street-2.mp4",
+     "id": 3614,
+     "page": "https://pixabay.com/videos/id-3614/",
+     "author": "Coverr-Free-Footage",
+     "tags": "crowd, pedestrian, people, street, shopping, urban, downtown, storefront, retail, walking, bustling, sidewalk, consumer, city, street-scene, shopping-district, high-angle, crowded, daytime, handheld",
+     "duration": 15,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 7550094,
+     "thumb": "https://cdn.pixabay.com/video/2016/06/27/3614-172488336_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-m-street-3.mp4",
+     "id": 14476,
+     "page": "https://pixabay.com/videos/id-14476/",
+     "author": "wastedgeneration",
+     "tags": "stone house, stone, architecture, facade, street, scooter, rider, person, residential, window, chimney, tile roof, shrub, evergreen, blue sky, cloud, sunlight, uphill, travel, town",
+     "duration": 11,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 16124828,
+     "thumb": "https://cdn.pixabay.com/video/2018/02/24/14476-257440741_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "signing documents hands",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1217-m-sign-1.mp4",
+     "id": 2340,
+     "page": "https://pixabay.com/videos/id-2340/",
+     "author": "Life-Of-Vids",
+     "tags": "meeting, planning, teamwork, business, office, writing, notebook, pen, pencil, hand, overhead view, collaboration, brainstorming, strategy, document, table, camera, eyeglasses, houseplant, white, coworker",
+     "duration": 44,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 13530046,
+     "thumb": "https://cdn.pixabay.com/video/2016/02/29/2340-157269921_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-m-sign-2.mp4",
+     "id": 80314,
+     "page": "https://pixabay.com/videos/id-80314/",
+     "author": "Kathanhero",
+     "tags": "office, desk, meeting, consultation, paperwork, document, signing, writing, pen, laptop, calculator, finance, insurance, business, advisor, client, teamwork, discussion, professional, indoor",
+     "duration": 10,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 6220356,
+     "thumb": "https://cdn.pixabay.com/video/2021/07/05/80314-572395729_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-m-sign-3.mp4",
+     "id": 198888,
+     "page": "https://pixabay.com/videos/id-198888/",
+     "author": "Roque_dg",
+     "tags": "real estate, property, home, key, handshake, contract, signing, agreement, sale, hello, transaction, business, office, document, pen, gavel, legal, buyer, seller, ownership, deal, laptop",
+     "duration": 10,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 5963207,
+     "thumb": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "office files papers shelves",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1217-m-office-1.mp4",
+     "id": 87146,
+     "page": "https://pixabay.com/videos/id-87146/",
+     "author": "tolomedia43",
+     "tags": "folder, binder, document, file, paperwork, office, archiving, sorting, hand, organization, storage, paper, yellow, purple, close-up, administration, record, business, filing, colorful, work, manual",
+     "duration": 6,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 3927665,
+     "thumb": "https://cdn.pixabay.com/video/2021/09/01/87146-601076915_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-m-office-2.mp4",
+     "id": 349087,
+     "page": "https://pixabay.com/videos/id-349087/",
+     "author": "MuhammadAhmad10",
+     "tags": "file folder, archive, document, paper, filing cabinet, hand, search, sorting, record, office, index, tab, storage, organization, paperwork, administration, close-up, shallow focus, drawer, manual, document handling",
+     "duration": 17,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 9596356,
+     "thumb": "https://cdn.pixabay.com/video/2026/04/26/349087_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-m-office-3.mp4",
+     "id": 27095,
+     "page": "https://pixabay.com/videos/id-27095/",
+     "author": "chuduyen215",
+     "tags": "woman, office, laptop, computer, business, work, businesswoman, colleague, teamwork, collaboration, document, paperwork, desk, workplace, administration, review, communication, window, modern-office, file",
+     "duration": 12,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 8128362,
+     "thumb": "https://cdn.pixabay.com/video/2019/09/20/27095-361827464_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "house keys new home",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1217-m-keys-1.mp4",
+     "id": 9741,
+     "page": "https://pixabay.com/videos/id-9741/",
+     "author": "Sid74",
+     "tags": "clouds, home from a bar, house",
+     "duration": 12,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 6528680,
+     "thumb": "https://cdn.pixabay.com/video/2017/06/09/9741-221158551_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-m-keys-2.mp4",
+     "id": 129543,
+     "page": "https://pixabay.com/videos/id-129543/",
+     "author": "chris_muschard",
+     "tags": "cat, pet, house, home, sofa, cute, adorable, animal",
+     "duration": 15,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 11164063,
+     "thumb": "https://cdn.pixabay.com/video/2022/08/29/129543-744385658_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-m-keys-3.mp4",
+     "id": 198888,
+     "page": "https://pixabay.com/videos/id-198888/",
+     "author": "Roque_dg",
+     "tags": "real estate, property, home, key, handshake, contract, signing, agreement, sale, hello, transaction, business, office, document, pen, gavel, legal, buyer, seller, ownership, deal, laptop",
+     "duration": 10,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 5963207,
+     "thumb": "https://cdn.pixabay.com/video/2024/02/02/198888-909564511_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "gurgaon",
+   "found": 1,
+   "saved": []
+  },
+  {
+   "q": "golf course aerial",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1217-e-golf-1.mp4",
+     "id": 45301,
+     "page": "https://pixabay.com/videos/id-45301/",
+     "author": "Aiky82",
+     "tags": "golf, man, golf cart, golf course, fairway, drone, aerial, walking, driving, mountain, bunker, grass, landscape, outdoor, sport, leisure, vehicle, countryside, cloud, green, slope",
+     "duration": 25,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 37189085,
+     "thumb": "https://cdn.pixabay.com/video/2020/07/22/45301-442657794_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-e-golf-2.mp4",
+     "id": 130578,
+     "page": "https://pixabay.com/videos/id-130578/",
+     "author": "bellergy",
+     "tags": "golf, golf course, golf green, bunker, coastline, rocky coast, peninsula, ocean, sea, aerial view, drone, landscape, shoreline, island, bay, travel, Hong Kong, grass, sand trap, coastal, nature, golf hole",
+     "duration": 11,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 21341927,
+     "thumb": "https://cdn.pixabay.com/video/2022/09/08/130578-747868205_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-e-golf-3.mp4",
+     "id": 135797,
+     "page": "https://pixabay.com/videos/id-135797/",
+     "author": "bsotoiii",
+     "tags": "golf, golf course, aerial view, drone, skyline, downtown, cityscape, Saint Petersburg, Florida, lake, fairway, golf green, sand bunker, residential area, tree, waterfront, landscape, sunny, panorama, urban",
+     "duration": 25,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 44546961,
+     "thumb": "https://cdn.pixabay.com/video/2022/10/21/135797-764361898_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "luxury apartment interior",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1217-e-interior-1.mp4",
+     "id": 3735,
+     "page": "https://pixabay.com/videos/id-3735/",
+     "author": "Skylent",
+     "tags": "elevator, glass elevator, atrium, architecture, interior, upward view, motion, vertical, golden light, gold, amber, illuminated ceiling, marble, luxury, modern, building, perspective, high-rise, geometric, elevator shaft, lighting",
+     "duration": 46,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 25647417,
+     "thumb": "https://cdn.pixabay.com/video/2016/07/07/3735-173719892_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-e-interior-2.mp4",
+     "id": 29916,
+     "page": "https://pixabay.com/videos/id-29916/",
+     "author": "chuduyen215",
+     "tags": "hair salon, interior, hairdressing chair, mirror, styling station, storefront, glass, floral decor, lily, reception desk, beauty, hairdressing, modern, luxury, furniture, interior design, empty, beauty salon, camera movement, designer interior",
+     "duration": 12,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 7458943,
+     "thumb": "https://cdn.pixabay.com/video/2019/12/07/29916-378294445_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-e-interior-3.mp4",
+     "id": 12416,
+     "page": "https://pixabay.com/videos/id-12416/",
+     "author": "MixailMixail",
+     "tags": "winter, window, snow, city, apartment building, tree, branch, architecture, courtyard, interior, still life, fruit, pomegranate, berry, autumn leaf, lamp, garden, snow-covered, urban, seasonal contrast",
+     "duration": 12,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 7452658,
+     "thumb": "https://cdn.pixabay.com/video/2017/10/10/12416-238795694_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "city skyline skyscrapers day",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1217-e-skyline-1.mp4",
+     "id": 57243,
+     "page": "https://pixabay.com/videos/id-57243/",
+     "author": "jeremy888",
+     "tags": "Beijing, China, skyline, skyscraper, tower, city, building, highway, traffic, timelapse, day-to-night, dusk, night, illumination, light-trail, urban, architecture, high-rise, blue sky, landmark",
+     "duration": 12,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 17379202,
+     "thumb": "https://cdn.pixabay.com/video/2020/11/24/57243-484331079_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-e-skyline-2.mp4",
+     "id": 191518,
+     "page": "https://pixabay.com/videos/id-191518/",
+     "author": "quangthoi1190",
+     "tags": "skyscraper, cityscape, Ho Chi Minh City, Vietnam, Saigon River, waterfront, bridge, reflection, sunset, dusk, night, day-to-night, timelapse, illuminated, architecture, skyline, high-rise, urban, river, cloud",
+     "duration": 8,
+     "width": 2160,
+     "height": 1440,
+     "bytes": 12164032,
+     "thumb": "https://cdn.pixabay.com/video/2023/12/01/191518-890528350_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "toy train mountain",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1217-d-toytrain-1.mp4",
+     "id": 183271,
+     "page": "https://pixabay.com/videos/id-183271/",
+     "author": "xat-ch",
+     "tags": "train, railway, passenger train, red train, mountain, Alps, forest, conifer, Switzerland, Bernina, aerial view, drone, railway track, winding, landscape, scenic, tourism, travel, heritage, UNESCO World Heritage, mountain railway, green",
+     "duration": 11,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 20040188,
+     "thumb": "https://cdn.pixabay.com/video/2023/10/02/183271-870457542_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-d-toytrain-2.mp4",
+     "id": 45569,
+     "page": "https://pixabay.com/videos/id-45569/",
+     "author": "xat-ch",
+     "tags": "train, passenger train, railway, railway track, aerial view, drone, alpine lake, turquoise water, mountain, alpine landscape, Switzerland, Bernina Pass, Lago Bianco, curved track, scenic travel, tourism, red train, green meadow, reflection, mountain lake, summer, landscape",
+     "duration": 22,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 36676119,
+     "thumb": "https://cdn.pixabay.com/video/2020/07/25/45569-443244046_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-d-toytrain-3.mp4",
+     "id": 141768,
+     "page": "https://pixabay.com/videos/id-141768/",
+     "author": "fotoblend",
+     "tags": "train, toy, ride, christmas, advent, winter, silence",
+     "duration": 21,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 11061697,
+     "thumb": "https://cdn.pixabay.com/video/2022/12/05/141768-778335176_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "horse riding forest trail",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/ty1217-d-horse-1.mp4",
+     "id": 186796,
+     "page": "https://pixabay.com/videos/id-186796/",
+     "author": "DELUSMOS",
+     "tags": "horse, horseback riding, rider, group, trail riding, meadow, grassland, countryside, mountain, forest, cloudy sky, landscape, equestrian, saddle, horse ride, rural, pasture, horizon, overcast, cowboy",
+     "duration": 30,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 49140597,
+     "thumb": "https://cdn.pixabay.com/video/2023/10/28/186796-879045152_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/ty1217-d-horse-2.mp4",
+     "id": 111924,
+     "page": "https://pixabay.com/videos/id-111924/",
+     "author": "Matthias_Groeneveld",
+     "tags": "dog, black, horse, horseback-riding, rider, trail, forest, dirt-road, woodland, canine, equestrian, approach, walking, outdoor, countryside, animal, nature, path, riding, dog-horse-encounter",
+     "duration": 21,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 15242477,
+     "thumb": "https://cdn.pixabay.com/video/2022/03/25/111924-692613244_tiny.jpg"
+    }
+   ]
+  }
+ ]
+}
