@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-17-morning-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-17-property-mythbusters-1/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-17-property-mythbusters-1/cover-ig.jpg",
+  "caption": "Property Mythbusters #1: Registry ho gayi. Record mein maalik abhi bhi seller.\n\nRegistry se ownership aapki hoti hai, par tehsil ya nagar nigam ka record mutation (dakhil kharij) se badalta hai.\nUP Revenue Code 2006, s.34: transfer ki report Tehsildar ko. UP order, July 2025: bina vivaad mutation 45 din mein.\nSupreme Court, 6 Sep 2021: mutation sirf tax record hai, ownership ka saboot nahi. Dono papers sambhaal ke rakho.\n\nComment MUTATION, main aapko checklist bhej dunga.\nYeh us dost ko bhejo jiski registry abhi hui hai.\n\nGeneral information, not legal advice. Rules vary by state.\nSources: UP Revenue Code 2006 (s.34); Free Press Journal (23 Jul 2025, 10 Sep 2021); Supreme Court order, Jitendra Singh v State of MP, 6 Sep 2021. Footage: Pixabay.\n#PropertyMyths #Registry #Mutation #RealEstateIndia #TrueYards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-17-morning-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-17-property-mythbusters-1/reel.mp4",
+  "description": "Property Mythbusters #1: registry ho gayi, toh kya sab kaam khatam?\n\nNahi. Sale deed registry se ownership aapki hoti hai, lekin tehsil ya nagar nigam ka record ek alag step se badalta hai: mutation (UP mein dakhil kharij).\nMutation na ho toh property tax ki demand purane owner ke naam banti reh sakti hai, aur resale ya home loan ke waqt sawaal uthte hain.\nUP Revenue Code 2006, section 34: transfer se zameen lene wale ko Tehsildar ko report karna hota hai. UP ke July 2025 ke order ke hisaab se bina vivaad mutation 45 din mein.\nAur ulta bhi sach hai: Supreme Court (6 Sep 2021) ne kaha mutation sirf fiscal record hai, ownership ka saboot nahi. Sale deed aur mutation, dono sambhaal ke rakhiye.\n\nJiski registry abhi hui hai, unke saath share kariye.\nGeneral information, not legal advice. Rules vary by state.\nSources: UP Revenue Code 2006 (s.34); Free Press Journal (23 Jul 2025, 10 Sep 2021); Supreme Court order, Jitendra Singh v State of MP, 6 Sep 2021. Footage: Pixabay."
+ },
+ "social/requests/2026-12-17-morning-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-17-property-mythbusters-1/reel-yt.mp4",
+  "title": "Registry ho gayi, phir bhi record mein maalik seller? | Property Mythbusters #1",
+  "description": "Property Mythbusters #1: registry ke baad ek step aur hai, mutation (dakhil kharij). Registry se ownership aapki hoti hai, par tehsil ya nagar nigam ka record mutation se badalta hai. UP Revenue Code 2006 s.34, UP ka July 2025 order (bina vivaad mutation 45 din mein), aur Supreme Court ka 6 Sep 2021 ka order: mutation sirf tax record hai, ownership ka saboot nahi.\n\nReal estate explained, every morning: https://trueyards.in\nGeneral information, not legal advice. Rules vary by state.\nSources: UP Revenue Code 2006 (s.34); Free Press Journal (23 Jul 2025, 10 Sep 2021); Supreme Court order, Jitendra Singh v State of MP, 6 Sep 2021. Footage: Pixabay.",
+  "tags": [
+   "property mutation",
+   "dakhil kharij",
+   "registry",
+   "real estate India",
+   "property mythbusters"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-17-property-mythbusters-1/cover-ig.jpg"
+ },
+ "social/requests/2026-12-17-morning-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-17-property-mythbusters-1/reel.mp4",
+  "text": "Registry ho gayi, par tehsil ka record ab bhi seller ke naam? Woh mutation (dakhil kharij) se badalta hai. Aur Supreme Court (2021): mutation ownership ka saboot nahi. Aapki registry ke baad mutation hua tha ya nahi? #PropertyMyths"
+ },
+ "social/requests/2026-12-17-morning-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-17-property-mythbusters-1/reel-x.mp4",
+  "text": "Registry ho gayi, phir bhi record mein maalik seller. Registry ke baad mutation (dakhil kharij) alag step hai, aur Supreme Court ke hisaab se mutation ownership ka saboot nahi. Dono papers rakhiye."
+ },
+ "social/requests/2026-12-17-morning-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-17-property-mythbusters-1/reel.mp4",
+  "title": "Property Mythbusters #1: registration is not the last step",
+  "text": "Property Mythbusters #1: \"Once the sale deed is registered, everything is done.\"\nA registered sale deed transfers ownership, but the land revenue or municipal record moves to the buyer only through a separate step: mutation (dakhil kharij in Uttar Pradesh).\nWithout it, property tax demands can keep coming in the previous owner's name, and questions come up at resale or loan time.\nUP Revenue Code 2006, s.34 requires a person obtaining land by transfer to report it to the Tahsildar; a July 2025 UP order set 45 days for undisputed mutations.\nThe reverse myth is wrong too: the Supreme Court (Jitendra Singh v State of MP, 6 Sep 2021) held that a mutation entry confers no right, title or interest; it is for fiscal purposes only. Keep both documents.\nSources: UP Revenue Code 2006 (s.34); Free Press Journal (23 Jul 2025, 10 Sep 2021); Supreme Court order, Jitendra Singh v State of MP, 6 Sep 2021. Footage: Pixabay. General information, not legal advice. Rules vary by state.\nDid your last property purchase include a mutation follow-up?"
+ }
+}

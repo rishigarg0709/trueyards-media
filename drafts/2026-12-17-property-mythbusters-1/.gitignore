@@ -1,0 +1,11 @@
+gfx/
+seg/
+ov/
+sfx/
+*.wav
+src.wav
+video.mp4
+mix.m4a
+reel-master.mp4
+face.mp4
+img/

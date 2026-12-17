@@ -1,0 +1,6 @@
+file 'fp_0.wav'
+file 'sil.wav'
+file 'fp_1.wav'
+file 'sil.wav'
+file 'fp_2.wav'
+file 'sil.wav'

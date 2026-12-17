@@ -1,11 +1,11 @@
 SPLIT|Registry ho gayi. Record mein maalik abhi bhi seller.
-VISUAL|Property Mythbusters, number one. Myth: registry ho gayi, matlab sab kaam khatam.
+VISUAL|{{Property Mythbusters, number one.}} Myth: registry ho gayi, matlab sab kaam khatam.
 FACE|Sach yeh hai: registry se ownership aapki ho jaati hai. Lekin tehsil ya nagar nigam ka record apne aap badle, zaroori nahi.
 VISUAL|Uske liye alag step hai: mutation. UP mein ise dakhil kharij kehte hain.
 VISUAL|Mutation nahi karaya, toh property tax ki demand purane owner ke naam banti reh sakti hai. Aur bechte waqt ya loan lete waqt sawaal uthte hain.
 VISUAL|UP Revenue Code, section 34: transfer se zameen lene wale ko Tehsildar ko report karna hota hai. Aur July 2025 ke order se, bina vivaad wala mutation 45 din mein.
-FACE|Aur ulta myth bhi galat hai. Supreme Court, 2021: mutation sirf tax ka record hai, ownership ka saboot nahi.
-VISUAL|Isliye sale deed aur mutation, dono papers sambhaal ke rakho.
+VISUAL|Aur ulta myth bhi galat hai. Supreme Court, 2021: mutation sirf tax ka record hai, ownership ka saboot nahi.
+DROP|{{Isliye sale deed aur mutation, dono papers sambhaal ke rakho.}}
 SPLIT|Yeh video us dost ko bhejo jiski registry abhi hui hai.
 FACE|Comment mutation, main aapko checklist bhej dunga.
-FACE|TrueYards ko follow karo, real estate ki aisi aur baatein ke liye.
+SPLIT|TrueYards ko follow karo, real estate ki aisi aur baatein ke liye.
