@@ -1,3 +1,4 @@
+> BATCH NOT YET CONFIRMED: jobs/prep-2026-12-18.json and fetch/2026-12-18.txt were pushed 17 Dec about 22:30 IST; after about 5 minutes the cloud-media and fetch-images runs had not yet consumed them (the stock-search run for ty1218 finished first and all stock clips are in library/stockvideo/ty1218-*). If batches/done/prep-2026-12-18.json and library/stock/2026-12-18-* are missing when you build, generate this slot's images the normal way and download the listed Unsplash photos yourself.
 > VOICE CHECK FIRST: ElevenLabs refused every take on 17 Dec evening (HTTP 401 payment_required, NeedsRishi N133 Open). Run one short test voice job before building; if it still fails, follow D5 (report it, no silent fallback) and the face-reel fallback rule.
 > BATCH: images ordered in jobs/prep-2026-12-18.json (batch prep-2026-12-18). Check batches/done/prep-2026-12-18.json or library/media for 2026-12-18-evening-*; if missing, generate this slot's images the normal way.
 
