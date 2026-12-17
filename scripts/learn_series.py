@@ -29,6 +29,10 @@ out.append(agg("ai line", "no AI line (from 3 Dec)", [r for r in d88 if r.get("n
 out.append(agg("ai line", "with AI line (1 to 2 Dec)", [r for r in d88 if r.get("no_ai_line") != "yes"]))
 out.append(agg("craft", "D115", [r for r in d88 if r.get("craft") == "D115"]))
 out.append(agg("craft", "before D115 (from 1 Dec)", [r for r in d88 if r.get("craft") != "D115"]))
+d127 = [r for r in rows if r["date_utc"] >= "2026-12-13T21"]
+out.append(agg("D128 language (D127 reels from 14 Dec)", "English (14 to 16 Dec morning)", [r for r in d127 if r.get("language", "English") != "Hinglish"]))
+out.append(agg("D128 language (D127 reels from 14 Dec)", "Hinglish (from 16 Dec evening)", [r for r in d127 if r.get("language") == "Hinglish"]))
+for fm in sorted({r["craft"] for r in d127 if r.get("craft", "").startswith("D128")}): out.append(agg("D128 format", fm, [r for r in d127 if r.get("craft") == fm]))
 end = datetime.date.fromisoformat(day); start = end - datetime.timedelta(days=7)
 out.append(agg("last7", f"{start} to {end}", [r for r in d88 if r["date_utc"][:10] >= str(start)]))
 with open(f"learnings/data/{day}-series.csv", "w", newline="") as fh:
