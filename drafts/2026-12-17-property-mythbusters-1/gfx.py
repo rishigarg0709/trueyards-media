@@ -129,5 +129,5 @@ if __name__ == "__main__":
     seq("record", record, dur[3] + 0.5)
     seq("doc34", lambda t: doc34(t, dur[5]), dur[5] + 0.5)
     seq("sc", sc, dur[6] + 0.5)
-    write_mp4("follow", lambda t: follow(t).convert("RGB"), dur[10] + 1.0)
+    write_mp4("follow", lambda t: follow(t).convert("RGB"), dur[9] + 1.0)
     print("gfx ok")
