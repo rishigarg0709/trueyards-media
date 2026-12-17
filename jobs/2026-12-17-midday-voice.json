@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-17-midday-vo-t1",
+  "text": "In this town, driving a car is illegal. Matheran. About eight hundred metres up, in the hills near Mumbai. In 1850, a British collector climbed this hill... and a summer retreat was born. In 1907, a tiny two-foot railway reached it from Neral. About twenty kilometres of curves. Then in 2003, the environment ministry made it an eco-sensitive zone. One line changed everything: no vehicular traffic within municipal limits. Only an ambulance and a fire engine got exceptions. So people walk, ride horses, or take the toy train. And for decades, men pulled tourists uphill in hand rickshaws. In August 2025, the Supreme Court called that inhuman... and ordered e-rickshaws instead. Send this to the friend planning a weekend in the hills. Follow TrueYards for more such content about real estate.",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-17-midday-vo-t2",
+  "text": "In this town, driving a car is illegal. Matheran. About eight hundred metres up, in the hills near Mumbai. In 1850, a British collector climbed this hill... and a summer retreat was born. In 1907, a tiny two-foot railway reached it from Neral. About twenty kilometres of curves. Then in 2003, the environment ministry made it an eco-sensitive zone. One line changed everything: no vehicular traffic within municipal limits. Only an ambulance and a fire engine got exceptions. So people walk, ride horses, or take the toy train. And for decades, men pulled tourists uphill in hand rickshaws. In August 2025, the Supreme Court called that inhuman... and ordered e-rickshaws instead. Send this to the friend planning a weekend in the hills. Follow TrueYards for more such content about real estate.",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ }
+]
