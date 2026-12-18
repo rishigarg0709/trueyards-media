@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18 18:26",
+ "checked_at": "2026-12-18 18:46",
  "checks": [
   {
    "id": "gemini",
@@ -33,22 +33,21 @@
    "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
    "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
    "status": "ok",
-   "left": 18967,
+   "left": 18966,
    "burn_per_day": 1018,
    "runway_days": 18.6,
-   "detail": "About INR 18967 left at INR 1018 a day"
+   "detail": "About INR 18966 left at INR 1018 a day"
   },
   {
    "id": "elevenlabs",
-   "name": "ElevenLabs voice and music",
-   "unit": "credits",
-   "link": "https://elevenlabs.io/app/subscription",
-   "action": "Buy extra credits or upgrade the ElevenLabs plan, or wait for the monthly reset",
-   "status": "ok",
-   "left": 4131,
-   "burn_per_day": 5000,
-   "runway_days": 0.8,
-   "detail": "4,131 credits left, resets 2026-12-16 11:59 IST"
+   "name": "elevenlabs",
+   "status": "check",
+   "left": null,
+   "burn_per_day": null,
+   "runway_days": null,
+   "detail": "check failed: TimeoutError",
+   "action": "",
+   "link": ""
   },
   {
    "id": "apify",
