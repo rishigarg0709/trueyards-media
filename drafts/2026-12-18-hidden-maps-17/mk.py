@@ -16,7 +16,7 @@ A = {k[2:]: v for k, v in list(globals().items()) if k.startswith("t_")}
 cut('# real photos (Unsplash)','def clip(','''FULL = "gfx/full.jpg"; SEA = "gfx/seafield.jpg"
 RAJ = bright(STK % "2026-12-18-rajabai", "gfx/raj.jpg", 1.15, 1.22, ct=1.06)
 GUL = bright(STK % "2026-12-18-gulmohar", "gfx/gul.jpg", 1.05, 1.06) if os.path.exists(STK % "2026-12-18-gulmohar") else RAJ
-EROS = bright(STK % "2026-12-18-eros", "gfx/eros.jpg", 1.05, 1.18) if os.path.exists(STK % "2026-12-18-eros") else FULL
+EROS = bright(STK % "2026-12-18-eros", "gfx/eros.jpg", 1.05, 1.22, box=(806, 0, 2370, 2780)) if os.path.exists(STK % "2026-12-18-eros") else FULL
 MD = bright(STK % "marine-drive-golden", "gfx/md.jpg", 1.08, 1.16)
 GOTH = bright(FULL, "gfx/goth.jpg", 1.05, 1.03, box=(60, 1500, 1010, 3189))
 DECO = bright(FULL, "gfx/deco.jpg", 1.05, 1.03, box=(1130, 1560, 2110, 3302))
