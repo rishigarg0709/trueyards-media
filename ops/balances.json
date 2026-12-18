@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18 20:57",
+ "checked_at": "2026-12-18 21:44",
  "checks": [
   {
    "id": "gemini",
@@ -28,15 +28,14 @@
   },
   {
    "id": "whatsapp",
-   "name": "WhatsApp wallet (autopilot, broadcasts, alerts)",
-   "unit": "INR",
-   "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
-   "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
-   "status": "ok",
-   "left": 18964,
-   "burn_per_day": 1018,
-   "runway_days": 18.6,
-   "detail": "About INR 18964 left at INR 1018 a day"
+   "name": "whatsapp",
+   "status": "check",
+   "left": null,
+   "burn_per_day": null,
+   "runway_days": null,
+   "detail": "check failed: TimeoutError",
+   "action": "",
+   "link": ""
   },
   {
    "id": "elevenlabs",
