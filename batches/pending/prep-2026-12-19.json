@@ -1,0 +1,21 @@
+{
+ "batch": "batches/5w4p7rcuz6v5h77ouja5jh5kgdv0s6zrnn9l",
+ "name": "prep-2026-12-19",
+ "model": "gemini-3-pro-image",
+ "submitted": "2026-12-18T17:18Z",
+ "images": [
+  {
+   "name": "2026-12-19-morning-1",
+   "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. High aerial view of two separate modern Indian high-rise districts on either side of a wide river, glass office towers on the left bank, residential apartment towers with balconies and an elevated metro viaduct on the right bank, green tree cover between the buildings, clear blue sky. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, never murky, no text, no logos, no watermarks",
+   "aspect": "9:16",
+   "size": "2K"
+  },
+  {
+   "name": "2026-12-19-evening-1",
+   "prompt": "Vertical 9:16, wide framing so 2 to 3 crops can be cut, main subject in the middle third, calmer empty area in the lower third for captions, top area slightly darker for the logo, no people as the subject. Front view of a freshly painted mid-rise Indian apartment building of eight floors in morning sun, regular balconies with plants, one single flat in the middle with a warm lit window and a bright teal balcony wall that makes it stand out, clear sky, neat street with trees below. photorealistic photograph, bright natural daylight, clean and crisp, true colours, high key with clear subjects, never murky, no text, no logos, no watermarks",
+   "aspect": "9:16",
+   "size": "2K"
+  }
+ ],
+ "fallback_after_utc": null
+}
