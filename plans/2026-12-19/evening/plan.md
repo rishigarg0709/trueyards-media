@@ -1,3 +1,4 @@
+> BATCH NOT YET CONFIRMED (planner, 18 Dec about 22:40 IST): jobs/prep-2026-12-19.json (a JSON list) and fetch/2026-12-19.txt were pushed about 22:28 IST and both workflow runs had started but not finished. Before building, check batches/pending or batches/done for prep-2026-12-19 and library/stock/2026-12-19-*. If missing, generate this slot's image the normal way and re-push the photo list from commit f359252.
 > VOICE CHECK FIRST: ElevenLabs has refused every take since 17 Dec 16:56 IST (HTTP 401 payment_required, unpaid invoice, NeedsRishi N133 Open). Run one short test voice job before building. If it still fails, follow D5: say so in the run report and Activity row, use no other voice, and leave this plan ready for a rerun.
 > BATCH: images ordered in jobs/prep-2026-12-19.json (batch prep-2026-12-19). Check batches/done/prep-2026-12-19.json or library/media for 2026-12-19-evening-*; if missing, generate this slot's images the normal way.
 
@@ -88,13 +89,13 @@ Sources: RBI Master Circular on Housing Finance (Apr 2025); Paisabazaar; Square 
 | Line | Layout | Visual | Source |
 |---|---|---|---|
 | 1 | SPLIT | Frame 0, bright: a sunny Indian apartment block, hook big, "₹32 lakh" in a teal block | ty1218-m-apartment-2; fallback 2026-12-19-evening-1 crop A |
-| 2 | VISUAL | Eyebrow "PROPERTY MATH · 01"; a couple or family at home, price tag "₹1 CRORE" | stock ty1219-e-family, or ty1218b-family-1 |
+| 2 | VISUAL | Eyebrow "PROPERTY MATH · 01"; a couple or family at home, price tag "₹1 CRORE" | stock ty1219-e-family-2, or ty1218b-family-1 |
 | 3 | FACE | "LOAN MAX ₹75 LAKH", small "RBI Master Circular" | avatar, tracker |
 | 4 | VISUAL | Flat drawn as a block: 75 filled by the bank, 25 empty; then "+ ₹7 LAKH STAMP DUTY"; total rolls to ₹32 lakh | explainer.py extrude_frames plus code-drawn fill; 2026-12-19-evening-1 crop B; rupee notes photo |
-| 5 | VISUAL | "EMI ₹65,087"; assumptions line below | real clip ty1219-e-calculator with code-drawn number |
-| 6 | VISUAL | Salary bar split in half, "AADHA = EMI"; "₹1.3 LAKH TAKE-HOME" | code-drawn bar over ty1219-e-commute |
+| 5 | VISUAL | "EMI ₹65,087"; assumptions line below | real clip ty1219-e-calculator-1 or -2 with code-drawn number |
+| 6 | VISUAL | Salary bar split in half, "AADHA = EMI"; "₹1.3 LAKH TAKE-HOME" | code-drawn bar over ty1218-e-indiastreet-2 (Indian city traffic) |
 | 7 | FACE | "+ ₹15,000 CAR EMI", tracker climbs to ₹1.6 lakh | avatar, tracker |
-| 8 | VISUAL | Two timelines, 20 and 30 years; "+₹51 LAKH" | code-drawn over ty1219-e-city |
+| 8 | VISUAL | Two timelines, 20 and 30 years; "+₹51 LAKH" | code-drawn over ty1219-e-city-2 |
 | 9 | SPLIT | Top: a hand turning a key in a door | ty1218b-lock-1 |
 | 10 | FACE | "30% · 40% · 50%" as three teal blocks | avatar |
 | 11 | FACE | Follow card: "Every evening · 6 pm", "Tuesday: Property Math #2" | card |
@@ -104,5 +105,5 @@ Sources: RBI Master Circular on Housing Finance (Apr 2025); Paisabazaar; Square 
 
 ## Real photos and stock video
 - fetch/2026-12-19.txt: 2026-12-19-rupee (Unsplash KzUiI7ENbws, rupixen, rupee notes and coins; Unsplash licence). Crop to the coins and note edges so the portrait on the notes is not the subject.
-- Stock video: stock/requests/ty1219.json (Pixabay Content License), prefixes ty1219-e-family, ty1219-e-calculator, ty1219-e-commute, ty1219-e-city. Do not use clips that show dollars (ty1218b-rupee-2 and -3 do). Check every clip before use; log page URLs from stock/results/ty1219.json.
-- In the library: ty1218-m-apartment-2 (https://pixabay.com/videos/id-42559/), ty1218b-lock-1 (https://pixabay.com/videos/id-125777/), ty1218b-family-1 (https://pixabay.com/videos/id-363823/).
+- Stock video: stock/requests/ty1219.json (Pixabay Content License), prefixes ty1219-e-family, ty1219-e-calculator, ty1219-e-commute, ty1219-e-city. Do not use clips that show dollars (ty1218b-rupee-2 and -3 do). All downloaded; by their tags do NOT use e-family-1 (Christmas), e-commute-1 (snow), e-commute-2 (Seoul at night) or e-city-1 (Belgrade). Look at the others before use; log page URLs from stock/results/ty1219.json.
+- In the library: ty1218-e-indiastreet-2 (https://pixabay.com/videos/id-8698/), ty1218-m-apartment-2 (https://pixabay.com/videos/id-42559/), ty1218b-lock-1 (https://pixabay.com/videos/id-125777/), ty1218b-family-1 (https://pixabay.com/videos/id-363823/).

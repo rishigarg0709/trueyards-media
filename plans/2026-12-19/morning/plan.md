@@ -1,3 +1,4 @@
+> BATCH NOT YET CONFIRMED (planner, 18 Dec about 22:40 IST): jobs/prep-2026-12-19.json (a JSON list) and fetch/2026-12-19.txt were pushed about 22:28 IST and both workflow runs had started but not finished. Before building, check batches/pending or batches/done for prep-2026-12-19 and library/stock/2026-12-19-*. If missing, generate this slot's image the normal way and re-push the photo list from commit f359252.
 > VOICE CHECK FIRST: ElevenLabs has refused every take since 17 Dec 16:56 IST (HTTP 401 payment_required, unpaid invoice, NeedsRishi N133 Open). Run one short test voice job before building. If it still fails, follow D5: say so in the run report and Activity row, use no other voice, and leave this plan ready for a rerun.
 > BACKLOG: Scam Alert #2, Billion Dollar Property #2 and Built Different #1 are built but unpublished. If the voice is back, release one reel per slot only; suggested homes by the D127 calendar: Scam Alert #2 on Mon 21 Dec morning, Billion Dollar Property #2 on Mon 21 Dec evening, Built Different #1 on Fri 25 Dec evening.
 > BATCH: images ordered in jobs/prep-2026-12-19.json (batch prep-2026-12-19). Check batches/done/prep-2026-12-19.json or library/media for 2026-12-19-morning-*; if missing, generate this slot's images the normal way.
@@ -74,11 +75,11 @@ Sources: ANAROCK (Q2 2026); JLL (Q2 2026); ThePrint (29 Nov 2026).
 | Line | Layout | Visual | Source |
 |---|---|---|---|
 | 1 | SPLIT | Frame 0, bright: Gurgaon towers left, Noida towers right, hook big, "Noida" in a yellow block; score 2 : 3 stamps in | Unsplash 2026-12-19-gurgaon and 2026-12-19-highrise; fallback 2026-12-19-morning-1 crop A |
-| 2 | VISUAL | Eyebrow "01 / 05 · DAAM"; two price bars ₹13,350 and ₹10,780 | code-drawn bars over stock ty1219-m-highrise (dark_bg, tracker) |
+| 2 | VISUAL | Eyebrow "01 / 05 · DAAM"; two price bars ₹13,350 and ₹10,780 | code-drawn bars over stock ty1219-m-highrise-2 (dark_bg, tracker) |
 | 3 | VISUAL | "02 / 05 · BADHAT"; two towers grow to 117% and 125% | explainer.py extrude_frames (pass floors and labels) over 2026-12-19-morning-1 crop B |
 | 4 | VISUAL | "03 / 05 · RENT YIELD"; 4.3% vs 3.9% | real clip ty1218b-lock-1 (key in a door) with code-drawn numbers |
-| 5 | VISUAL | "04 / 05 · OFFICE DEMAND"; 56% vs 30%, small label "net absorption, Q2 2026" | Unsplash 2026-12-19-cybercity, upper floors only; stock ty1219-m-office |
-| 6 | VISUAL | "05 / 05 · DELHI METRO"; dark map, two glowing lines to Noida, one to Gurgaon | Unsplash 2026-12-19-metro 1 s, then explainer.py route_frames (two passes) |
+| 5 | VISUAL | "04 / 05 · OFFICE DEMAND"; 56% vs 30%, small label "net absorption, Q2 2026" | Unsplash 2026-12-19-cybercity, upper floors only; stock ty1219-m-office-1 |
+| 6 | VISUAL | "05 / 05 · DELHI METRO"; dark map, two glowing lines to Noida, one to Gurgaon | Real Delhi Metro footage ty1219-m-metro-1 and -2, then explainer.py route_frames (two passes) |
 | 7 | FACE | Final scoreboard "NOIDA 3 · GURGAON 2", "Sirf in 5 rounds par" | avatar, tracker() |
 | 8 | FACE | "GURGAON / NOIDA" as two yellow blocks | avatar |
 | 9 | SPLIT | Top: follow card, "Tuesday: Property Battle #3" | card |
@@ -89,4 +90,4 @@ Sources: ANAROCK (Q2 2026); JLL (Q2 2026); ThePrint (29 Nov 2026).
 ## Real photos and stock video
 - fetch/2026-12-19.txt (Unsplash licence): 2026-12-19-gurgaon (AyDBVDjnZ5Y, Richard Khuptong, described "Gurgaon City"); 2026-12-19-cybercity (iFDByklLsdE, Vishal Kumar, described as Cyber City, Gurugram); 2026-12-19-highrise (GqKyG-WQRjo, Aman Upadhyay, found under "Noida buildings", location NOT stated); 2026-12-19-metro (lP0drAj7gfI, Shivansh Singh, found under "Noida metro", location NOT stated).
 - The planner could not view these photos. Look at each before use, and do not put a "Noida" place label on a photo whose location is not stated.
-- Stock video: stock/requests/ty1219.json (Pixabay Content License), prefixes ty1219-m-highrise, ty1219-m-office, ty1219-m-metro. Page URLs land in stock/results/ty1219.json; check each clip shows what it should. Already in the library: ty1218b-lock-1 (https://pixabay.com/videos/id-125777/).
+- Stock video: stock/requests/ty1219.json (Pixabay Content License), prefixes ty1219-m-highrise, ty1219-m-office, ty1219-m-metro. Page URLs land in stock/results/ty1219.json; all downloaded. By their tags: use m-metro-1 and -2 (Delhi Metro, https://pixabay.com/videos/id-374293/ and id-374296/), m-highrise-2 (id-91744) and m-office-1 (id-106340), the last two as generic towers with no city label; do NOT use m-highrise-1 (a street market). Already in the library: ty1218b-lock-1 (https://pixabay.com/videos/id-125777/).
