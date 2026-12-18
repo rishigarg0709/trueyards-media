@@ -1,0 +1,68 @@
+{
+ "by": "Nightly planner",
+ "queries": [
+  {
+   "q": "apartment towers city india",
+   "n": 2,
+   "prefix": "ty1219-m-highrise",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "glass office building",
+   "n": 2,
+   "prefix": "ty1219-m-office",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "delhi metro train",
+   "n": 2,
+   "prefix": "ty1219-m-metro",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "indian family home",
+   "n": 2,
+   "prefix": "ty1219-e-family",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "calculator finance desk",
+   "n": 2,
+   "prefix": "ty1219-e-calculator",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "india city traffic morning",
+   "n": 2,
+   "prefix": "ty1219-e-commute",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "residential buildings aerial sunny",
+   "n": 2,
+   "prefix": "ty1219-e-city",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  }
+ ]
+}
