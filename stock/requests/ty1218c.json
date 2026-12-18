@@ -1,0 +1,68 @@
+{
+ "by": "bo.reel2",
+ "queries": [
+  {
+   "q": "concrete pouring construction",
+   "n": 3,
+   "prefix": "ty1218c-concrete",
+   "min_width": 1280,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "3d printer",
+   "n": 3,
+   "prefix": "ty1218c-printer3d",
+   "min_width": 1280,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "construction workers building india",
+   "n": 3,
+   "prefix": "ty1218c-workers",
+   "min_width": 1280,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "bangalore city",
+   "n": 3,
+   "prefix": "ty1218c-blr",
+   "min_width": 1280,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "cement wall plaster",
+   "n": 3,
+   "prefix": "ty1218c-wall",
+   "min_width": 1280,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "robot arm industrial",
+   "n": 3,
+   "prefix": "ty1218c-robot",
+   "min_width": 1280,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "house construction bricks",
+   "n": 3,
+   "prefix": "ty1218c-bricks",
+   "min_width": 1280,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  }
+ ]
+}
