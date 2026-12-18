@@ -74,7 +74,7 @@ segs.append(cat("L1", [clip("b1a", part(1, 0.5), f"{SV}/ty1218c-blr-1.mp4", warm
 segs.append(withseq("L2", face("L2b", dur(2), FP.get(2, 0), lambda: clip("L2b", dur(2), f"{SV}/ty1218c-concrete-2.mp4")), "gfx/bars", 0.0))
 # 3 printer drawing, mixer footage for "special concrete", back to the drawing
 p1, p2 = part(3, 0.46), part(3, 0.24)
-segs.append(cat("L3", [trim("b3a", "gfx/printer.mp4", p1), clip("b3b", p2, f"{SV}/ty1218c-wall-1.mp4", ss=4.0, warm=True, dark=-0.12), trim("b3c", "gfx/printer.mp4", round(dur(3) - p1 - p2, 3), ss=p1 + p2)]))
+segs.append(cat("L3", [trim("b3a", "gfx/printer.mp4", p1), clip("b3b", p2, f"{SV}/ty1218c-wall-1.mp4", ss=1.0, warm=True, dark=-0.12), trim("b3c", "gfx/printer.mp4", round(dur(3) - p1 - p2, 3), ss=p1 + p2)]))
 # 4 wall section with labels
 segs.append(withseq("L4", still("b4", dur(4), IMG2, 1.0, 1.1, focus=(0.5, 0.3), dark=0.15), "gfx/wall", 0.0))
 # 5 cost card over real site footage
@@ -103,7 +103,7 @@ for i, k, lab in ((1, 1, "Post office"), (2, 2, "Time"), (3, 3, "Kaise"), (4, 4,
 sl = blank(); ds = ImageDraw.Draw(sl); fs = F("Regular", 22)
 for j, txt in enumerate(["Sources: Deccan Herald/PTI 18 Aug 2023; 3D Printing Industry; The Engineer", "Representative footage (Pixabay) and illustration"]):
     x = (W - ds.textlength(txt, font=fs)) / 2; ds.text((x + 1, 1772 + j * 32), txt, font=fs, fill=(0, 0, 0, 180)); ds.text((x, 1770 + j * 32), txt, font=fs, fill=OFF + (220,))
-sl.save("ov/src.png"); OV.append(("ov/src.png", S(1), E(5)))
+sl.save("ov/src.png"); OV.append(("ov/src.png", 0, E(8)))
 KEY = {"2023", "1,021", "aath", "robotic", "layer", "jaldi", "jud", "teen", "reinforcement", "neev", "26", "40", "demonstrator", "saste", "saabit", "dost", "printed", "na"}
 for k, lay, s0, e0 in LINES:
     if k in (0, 9): continue
