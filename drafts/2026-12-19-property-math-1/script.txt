@@ -1,0 +1,9 @@
+SPLIT|1 crore ka flat? Pehle 32 lakh apne lao.
+FACE|Bank poora paisa nahi dega. RBI ke rule se, is flat par loan zyada se zyada 75 lakh.
+VISUAL|Toh 25 lakh aapke. Upar se UP ya Haryana mein 7 percent stamp duty, yaani 7 lakh. Bank ise flat ki keemat mein nahi ginta. Ho gaye 32 lakh.
+VISUAL|Ab salary. 75 lakh, 8.5 percent, 20 saal. EMI lagbhag 65,000.
+VISUAL|Bank aam taur par take-home ka aadha hi EMI mein jaane deta hai. Matlab haath mein 1 lakh 30 hazaar mahina.
+FACE|Ab twist. 15,000 ki car EMI chal rahi hai? Toh chahiye 1 lakh 60 hazaar.
+VISUAL|Yeh us dost ko bhejo jo pehla flat lene ki soch raha hai.
+FACE|Salary ka kitna hissa EMI mein jaana chahiye? Comment mein batao.
+SPLIT|TrueYards ko follow karo, real estate ki aisi aur baatein ke liye.
