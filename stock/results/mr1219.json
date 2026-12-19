@@ -1,0 +1,91 @@
+{
+ "by": "bo.music",
+ "at": "2026-12-19T06:08Z",
+ "source": "Pixabay (Pixabay Content License)",
+ "queries": [
+  {
+   "q": "hong kong skyline day",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/mr1219-hk-1.mp4",
+     "id": 246845,
+     "page": "https://pixabay.com/videos/id-246845/",
+     "author": "ImbaStock",
+     "tags": "aerial, drone, Hong Kong, cityscape, panorama, skyscraper, high-rise, architecture, city, downtown, harbor, Victoria Harbour, bay, waterfront, dense, urban, mountain, island, cloud, daylight, travel, Asia, China",
+     "duration": 26,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 47548849,
+     "thumb": "https://cdn.pixabay.com/video/2024/12/15/246845_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/mr1219-hk-2.mp4",
+     "id": 246841,
+     "page": "https://pixabay.com/videos/id-246841/",
+     "author": "ImbaStock",
+     "tags": "aerial view, drone, Hong Kong, city, cityscape, skyline, skyscraper, high-rise, architecture, harbor, Victoria Harbour, bay, urban, building, panorama, mountain, water, cloud, daylight, travel",
+     "duration": 17,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 28936706,
+     "thumb": "https://cdn.pixabay.com/video/2024/12/15/246841_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/mr1219-hk-3.mp4",
+     "id": 267744,
+     "page": "https://pixabay.com/videos/id-267744/",
+     "author": "TungArt7",
+     "tags": "Hong Kong, China, city, urban, night, aerial view, skyscraper, building, road, traffic, car, light trail, architecture, downtown, metropolis, business district, cityscape, illumination, high angle, Asia",
+     "duration": 8,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 12470361,
+     "thumb": "https://cdn.pixabay.com/video/2025/03/26/267744_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "parking lot aerial cars",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/mr1219-lot-1.mp4",
+     "id": 152397,
+     "page": "https://pixabay.com/videos/id-152397/",
+     "author": "teolaza",
+     "tags": "aerial, drone, night, intersection, traffic, road, city, urban, car, vehicle, crosswalk, streetlight, illumination, overhead, transportation, cityscape, building, parking lot, headlight, street",
+     "duration": 20,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 35040757,
+     "thumb": "https://cdn.pixabay.com/video/2023/02/27/152397-802776515_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/mr1219-lot-2.mp4",
+     "id": 138485,
+     "page": "https://pixabay.com/videos/id-138485/",
+     "author": "partnerkonten",
+     "tags": "turtle, turtle-shaped building, architecture, aerial view, drone, overhead view, landmark, roof, shell, waterfront, lagoon, water, tree, garden, road, car, parking lot, landscape, tropical, tourism, coastal, resort, sculpture",
+     "duration": 14,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 11267599,
+     "thumb": "https://cdn.pixabay.com/video/2022/11/10/138485-769724665_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/mr1219-lot-3.mp4",
+     "id": 132058,
+     "page": "https://pixabay.com/videos/id-132058/",
+     "author": "Ure\u00f1aFilms",
+     "tags": "shopping mall, building, city, cityscape, night, aerial, high-angle, car, vehicle, traffic, street, road, intersection, headlight, light-trail, illumination, green, commercial, urban, parking-lot, architecture, motion",
+     "duration": 5,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 10021062,
+     "thumb": "https://cdn.pixabay.com/video/2022/09/21/132058-752303202_tiny.jpg"
+    }
+   ]
+  }
+ ]
+}
