@@ -1,0 +1,27 @@
+{
+ "hook_0_2s": 7,
+ "hook_note": "The hook asks a direct question ('Guess the price') which is engaging, but visually it relies on a static illustration.",
+ "text_readable": 9,
+ "text_note": "Text is very large, bold, and uses contrasting colors (black/red/white) making it highly readable on mobile.",
+ "pacing": 8,
+ "pacing_note": "The pacing is snappy, with quick cuts between different pieces of information, keeping the viewer's attention.",
+ "visual_quality": 7,
+ "looks_generated": false,
+ "generated_note": "The visuals are clearly illustrations and stock photos, but they serve the purpose well and don't look like flawed AI generations.",
+ "payoff_clear": 9,
+ "reason_to_follow": 8,
+ "follow_note": "The call to action is specific ('one real estate story a day'), giving a clear and compelling reason to follow.",
+ "facts_to_check": [
+  "Parking space at Mount Nicholson, The Peak, Hong Kong sold for HK$10.2 million (approx ₹9.6 crore) in June 2021."
+ ],
+ "biggest_problem": "The video relies entirely on static images and illustrations, lacking dynamic movement which could make it more engaging.",
+ "fixes": [
+  "Add subtle zoom or pan effects to the static images to create a sense of movement.",
+  "Use more dynamic transitions between scenes instead of simple cuts.",
+  "Include a subtle sound effect (like a cash register or a 'ding') when the final price is revealed for emphasis."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/music-reel-2026-12-19/preview.mp4",
+ "_ran_at": "2026-12-19T06:54Z"
+}
