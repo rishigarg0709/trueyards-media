@@ -1,68 +1,94 @@
-> VOICE CHECK FIRST: ElevenLabs has refused every take since 17 Dec 16:56 IST (HTTP 401 payment_required, unpaid invoice, NeedsRishi N133 Open). Run one short test voice job. If it still fails, follow D5: report it, use no other voice, leave the reel ready.
-> NO NEW IMAGES OR KIT: this is the 18 Dec reel, built but never published. Finish drafts/2026-12-18-hidden-maps-17 (steps in its README.md) with the text changes below.
+NEWS
 
-# 2026-12-19 midday (13:30 IST): India's Hidden Maps #17 · YOUTUBE SHORTS ONLY
+> VOICE CHECK FIRST: ElevenLabs has refused every take since 17 Dec (HTTP 401 payment_required, NeedsRishi N133 Open). Run one short test voice job. If it still fails, follow D5: report it, use no other voice, leave the reel ready. If this reel cannot go out on 19 Dec, it stops being news: do not publish it later as "yesterday".
 
-**YOUTUBE SHORTS ONLY (D127): post only to YouTube. Never to Instagram, Facebook, Threads, X or LinkedIn.** English, faceless.
+# 2026-12-19 midday (13:30 IST, red cover): Property News, UP-RERA: no new project until homebuyers are paid
 
-Written by the nightly planner on 18 Dec 2026. Episode 17 was blocked by the voice account on 18 Dec, so the number is still unused and #16's end card promised this story.
+Written by the news desk on 19 Dec 2026, about 09:05 IST (learnings/NEWS_DESK.md). Score 14/15. NEWS_DESK.md gives a story found before 11:00 the midday slot. India's Hidden Maps #17 moves to displaced-plan.md in this folder and to the top of queue/reel-topics.md; its number stays free.
 
-- Series and episode: **India's Hidden Maps #17**.
-- Topic: Mumbai's Oval Maidan, where Victorian Gothic faces Art Deco across one field because the west side was built on land reclaimed from the sea.
-- Format: D-style "why" story, about 50 s.
-- Topic filter: famous anchor (Oval Maidan, Marine Drive, UNESCO), proof on screen (UNESCO documents), aspiration. Passes 3.
-- Look: explainer world (reels/_explainer), real photos, RED accent #FF4B3E, "slot_colour": "midday". Frame 0: the bright hero already built by hero.py.
-- Voice: **Tara** (P7vsEyTOpZ6YUTulin8m, eleven_v3), English.
-- Cover: already built (drafts/2026-12-18-hidden-maps-17/cover.jpg).
-- Keyword kit: none.
-- Send test: yes, to the friend who loves Marine Drive.
-- Why it differs: the only land-from-the-sea story in the last 6; different from the city battle and the salary sum of the same day.
-- Next (end card only): "Next: India's Hidden Maps #18, why every big Indian city has a garbage mountain".
+**YOUTUBE SHORTS ONLY (D127 midday rule).** The story is already on Threads and X as a quick take.
 
-## Text changes before recording (facts rechecked 18 Dec 2026)
-1. **Gothic decade.** UNESCO's decision 42 COM 8B.19 says the 1880s; the UNESCO dossier says the 1870s. Use "late 1800s" everywhere. In build.py change "1870s" (lines 152 and 295) to "LATE 1800s"; change the caption ledger line too.
-2. **The gap.** "About sixty years apart" depends on the 1870s date. Say "about half a century apart"; in build.py line 307 change "~60 YEARS APART" to "HALF A CENTURY APART". In captions.md replace "They look 60 years apart because they are" with "They were built about half a century apart".
-3. **Acres of new land.** Sources give 552, 553 and nearly 400. Keep "hundreds of acres".
-4. **22 acres** was sourced on 17 Dec (DNA, Wikipedia) and could not be reopened tonight. Keep it only if one of them opens on the day; otherwise drop that sentence.
-5. voice-job.json still holds the OLD text. Replace the text in both takes with the script below, and check the word cues build.py looks for still match.
+- Topic: UP-RERA's order of Fri 18 Dec 2026: a promoter with unpaid dues to homebuyers under UP-RERA orders must clear them before a new project is registered, an existing registration is extended, or plan and inventory details are changed.
+- Story type: news explained, "what changed + what it costs you".
+- Look: A Newsroom Red grade in the explainer world (reels/_explainer), ONE accent RED #FF4B3E. Frame 0 bright (first 2 s average at least 90).
+- Voice: **Tara** (P7vsEyTOpZ6YUTulin8m, eleven_v3), English, faceless.
+- Cover: `{"series":"news","slot_colour":"midday","title":"Buyers unpaid? <mark>No new project.</mark>"}`. Label Property News, no episode number.
+- Length: about 46 s (about 118 words).
+- Topic filter: money pain (unpaid refunds), proof on screen (a regulator's order and date). Passes 2.
+- Send test: yes, to anyone waiting on a refund or delay interest from a builder in Noida, Greater Noida or Ghaziabad.
+- Keyword kit: none. No builder is named, so no HOLD-REVIEW.
+- Next (end card only): "Next: India's Hidden Maps #17, the Mumbai field that met the sea".
+
+## BUILD RUN CHECK FIRST
+1. Look once for the order itself on up-rera.in. The desk read news reports, not the order. If the order differs from a line below, the order wins.
+2. Never say "any builder who owes money": the rule is about dues under UP-RERA orders.
 
 ## Hooks (5, scored surprise / stakes / truth out of 10)
 | # | Hook | Surprise | Stakes | Truth | Total |
 |---|---|---|---|---|---|
-| 1 | One side of this Mumbai field used to be the sea. | 9 | 5 | 9 | **23 CHOSEN** |
-| 2 | Mumbai built this skyline on top of the sea. | 8 | 5 | 7 | 20 |
-| 3 | One field, two World Heritage eras. | 6 | 3 | 10 | 19 |
-| 4 | These balconies stand where waves used to break. | 8 | 4 | 7 | 19 |
-| 5 | Across this field, half a century of architecture faces off. | 7 | 4 | 8 | 19 |
+| 1 | Buyers not paid? No new project for the builder. | 8 | 9 | 9 | **26 CHOSEN** (line 2 adds "under UP-RERA orders") |
+| 2 | UP just found the one thing builders can't skip. | 7 | 7 | 6 | 20 |
+| 3 | Your unpaid refund can now stop your builder's next launch. | 8 | 9 | 8 | 25 |
+| 4 | Winning a RERA case didn't always mean getting paid. | 7 | 9 | 8 | 24 |
+| 5 | UP-RERA has a new rule for builders. | 2 | 5 | 10 | 17 |
 
-## Facts and sources
-1. The Esplanade "faced the sea at the time" and ran from the fort ramparts "to the edge of the sea": UNESCO dossier (https://whc.unesco.org/document/168687). The line that waves reached the Oval's western edge comes from National Herald, 14 Apr 2024 (https://www.nationalheraldindia.com/art-and-culture/alt-urban-when-mumbai-buildings-spoke-of-the-sea), read on 17 Dec, not reopened tonight.
-2. Gothic group: 1880s (https://whc.unesco.org/en/decisions/?id_decision=7132) or 1870s (dossier).
-3. Backbay Reclamation: 1920s (dossier; https://www.indianculture.gov.in/node/2537400).
-4. Art Deco row on reclaimed land, 1930s and 1940s: dossier; Google Arts and Culture (https://artsandculture.google.com/exhibit/GQLi0lvo6k8PKw).
-5. UNESCO World Heritage, 30 June 2018: https://en.wikipedia.org/wiki/Victorian_Gothic_and_Art_Deco_Ensembles_of_Mumbai.
-Do NOT state: that the field itself was sea; Rajabai tower's height or year.
-On-screen source line: "Sources: UNESCO 2018; Indian Culture portal; National Herald 2024".
+## Facts and sources (read 19 Dec 2026)
+1. Core rule, three approvals (new registration, extension, plan or inventory changes), issued Fri 18 Dec 2026, in force immediately:
+   - The Statesman, 18 Dec 18:47 IST: https://www.thestatesman.com/cities/lucknow/up-rera-makes-clearance-of-all-promoter-liabilities-toward-allottees-mandatory-before-project-registration-and-extension-1503676034.html
+   - ThePrint Hindi (Bhasha wire), 18 Dec 20:37 IST: https://hindi.theprint.in/india/project-registration-will-be-done-only-after-home-buyers-clear-their-dues-rera/1093687/
+   - Aaj Tak, 18 Dec 17:58 IST: https://aajtak.in/business/real-estate/story/up-rera-new-order-builder-homebuyer-refund-payment-ntcpsc-dskc-2724992-2026-12-18
+   - Amrit Vichar, 18 Dec 16:53 IST: https://www.amritvichar.com/uttar-pradesh/lucknow/up-rera-strict-order-builders-must-clear-dues-before-new-project-registration-extension/article-602628
+   - UNI, 18 Dec 16:36 IST (lead only, paywalled; gives the three approvals, not the start date): https://www.uniindia.com/business-economy/real-estate-up-rera/281459
+2. Extensions only: at least 90% paid MAY be accepted as enough (Aaj Tak; Amrit Vichar "may be considered"). Always "may".
+3. Recovery certificates are covered (The Statesman, ThePrint, UNI, Aaj Tak, Amrit Vichar). A recovery certificate sends the dues to the district administration to collect like land revenue, RERA Act section 40 (Aaj Tak).
+4. Group companies: if the applicant belongs to a group, dues of all group companies with UP-RERA projects count (Aaj Tak in detail; Amrit Vichar only says "associated entities"). On screen as "Group companies' dues count too"; drop it if the order does not say so.
+Do NOT use: 100% deposit and 30% penalty on appeals (Aaj Tak and rewrites of the same India Today group story only). No report gives a total of unpaid dues or a number of cases, so give none.
+On-screen source line: "Sources: The Statesman, Aaj Tak, ThePrint, 18 Dec 2026".
 
-## Script (English, 137 words including the 9-word outro, about 53 s at 2.6 words/s)
-1. One side of this Mumbai field used to be the sea.
-2. This is the Oval Maidan. Twenty-two acres of grass, near Churchgate.
-3. On its east side, in the late 1800s, the British built Gothic giants. The High Court. The university. The Rajabai clock tower.
-4. On the west side, the sea. Waves came up to that edge.
-5. Then, in the 1920s, Mumbai began filling the bay. Hundreds of acres of new land.
-6. And on it, in the 1930s, rose a row of Art Deco buildings, facing the Gothic ones.
-7. So one field separates two eras, about half a century apart.
-8. In 2018, UNESCO made both sides one World Heritage Site.
-9. Send this to the friend who loves Marine Drive.
-10. Gothic side, or Art Deco side? Where would you live?
-11. Follow TrueYards for more such content about real estate.
+## Script (faceless, voice Tara)
+1. Buyers not paid? No new project for the builder.
+2. That's the new order from UP-RERA, the real estate regulator for Noida, Ghaziabad and all of UP.
+3. Until now, you could win your case... and still wait for the money.
+4. From the eighteenth of December, a builder who owes buyers under UP-RERA's orders must pay up first.
+5. Otherwise? No new project registration. No extension. No changes to the plan or the flats on sale.
+6. And dues of group companies count too.
+7. One relaxation. For an extension, paying ninety percent may be enough.
+8. So if you hold an unpaid order, it now stands in the way of your builder's next approval.
+9. Send this to someone waiting for a builder's refund.
+10. Follow TrueYards for more such content about real estate.
 
 ## Description draft (YouTube)
-Use drafts/2026-12-18-hidden-maps-17/captions.md with changes 1 and 2 above.
-Title: One side of this Mumbai field used to be the sea | India's Hidden Maps #17
+Buyers not paid? No new project for the builder.
 
-## Shot list
-As built in drafts/2026-12-18-hidden-maps-17/build.py: hero, dark map helpers, Unsplash photos 2026-12-18-rajabai, -marinelines, -eros, -gulmohar, Pixabay ty1218-d-waves-2 (https://pixabay.com/videos/id-211096/) and ty1218-d-cricket. Do not use ty1218-d-marinedrive-* (turtles and snow).
+UP-RERA's order of 18 December 2026, in force immediately: a promoter must clear dues owed to homebuyers under UP-RERA orders before it can get
+1. a new project registered
+2. an existing registration extended
+3. project plan or inventory details changed
 
-## Images (batch prep-2026-12-19)
-None. Uses 2026-12-18-midday-1 from the 18 Dec batch.
+For extensions, payment of at least 90% of the dues may be accepted.
+
+Are you waiting for a refund or delay interest from a builder? Tell us how long it has been.
+
+General information, not legal advice.
+Sources: The Statesman, Aaj Tak, ThePrint (Bhasha), Amrit Vichar, 18 December 2026.
+(Add the trueyards.in and WhatsApp lines from PLATFORM_VOICE.md. No AI line, D100.)
+
+## Shot list (real footage at least half the screen time)
+| Line | Visual | Source |
+|---|---|---|
+| 1 | Frame 0: bright half-built apartment towers; a red bar drops across on "No new project" | 2026-12-19-midday-1 crop A |
+| 2 | "UP-RERA · 18 Dec 2026"; line map of UP with Noida and Ghaziabad lit red | code-drawn map |
+| 3 | Court order, then an empty wallet or waiting family | ty1218b-gavel-1, ty1218b-family-2 (look first) |
+| 4 | Order page, key line highlighted: "Clear buyers' dues first" | code-drawn over 2026-12-19-midday-2 crop A |
+| 5 | Tracker: three stamps, NEW PROJECT, EXTENSION, PLAN CHANGES, each crossed in red | code-drawn over ty1218b-facade-1 |
+| 6 | Parent box linked to group company boxes, all turn red | code-drawn |
+| 7 | Bar fills to 90%, "EXTENSION ONLY · MAY BE ACCEPTED" | code-drawn over 2026-12-19-midday-1 crop B |
+| 8 | File with a red tag sits in front of a closed site gate | 2026-12-19-midday-3 |
+| 9 | Send line over apartment balconies | ty1218b-balcony-1 |
+| 10 | Follow card, next episode | card |
+The code-drawn order page must read as our illustration, with "Illustration" in fine print: no UP-RERA seal, logo, signature or order number.
+
+## Images (normal job jobs/2026-12-19-midday-news.json, "now": true, not batch)
+- 2026-12-19-midday-1: half-built towers, bright (crops: A full, B upper floors)
+- 2026-12-19-midday-2: desk with papers and rubber stamp (crops: A desk, B stamp)
+- 2026-12-19-midday-3: file in front of a closed construction gate
