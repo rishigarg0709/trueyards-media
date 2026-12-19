@@ -1,0 +1,30 @@
+[
+ {
+  "kind": "image",
+  "name": "mr1219-hook",
+  "prompt": "A single empty car parking bay in a bright spotless white underground garage, marked with crisp white painted lines on pale polished concrete, treated like a priceless museum exhibit: four polished brass stanchions with coral red velvet ropes around the empty bay, one soft overhead spotlight falling on the empty floor, no car, bright high-key soft even light, quiet minimal photograph, muted natural colours, clean white and pale grey, one soft coral red accent only, lots of negative space, calm composition, photorealistic, shot on a full-frame camera, vertical 9:16, main subject in the upper-middle of the frame, plain empty pale concrete floor filling the lower third, no text, no numbers, no logos, no people",
+  "aspect": "9:16",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "mr1219-bedroom",
+  "prompt": "Impossible but real, straight overhead top-down view of one car parking bay with white painted lines on pale concrete, and inside the lines exactly one small bedroom's furniture fits neatly: a double bed with white linen and one coral red cushion, a bedside table with a lamp, a narrow wardrobe, a small rug; empty parking bays on both sides, bright high-key soft even light, quiet minimal photograph, muted natural colours, clean white and pale grey, one soft coral red accent only, lots of negative space, calm composition, photorealistic, shot on a full-frame camera, vertical 9:16, main subject in the upper-middle of the frame, plain empty pale concrete floor filling the lower third, no text, no numbers, no logos, no people",
+  "aspect": "9:16",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "mr1219-reveal",
+  "prompt": "Low angle photograph of one empty car parking bay in a bright white luxury garage, the rectangular floor of the bay is made of solid polished gold tiles glowing softly, white painted lines around it, neighbouring bays are plain pale concrete, no car, bright high-key soft even light, quiet minimal photograph, muted natural colours, clean white and pale grey, one soft coral red accent only, lots of negative space, calm composition, photorealistic, shot on a full-frame camera, vertical 9:16, main subject in the upper-middle of the frame, plain empty pale concrete floor filling the lower third, no text, no numbers, no logos, no people",
+  "aspect": "9:16",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "mr1219-nine",
+  "prompt": "Impossible but real, one car parking bay with white painted lines on pale concrete seen from a high three-quarter angle, and standing inside the bay exactly nine small realistic architectural scale models of Indian apartment blocks with balconies, arranged in a neat three by three grid, cream and coral red facades, soft shadows, bright high-key soft even light, quiet minimal photograph, muted natural colours, clean white and pale grey, one soft coral red accent only, lots of negative space, calm composition, photorealistic, shot on a full-frame camera, vertical 9:16, main subject in the upper-middle of the frame, plain empty pale concrete floor filling the lower third, no text, no numbers, no logos, no people",
+  "aspect": "9:16",
+  "now": true
+ }
+]
