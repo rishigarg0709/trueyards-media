@@ -1,0 +1,38 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-19-morning-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  },
+  "text": "Gurgaon chaubees percent mehenga. Phir bhi Noida jeeta.\n\n... Noida.\n\n... Noida! Ek sau pachees percent.\n\n... Gurgaon. Four point three percent.\n\n... Gurgaon. Chhappan percent.\n\n... Noida. Do line, Gurgaon ki ek.\n\n... Score: Noida teen, Gurgaon do.\n\nGurgaon waale dost ko bhejo. Aap kiski side ho?\n\nTrueYards ko follow karo, real estate ki aisi aur baatein ke liye."
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-19-morning-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  },
+  "text": "Gurgaon chaubees percent mehenga. Phir bhi Noida jeeta.\n\n... Noida.\n\n... Noida! Ek sau pachees percent.\n\n... Gurgaon. Four point three percent.\n\n... Gurgaon. Chhappan percent.\n\n... Noida. Do line, Gurgaon ki ek.\n\n... Score: Noida teen, Gurgaon do.\n\nGurgaon waale dost ko bhejo. Aap kiski side ho?\n\nTrueYards ko follow karo, real estate ki aisi aur baatein ke liye."
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-19-morning-vo-q",
+  "voice_id": "yj30vwTGJxSHezdAGsv9",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  },
+  "text": "Sasta kaun?\n\n... 2019 se daam kahan zyada badhe?\n\n... Rent yield?\n\n... Office demand?\n\n... Delhi ki direct metro?"
+ }
+]
