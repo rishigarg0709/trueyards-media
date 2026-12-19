@@ -1,6 +1,6 @@
 # Property News: UP-RERA (19 Dec 2026 midday, YouTube Shorts only): ready except the voice
 
-Checked on stills with placeholder word timing; not rendered in full. Missing: Tara's voice (ElevenLabs payment block, N133).
+Full dry render at 1080p checked with placeholder word timing (19 Dec 12:45). Missing: Tara's voice (ElevenLabs payment block, N133).
 **It is news: publish on 19 Dec 2026 only. After that, drop it or rewrite it as an explainer.**
 
 To finish once the invoice is paid (repo at /home/claude/trueyards-media):

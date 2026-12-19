@@ -274,6 +274,7 @@ if os.environ.get("STILLS"):
 parts = []
 for name, a, b in S:
     mine = [(p, max(x, a) - a, min(y, b) - a) for p, x, y in OV if x < b - .005 and y > a + .005]
+    if not mine: parts.append(f"{name}.mp4"); continue
     ins = " ".join(f"-i {p}" for p, _, _ in mine); ch, last = [], "[0:v]"
     for k, (p, x, y) in enumerate(mine, 1): ch.append(f"{last}[{k}:v]overlay=0:0:enable='between(t,{x:.3f},{y - .001:.3f})'[v{k}]"); last = f"[v{k}]"
     open(f"ov/f_{name}.txt", "w").write(";".join(ch)); run(f"ffmpeg -y -loglevel error -i seg/{name}.mp4 {ins} -filter_complex_script ov/f_{name}.txt -map \"{last}\" {ENC} seg/{name}_o.mp4"); parts.append(f"{name}_o.mp4")
