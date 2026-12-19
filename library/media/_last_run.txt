@@ -1,2 +1,4 @@
-2026-12-18 17:18 UTC
-prep-2026-12-19 [batch_submit]: batch submitted prep-2026-12-19: gemini-3-pro-image 2 images (batches/5w4p7rcuz6v5h77ouja5jh5kgdv0s6zrnn9l)
+2026-12-19 01:51 UTC
+2026-12-19-morning-vo-t1 [voice]: HTTP 401: b'{"detail":{"type":"payment_required","code":"payment_issue","message":"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.","status":"payment_issue","request_id":"aef6a83bb7f8a3193607adcd6e0be81d"}}'
+2026-12-19-morning-vo-t2 [voice]: HTTP 401: b'{"detail":{"type":"payment_required","code":"payment_issue","message":"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.","status":"payment_issue","request_id":"8941936db908584dd33193b45ed9e15f"}}'
+2026-12-19-morning-vo-q [voice]: HTTP 401: b'{"detail":{"type":"payment_required","code":"payment_issue","message":"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.","status":"payment_issue","request_id":"7bdedb238dbaa1e43668e98180af5515"}}'
