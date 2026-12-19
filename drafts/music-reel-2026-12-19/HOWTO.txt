@@ -1,0 +1,39 @@
+MUSIC-ONLY REEL, 19 Dec 2026: Iski keemat guess karo (one Hong Kong parking space, 135 sq ft, about ₹9.6 crore in 2021)
+Test: does a trending song lift reach vs our usual voiceover reels? Post manually in the Instagram app. Do not use the API.
+
+FILES
+- reel-silent.mp4  (24.1 s, no audio track; upload this and add the song in the app)
+- reel-guide.mp4   (same video with a quiet music bed at 110 BPM; fallback, see option 3)
+- cover.jpg / cover-ig.jpg (set as the cover)
+- caption.txt (paste as is)
+
+TIMING GRID
+Every cut sits on a steady 110 BPM grid: one card every 4 beats (2.18 s). Cuts at 0.0, 2.2, 4.4, 6.5, 8.7, 10.9, 13.1, 15.3, 17.5, 19.6 s; follow card from 22.4 s. Any steady song from about 100 to 120 BPM fits; a 55 to 60 BPM song hits every other beat. The three guesses pop on beats at 8.7, 9.3 and 9.8 s. The reveal ("₹9.6 crore", counting up) slams in at 13.1 s, so a drop or chorus near there helps.
+
+3 SONG OPTIONS (top pick first)
+1) VOGUE (feat. Tame Impala and FKA twigs), Don Toliver  [TOP PICK]
+   Why: the freshest rising sound that fits. Listed as "bold, rising" on tengi (18 Dec), No. 10 on Virlo's 7-day list (18 Dec), and "crossing over" to Reels on CreatorDB (16 Dec). Bold, high-energy and stylish, good for a price reveal.
+   Start: 0:00 of the clip Instagram highlights; drag so a strong beat lands on the first frame and the biggest lift is about 13 s later.
+2) Luxury, Cheema Y and Gur Sidhu
+   Why: Punjabi, polished and catchy, and the title is the joke of this reel. No. 8 on Metricool's Instagram list (2 Dec, so a little older than option 1). Best choice if you want an Indian sound.
+   Start: 0:00 of the highlighted clip; line the hook up with 13 s if you can.
+3) Royalty-free, safe for a business account: our own track (upload reel-guide.mp4 with its sound and keep it as original audio), or any upbeat track of 100 to 120 BPM from Meta's royalty-free Sound Collection
+   Why: always available and cleared for business use. Our bed is an upbeat pulse at 110 BPM, already cut to the grid.
+   Start: 0:00 (pre-aligned).
+
+Notes: these lists are worldwide. The India chart used last week (Tracygram) could not be opened in this run. No list gives a song's BPM or start second, so check in the preview that the cuts feel on the beat. Options 1 and 2 are licensed songs and may not show on a business account; if so, use option 3. Last week's pick, Dilruba Dilnasheen, is now marked "cooling" (tengi, 18 Dec). Christmas songs lead every list but do not fit this story.
+
+HOW TO POST
+Open Instagram > + > Reel > upload reel-silent.mp4 > Add audio (option 1, else 2, else 3) > set the start as above > Next > paste caption.txt > Edit cover > Add from camera roll > cover.jpg > Share as a normal reel on the main grid (D54: no Trial).
+Best time: about 8 pm IST today if the 6 pm evening reel goes out, otherwise 7 pm. No Instagram reel has gone out since 17 Dec, and this one needs no voiceover.
+
+SONG SOURCES: tengi.app/resources/trending-instagram-audio (18 Dec 2026), virlo.ai/data/trending-songs-on-instagram (18 Dec 2026), creatordb.app/free-tools/trending-instagram-audio (16 Dec 2026), metricool.com/trending-instagram-songs (2 Dec 2026).
+
+STORY SOURCES
+- HK$10.2 million for one parking space at Mount Nicholson, The Peak: The Standard (3 and 4 Jun 2021), Tatler Asia (4 Jun 2021, "2019 world record" broken), Bloomberg via Yahoo Finance Singapore (3 Jun 2021).
+- 135 sq ft per space and about HK$75,556 per sq ft: The Standard (4 Jun 2021).
+- Rupees: about ₹73.1 a US dollar in early Jun 2021 (Business Standard) and about HK$7.76 a US dollar, so HK$1 is about ₹9.42. 10.2 million x 9.42 = ₹9.6 crore; 75,556 x 9.42 = ₹7.1 lakh.
+- "2021 ka world record" is worded for 2021 only: no later sale was found, but none of the sources rules one out.
+- "9 flat": simple division, ₹9.6 crore by ₹1 crore.
+
+PICTURES: Dario / Unsplash (view from Victoria Peak); Rishabh Patel / Unsplash (car, badge removed); Claudio Schwarz / Unsplash (garage); ImbaStock / Pixabay 246845 (Hong Kong drone footage). The roped-off bay, bedroom, gold bay and nine buildings are illustrations, labelled "Illustration". The real parking space is not shown.
