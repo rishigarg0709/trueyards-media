@@ -59,6 +59,7 @@ Use caption.txt and captions.md in the build folder (regenerated tonight by text
 As built in build.py: hero 2026-12-17-evening-1 on frame 0, Pixabay ty1217-e-golf, -interior and -skyline (page URLs and licence in stock/results/ty1217.json), Unsplash 2026-12-17-lounge, 2026-12-17-evening-2 bare-shell floor, code-drawn route map (route_frames), rate panel, bar chart, deal cards and verdict columns (gfx.py), avatar on lines 1, 3, 11, 12, 13. No photo of any person, no DLF logo.
 
 ## Steps for the run
+Dry render with placeholder timing and a stand-in face checked 20 Dec 22:41 IST: 45 s, every card and cue lands. Still to do: voice, face clip, export, Gemini review.
 1. Copy voice-job.json to jobs/2026-12-21-evening-voice.json and push; takes land as library/media/2026-12-21-evening-vo-t1 and -t2.
 2. `python3 prep.py <take> 0.12 1.0` (up to 1.08), render face-audio.mp3 in HeyGen as face.mp4, then `python3 gfx.py && python3 build.py`, export as in drafts/2026-12-18-scam-alert-2/export.sh, Gemini review, publish. The request files already carry 2026-12-21-evening names.
 

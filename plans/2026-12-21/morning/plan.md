@@ -58,6 +58,7 @@ Use caption.txt and captions.md in the build folder (regenerated tonight by mkca
 As built in build.py: Pixabay ty1218b-balcony, -signing, -lock, -gavel, -opendoor and ty1217-m-office-2 (page URLs and licence in stock/results/ty1218b.json and ty1217.json), code-drawn deed, two-buyer, court, refund, EC and RERA cards (gfx.py), avatar on lines 1, 4, 6, 9, 10, 11. Frame 0 is the bright balcony clip with the hook on it.
 
 ## Steps for the run
+Dry render with placeholder timing and a stand-in face checked 20 Dec 22:41 IST: 46 s, every card and cue lands. Still to do: voice, face clip, export, Gemini review.
 1. Copy voice-job.json to jobs/2026-12-21-morning-voice.json and push; takes land as library/media/2026-12-21-morning-vo-t1 and -t2.
 2. `python3 prep.py <take> 0.12 1.08`, then README steps 3 to 5. The request files already carry 2026-12-21-morning names.
 

@@ -54,8 +54,8 @@ def bars(t):
         d.text((bx + 70, base_y + 20), yr, font=F("Medium", 36), fill=OFF + (al,))
     q = fade(t, 2.4, 0.3)
     if q > 0:
-        f = F("Black", 96); s = "≈5x"; d.rectangle((x0 + 330, y0 + 110, x0 + 330 + 230 * q, y0 + 230), fill=A + (255,))
-        if q > 0.6: d.text((x0 + 350, y0 + 112), s, font=f, fill=INK + (255,))
+        f = F("Black", 96); s = "≈5x"; d.rectangle((x0 + 90, y0 + 110, x0 + 90 + 230 * q, y0 + 230), fill=A + (255,))
+        if q > 0.6: d.text((x0 + 110, y0 + 112), s, font=f, fill=INK + (255,))
     d.text((x0 + 40, y1 - 60), "2014 launch rate vs a 2024 penthouse resale", font=F("Regular", 24), fill=DIM + (al,))
     return im
 seq("bars", bars, dur(4) + dur(5))
