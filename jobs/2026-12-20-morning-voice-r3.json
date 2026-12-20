@@ -1,0 +1,38 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-20-morning-vo-t1",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  },
+  "text": "Papa bole plot lo. Score bola flat.\n\n... Plot.\n\n... Flat. Khaali plot, zero.\n\n... Aam taur par, flat.\n\n... Flat. Plot par, ghar banne tak nahi.\n\n... Plot.\n\n... Flat teen, plot do.\n\nYeh papa ko bhejo. Aap kiski side ho?\n\nTrueYards ko follow karo, real estate ki aisi aur baatein ke liye."
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-20-morning-vo-t2",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  },
+  "text": "Papa bole plot lo. Score bola flat.\n\n... Plot.\n\n... Flat. Khaali plot, zero.\n\n... Aam taur par, flat.\n\n... Flat. Plot par, ghar banne tak nahi.\n\n... Plot.\n\n... Flat teen, plot do.\n\nYeh papa ko bhejo. Aap kiski side ho?\n\nTrueYards ko follow karo, real estate ki aisi aur baatein ke liye."
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-20-morning-vo-q",
+  "voice_id": "yj30vwTGJxSHezdAGsv9",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.45,
+   "similarity_boost": 0.75,
+   "use_speaker_boost": true
+  },
+  "text": "Daam kiska tez badha?\n\n... Rent kaun dega?\n\n... Bank zyada loan kis par deta hai?\n\n... Tax chhoot?\n\n... Apna naksha?"
+ }
+]
