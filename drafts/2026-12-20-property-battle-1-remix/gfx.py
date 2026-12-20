@@ -84,7 +84,7 @@ def loan(ta):
             if win and q > 0: d.rectangle((90, y - 4, 90 + (d.textlength(n, font=f) + 36) * q, y + 66), fill=A + (255,))
             d.text((108, y), n, font=f, fill=(INK if win and q > .6 else OFF) + (al,)); fl = F("Black", 58); d.text((990 - d.textlength(lab, font=fl), y - 4), lab, font=fl, fill=c + (al,))
             d.rounded_rectangle((90, y + 90, 990, y + 170), 14, fill=(60, 64, 68, al)); d.rounded_rectangle((90, y + 90, 90 + max(30, 900 * lo * g), y + 170), 14, fill=c + (al,))
-            if v > lo and g > .9: d.rectangle((90 + 900 * lo, y + 90, 90 + 900 * v, y + 170), fill=c + (int(al * .45),))
+            if v > lo and g > .99: d.rectangle((90 + 900 * lo, y + 90, 90 + 900 * v, y + 170), fill=mix((60, 64, 68), c, .4) + (al,))
         ctext(d, 540, 1225, "Bank aur loan size ke hisaab se badalta hai", F("Medium", 28), OFF + (int(al * .85),)); return im
     return fr
 def tax(ta, tn):
