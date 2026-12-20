@@ -42,18 +42,18 @@ for t in (IG, FB, YT_T, YT_D, TH, X, LI, LI_T):
     assert "AI" not in t.replace("RAIL", "") and "\u2014" not in t
 assert len(TH) < 500 and len(X) < 270 and len(YT_T) <= 100
 R = {
- "meta/requests/2026-12-17-evening-ig.json": {"op": "ig_reel", "video_url": f"{RAW}/reel.mp4", "cover_url": f"{RAW}/cover-ig.jpg", "caption": IG, "share_to_feed": True},
- "meta/requests/2026-12-17-evening-fb.json": {"op": "fb_reel", "video_url": f"{RAW}/reel.mp4", "description": FB},
+ "meta/requests/2026-12-21-evening-ig.json": {"op": "ig_reel", "video_url": f"{RAW}/reel.mp4", "cover_url": f"{RAW}/cover-ig.jpg", "caption": IG, "share_to_feed": True},
+ "meta/requests/2026-12-21-evening-fb.json": {"op": "fb_reel", "video_url": f"{RAW}/reel.mp4", "description": FB},
 }
 S = {
- "social/requests/2026-12-17-evening-yt.json": {"op": "yt_short", "video_url": f"{RAW}/reel-yt.mp4", "title": YT_T, "description": YT_D, "tags": ["DLF Camellias", "Gurugram penthouse", "Golf Course Road", "stamp duty", "luxury real estate India"], "privacy": "public", "thumb_url": f"{RAW}/cover-ig.jpg"},
- "social/requests/2026-12-17-evening-threads.json": {"op": "threads_post", "video_url": f"{RAW}/reel.mp4", "text": TH},
- "social/requests/2026-12-17-evening-x.json": {"op": "x_post", "video_url": f"{RAW}/reel-x.mp4", "text": X},
- "social/requests/2026-12-17-evening-li.json": {"op": "li_post", "video_url": f"{RAW}/reel.mp4", "title": LI_T, "text": LI},
+ "social/requests/2026-12-21-evening-yt.json": {"op": "yt_short", "video_url": f"{RAW}/reel-yt.mp4", "title": YT_T, "description": YT_D, "tags": ["DLF Camellias", "Gurugram penthouse", "Golf Course Road", "stamp duty", "luxury real estate India"], "privacy": "public", "thumb_url": f"{RAW}/cover-ig.jpg"},
+ "social/requests/2026-12-21-evening-threads.json": {"op": "threads_post", "video_url": f"{RAW}/reel.mp4", "text": TH},
+ "social/requests/2026-12-21-evening-x.json": {"op": "x_post", "video_url": f"{RAW}/reel-x.mp4", "text": X},
+ "social/requests/2026-12-21-evening-li.json": {"op": "li_post", "video_url": f"{RAW}/reel.mp4", "title": LI_T, "text": LI},
 }
 json.dump({**R, **S}, open("publish_requests.json", "w"), indent=1, ensure_ascii=False)
 open("caption.txt", "w").write(IG)
-md = "# Billion Dollar Property #2: captions per platform (17 Dec 2026 evening)\n\nClaim ledger: (1) A DLF The Camellias penthouse was registered at ₹190 crore in Dec 2024, stamp duty about ₹13 crore. (2) Proof: Business Standard, The Tribune, Aurum PropTech (Dec 2024); 2025 deals: GeoSquare, Realty Today. (3) Caveat: reported registration figures; 2014 launch rate vs a 2024 penthouse resale.\n\n"
+md = "# Billion Dollar Property #2: captions per platform (planned for 21 Dec 2026 evening)\n\nClaim ledger: (1) A DLF The Camellias penthouse was registered at ₹190 crore in Dec 2024, stamp duty about ₹13 crore. (2) Proof: Business Standard, The Tribune, Aurum PropTech (Dec 2024); 2025 deals: GeoSquare, Realty Today. (3) Caveat: reported registration figures; 2014 launch rate vs a 2024 penthouse resale.\n\n"
 for k, v in (("IG caption", IG), ("FB description", FB), ("YT title", YT_T), ("YT description", YT_D), ("THREADS text", TH), ("X text", X), ("LI title", LI_T), ("LI text", LI)):
     md += f"## {k}\n\n{v}\n\n"
 open("captions.md", "w").write(md)

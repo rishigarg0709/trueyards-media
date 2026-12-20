@@ -65,13 +65,13 @@ def court(t):  # L4
     d.text((x0 + 50, y0 + 46), sp("26 NOVEMBER 2026"), font=F("Medium", 26), fill=(100, 100, 100, al))
     d.text((x0 + 50, y0 + 92), "Patna High Court", font=F("Black", 68), fill=(20, 20, 20, al))
     d.line((x0 + 50, y0 + 196, x1 - 50, y0 + 196), fill=(200, 196, 188, al), width=2)
-    d.text((x0 + 50, y0 + 214), "Ek flat do buyers ko:", font=F("Regular", 32), fill=(90, 90, 90, al))
+    d.text((x0 + 50, y0 + 214), "Court ne ise kaha:", font=F("Regular", 32), fill=(90, 90, 90, al))
     d.text((x0 + 50, y0 + 256), "Deficiency in service", font=F("Medium", 50), fill=(20, 20, 20, al))
-    d.text((x0 + 50, y0 + 340), "Aur yeh chhupana:", font=F("Regular", 32), fill=(90, 90, 90, al))
+    d.text((x0 + 50, y0 + 340), "Aur saath mein:", font=F("Regular", 32), fill=(90, 90, 90, al))
     q = fade(t, wt(4, "unfair") - .1, .4); f = F("Black", 56); tx = "Unfair trade practice"; w = d.textlength(tx, font=f)
     d.rectangle((x0 + 38, y0 + 392, x0 + 38 + (w + 26) * q, y0 + 474), fill=A + (255,))
     d.text((x0 + 50, y0 + 398), tx, font=f, fill=(INK if q > .5 else (20, 20, 20)) + (al,))
-    d.text((x0 + 50, y1 - 62), "Findings summarised from reports of the judgment", font=F("Regular", 23), fill=(120, 120, 120, al))
+    d.text((x0 + 50, y1 - 62), "Findings summarised from the judgment", font=F("Regular", 23), fill=(120, 120, 120, al))
     return im
 
 bgp = Image.open("/home/claude/trueyards-media/library/stock/2026-12-18-patna.jpg").convert("RGB")

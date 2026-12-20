@@ -64,7 +64,7 @@ seq("bars", bars, dur(4) + dur(5))
 def deals(t):
     im = blank(); d = ImageDraw.Draw(im)
     for i, (a, b, c) in enumerate([("AUG 2025", "₹100 cr", "1 flat, 11,416 sq ft"), ("SEP 2025", "₹270 cr", "4 flats in all")]):
-        tt = t - (0.2 if i == 0 else 2.6); q = fade(tt, 0, 0.35)
+        tt = t - (0.2 if i == 0 else 1.4); q = fade(tt, 0, 0.35)
         if q <= 0: continue
         s = 1.4 - 0.4 * q; card = Image.new("RGBA", (760, 300), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
         cd.rounded_rectangle((0, 0, 759, 299), 22, fill=(26, 29, 33, 240), outline=A + (255,), width=5)

@@ -80,7 +80,7 @@ for y in range(820): dsc.line((0, y, W, y), fill=(0, 0, 0, int(185 * (1 - y / 82
 scr.save("ov/scrim.png")
 for k in range(10):
     if k != 5: OV.append(("ov/scrim.png", S(k), E(k)))
-OV.append((hook(["₹42 lakh diye.", "Flat mein pehle se", "[doosri family]."], ACC, "ov/hook.png", y=200, size=104), 0, E(0)))
+OV.append((hook(["₹42 lakh diye.", "Flat mein pehle se", "[koi aur]."], ACC, "ov/hook.png", y=200, size=104), 0, E(0)))
 tag = blank(); dt = ImageDraw.Draw(tag); ft = F("Medium", 28); s = " ".join("SCAM ALERT") + "   #2"
 dt.text((82, 118), s, font=ft, fill=(0, 0, 0, 160)); dt.text((80, 116), s, font=ft, fill=OFF + (255,)); tag.save("ov/tag.png")
 OV.append(("ov/tag.png", 0, E(0)))
@@ -103,10 +103,10 @@ bb = dk.textbbox((94, 310), "TITLE", font=f2); dk.rectangle((bb[0] - 16, bb[1] -
 dk.text((82, 522), "Checklist DM mein", font=F("Light", 48), fill=(0, 0, 0, 150)); dk.text((80, 520), "Checklist DM mein", font=F("Light", 48), fill=OFF + (255,))
 kc.save("ov/kit.png"); OV.append(("ov/kit.png", S(9) + 0.2, E(9)))
 sl = blank(); ds = ImageDraw.Draw(sl); fs = F("Regular", 22)
-for j, txt in enumerate(["Source: Patna High Court, 26 Nov 2026 (Law Chakra, AIR News); RERA Act 2016 s.11, s.13", "Representative footage (Pixabay) and illustration"]):
+for j, txt in enumerate(["Source: Patna High Court, 26 Nov 2026 (LiveLaw copy, Law Chakra); RERA Act 2016 s.11, s.13", "Representative footage (Pixabay) and illustration"]):
     x = (W - ds.textlength(txt, font=fs)) / 2; ds.text((x + 1, 1772 + j * 32), txt, font=fs, fill=(0, 0, 0, 180)); ds.text((x, 1770 + j * 32), txt, font=fs, fill=OFF + (220,))
 sl.save("ov/src.png"); OV.append(("ov/src.png", S(1), E(2))); OV.append(("ov/src.png", S(4), E(4))); OV.append(("ov/src.png", S(6), E(7)))
-KEY = {"registry", "possession", "2011", "khaarij", "unfair", "wapas", "9", "pehle", "encumbrance", "registered", "booked", "10", "kaun", "dost", "emi", "khatam", "chaudah"}
+KEY = {"registry", "possession", "2011", "khaarij", "unfair", "sauda", "wapas", "9", "pehle", "encumbrance", "registered", "booked", "10", "kaun", "dost", "emi", "khatam", "chaudah"}
 for k, lay, s0, e0 in LINES:
     if k in (0, 9, 10): continue
     ws = [w for w in WORDS if s0 - 0.01 <= w[1] < e0]

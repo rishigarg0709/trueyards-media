@@ -1,11 +1,11 @@
-SPLIT|42 lakh diye. Flat mein pehle se doosri family.
-VISUAL|Patna, 2012. Ek couple ne registry karwayi, home loan liya, EMI shuru.
-VISUAL|Possession lene gaye, toh pata chala: builder wahi flat 2011 mein kisi aur ko bech chuka tha.
-FACE|Consumer commission ne complaint khaarij kar di. Registry ho gayi, toh case khatam.
-VISUAL|Phir 26 November 2026, Patna High Court: ek flat do logon ko bechna unfair trade practice hai.
+SPLIT|42 lakh diye. Flat mein pehle se koi aur.
+VISUAL|Patna, 2012. Registry hui, home loan liya, EMI shuru.
+VISUAL|Phir pata chala: builder 2011 mein isi flat ka sauda kisi aur se kar chuka tha.
+FACE|Consumer commission bola: registry ho gayi, case khatam.
+VISUAL|Phir 26 November 2026, Patna High Court: yeh unfair trade practice hai.
 SPLIT|Poora paisa wapas, 9 percent byaaj ke saath.
-VISUAL|Chaudah saal lage. Aap pehle pakdo. Ek: encumbrance certificate. Par EC sirf registered deals dikhata hai.
-VISUAL|Do: RERA site par booked units ki list. Teen: 10 percent se zyada dene se pehle registered agreement. Chaar: khud dekho, flat mein kaun hai.
-SPLIT|Yeh video us dost ko bhejo jo builder se flat book kar raha hai.
+VISUAL|Aap pehle pakdo. Ek: encumbrance certificate. Sirf registered deals dikhata hai.
+VISUAL|Do: RERA site par booked units. Teen: 10 percent se zyada se pehle registered agreement. Chaar: flat khud dekho.
+SPLIT|Yeh us dost ko bhejo jo builder se flat le raha hai.
 FACE|Comment TITLE, main aapko checklist bhej dunga.
 SPLIT|TrueYards ko follow karo, real estate ki aisi aur baatein ke liye.

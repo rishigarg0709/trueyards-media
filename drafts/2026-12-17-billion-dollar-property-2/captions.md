@@ -1,4 +1,4 @@
-# Billion Dollar Property #2: captions per platform (17 Dec 2026 evening)
+# Billion Dollar Property #2: captions per platform (planned for 21 Dec 2026 evening)
 
 Claim ledger: (1) A DLF The Camellias penthouse was registered at ₹190 crore in Dec 2024, stamp duty about ₹13 crore. (2) Proof: Business Standard, The Tribune, Aurum PropTech (Dec 2024); 2025 deals: GeoSquare, Realty Today. (3) Caveat: reported registration figures; 2014 launch rate vs a 2024 penthouse resale.
 

@@ -116,7 +116,7 @@ for j, txt in enumerate(["Sources: Business Standard, The Tribune (Dec 2024); Ge
     x = (W - ds.textlength(txt, font=fs)) / 2; ds.text((x + 1, 1772 + j * 32), txt, font=fs, fill=(0, 0, 0, 180)); ds.text((x, 1770 + j * 32), txt, font=fs, fill=OFF + (220,))
 sl.save("ov/src.png"); OV.append(("ov/src.png", S(2), E(9)))
 DISP = {"terah": "13", "nabbe": "190", "solah": "16,290", "atharah": "₹1.18", "baais": "₹22,500", "sattar": "270"}
-KEY = {"stamp", "190", "register", "1.18", "twist", "22,500", "paanch", "kyun?", "view,", "services,", "100", "270", "dost", "worth", "pagalpan?", "follow"}
+KEY = {"stamp", "190", "register", "1.18", "twist", "22,500", "paanch", "kyun?", "view", "seven-star", "100", "270", "dost", "worth", "pagalpan?", "follow"}
 def fix(ws):
     out = []; skip = 0
     for i, w in enumerate(ws):
@@ -145,7 +145,7 @@ overlay_all(base, OV, "video0.mp4")
 run(f"ffmpeg -y -loglevel error -i video0.mp4 -framerate {FPS} -itsoffset {S(11)} -i gfx/verdict/%04d.png -filter_complex \"[0:v][1:v]overlay=0:0:eof_action=pass,format=yuv420p[v]\" -map [v] {ENC} video.mp4")
 
 tick, whoosh = sfx("sfx")
-wh = [S(k) - 0.12 for k in (1, 3, 4, 6, 7, 9, 12)]; tk = [S(3) + 2.3, S(4) + 2.8, S(7) + 0.1, S(8) + 0.1, S(9) + 0.2, S(9) + 2.8]
+wh = [S(k) - 0.12 for k in (1, 3, 4, 6, 7, 9, 12)]; tk = [S(3) + 2.3, S(4) + 2.8, S(7) + 0.1, S(8) + 0.1, S(9) + 0.2, S(9) + 1.6]
 ins = "-i full_vo.mp3 -i music.mp3 " + " ".join(f"-i {whoosh}" for _ in wh) + " " + " ".join(f"-i {tick}" for _ in tk)
 fl = [f"[0:a]apad=whole_dur={T}[vo]", f"[1:a]aloop=loop=-1:size=2e9,atrim=0:{T},volume=0.10,afade=t=out:st={T - 1.5}:d=1.5[m]"]
 lab = []
