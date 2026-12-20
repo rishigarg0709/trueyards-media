@@ -43,4 +43,4 @@ wet=np.clip(1-(e-X)/(10+50*v[:,None]),0,1)*(X<e)*.45
 g=out[hz:]; g=g*(1-wet[...,None])+np.array([120,104,76.])*wet[...,None]
 wcol=col*(1-foam[...,None])+np.array([244,249,250.])*foam[...,None]
 out[hz:]=g*(1-m[...,None])+wcol*m[...,None]
-s=Image.fromarray(np.clip(out,0,255).astype('uint8')); s.save("gfx/seafield.jpg",quality=95); s.resize((562,1000)).save("/tmp/p/h.jpg")
+s=Image.fromarray(np.clip(out,0,255).astype('uint8')); s.save("gfx/seafield.jpg",quality=95)

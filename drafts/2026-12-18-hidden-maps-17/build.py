@@ -23,7 +23,7 @@ RAW = json.load(open("words.json")); REDO = os.environ.get('REDO', '').split(','
 VO = float(subprocess.check_output("ffprobe -v error -show_entries format=duration -of csv=p=0 vo.wav", shell=True))
 
 def norm(s): return s.lower().strip(".,?!'…\"").replace("...", "")
-NUM = [(("twenty-two",), "22")]
+NUM = [(("twenty-two",), "22"), (("eighteen", "hundreds"), "1800s")]
 WORDS = []; i = 0
 while i < len(RAW):
     done = False
@@ -149,7 +149,7 @@ def split_frame(t, dur, q=False):
         w2, h2 = int(W / 2 / z), int(H / z); p = src.crop(((W // 2 - w2) // 2, (H - h2) // 2, (W // 2 + w2) // 2, (H + h2) // 2)).resize((W // 2, H), Image.BILINEAR)
         im.paste(p, (n * W // 2, int(side * (1 - a) * 260 * SC)))
     d = ImageDraw.Draw(im); d.rectangle((W // 2 - 5 * SC, 0, W // 2 + 5 * SC, H), fill=WHITE)
-    for n, (l1, l2) in enumerate((("GOTHIC", "1870s"), ("ART DECO", "1930s"))):
+    for n, (l1, l2) in enumerate((("GOTHIC", "LATE 1800s"), ("ART DECO", "1930s"))):
         f, f2 = FX(64), FM(40); cx = W // 4 + n * W // 2
         shadow_text(d, (cx - d.textlength(l1, font=f) / 2, 560 * SC), l1, f, WHITE); shadow_text(d, (cx - d.textlength(l2, font=f2) / 2, 640 * SC), l2, f2, WHITE, 2)
     if q:
@@ -240,7 +240,7 @@ LBL = []
 def year(name, txt, a, b, sub=None, y=330):
     LBL.append((a, b))
     for i, s in enumerate((1.35, 1.12, 1.0)):
-        im = ov(); d = ImageDraw.Draw(im); f = FG(230 * s)
+        im = ov(); d = ImageDraw.Draw(im); f = FG((230 if len(txt) < 8 else 160) * s)
         x = (W - d.textlength(txt, font=f)) / 2; shadow_text(d, (x, y * SC), txt, f, WHITE, 3)
         if sub:
             fs = FM(36); bb = d.textbbox((0, 0), sub, font=fs); sx = (W - (bb[2] - bb[0])) / 2; sy = (y + 290) * SC
@@ -292,11 +292,11 @@ chapter("03", "The new side", t_and, t_send - 0.02)
 smallcaps("i0", "Illustration", 0, t_this - 0.02, 1560)
 label("l1", "OVAL MAIDAN, MUMBAI", t_this, t_22 - 0.02, 330, 66); smallcaps("i1", "Illustration", t_this, t_22 - 0.02, 1560)
 label("l2", "22 ACRES", t_22, t_east - 0.02, 330, 90)
-year("y1870", "1870s", t_east, t_high - 0.02, "VICTORIAN GOTHIC")
+year("y1870", "LATE 1800s", t_east, t_high - 0.02, "VICTORIAN GOTHIC")
 smallcaps("p1", PH % ("jaikishan patel" if GUL != RAJ else "Rishu Bhosale"), t_east, t_high - 0.02, 1620)
 smallcaps("i2", "Illustration", t_high, t_raj - 0.02, 1620)
 smallcaps("p2", "Rajabai Clock Tower  \u00b7  " + PH % "Rishu Bhosale", t_raj, t_west - 0.02, 1620)
-smallcaps("s1", "Source: National Herald, 14 Apr 2024", t_west, t_waves - 0.02, 1620)
+smallcaps("s1", "Sources: UNESCO / ICOMOS 2018; Scroll.in (M. Dalvi)", t_west, t_waves - 0.02, 1620)
 smallcaps("p3", "Marine Lines today  \u00b7  " + PH % "Ayush Kamath", t_waves, t_then - 0.02, 1620)
 year("y1920", "1920s", t_then, t_hund - 0.02, "BACKBAY RECLAMATION", 250)
 label("l3", "HUNDREDS OF ACRES", t_hund, t_and - 0.02, 330, 66)
@@ -304,10 +304,10 @@ smallcaps("s2", "Source: UNESCO / ICOMOS evaluation, 2018", t_then, t_and - 0.02
 year("y1930", "1930s", t_and, t_facing - 0.02, "ART DECO")
 smallcaps("p4", "Eros Cinema  \u00b7  " + PH % "Aditya Menon" if EROS != FULL else "Illustration", t_and, t_facing - 0.02, 1620)
 smallcaps("i3", "Illustration", t_facing, t_so - 0.02, 1620)
-label("l4", "~60 YEARS APART", t_about, t_2018 - 0.02, 330, 76)
+label("l4", "HALF A CENTURY APART", t_about, t_2018 - 0.02, 330, 76)
 year("y2018", "2018", t_2018, t_send - 0.02, "UNESCO WORLD HERITAGE SITE")
 smallcaps("s3", "UNESCO, 42nd session  \u00b7  Illustration", t_2018, t_send - 0.02, 1620)
-smallcaps("s9", "Sources: UNESCO/ICOMOS 2018; National Herald 2024; Wikipedia", t_send, t_goth - 0.02, 1640, 19)
+smallcaps("s9", "Sources: UNESCO/ICOMOS 2018; Scroll.in; Wikipedia", t_send, t_goth - 0.02, 1640, 19)
 
 # captions: one system (D115). Light white, spoken words full, unspoken dimmed, one red box on the key word.
 CF0 = FS(72); CFS = FX(84)
