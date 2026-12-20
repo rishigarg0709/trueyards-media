@@ -1,0 +1,45 @@
+{
+ "meta/requests/2026-12-20-morning-ig.json": {
+  "op": "ig_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-20-property-battle-1-remix/reel.mp4",
+  "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-20-property-battle-1-remix/cover-ig.jpg",
+  "caption": "Property Battle #1: Papa bole plot lo. Score bola flat. (Remix)\n\nDaam: plot tez badha. Plot.\nRent: khaali plot se ₹0. Flat.\nLoan: flat par aam taur par zyada. Flat.\nTax: plot loan par chhoot ghar banne tak nahi. Flat.\nMarzi: apna naksha. Plot.\n\nScore sirf in 5 rounds ka hai: flat 3, plot 2. Aap kiski side ho? Comment mein batao.\n\nGeneral information, not investment or tax advice.\nSources: Housing.com research; Business Today (Oct 2026); BankBazaar (Jul 2026); Tata Capital.\n#PlotVsFlat #PropertyBattle #HomeBuying #RealEstateIndia #TrueYards",
+  "share_to_feed": true
+ },
+ "meta/requests/2026-12-20-morning-fb.json": {
+  "op": "fb_reel",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-20-property-battle-1-remix/reel.mp4",
+  "description": "Property Battle #1 (Remix): Plot lein ya flat? Har ghar ki behas.\n\nPlot ke daam flat se tez badhe hain, aur ghar apne nakshe se banta hai. Lekin khaali plot se rent nahi aata, bank aam taur par flat par zyada loan dete hain, aur plot loan par tax chhoot ghar banne tak nahi milti.\nIn 5 rounds mein score: flat 3, plot 2. Aapki zaroorat alag ho toh winner bhi alag ho sakta hai.\n\nAapke ghar mein kaun kis side hai? Papa ko bhi bhejiye.\nGeneral information, not investment or tax advice.\nSources: Housing.com research; Business Today (Oct 2026); BankBazaar (Jul 2026); Tata Capital."
+ },
+ "social/requests/2026-12-20-morning-yt.json": {
+  "op": "yt_short",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-20-property-battle-1-remix/reel-yt.mp4",
+  "title": "Plot vs flat: price growth, rent, loan, tax compared | Property Battle #1 Remix",
+  "description": "Plot or flat? Five quick rounds for Indian home buyers (Hinglish).\n1. Price growth since 2015, 8 cities: plots about 7% a year, flats about 2% (Housing.com research)\n2. Rent: an empty plot earns none\n3. Loan size: home loans up to 90% of value, plot loans about 70 to 80%, depending on the bank and loan size\n4. Tax: no benefit on a plot loan until the house is built; rules depend on your tax regime\n5. Freedom: on a plot you build your own plan, within building rules\nScore on these 5 rounds only: flat 3, plot 2.\n\nReal estate explained, every morning: https://trueyards.in\nGeneral information, not investment or tax advice.\nSources: Housing.com research; Business Today (Oct 2026); BankBazaar (Jul 2026); Tata Capital. Footage: Pixabay.",
+  "tags": [
+   "plot vs flat",
+   "plot or flat",
+   "plot loan",
+   "home loan India",
+   "real estate India"
+  ],
+  "privacy": "public",
+  "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-20-property-battle-1-remix/cover-ig.jpg"
+ },
+ "social/requests/2026-12-20-morning-threads.json": {
+  "op": "threads_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-20-property-battle-1-remix/reel.mp4",
+  "text": "Papa bole plot lo. Humne 5 rounds mein dekha: daam aur marzi mein plot aage, rent, loan aur tax mein flat. Score flat 3, plot 2. Aapke ghar mein kaun kis side hai? #PlotVsFlat"
+ },
+ "social/requests/2026-12-20-morning-x.json": {
+  "op": "x_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-20-property-battle-1-remix/reel-x.mp4",
+  "text": "Plot vs flat, 5 rounds. Daam: plot. Rent: flat (khaali plot = ₹0). Loan size: flat. Tax chhoot: flat. Apna naksha: plot. Flat 3, plot 2. Aap kiski side ho?"
+ },
+ "social/requests/2026-12-20-morning-li.json": {
+  "op": "li_post",
+  "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-20-property-battle-1-remix/reel.mp4",
+  "title": "Property Battle #1 Remix: plot or flat, on five measures",
+  "text": "Plots have appreciated faster than flats. On cash flow and financing, the flat still comes out ahead.\nHousing.com research puts plot price growth at about 7% a year since 2015 across eight cities, against about 2% for apartments.\nAn undeveloped plot earns no rent while it is held. Lenders typically fund up to 90% of a home's value and about 70 to 80% of a plot's, depending on the bank and loan size. Tax benefits on a plot loan wait until the house is built.\nThe plot's other advantage is control: the owner decides what gets built, within local building rules.\nOn these five measures the flat leads 3 to 2. A buyer who weighs growth or control more heavily could fairly reach the opposite answer.\nSources: Housing.com research; Business Today (Oct 2026); BankBazaar (Jul 2026); Tata Capital. General information, not investment or tax advice.\nWhich measure matters most in your own decision?"
+ }
+}
