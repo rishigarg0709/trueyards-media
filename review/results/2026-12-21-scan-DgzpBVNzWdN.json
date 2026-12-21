@@ -1,0 +1,22 @@
+{
+ "topic": "A genius marketing strategy by a Bihar mall using a car giveaway challenge to go viral and avoid becoming a ghost mall.",
+ "length_s": 50,
+ "hook_words": "In a mall in Bihar, 32 people have kept one hand on a car",
+ "hook_visual": "3D animation of 32 people standing in a circle with one hand on a silver SUV, with bold red text '32 PEOPLE' and 'LAST ONE WINS'.",
+ "hook_type": "Curiosity / Bizarre Challenge",
+ "cuts_per_10s": 5,
+ "on_screen_text": "Why A Bihar Mall Is Giving Away A ₹16 Lakh Car 🤯, 32 PEOPLE, LAST ONE WINS, GENIUS 💡, ₹58 CR, ₹396 CR, ₹461 CR, THAT IS ₹1 CRORE EVERY SINGLE DAY, ₹835 CR, ₹2,139 CR, ₹2,157 CR, EMPTY = ₹0, 1 IN 5 = GHOST MALL, NO BILLBOARDS, ₹ 16 LAKH, 32 CONTESTANTS, VIRAL 🔥, FREE MARKETING, FULL ✅, The lesson?, Don't buy attention., Create a story., + FOLLOW",
+ "voice": "face and voiceover",
+ "story_shape": "Hook (bizarre event) -> Industry Context (how top malls make money) -> Problem (ghost malls) -> Solution (viral marketing over billboards) -> Actionable Lesson.",
+ "payoff": "The lesson: Don't buy attention, create a story. The mall got free pan-India marketing for the price of one car.",
+ "series_or_follow_prompt": "Follow for more such strategies.",
+ "why_it_works": "It combines a MrBeast-style challenge with a smart business case study. The fast-paced mix of visual sources (3D animation, stock footage, real event clips, and a masked presenter) keeps retention high. The language is English, and captions are dynamic, bold, and positioned center-bottom. It contrasts high-revenue Mumbai malls with empty ones to build stakes, explaining why it spread so fast.",
+ "what_trueyards_can_copy": [
+  "Use 3D animations or unexpected visual hooks (like a challenge) to explain real estate concepts or property features.",
+  "Contrast high-performing real estate assets with struggling ones to highlight a specific investment or marketing strategy.",
+  "End videos with a strong, actionable business lesson rather than just a standard property pitch, using dynamic center-bottom captions."
+ ],
+ "_model": "gemini-pro-latest",
+ "_video": "https://scontent-ord5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPTI8aEYHXY7NP9ynyox4ianOZP6w7IEcswoJL6PZmJUgIX_o3uG2BepXQp23YJ2uQjTjnarMAdZtZvJGCaGVp2ozt5lfILTbzpA2g.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ohc=4w8huy1vquAQ7kNvwF01ySa&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTAxOTU4NzA3NDU1MzMwMSwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo1MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=94574f82c3c3ea7c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BOTg5Q0UzOTg4NEY0MzY1ODYwMzNEN0RFRkZDRTczQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzhGODVCQTE3QTMwQjQ0MTA5RDAyREMxOUI1OEJGODBFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq16vW49PPAxUCKAJDMywXQEk3bItDlYEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=bLWj5rSnGQyQQU7FM42QIg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U-xHIl1D3esq-jy00pevwR1GR7Py6a4wVI3zH-CuOBJY0WNe5feSW5wF-zIDQ5iX2-D6Q_22ZpRpTGEi55Ri_L_AuAcDY9mHallmfkns41paYYNFXwCwkem0NN0&oh=00_AQU9DfFjswpzf2x8URyRDN5gF762Qepn8agLGxBUewqFcw&oe=6B2A8860",
+ "_ran_at": "2026-12-21T04:36Z"
+}

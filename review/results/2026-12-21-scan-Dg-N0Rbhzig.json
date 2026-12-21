@@ -1,0 +1,22 @@
+{
+ "topic": "Why India's richest celebrities and founders buy farmland instead of luxury flats.",
+ "length_s": 37,
+ "hook_words": "Yaar ek baat btao ye jo 100-100Cr rupay",
+ "hook_visual": "Split screen showing Ashneer Grover on top and the creator in a suit on the bottom, with a title sticker 'Why India's Richest Are Buying Farmland'.",
+ "hook_type": "Curiosity / Wealth Association",
+ "cuts_per_10s": 3,
+ "on_screen_text": "Why India's Richest Are Buying Farmland, plus dynamic centered Hinglish captions in white with black outlines.",
+ "voice": "face",
+ "story_shape": "Question/Hook -> Point 1 (Tax-free income) -> Point 2 (Land appreciation vs Flat depreciation) -> Point 3 (Capital gains tax concession) -> CTA.",
+ "payoff": "Understanding the three major financial and tax benefits of investing in agricultural land.",
+ "series_or_follow_prompt": "Comment 'YES' to get a full tax saving guide.",
+ "why_it_works": "It leverages the authority and intrigue of wealthy celebrities (Ashneer Grover, MS Dhoni). The split-screen format (stock/celebrity footage on top, creator on bottom) keeps visual interest high. The Hinglish language mix is highly relatable for the Indian audience. The 3-point structure is easy to follow, and the comment CTA drives algorithmic engagement.",
+ "what_trueyards_can_copy": [
+  "Use a split-screen format with engaging B-roll or celebrity footage on top and the speaker on the bottom.",
+  "Hook viewers by revealing the counter-intuitive investment secrets of the ultra-rich.",
+  "Use a 'Comment [Word]' CTA to distribute a lead magnet (like a guide) and boost algorithmic reach."
+ ],
+ "_model": "gemini-pro-latest",
+ "_video": "https://scontent-lga3-2.cdninstagram.com/o1/v/t2/f2/m86/AQPMW3xZjD9YjbalEps3eUvNFSOEXxuX3cczQu9jkGS_kEZtEcLIonyRsP-_d6jG7JgEC0WF4j6NJYdo1nhxM8CKk3HB0iQr7fsK9RQ.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_ohc=r5d0aLiVTW8Q7kNvwFG8rUr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA5NTQ4MjM0NjgzNjk5MywiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=64099fee9ecda414&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yODlBMTNDQ0E1Q0I0MzA5Qjk3NzhBNTE5MUIzNzEyNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDRjUwREQ0QkM4ODQ4RERCNUU5NkMwRjQ5NjI0NkQ2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaC0KDCu5XyAxUCKAJDMywXQEJVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=l0c79JBmpJqRwhlBB-XQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UwhNIiMHyVM-moCYSPuPz7zPFZIDDYSkP5UBriGXudvxD-9gh5u6jWWkHB9mMpjxQRIHw5MlW_HxANwDoehHWIibBD1ONwuw0dRMX4FzDJCTHFrVJ5o3PeDZ898&oh=00_AQWFDzf9op_WaKZtvs9gU5oIvU3345oF63k7-4Rd26scrg&oe=6B2A7F46",
+ "_ran_at": "2026-12-21T04:35Z"
+}
