@@ -1,23 +1,23 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-21",
  "status": "ok",
  "product": "FIT",
  "total": 1780,
  "wa_budget_inr": 1018,
  "meta_budget_inr": 762,
  "meta_tactics": {
-  "prospect_A": 618,
+  "prospect_A": 634,
   "prospect_B": 0,
+  "remind": 64,
   "warm": 0,
-  "remind": 72,
-  "unreach": 72
+  "unreach": 64
  },
  "meta_shares": {
-  "prospect_A": 0.758,
+  "prospect_A": 0.833,
   "prospect_B": 0.0,
-  "warm": 0.052,
-  "remind": 0.095,
-  "unreach": 0.095
+  "remind": 0.084,
+  "warm": 0.0,
+  "unreach": 0.084
  },
  "warm": {
   "cellsPerDay": 1,
@@ -26,152 +26,23 @@
  },
  "evidence": {
   "window_days": 14,
-  "channels": {
-   "wa": {
-    "spend": 18828,
-    "leads": 363,
-    "qualified": 66,
-    "visit_planned": 17,
-    "visit_done": 5,
-    "booked": 0,
-    "per_visit": 1108,
-    "per_qualified": 285,
-    "per_lead": 52
-   },
-   "meta": {
-    "spend": 11180,
-    "leads": 240,
-    "qualified": 73,
-    "visit_planned": 9,
-    "visit_done": 2,
-    "booked": 0,
-    "per_visit": 1242,
-    "per_qualified": 153,
-    "per_lead": 47
-   }
-  },
+  "channels": {},
   "meta_spend": {
    "other": {
-    "spend": 9283.12,
-    "chats": 177
-   },
-   "remind": {
-    "spend": 436.05,
-    "chats": 1
+    "spend": 7412.62,
+    "chats": 114
    },
    "unreach": {
-    "spend": 1409.22,
-    "chats": 2
-   },
-   "warm": {
-    "spend": 51.36,
+    "spend": 900.12,
     "chats": 0
    }
   },
-  "lift": {
-   "all": {
-    "all": {
-     "wd": 1337,
-     "wl": 28,
-     "cd": 1275,
-     "cl": 23,
-     "waves": 11,
-     "lift": 1.13,
-     "rawLift": 1.16
-    }
-   },
-   "zone": {
-    "W": {
-     "wd": 252,
-     "wl": 5,
-     "cd": 223,
-     "cl": 8,
-     "waves": 2,
-     "lift": 0.77,
-     "rawLift": 0.55
-    },
-    "O": {
-     "wd": 730,
-     "wl": 18,
-     "cd": 723,
-     "cl": 11,
-     "waves": 6,
-     "lift": 1.4,
-     "rawLift": 1.62
-    },
-    "D": {
-     "wd": 241,
-     "wl": 5,
-     "cd": 226,
-     "cl": 2,
-     "waves": 2,
-     "lift": 1.4,
-     "rawLift": 2.34
-    },
-    "N": {
-     "wd": 114,
-     "wl": 0,
-     "cd": 103,
-     "cl": 2,
-     "waves": 1,
-     "lift": 0.64,
-     "rawLift": 0
-    }
-   },
-   "industry": {
-    "elec": {
-     "wd": 223,
-     "wl": 8,
-     "cd": 235,
-     "cl": 7,
-     "waves": 2,
-     "lift": 1.09,
-     "rawLift": 1.2
-    },
-    "oth": {
-     "wd": 336,
-     "wl": 7,
-     "cd": 307,
-     "cl": 3,
-     "waves": 3,
-     "lift": 1.44,
-     "rawLift": 2.13
-    },
-    "chem": {
-     "wd": 122,
-     "wl": 3,
-     "cd": 143,
-     "cl": 6,
-     "waves": 1,
-     "lift": 0.84,
-     "rawLift": 0.59
-    },
-    "eng": {
-     "wd": 396,
-     "wl": 7,
-     "cd": 366,
-     "cl": 2,
-     "waves": 3,
-     "lift": 1.78,
-     "rawLift": 3.23
-    },
-    "trd": {
-     "wd": 260,
-     "wl": 3,
-     "cd": 224,
-     "cl": 5,
-     "waves": 2,
-     "lift": 0.75,
-     "rawLift": 0.52
-    }
-   }
-  },
-  "summary": "ok"
+  "lift": null,
+  "summary": "unavailable"
  },
  "reasons": [
-  "Cost per site visit planned is close (WhatsApp INR 1108, Meta INR 1242); no shift.",
-  "Warm-up not paying yet (lift 1.13, cost per extra lead INR 126). Warm-up share halved.",
-  "Folded warm into prospecting (under INR 50/day learns nothing)."
+  "Not enough visits or qualified leads on both channels yet to compare; split unchanged.",
+  "No joint waves running; Meta goes to prospecting and the unreachable list."
  ],
  "focus": {
   "districts": [
@@ -190,7 +61,7 @@
    "West Delhi"
   ],
   "why": "Within about 90 minutes of the site, where FIT's qualified leads and site visits come from (Rohtak, Jind, Hisar, Charkhi Dadri, Bhiwani); Gurugram, Noida, South and West Delhi bring chats but no qualified lead yet.",
-  "week_of": "2026-12-14"
+  "week_of": "2026-12-21"
  },
  "google": {
   "search_category_inr": 1100,
