@@ -1,3 +1,3 @@
-2026-12-21 11:25 UTC
-2026-12-21-evening-vo-t1 [voice]: HTTP 401: b'{"detail":{"type":"payment_required","code":"payment_issue","message":"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.","status":"payment_issue","request_id":"4e7a53baa5d829340bb149f87e444f30"}}'
-2026-12-21-evening-vo-t2 [voice]: HTTP 401: b'{"detail":{"type":"payment_required","code":"payment_issue","message":"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.","status":"payment_issue","request_id":"9f7792a0a3052f07c36e96774f05b204"}}'
+2026-12-21 11:42 UTC
+2026-12-21-evening-vo-r1 [voice]: HTTP 401: b'{"detail":{"type":"payment_required","code":"payment_issue","message":"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.","status":"payment_issue","request_id":"bd6e64e81d925ec3a7106825af0636da"}}'
+2026-12-21-evening-vo-r2 [voice]: HTTP 401: b'{"detail":{"type":"payment_required","code":"payment_issue","message":"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.","status":"payment_issue","request_id":"acd754a6609052e8700e22a93d387b90"}}'
