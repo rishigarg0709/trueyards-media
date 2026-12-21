@@ -74,3 +74,18 @@ For each shared post: what it is, why it works, what we can borrow, and status (
 - Seen: a 13 s skit of a moment every IPO applicant has lived (apply, get a refund) ran 7.6x its creator's median plays (387K), well above her longer explainers (0.5x to 1x).
 - Borrow: test one short kinetic or avatar reel built on a property moment buyers recognise (the possession date that moves again, the booking refund that takes months), ending on one verified fact. A test only (one changed variable: length), never replacing an education slot. No skit copying, no persona borrowing.
 - Status: proposed (source: weekly scan).
+
+## 2026-12-21 | weekly scan | this month's rate, one family decision | instagram.com/p/Dg8Bn6BPaUl
+- Seen: a faceless rent vs buy maths reel whose caption opens on this month's RBI repo rate ran 116x its page median (311K plays and still rising a week later), while the same page's abstract business-model reels ran 0.02x to 1.1x.
+- Borrow: a money reel names the number that changed this month (repo rate, circle rate, stamp duty) in its first line, then works one household decision both ways on screen. Our maths, our sources, our look.
+- Status: proposed (source: weekly scan).
+
+## 2026-12-21 | weekly scan | a keyword guide works on property money topics | instagram.com/p/Dg-N0Rbhzig, instagram.com/p/Dg-SwX3BrhL
+- Seen: "Comment YES for the full guide" on a farmland-tax reel ran 10.3x its creator's median with 162 comments; "Comment Story" on a coaching reel drew 6,476 comments at 20.6x. The same creators' reels without a giveaway drew 2 to 12 comments.
+- Borrow: extend the D128 keyword kit beyond format A to one money or legal explainer a week, only when the kit exists in kits/ and is genuinely useful (a checklist, not a teaser).
+- Status: proposed (source: weekly scan).
+
+## 2026-12-21 | weekly scan | posting more of the same list decays fast | instagram.com/p/Dg93jolRsOI
+- Seen: a property page posted short "save this reel" lists five days running; plays fell from 175K to 8K (0.05x its median), while role models posting 1 to 5 reels in 10 days held or grew.
+- Borrow: never run the same format and CTA two days running; the D127 calendar already alternates, so a remake or extra reel must change format, not just topic.
+- Status: proposed (source: weekly scan).

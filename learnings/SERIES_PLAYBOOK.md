@@ -219,3 +219,14 @@ Per reel: reach, skip rate, hold ratio, shares per 1,000 reach, saves per 1,000,
 
 ## AI disclosure (Rishi, 30 Nov 23:14)
 No on-screen AI badges on any reel ("AI-assisted voice and avatar", "AI visualisation"). No AI line in any caption, post text or description on any platform (Rishi, 2 Dec 16:33: "remove it from everywhere"): never write "AI-assisted video", "AI-assisted", "AI voice" or similar. The only disclosure left is the platform setting YouTube requires (containsSyntheticMedia, set by scripts/social_ops.py), which is not text we write.
+
+## D128 weekly changes
+
+Written by the Monday trend scan (Market Intelligence). Each line is "proposed" until the planner or Rishi adopts it; the rules above stay as they are.
+
+### 2026-12-21 (evidence: learnings/scans/2026-12-21.md)
+- proposed | Property Math #2 (Tue 22 Dec evening) becomes the repo-hike reel "Repo 6% ho gaya. EMI badhao ya saal?": frame 0 shows two numbers side by side (+₹1,569 a month vs +2 years on a ₹50 lakh, 20 year loan, Loansjagat 7 Dec and Deccan Herald 4 Dec, our own maths), ends "Aap kya karoge? Comment mein batao." Evidence: unknownempiree rate-anchored rent vs buy 116x its median (221K to 311K), thepropertyuncle's only new reel is the same affordability question, web cluster on EMI vs tenure.
+- proposed | One keyword kit on a non-A reel each week, first on Property Battle #3 freehold vs leasehold (kit LEASEHOLD, 5 checks before buying a leasehold flat). Evidence: gauravbajaj "Comment YES" guide 10.3x with 162 comments; learnwithraghavarora "Comment Story" 6,476 comments.
+- proposed | Sunday 27 Dec best-of remakes Scam Alert #1 (RERA number, 1,520 reach, 3 shares, English) in Hinglish format A, to test language on the same story. Evidence: English median reach 885 (n 4) vs Hinglish 144 (n 2) on different stories, below the evidence bar.
+- proposed (core swap, not applied) | _ankitrajsingh (no post in 10 days) and i.propertywalebhaiya (carousels only, 14 to 31 interactions) out of core if they stay quiet or off-format on 28 Dec; config/competitors.json says core is never dropped, so this waits for a second week or Rishi.
+- Rebalance 28 Dec to 10 Jan (even ISO week 52): per week A 4, B 3, C 3, D 4; at least 2 B; D capped at about 90 s unless it opens on an everyday puzzle; all of it depends on the voice block (N133) being cleared.
