@@ -2,7 +2,7 @@
 
 Claim ledger and sources: plans/2026-12-19/evening/plan.md. 7% stamp duty for men rechecked 19 Dec: Sobha (Noida, updated Sep 2026), Godrej Capital (UP 2026), ClearTax and DLF (Haryana). Stock clips: Pixabay; rupee photo: rupixen, Unsplash.
 
-## meta/requests/2026-12-19-evening-ig.json
+## meta/requests/2026-12-22-evening-ig.json
 
 
 
@@ -20,7 +20,7 @@ Illustration hai, investment advice nahi. Registration fee, GST aur interiors al
 Sources: RBI Master Circular on Housing Finance (Apr 2025); Paisabazaar; Square Yards; TrueYards calculation.
 #HomeLoan #PropertyMath #FirstHome #RealEstateIndia #TrueYards
 
-## meta/requests/2026-12-19-evening-fb.json
+## meta/requests/2026-12-22-evening-fb.json
 
 
 
@@ -33,7 +33,7 @@ RBI ke rule se is flat par loan zyada se zyada ₹75 lakh ho sakta hai. ₹25 la
 Aapke hisaab se salary ka kitna hissa EMI mein jaana chahiye?
 Illustration hai, aapke bank ka rule alag ho sakta hai. Sources: RBI Master Circular on Housing Finance (Apr 2025); Paisabazaar; Square Yards; TrueYards calculation.
 
-## social/requests/2026-12-19-evening-yt.json
+## social/requests/2026-12-22-evening-yt.json
 
 ₹1 crore ka flat? Pehle ₹32 lakh apne lao | Property Math #1
 
@@ -43,19 +43,19 @@ Illustration hai, investment advice nahi.
 Real estate explained, every evening: https://trueyards.in
 Sources: RBI Master Circular on Housing Finance (Apr 2025); Paisabazaar; Square Yards; TrueYards calculation.
 
-## social/requests/2026-12-19-evening-threads.json
+## social/requests/2026-12-22-evening-threads.json
 
 
 
 ₹1 crore ke flat ke liye pehle ₹32 lakh apne chahiye: ₹25 lakh down payment, ₹7 lakh stamp duty. Phir lagbhag ₹1.3 lakh mahina take-home. Salary ka kitna hissa EMI mein jaana chahiye: 30, 40 ya 50%? #HomeLoan
 
-## social/requests/2026-12-19-evening-x.json
+## social/requests/2026-12-22-evening-x.json
 
 
 
 ₹1 crore ka flat: ₹25 lakh down payment + ₹7 lakh stamp duty = ₹32 lakh apne paas se. EMI lagbhag ₹65,000 (8.5%, 20 saal), toh take-home lagbhag ₹1.3 lakh chahiye.
 
-## social/requests/2026-12-19-evening-li.json
+## social/requests/2026-12-22-evening-li.json
 
 Property Math #1: what a ₹1 crore flat asks of a buyer
 

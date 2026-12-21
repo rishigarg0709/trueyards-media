@@ -3,7 +3,7 @@ Usage: python3 prep.py <rishi take> <speed>"""
 import json, subprocess, sys
 from words import words
 TAKE, SP = sys.argv[1], float(sys.argv[2])
-M = "../../library/media/2026-12-19-morning-vo-"
+M = "../../library/media/2026-12-22-morning-vo-"
 def sh(c): subprocess.run(c, shell=True, check=True)
 def dur(f): return float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {f}", shell=True))
 # phrase counts follow the job text (tokens, "..." dropped)

@@ -51,10 +51,10 @@ Claim ledger: (1) Gurgaon costs about 24% more than Noida, yet Noida wins 3 of 5
 Visual sources: Unsplash 2026-12-19-gurgaon (Richard Khuptong), -cybercity (Vishal Kumar), -highrise (Aman Upadhyay); Pixabay id-125777, id-374293; generated illustration 2026-12-19-morning-1.
 
 ## IG\n\n{ig}\n\n## FB\n\n{fb}\n\n## YT\n\n{ytt}\n\n{yt}\n\n## THREADS\n\n{th}\n\n## X\n\n{x}\n\n## LI\n\n{lit}\n\n{li}\n""")
-R={"meta/requests/2026-12-19-morning-ig.json":{"op":"ig_reel","video_url":D+"reel.mp4","cover_url":D+"cover-ig.jpg","caption":ig,"share_to_feed":True},
-"meta/requests/2026-12-19-morning-fb.json":{"op":"fb_reel","video_url":D+"reel.mp4","description":fb},
-"social/requests/2026-12-19-morning-yt.json":{"op":"yt_short","video_url":D+"reel-yt.mp4","title":ytt,"description":yt,"tags":["gurgaon vs noida","noida property price","gurgaon property price","rental yield","real estate India"],"privacy":"public","thumb_url":D+"cover-ig.jpg"},
-"social/requests/2026-12-19-morning-threads.json":{"op":"threads_post","video_url":D+"reel.mp4","text":th},
-"social/requests/2026-12-19-morning-x.json":{"op":"x_post","video_url":D+"reel-x.mp4","text":x},
-"social/requests/2026-12-19-morning-li.json":{"op":"li_post","video_url":D+"reel.mp4","title":lit,"text":li}}
+R={"meta/requests/2026-12-22-morning-ig.json":{"op":"ig_reel","video_url":D+"reel.mp4","cover_url":D+"cover-ig.jpg","caption":ig,"share_to_feed":True},
+"meta/requests/2026-12-22-morning-fb.json":{"op":"fb_reel","video_url":D+"reel.mp4","description":fb},
+"social/requests/2026-12-22-morning-yt.json":{"op":"yt_short","video_url":D+"reel-yt.mp4","title":ytt,"description":yt,"tags":["gurgaon vs noida","noida property price","gurgaon property price","rental yield","real estate India"],"privacy":"public","thumb_url":D+"cover-ig.jpg"},
+"social/requests/2026-12-22-morning-threads.json":{"op":"threads_post","video_url":D+"reel.mp4","text":th},
+"social/requests/2026-12-22-morning-x.json":{"op":"x_post","video_url":D+"reel-x.mp4","text":x},
+"social/requests/2026-12-22-morning-li.json":{"op":"li_post","video_url":D+"reel.mp4","title":lit,"text":li}}
 json.dump(R,open("publish_requests.json","w"),indent=1,ensure_ascii=False); print(len(th),len(x),len(ytt))
