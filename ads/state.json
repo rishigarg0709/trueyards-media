@@ -40,5 +40,6 @@
   "level": 1020.0,
   "ref": 130,
   "ref_metric": "qualified lead"
- }
+ },
+ "tester_paused": []
 }
