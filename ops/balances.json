@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-21 09:19",
+ "checked_at": "2026-12-21 10:43",
  "checks": [
   {
    "id": "gemini",
@@ -28,14 +28,15 @@
   },
   {
    "id": "whatsapp",
-   "name": "whatsapp",
-   "status": "check",
-   "left": null,
-   "burn_per_day": null,
-   "runway_days": null,
-   "detail": "check failed: TimeoutError",
-   "action": "",
-   "link": ""
+   "name": "WhatsApp wallet (autopilot, broadcasts, alerts)",
+   "unit": "INR",
+   "link": "https://business.facebook.com/billing_hub/accounts/details?asset_id=1088176977434603",
+   "action": "Top up the WhatsApp wallet in Meta Billing, then enter the new balance in the inbox app (Funds box)",
+   "status": "ok",
+   "left": 18850,
+   "burn_per_day": 1018,
+   "runway_days": 18.5,
+   "detail": "About INR 18850 left at INR 1018 a day"
   },
   {
    "id": "elevenlabs",
@@ -56,10 +57,10 @@
    "link": "https://console.apify.com/billing",
    "action": "Upgrade the Apify plan or skip the comment mining in the weekly scan until the month resets",
    "status": "ok",
-   "left": 2.18,
+   "left": 1.69,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "USD 2.82 used of USD 5.00 this month"
+   "detail": "USD 3.31 used of USD 5.00 this month"
   },
   {
    "id": "cloudflare",
