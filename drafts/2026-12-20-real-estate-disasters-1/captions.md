@@ -2,7 +2,7 @@
 
 Claim ledger and sources: plans/2026-12-20/evening/plan.md. Stock clips: Pixabay ids 50042, 50043, 50044, 206315, 162047; photos: Unsplash (Parth Savani, Abhinav Anand, rupixen).
 
-## meta/requests/2026-12-20-evening-ig.json
+## meta/requests/2026-12-23-evening-ig.json
 
 
 
@@ -20,7 +20,7 @@ Criminal trials are pending. General information, not legal advice.
 Sources: Supreme Court (Jul 2019); PTI via ThePrint (15 Dec 2026); Deccan Herald (Jan 2019); The Statesman (Oct 2026); Daily Pioneer (Nov 2026).
 #Amrapali #Noida #RERA #HomeBuyers #TrueYards
 
-## meta/requests/2026-12-20-evening-fb.json
+## meta/requests/2026-12-23-evening-fb.json
 
 
 
@@ -35,7 +35,7 @@ Under-construction flat dekh rahe ho? State ki RERA site par project ki quarterl
 Criminal trials are pending. General information, not legal advice.
 Sources: Supreme Court (Jul 2019); PTI via ThePrint (15 Dec 2026); Deccan Herald (Jan 2019); The Statesman (Oct 2026); Daily Pioneer (Nov 2026).
 
-## social/requests/2026-12-20-evening-yt.json
+## social/requests/2026-12-23-evening-yt.json
 
 Noida mein flat, sirf ₹1 per sq ft: Amrapali ki kahani | Real Estate Disasters #1
 
@@ -45,19 +45,19 @@ Criminal trials are pending. General information, not legal advice. Footage is r
 Real estate explained, every evening: https://trueyards.in
 Sources: Supreme Court (Jul 2019); PTI via ThePrint (15 Dec 2026); Deccan Herald (Jan 2019); The Statesman (Oct 2026); Daily Pioneer (Nov 2026).
 
-## social/requests/2026-12-20-evening-threads.json
+## social/requests/2026-12-23-evening-threads.json
 
 
 
 46,575 flats book hue. 2019 mein auditors ne Supreme Court ko bataya ki kuch flats ₹1 per sq ft mein book the, 500 se zyada naamon par. Hazaaron buyers aaj bhi ghar ka wait kar rahe hain. Adhoora flat sasta mile, toh aap loge? (Criminal trials pending) #Noida
 
-## social/requests/2026-12-20-evening-x.json
+## social/requests/2026-12-23-evening-x.json
 
 
 
 Amrapali, Noida: auditors ne 2019 mein Supreme Court ko bataya ki flats ₹1, ₹5, ₹11 per sq ft mein book the, 500+ naamon par. 15 Dec 2026: court ne promoters ki property attach aur auction karne ko kaha. Criminal trials pending.
 
-## social/requests/2026-12-20-evening-li.json
+## social/requests/2026-12-23-evening-li.json
 
 Real Estate Disasters #1: flats booked at ₹1 per sq ft
 

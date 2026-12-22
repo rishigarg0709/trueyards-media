@@ -3,7 +3,7 @@ Usage: python3 prep.py <take> <gap> <speed>"""
 import json, subprocess, sys
 from words import words
 TAKE, GAP, SP = sys.argv[1], float(sys.argv[2]), float(sys.argv[3])
-SRC = f"../../library/media/2026-12-20-evening-vo-t{TAKE}.mp3"
+SRC = f"../../library/media/2026-12-23-evening-vo-t{TAKE}.mp3"
 def sh(c): subprocess.run(c, shell=True, check=True)
 def dur(f): return float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {f}", shell=True))
 L = [l.split("|", 1) for l in open("script.txt").read().strip().split("\n")]
