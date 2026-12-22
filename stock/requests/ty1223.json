@@ -1,0 +1,68 @@
+{
+ "by": "Nightly planner",
+ "queries": [
+  {
+   "q": "high speed train",
+   "n": 2,
+   "prefix": "ty1223-m-train",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "highway traffic india",
+   "n": 2,
+   "prefix": "ty1223-m-highway",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "construction crane city",
+   "n": 2,
+   "prefix": "ty1223-m-crane",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "apartment towers aerial",
+   "n": 2,
+   "prefix": "ty1223-m-towers",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "traffic jam india",
+   "n": 2,
+   "prefix": "ty1223-m-traffic",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "train station platform",
+   "n": 2,
+   "prefix": "ty1223-m-platform",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  },
+  {
+   "q": "suburb houses aerial green",
+   "n": 2,
+   "prefix": "ty1223-m-suburb",
+   "min_width": 1920,
+   "min_duration": 4,
+   "max_duration": 60,
+   "order": "popular"
+  }
+ ]
+}
