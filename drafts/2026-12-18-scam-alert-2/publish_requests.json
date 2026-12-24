@@ -1,17 +1,17 @@
 {
- "meta/requests/2026-12-21-morning-ig.json": {
+ "meta/requests/2026-12-25-morning-ig.json": {
   "op": "ig_reel",
   "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-18-scam-alert-2/reel.mp4",
   "cover_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-18-scam-alert-2/cover-ig.jpg",
   "caption": "Scam Alert #2: ₹42 lakh diye. Flat mein pehle se koi aur.\n\nPatna, 2012: registry hui, home loan chala, par builder 2011 mein isi flat ka sauda kisi aur se kar chuka tha.\nPatna High Court, 26 Nov 2026: isse deficiency in service aur unfair trade practice kaha. Poora paisa wapas, Oct 2012 se 9% saalana byaaj ke saath.\nPehle pakdo: EC (sirf registered deals dikhata hai), RERA par booked units, 10% se zyada dene se pehle registered agreement, aur khud jaake dekho flat mein kaun hai.\n\nComment TITLE, main aapko checklist bhej dunga.\nYeh us dost ko bhejo jo builder se flat book kar raha hai.\n\nGeneral information, not legal advice. Rules vary by state.\nSources: Patna High Court judgment, 26 Nov 2026 (LiveLaw copy, Law Chakra); RERA Act 2016 s.11, s.13. Footage: Pixabay.\n#ScamAlert #PropertyFraud #RERA #HomeBuyers #TrueYards",
   "share_to_feed": true
  },
- "meta/requests/2026-12-21-morning-fb.json": {
+ "meta/requests/2026-12-25-morning-fb.json": {
   "op": "fb_reel",
   "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-18-scam-alert-2/reel.mp4",
   "description": "Scam Alert #2: registry aapki, home loan aapka, aur flat mein pehle se koi aur.\n\nPatna ke ek couple ne October 2012 mein lagbhag ₹42.71 lakh ka flat registry karwaya, ₹28.40 lakh ke home loan ke saath. Baad mein court ke saamne aaya ki builder 2011 mein hi isi flat ka agreement kisi aur se kar chuka tha.\nNational consumer commission ne January 2024 mein complaint khaarij kar di. 26 November 2026 ko Patna High Court ne woh order palat diya: poora paisa wapas, October 2012 se 9% saalana byaaj ke saath.\n\nPaisa dene se pehle 4 check:\n1. Encumbrance certificate (sirf registered deals dikhata hai)\n2. RERA project page par booked units\n3. 10% se zyada dene se pehle registered agreement\n4. Khud jaake dekho, flat mein kaun hai\n\nJo builder se flat book kar raha hai, unke saath share kariye.\nGeneral information, not legal advice. Rules vary by state.\nSources: Patna High Court judgment, 26 Nov 2026 (LiveLaw copy, Law Chakra); RERA Act 2016 s.11, s.13. Footage: Pixabay."
  },
- "social/requests/2026-12-21-morning-yt.json": {
+ "social/requests/2026-12-25-morning-yt.json": {
   "op": "yt_short",
   "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-18-scam-alert-2/reel-yt.mp4",
   "title": "₹42 lakh diye, flat mein pehle se koi aur | Scam Alert #2",
@@ -27,17 +27,17 @@
   "privacy": "public",
   "thumb_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-18-scam-alert-2/cover-ig.jpg"
  },
- "social/requests/2026-12-21-morning-threads.json": {
+ "social/requests/2026-12-25-morning-threads.json": {
   "op": "threads_post",
   "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-18-scam-alert-2/reel.mp4",
   "text": "₹42 lakh diye, registry bhi ho gayi, par flat mein pehle se koi aur tha. Patna High Court ne 14 saal baad poora paisa 9% byaaj ke saath wapas karne ko kaha. Aapne flat lene se pehle EC nikalwaya tha? #PropertyFraud"
  },
- "social/requests/2026-12-21-morning-x.json": {
+ "social/requests/2026-12-25-morning-x.json": {
   "op": "x_post",
   "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-18-scam-alert-2/reel-x.mp4",
   "text": "Builder ne ek hi flat ka sauda do logon se kiya. 14 saal baad Patna High Court: poora paisa wapas, 9% byaaj ke saath. Flat lene se pehle EC, RERA booked units aur khud ka site visit, teeno zaroori."
  },
- "social/requests/2026-12-21-morning-li.json": {
+ "social/requests/2026-12-25-morning-li.json": {
   "op": "li_post",
   "video_url": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/2026-12-18-scam-alert-2/reel.mp4",
   "title": "Scam Alert #2: one flat, sold twice",

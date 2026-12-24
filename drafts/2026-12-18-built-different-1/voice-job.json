@@ -1,7 +1,7 @@
 [
  {
   "kind": "voice",
-  "name": "2026-12-18-evening-vo-t1",
+  "name": "2026-12-25-evening-vo-t1",
   "voice_id": "JLgVelptv7yMGhTbvq2L",
   "model": "eleven_v4",
   "settings": {
@@ -13,7 +13,7 @@
  },
  {
   "kind": "voice",
-  "name": "2026-12-18-evening-vo-t2",
+  "name": "2026-12-25-evening-vo-t2",
   "voice_id": "JLgVelptv7yMGhTbvq2L",
   "model": "eleven_v4",
   "settings": {
