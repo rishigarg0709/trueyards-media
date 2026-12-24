@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-24-midday-vo-t1",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "text": "One side of this Mumbai field used to be the sea. [short pause] This is the Oval Maidan. Twenty-two acres of grass, near Churchgate. On its east side, in the late eighteen hundreds, the British built Gothic giants. The High Court. The university. The Rajabai clock tower. On the west side... the sea. Waves came up to that edge. Then, in the 1920s, Mumbai began filling the bay. Hundreds of acres of new land. And on it, in the 1930s, rose a row of Art Deco buildings, facing the Gothic ones. So one field separates two eras, about half a century apart. In 2018, UNESCO made both sides one World Heritage Site. Send this to the friend who loves Marine Drive. Gothic side, or Art Deco side? Where would you live? Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-24-midday-vo-t2",
+  "voice_id": "P7vsEyTOpZ6YUTulin8m",
+  "model": "eleven_v3",
+  "text": "One side of this Mumbai field used to be the sea. [short pause] This is the Oval Maidan. Twenty-two acres of grass, near Churchgate. On its east side, in the late eighteen hundreds, the British built Gothic giants. The High Court. The university. The Rajabai clock tower. On the west side... the sea. Waves came up to that edge. Then, in the 1920s, Mumbai began filling the bay. Hundreds of acres of new land. And on it, in the 1930s, rose a row of Art Deco buildings, facing the Gothic ones. So one field separates two eras, about half a century apart. In 2018, UNESCO made both sides one World Heritage Site. Send this to the friend who loves Marine Drive. Gothic side, or Art Deco side? Where would you live? Follow TrueYards for more such content about real estate.",
+  "settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "use_speaker_boost": true
+  }
+ }
+]
