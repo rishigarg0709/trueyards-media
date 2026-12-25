@@ -115,7 +115,7 @@ def follow(t):
     d.text((80, 230), sp("EVERY EVENING · 6 PM"), font=f1, fill=A + (int(255 * p),)); d.text((80, 300 + int(30 * (1 - p))), "Follow", font=F("Light", 66), fill=OFF + (int(255 * p),))
     f3 = F("Black", 66); q = fade(t, 0.5, 0.5); w = d.textlength("@trueyards.in", font=f3); d.rectangle((66, 386, 66 + (w + 28) * q, 476), fill=A + (255,))
     if q > 0.6: d.text((80, 392), "@trueyards.in", font=f3, fill=INK + (255,))
-    r = fade(t, 1.1, 0.5); a = int(255 * r); d.text((80, 560), sp("SATURDAY"), font=f1, fill=DIM + (a,))
+    r = fade(t, 1.1, 0.5); a = int(255 * r); d.text((80, 560), sp("TUESDAY"), font=f1, fill=DIM + (a,))
     d.text((80, 610 + int(20 * (1 - r))), "Property Math #2", font=F("Black", 54), fill=OFF + (a,)); d.text((80, 690 + int(20 * (1 - r))), RS + "1 crore loan ka asli kharcha", font=F("Light", 42), fill=OFF + (a,))
     s = fade(t, 1.6, 0.4); pu = 1 + 0.04 * math.sin(max(0, t - 2.0) * 5)
     if s > 0:
