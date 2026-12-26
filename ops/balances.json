@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26 00:09",
+ "checked_at": "2026-12-26 05:47",
  "checks": [
   {
    "id": "gemini",
@@ -57,10 +57,10 @@
    "link": "https://console.apify.com/billing",
    "action": "Upgrade the Apify plan or skip the comment mining in the weekly scan until the month resets",
    "status": "ok",
-   "left": 1.69,
+   "left": 5.0,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "USD 3.31 used of USD 5.00 this month"
+   "detail": "USD 0.00 used of USD 5.00 this month"
   },
   {
    "id": "cloudflare",
@@ -68,11 +68,11 @@
    "unit": "neurons per day",
    "link": "https://dash.cloudflare.com",
    "action": "Nothing to pay: it resets at 05:30 IST. Upgrade to Workers Paid only if the backup is needed every day",
-   "status": "out",
+   "status": "ok",
    "left": null,
    "burn_per_day": null,
    "runway_days": null,
-   "detail": "Today's free allowance is used up; resets 05:30 IST"
+   "detail": "Free allowance available"
   }
  ],
  "alerted": {
