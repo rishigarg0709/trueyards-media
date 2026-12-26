@@ -187,7 +187,9 @@ def auto_batch(tasks, stem):
     return rest + [{"kind": "batch_submit", "name": f"auto-{stem}-{time.strftime('%H%M', time.gmtime())}", "images": imgs}]
 
 for f in sorted(glob.glob("jobs/*.json")):
-    for t in auto_batch(json.load(open(f)), os.path.basename(f)[:-5]):
+    tasks = json.load(open(f))
+    if isinstance(tasks, dict): tasks = [tasks]  # a job file may hold one task as a bare object (crashed every run from 24 Dec)
+    for t in auto_batch(tasks, os.path.basename(f)[:-5]):
         try: msg = KINDS[t["kind"]](t)
         except urllib.error.HTTPError as e: msg = f"HTTP {e.code}: {e.read()[:300]!r}"
         except Exception as e: msg = f"ERR {e!r}"[:300]
