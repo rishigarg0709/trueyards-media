@@ -1,0 +1,109 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IN;font-weight:900;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
+@font-face{font-family:IN;font-weight:800;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:IN;font-weight:700;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}
+@font-face{font-family:IN;font-weight:200;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-200-normal.woff2)}
+@font-face{font-family:PM;font-weight:500;src:url(../../engine/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2)}
+@font-face{font-family:IN;font-weight:600;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-ext-600-normal.woff2);unicode-range:U+20A0-20CF}
+@font-face{font-family:IN;font-weight:800;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-ext-800-normal.woff2);unicode-range:U+20A0-20CF}
+@font-face{font-family:IN;font-weight:900;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-ext-900-normal.woff2);unicode-range:U+20A0-20CF}
+@font-face{font-family:IN;font-weight:600;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0D1A15}
+#s{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0D1A15;color:#FFFFFF;font-family:IN}
+.sc{position:absolute;inset:0;overflow:hidden;background:#0D1A15}
+.sc>*{position:absolute}
+.sh{left:0;top:0;width:1080px;height:1920px}
+.H{font:800 100px/1.16 IN;letter-spacing:-.03em}
+.HK{font:900 124px/1.12 IN;letter-spacing:-.035em}
+.nb{background:rgba(13,26,21,.86);color:#fff;padding:0 .14em;border-radius:8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.M{font:800 80px/1.08 IN;letter-spacing:-.03em}
+.K{font:500 30px/1.2 PM;letter-spacing:.18em;text-transform:uppercase;color:#28c39d;background:rgba(13,26,21,.88);padding:8px 14px;border-radius:6px}
+.w{display:inline-block;white-space:pre}
+.hl{background:#28c39d;color:#0D1A15;padding:0 .12em;border-radius:8px;text-shadow:none}
+.ts{text-shadow:0 4px 30px rgba(6,14,11,.9),0 1px 3px rgba(6,14,11,.7)}
+.big{font:900 176px/1 IN;letter-spacing:-.05em;color:#fff;white-space:nowrap}
+#brand{position:absolute;left:70px;top:150px;font:800 32px/1 IN;letter-spacing:-.02em;z-index:21;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+#brand b{color:#28c39d}
+#fine{position:absolute;left:70px;width:860px;top:1466px;font:500 20px/1.35 PM;letter-spacing:.04em;z-index:21;color:rgba(255,255,255,.75);text-shadow:0 1px 6px rgba(0,0,0,.6)}
+#fol{position:absolute;inset:0;z-index:22;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(13,26,21,.985);color:#fff}
+#flash{position:absolute;inset:0;background:#FFF6E0;opacity:0;z-index:30}
+#grain{position:absolute;inset:0;width:1080px;height:1920px;opacity:.05;mix-blend-mode:overlay;z-index:25}
+#vig{position:absolute;inset:0;z-index:24;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 62%,rgba(6,14,11,.3) 100%)}
+svg.ov{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:visible}
+</style></head><body><div id="s">
+<div id="brand"><img src="img/logo.png" style="width:48px;height:48px;vertical-align:-12px;margin-right:12px;border-radius:10px">True<b>Yards</b></div>
+<div id="fol"><img src="img/logo.png" style="width:170px;height:170px;border-radius:34px;margin-bottom:40px"><div style="font:800 64px/1.15 IN;letter-spacing:-.03em;text-align:center">Follow for one real estate<br>story a day</div><div style="margin-top:34px;font:500 34px/1 PM;letter-spacing:.08em;color:#28c39d">@trueyards.in</div></div>
+<div id="fine"></div><div id="vig"></div><div id="flash"></div><img id="grain" src="img/grain.png">
+</div>
+<script>
+// Music-only reel (look B Emerald Doc: deep green-black, white, one accent #28c39d), Hinglish text, no voiceover. Every cut sits on a steady
+// 110 BPM grid (beat 0.545 s, one card per 4 beats = 2.18 s). Story type: before and after (same place then vs now); the number counts down at beat 24 = 13.1 s (54%).
+const BPM=110,BT=60/BPM,b=k=>+(k*BT).toFixed(3);
+const CARDS_END=b(40);const END=CARDS_END+2.3;
+const S=document.getElementById('s');
+const cl=(x,a=0,c=1)=>Math.max(a,Math.min(c,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},eb=x=>{x=cl(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const mk=(p,cls,css,html)=>{const e=document.createElement('div');if(cls)e.className=cls;e.style.cssText=css||'';if(html!=null)e.innerHTML=html;p.appendChild(e);return e};
+const T=(p,cls,css,toks,t0=.06,st=BT/2)=>{const e=mk(p,cls,css);e.ts=[];let i=0;toks.forEach(k=>{if(k[0]==='\n'){e.appendChild(document.createElement('br'));return}const s=document.createElement('span');s.className='w'+(k[1]?' '+k[1]:'');s.textContent=k[0];e.appendChild(s);e.appendChild(document.createTextNode(' '));s.t=t0+i*st*.5;s.pop=k[2];i++;e.ts.push(s)});return e};
+const rv=(e,t)=>{e.ts.forEach(s=>{const p=(t-s.t)/.16;const q=eo(p);s.style.opacity=cl(p*2);s.style.transform=s.pop?`scale(${.55+.45*eb((t-s.t)/.24)})`:`translateY(${(1-q)*28}px)`;s.style.filter=p<1&&p>0?`blur(${(1-q)*5}px)`:'none'})};
+const shake=(t,a,amp=10)=>t>=a&&t<a+.4?Math.sin(t*97)*amp*(1-(t-a)/.4):0;
+const box=(p,src,ox,oy,pos,dy=0)=>{const bx=mk(p,'',`left:0;top:0;width:1080px;height:1920px;transform-origin:${ox}px ${oy}px`);const i=document.createElement('img');i.src='img/'+src+'.jpg';i.style.cssText='position:absolute;left:0;top:'+dy+'px;width:1080px;height:1920px;object-fit:cover;object-position:'+(pos||'50% 50%');bx.appendChild(i);return bx};
+// landscape real photo as a framed panel over its own blurred fill (no stretching of a 1600 px original)
+const pbox=(p,src,ox,oy,top,h,pos)=>{const bx=mk(p,'',`left:0;top:0;width:1080px;height:1920px;transform-origin:${ox}px ${oy}px`);const g=document.createElement('img');g.src='img/'+src+'.jpg';g.style.cssText='position:absolute;left:-200px;top:-100px;width:1480px;height:2120px;object-fit:cover;filter:blur(30px) brightness(.7) saturate(.9)';bx.appendChild(g);const i=document.createElement('img');i.src='img/'+src+'.jpg';i.style.cssText=`position:absolute;left:0;top:${top}px;width:1080px;height:${h}px;object-fit:cover;object-position:${pos||'50% 50%'};box-shadow:0 20px 60px rgba(4,10,8,.6)`;bx.appendChild(i);const f=document.createElement('div');f.style.cssText=`position:absolute;left:0;top:${top}px;width:1080px;height:${h}px;border-top:3px solid #28c39d;border-bottom:3px solid #28c39d`;bx.appendChild(f);return bx};
+const GB=a=>`linear-gradient(180deg,rgba(13,26,21,.78) 0%,rgba(13,26,21,.55) 10%,rgba(13,26,21,0) 20%,rgba(13,26,21,0) ${a}%,rgba(13,26,21,.72) ${a+13}%,rgba(13,26,21,.95) ${a+23}%,#0D1A15 ${a+29}%)`;
+const SC=[];const add=(k,fn)=>SC.push({t0:b(k),fn});
+const TOP=1010;
+const K=(sc,w,top=TOP)=>T(sc,'K ts',`left:74px;top:${top}px`,('● '+w).split(' ').map(x=>[x]),.0,.1);
+const H=(sc,t,top=TOP+50)=>T(sc,'H ts',`left:66px;top:${top}px;width:980px`,t);
+const KK=(...a)=>{const e=K(...a);e.className='K';return e};
+const hook=(sc)=>{const bx=box(sc,'hook',540,620,'50% 50%',-330);mk(sc,'sh','background:'+GB(46));return bx};
+const vid=(sc,dir,n,flt)=>{const v=mk(sc,'sh','');const im=document.createElement('img');im.className='vid';im.style.cssText='width:1080px;height:1920px;object-fit:cover;filter:'+(flt||'none');v.appendChild(im);sc.vid=im;sc.vdir=dir;sc.vn=n;return v};
+// 1. HOOK (beats 0-4): the new runway and terminal, hook text on frame 0 (D73)
+add(0,sc=>{const bx=hook(sc);mk(sc,'K',`left:66px;top:950px;background:rgba(13,26,21,.86);padding:6px 12px;border-radius:6px`,'● Navi Mumbai airport');
+ const h=mk(sc,'HK',`left:60px;top:1004px;width:1000px;transform-origin:0 0`,'<span class="nb">Is runway ke neeche</span><br><span class="hl">ek pahaad tha.</span>');
+ return t=>{const sk=shake(t,b(2),5);bx.style.transform=`translate(${sk}px,0) scale(${1.03+.08*eo(t/2.2)})`;h.style.transform=`scale(${1.05-.05*eo(t/.2)})`}});
+// 2. one year ago: real takeoff footage (representative)
+add(4,sc=>{const v=vid(sc,'tk',68,'brightness(1.12) saturate(1.08)');mk(sc,'sh','background:'+GB(46));const k=KK(sc,'Khula: 25 Dec 2025'),h=H(sc,[['Pehli'],['flight'],['ko'],['\n'],['ek',"hl",1],['saal.',"hl",1]]);
+ return t=>{v.style.transform=`scale(${1.02+.05*eio(t/2.2)})`;rv(k,t);k.style.opacity=cl(t/.1);rv(h,t)}});
+// 3. BEFORE
+add(8,sc=>{const bx=box(sc,'before',540,640,'50% 50%',-300);mk(sc,'sh','background:'+GB(46));const k=KK(sc,'Pehle yahan'),h=H(sc,[['Pahaad,'],['gaon'],['\n'],['aur'],['daldal.',"hl",1]]);
+ return t=>{bx.style.transform=`translateX(${-24+48*eio(t/2.2)}px) scale(1.1)`;rv(k,t);k.style.opacity=cl(t/.1);rv(h,t)}});
+// 4. height and scale
+add(12,sc=>{const bx=box(sc,'scale',540,620,'50% 50%',-300);mk(sc,'sh','background:'+GB(46));const k=KK(sc,'Pahaad ki unchai'),h=H(sc,[['90',"hl",1],['m',"hl",1],['se'],['zyada.'],['\n'],['Lagbhag'],['30'],['manzil.']]);
+ return t=>{bx.style.transform=`scale(${1.14-.1*eio(t/2.2)})`;rv(k,t);k.style.opacity=cl(t/.1);rv(h,t)}});
+// 5. blasting: real quarry footage (representative)
+add(16,sc=>{const v=vid(sc,'bl',68,'brightness(1.1) saturate(1.05)');mk(sc,'sh','background:'+GB(46));const k=KK(sc,'Phir shuru hua'),h=H(sc,[['Controlled'],['\n'],['blasting.',"hl",1]]);
+ return t=>{v.style.transform=`scale(${1.08-.05*eio(t/2.2)})`;rv(k,t);k.style.opacity=cl(t/.1);rv(h,t)}});
+// 6. tease
+add(20,sc=>{const bx=box(sc,'blast',540,560,'50% 45%',-260);mk(sc,'sh','background:'+GB(46));const k=KK(sc,'Kitna bacha?'),h=H(sc,[['Andaza'],['\n'],['lagao.',"hl",1]]);
+ return t=>{bx.style.transform=`translateY(${30-60*eio(t/2.2)}px) scale(1.1)`;rv(k,t);k.style.opacity=cl(t/.1);rv(h,t)}});
+// 7. REVEAL: 90 m counts down to about 10 m
+add(24,sc=>{const bx=box(sc,'hook',540,700,'50% 50%',-420);mk(sc,'sh','background:'+GB(42));const k=KK(sc,'Kaatne ke baad, lagbhag',920);
+ const n=mk(sc,'big',`left:62px;top:1002px;transform-origin:0 50%`,'');const h=T(sc,'M ts',`left:66px;top:1226px;width:960px`,[['Pathar'],['se'],['daldal'],['bhari.']],.5,.14);
+ return t=>{const sk=shake(t,.45,14);bx.style.transform=`translate(${sk}px,${sk*.5}px) scale(${1.24-.1*eio(t/2)})`;const m=Math.round(90-80*eio(t/.45));n.innerHTML=`<span class="hl" style="color:#0D1A15">${t<.45?m:10} m</span>`;n.style.transform=`scale(${.6+.4*eb(t/.22)})`;n.style.opacity=cl(t/.08);rv(k,t);k.style.opacity=cl(t/.1);rv(h,t)}});
+// 8. river
+add(28,sc=>{const bx=box(sc,'river',540,620,'50% 50%',-280);mk(sc,'sh','background:'+GB(46));const k=KK(sc,'Ulwe nadi bhi'),h=H(sc,[['Modi'],['gayi:'],['\n'],['3.2',"hl",1],['km',"hl",1],['naya'],['raasta.']]);
+ return t=>{bx.style.transform=`scale(${1.04+.09*eio(t/2.2)}) rotate(${-2+2*eio(t/2.2)}deg)`;rv(k,t);k.style.opacity=cl(t/.1);rv(h,t)}});
+// 9. AFTER: real landing footage (representative)
+add(32,sc=>{const v=vid(sc,'ld',68,'brightness(1.1) saturate(1.05)');mk(sc,'sh','background:'+GB(46));const k=KK(sc,'Ab yahan'),h=H(sc,[['2',"hl",1],['crore',"hl",1],['yatri'],['\n'],['har'],['saal.']]);
+ return t=>{v.style.transform=`scale(${1.02+.06*eio(t/2.2)})`;rv(k,t);k.style.opacity=cl(t/.1);rv(h,t)}});
+// 10. send line, loops to the hook shot
+add(36,sc=>{const bx=hook(sc);const k=KK(sc,'Agli udaan se pehle'),h=H(sc,[['Mumbai'],['wale'],['\n'],['dost',"hl",1],['ko',"hl",1],['bhejo.',"hl",1]]);
+ return t=>{bx.style.transform=`scale(${1.2-.1*eo(t/2.2)})`;rv(k,t);k.style.opacity=cl(t/.1);rv(h,t)}});
+const scenes=SC.map((o,i)=>{const sc=mk(S,'sc','');S.insertBefore(sc,document.getElementById('brand'));return {sc,u:o.fn(sc),t0:o.t0,t1:i+1<SC.length?SC[i+1].t0:END}});
+window.DUR=END;
+const FINE=[[0,'Illustration. Navi Mumbai International Airport.'],[b(4),'Representative footage: GreenCardShow / Pixabay. Opened 25 Dec 2025: Business Standard.'],[b(8),'Illustration. Mudflats and mangroves: The B1M; villages: Business Standard, ENR.'],[b(12),'Illustration. Ulwe hill 91 to 96 m: Business Standard 2017, The B1M, ENR. About 3 m a floor.'],[b(16),'Representative footage: AminRajput21 / Pixabay. Controlled blasting: ENR, The B1M.'],[b(20),'Illustration.'],[b(24),'Illustration. Cut to 8 m (plan, Business Standard 2017) or 10 m (ENR, 2025).'],[b(28),'Illustration. 3.2 km channel: Business Standard 2017, ENR 2025.'],[b(32),'Representative footage: AS_Photography / Pixabay. 20 million a year (2 crore), phase 1: Business Standard, ENR.'],[b(36),'Illustration. Education only, not advice.']];
+
+scenes.forEach(s=>{s.imgs=[...s.sc.querySelectorAll('img:not(.vid)')];s.imgs.forEach(i=>{i.dataset.src=i.getAttribute('src');i.removeAttribute('src')})});
+window.ready=Promise.all([document.fonts.ready,...[...document.images].filter(i=>i.getAttribute('src')).map(i=>i.decode().catch(()=>{}))]);
+window.setT=t=>{const P=[];scenes.forEach(s=>{const near=t>=s.t0-.4&&t<s.t1+.4;s.imgs.forEach(im=>{if(near&&im.dataset.src&&!im.getAttribute('src')){im.src=im.dataset.src;P.push(im.decode().catch(()=>{}))}else if(!near&&im.getAttribute('src'))im.removeAttribute('src')})});
+ scenes.forEach(v=>{if(!v.sc.vid||!(t>=v.t0-.05&&t<v.t1+.05))return;const im=v.sc.vid,n=Math.max(0,Math.min(v.sc.vn,Math.round((t-v.t0)*30)));const src='img/'+v.sc.vdir+'/'+String(n+1).padStart(3,'0')+'.jpg';if(im.getAttribute('src')!=src){im.src=src;P.push(im.decode().catch(()=>{}))}});
+ draw(t);return P.length?Promise.all(P).then(()=>{draw(t)}):undefined};
+const draw=t=>{window.GT=t;
+ scenes.forEach(s=>{const on=t>=s.t0&&t<s.t1;s.sc.style.display=on?'block':'none';if(on){const d=t-s.t0;s.u(d);s.sc.firstElementChild.style.scale=(s.t0?1+.12*(1-eo(d/.5)):1+.03*d/2.2).toFixed(4)}});
+ let ft='';FINE.forEach(([tt,s])=>{if(t>=tt)ft=s});document.getElementById('fine').textContent=ft;
+ let fl=0;scenes.forEach((s,i)=>{if(i&&t>=s.t0)fl=Math.max(fl,.14*Math.exp(-(t-s.t0)/.06))});
+ [b(24)+.45].forEach(e=>{if(t>=e)fl=Math.max(fl,.4*Math.exp(-(t-e)/.08))});document.getElementById('flash').style.opacity=fl;
+ document.getElementById('fol').style.opacity=cl((t-(END-1.75))/.2)*(1-cl((t-(END-.3))/.25));
+};
+</script></body></html>

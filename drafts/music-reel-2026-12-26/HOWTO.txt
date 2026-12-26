@@ -1,0 +1,39 @@
+MUSIC-ONLY REEL, 26 Dec 2026: Is runway ke neeche ek pahaad tha (Navi Mumbai airport, one year after its first flight)
+Test: does a trending song lift reach vs our usual voiceover reels? Post manually in the Instagram app. Do not use the API.
+
+FILES
+- reel-silent.mp4  (24.1 s, no audio track; upload this and add the song in the app)
+- reel-guide.mp4   (same video with a quiet music bed at 110 BPM; fallback, see option 3)
+- cover.jpg / cover-ig.jpg (set as the cover)
+- caption.txt (paste as is)
+
+TIMING GRID
+Every cut sits on a steady 110 BPM grid: one card every 4 beats (2.18 s). Cuts at 0.0, 2.2, 4.4, 6.5, 8.7, 10.9, 13.1, 15.3, 17.5, 19.6 s; follow card from 22.4 s. Any steady song from about 100 to 120 BPM fits; a 55 to 60 BPM song hits every other beat. The reveal (90 m counting down to 10 m) slams in at 13.1 s, so a drop or chorus near there helps.
+
+3 SONG OPTIONS (top pick first)
+1) Lutt Le Gaya, Shashwat Sachdev and Simran Choudhary (Dhurandhar)  [TOP PICK]
+   Why: the strongest upbeat Indian sound on this week's lists. IANS year ender (25 Dec 2026) calls it "the upbeat Punjabi-influenced track" with "an energetic musical arrangement"; No. 18 on Songray's Indian list (21 Dec 2026). Big, proud energy suits a megaproject before and after.
+   Start: 0:00 of the clip Instagram highlights (its hook); drag so a strong beat lands on the first frame and the biggest lift is about 13 s later.
+2) Human Nature, Michael Jackson
+   Why: listed as "Rising" on SocialPilot's December 2026 list (week before Christmas), used for "night walks, skylines". Smooth and steady, a calmer, premium feel for a city story.
+   Start: 0:00 of the highlighted clip; line the chorus up with 13 s if you can.
+3) Royalty-free, safe for a business account: our own track (upload reel-guide.mp4 with its sound and keep it as original audio), or any upbeat track of 100 to 120 BPM from Meta's royalty-free Sound Collection
+   Why: always available and cleared for business use. Our bed is a warm cinematic hybrid beat at 110 BPM, already cut to the grid.
+   Start: 0:00 (pre-aligned).
+
+Notes: no list gives a song's BPM or start second, so check in the preview that the cuts feel on the beat. Options 1 and 2 are licensed songs and may not show on a business account (SocialPilot: "Business accounts can't access most commercial music"); if so, use option 3. Christmas songs lead the worldwide lists this week but do not fit this story. The tengi and virlo lists used last week could not be opened in this run. Last week's music reel (Hong Kong parking, drafts/music-reel-2026-12-19) is not posted yet: post that one first if you want one test at a time, or this one instead, as it is fresher (the airport turned one year old yesterday).
+
+HOW TO POST
+Open Instagram > + > Reel > upload reel-silent.mp4 > Add audio (option 1, else 2, else 3) > set the start as above > Next > paste caption.txt > Edit cover > Add from camera roll > cover.jpg > Share as a normal reel on the main grid (D54: no Trial).
+Best time: about 7 pm IST today. No Instagram reel has gone out since 17 Dec, and this one needs no voiceover.
+
+SONG SOURCES: ianslive.in IANS Year Ender "Shararat to Bairan" (25 Dec 2026), songray.in/instagram-viral-songs-2026 (21 Dec 2026), socialpilot.co/blog/instagram-reels-trends (December 2026), later.com/blog/instagram-reels-trends (25 Dec 2026).
+
+STORY SOURCES
+- Ulwe hill 91 m cut to 8 m (plan), 3.2 km stretch of the Ulwe river channelled outside the boundary, rock-fill for reclamation: Business Standard, "Cidco begins groundwork for Navi Mumbai airport" (16 Jun 2017).
+- Hill "once stood at 96 m where the runway now lies", lowered "to 10 m via controlled blasting"; Ulwe river "diverted 90 degrees into a 3.2 km flood-safe channel"; 20 million passengers a year in phase 1: ENR, "First phase of new India airport nears completion" (29 Jul 2025).
+- "Ulwe Hill - 92 metres of solid rock", mudflats and mangroves, 20 million passengers a year: The B1M, "The $2BN airport built in a swamp" (18 Feb 2026).
+- First commercial flights 25 Dec 2025 (IndiGo 6E460 from Bengaluru landed first), 20 million a year: Business Standard (25 Dec 2025).
+- "90 metre se zyada" covers all three reported heights (91, 92, 96 m). "Lagbhag 10 m" follows ENR (as built); the 2017 plan said 8 m. "Lagbhag 30 manzil": about 3 m a floor. 20 million = 2 crore.
+
+PICTURES: footage GreenCardShow / Pixabay 166059 (takeoff), AminRajput21 / Pixabay 389924 (blast), AS_Photography / Pixabay 10690 (runway), all representative, not this airport. The airport, the hill before, the cut hill, the river channel and the tower-vs-hill scale shot are illustrations, labelled "Illustration".
