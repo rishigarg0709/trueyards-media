@@ -1,0 +1,6 @@
+{"by": "Music-only reel (bo.music)", "queries": [
+ {"q": "quarry blasting explosion rock", "n": 3, "prefix": "mr1226-blast"},
+ {"q": "excavator digging earth aerial", "n": 3, "prefix": "mr1226-dig"},
+ {"q": "airplane landing runway", "n": 3, "prefix": "mr1226-land"},
+ {"q": "mangrove river aerial", "n": 2, "prefix": "mr1226-mangrove"}
+]}

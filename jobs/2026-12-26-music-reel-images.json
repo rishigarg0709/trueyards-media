@@ -1,0 +1,32 @@
+[
+ {
+  "kind": "image",
+  "name": "mr1226-hook",
+  "prompt": "Aerial drone view in bright morning sun of a brand-new international airport on flat reclaimed land near Mumbai, India: one long grey runway with white markings running diagonally, a large terminal whose roof is shaped like open lotus petals, a passenger jet on the runway, a tidal creek with mangroves along the edges and green Western Ghats hills far in the background, clear blue sky, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, photorealistic National Geographic style photograph, vertical 9:16, main subject in the middle third, calmer area in the lower third for captions, top 300 px slightly darker, wide framing, no text, no logos, no watermarks, no people's faces",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "mr1226-before",
+  "prompt": "Same coastal site near Navi Mumbai, India, years before construction: a steep rocky hill about 90 metres tall covered in green scrub and grass rising out of flat brown mudflats and mangroves, a small village of red tiled-roof houses at its foot, a winding brown river curving around it, bright morning daylight, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, photorealistic National Geographic style photograph, vertical 9:16, main subject in the middle third, calmer area in the lower third for captions, top 300 px slightly darker, wide framing, no text, no logos, no watermarks, no people's faces",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "mr1226-blast",
+  "prompt": "A large rocky hill in coastal Maharashtra, India, half cut away into stepped benches like a giant staircase, a plume of grey dust rising from a controlled blast in the distance, yellow excavators and dumper trucks working on the terraces, bright daylight, wide aerial view, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, photorealistic National Geographic style photograph, vertical 9:16, main subject in the middle third, calmer area in the lower third for captions, top 300 px slightly darker, wide framing, no text, no logos, no watermarks, no people's faces",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "mr1226-river",
+  "prompt": "Aerial view of a muddy tropical river that suddenly turns at a sharp right angle into a straight, wide, engineered channel with stone embankments, next to a huge flat levelled construction site of bare earth near Mumbai, India, mangroves along the far bank, bright daylight, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, photorealistic National Geographic style photograph, vertical 9:16, main subject in the middle third, calmer area in the lower third for captions, top 300 px slightly darker, wide framing, no text, no logos, no watermarks, no people's faces",
+  "now": true
+ },
+ {
+  "kind": "image",
+  "name": "mr1226-scale",
+  "prompt": "A 30-storey white residential tower standing right next to a steep rocky green hill of exactly the same height, side by side for scale, flat mudflats around them, coastal Maharashtra India, bright daylight, eye-level wide shot from a distance, soft natural daylight, gentle atmospheric haze, rich greens and earth tones, crisp detail, photorealistic National Geographic style photograph, vertical 9:16, main subject in the middle third, calmer area in the lower third for captions, top 300 px slightly darker, wide framing, no text, no logos, no watermarks, no people's faces",
+  "now": true
+ }
+]
