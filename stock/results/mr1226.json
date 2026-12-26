@@ -1,0 +1,163 @@
+{
+ "by": "Music-only reel (bo.music)",
+ "at": "2026-12-26T06:04Z",
+ "source": "Pixabay (Pixabay Content License)",
+ "queries": [
+  {
+   "q": "quarry blasting explosion rock",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/mr1226-blast-1.mp4",
+     "id": 389924,
+     "page": "https://pixabay.com/videos/id-389924/",
+     "author": "AminRajput21",
+     "tags": "smoke, explosion, dust, mountain, rocks, valley, blast, landscape, debris, quarry, nature, dry, barren, outdoor, danger, power, force, stone, dirt, wild",
+     "duration": 7,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 6281951,
+     "thumb": "https://cdn.pixabay.com/video/2026/11/18/389924_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/mr1226-blast-2.mp4",
+     "id": 89091,
+     "page": "https://pixabay.com/videos/id-89091/",
+     "author": "TB-Photography",
+     "tags": "quarry, flooded quarry, quarry lake, forest, lake, water, reflection, landscape, nature, overcast, cloud, tree, woodland, shoreline, rock, cliff, calm water, autumn, camera pan, natural landscape, cloudy sky",
+     "duration": 30,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 17428115,
+     "thumb": "https://cdn.pixabay.com/video/2021/09/20/89091-613200287_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/mr1226-blast-3.mp4",
+     "id": 326677,
+     "page": "https://pixabay.com/videos/id-326677/",
+     "author": "Gylfi",
+     "tags": "fireworks, celebration, party, new year, drone, night, sky, explosion, festival, bright, nightscape, urban, colorful, skyline, lights, joy, festive, evening, streets, cheerful",
+     "duration": 16,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 32853908,
+     "thumb": "https://cdn.pixabay.com/video/2026/01/08/326677_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "excavator digging earth aerial",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/mr1226-dig-1.mp4",
+     "id": 3741,
+     "page": "https://pixabay.com/videos/id-3741/",
+     "author": "bellergy",
+     "tags": "construction site, excavator, digger, earthmoving, heavy equipment, aerial view, excavation, dump truck, construction machinery, muddy water, hillside, rock, soil, land development, site preparation, road, forest, industrial, earthwork, construction vehicle",
+     "duration": 20,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 11145261,
+     "thumb": "https://cdn.pixabay.com/video/2016/07/08/3741-174188012_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/mr1226-dig-2.mp4",
+     "id": 10877,
+     "page": "https://pixabay.com/videos/id-10877/",
+     "author": "Life-Of-Vids",
+     "tags": "excavator, construction-site, digging, earthmoving, heavy-machinery, tracked-vehicle, bucket, hydraulic-arm, rubble, demolition, excavation, building-site, soil, dirt, urban, infrastructure, engineering, machinery, industrial, construction",
+     "duration": 25,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 12193150,
+     "thumb": "https://cdn.pixabay.com/video/2017/07/23/10877-226635355_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/mr1226-dig-3.mp4",
+     "id": 202560,
+     "page": "https://pixabay.com/videos/id-202560/",
+     "author": "useche360",
+     "tags": "scrap metal, recycling, scrapyard, port, cargo ship, aerial view, industrial, waste, metal, crane, excavator, loading, cargo, dock, machinery, transport, waterfront, overhead, recycling plant, heavy equipment",
+     "duration": 11,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 17296764,
+     "thumb": "https://cdn.pixabay.com/video/2024/03/01/202560-918431383_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "airplane landing runway",
+   "found": 12,
+   "saved": [
+    {
+     "file": "library/stockvideo/mr1226-land-1.mp4",
+     "id": 283,
+     "page": "https://pixabay.com/videos/id-283/",
+     "author": "Life-Of-Vids",
+     "tags": "airport, runway, airplanes, passenger plane, airlines, landing, rain, tarmac, airliner, flying, flight, united express",
+     "duration": 48,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 28105202,
+     "thumb": "https://cdn.pixabay.com/video/2015/08/10/283-135881214_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/mr1226-land-2.mp4",
+     "id": 282,
+     "page": "https://pixabay.com/videos/id-282/",
+     "author": "Life-Of-Vids",
+     "tags": "airplane, airport, passenger-aircraft, regional-jet, taxiing, airport-apron, rain, fog, wet, runway, tarmac, reflection, tail-fin, ground-vehicle, aviation, transportation, overcast, gray, movement, travel, airport-operations",
+     "duration": 39,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 22912491,
+     "thumb": "https://cdn.pixabay.com/video/2015/08/10/282-135881196_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/mr1226-land-3.mp4",
+     "id": 10690,
+     "page": "https://pixabay.com/videos/id-10690/",
+     "author": "AS_Photography",
+     "tags": "aircraft, jet aircraft, airplane, airport, airport apron, taxiing, ground crew, marshaller, aviation, air transport, concrete apron, taxiway, runway, daylight, blue sky, passenger aircraft, wing, tailfin, ground operation, airfield, white, jet engine",
+     "duration": 19,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 8690218,
+     "thumb": "https://cdn.pixabay.com/video/2017/07/16/10690-226624853_tiny.jpg"
+    }
+   ]
+  },
+  {
+   "q": "mangrove river aerial",
+   "found": 8,
+   "saved": [
+    {
+     "file": "library/stockvideo/mr1226-mangrove-1.mp4",
+     "id": 205225,
+     "page": "https://pixabay.com/videos/id-205225/",
+     "author": "43015075",
+     "tags": "river, motorboat, speedboat, aerial, drone, wake, bridge, estuary, waterway, mangrove, sunset, orange, turquoise, shoreline, riverbank, settlement, landscape, transportation, nature, tropical, aerial-footage",
+     "duration": 8,
+     "width": 1920,
+     "height": 1080,
+     "bytes": 6550550,
+     "thumb": "https://cdn.pixabay.com/video/2024/03/22/205225-926528108_tiny.jpg"
+    },
+    {
+     "file": "library/stockvideo/mr1226-mangrove-2.mp4",
+     "id": 158272,
+     "page": "https://pixabay.com/videos/id-158272/",
+     "author": "JayShawflybydrones",
+     "tags": "kayak, kayaking, kayaker, river, estuary, mangrove forest, aerial view, drone, sandbar, mountain, tropical, landscape, paddle, adventure, recreation, blue sky, forest, shoreline, water, group, drone footage",
+     "duration": 18,
+     "width": 2560,
+     "height": 1440,
+     "bytes": 30853877,
+     "thumb": "https://cdn.pixabay.com/video/2023/04/10/158272-816359558_tiny.jpg"
+    }
+   ]
+  }
+ ]
+}
