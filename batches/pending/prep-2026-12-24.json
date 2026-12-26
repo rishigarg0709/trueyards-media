@@ -1,7 +1,8 @@
 {
- "kind": "batch_submit",
+ "batch": "batches/9pjfo4w5dkd3jpqdpyj41i4or3yqr4t1cdyc",
  "name": "prep-2026-12-24",
  "model": "gemini-3-pro-image",
+ "submitted": "2026-12-26T06:27Z",
  "images": [
   {
    "name": "2026-12-24-morning-1",
@@ -15,5 +16,6 @@
    "aspect": "9:16",
    "size": "2K"
   }
- ]
+ ],
+ "fallback_after_utc": null
 }
