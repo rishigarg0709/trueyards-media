@@ -1,0 +1,31 @@
+{
+ "hook_0_2s": 7,
+ "hook_note": "Intriguing text hook about a mountain under a runway.",
+ "text_readable": 8,
+ "text_note": "Large, bold text with good contrast.",
+ "pacing": 7,
+ "pacing_note": "Steady rhythm, keeps the story moving.",
+ "visual_quality": 6,
+ "looks_generated": true,
+ "generated_note": "Mountain and cross-section illustrations appear AI-generated.",
+ "payoff_clear": 7,
+ "reason_to_follow": 7,
+ "follow_note": "Clear CTA for daily real estate stories.",
+ "facts_to_check": [
+  "Navi Mumbai Airport opens 25 Dec 2025",
+  "Mountain was >90m tall",
+  "Mountain cut to ~10m",
+  "Ulwe river diverted 3.2km",
+  "2 crore passengers/year"
+ ],
+ "biggest_problem": "Obvious AI-generated images reduce the documentary feel.",
+ "fixes": [
+  "Replace AI illustrations with real historical photos or better renders.",
+  "Ensure small citation text at the bottom is legible on smaller screens.",
+  "Add subtle animations to the text to make it more dynamic."
+ ],
+ "verdict": "publish",
+ "_model": "gemini-pro-latest",
+ "_video": "https://raw.githubusercontent.com/rishigarg0709/trueyards-media/main/drafts/music-reel-2026-12-26/reel-guide.mp4",
+ "_ran_at": "2026-12-26T07:04Z"
+}
