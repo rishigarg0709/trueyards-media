@@ -2,7 +2,7 @@
 
 Claim ledger and sources: plans/2026-12-18/morning/plan.md. Stock clips: Pixabay, page URLs in stock/results/ty1218b.json and ty1217.json. Patna photo: Unsplash 6MFeCHa7JKQ, Priyanshu Singh.
 
-## meta/requests/2026-12-21-morning-ig.json
+## meta/requests/2026-12-28-morning-ig.json
 
 
 
@@ -19,7 +19,7 @@ General information, not legal advice. Rules vary by state.
 Sources: Patna High Court judgment, 26 Nov 2026 (LiveLaw copy, Law Chakra); RERA Act 2016 s.11, s.13. Footage: Pixabay.
 #ScamAlert #PropertyFraud #RERA #HomeBuyers #TrueYards
 
-## meta/requests/2026-12-21-morning-fb.json
+## meta/requests/2026-12-28-morning-fb.json
 
 
 
@@ -38,7 +38,7 @@ Jo builder se flat book kar raha hai, unke saath share kariye.
 General information, not legal advice. Rules vary by state.
 Sources: Patna High Court judgment, 26 Nov 2026 (LiveLaw copy, Law Chakra); RERA Act 2016 s.11, s.13. Footage: Pixabay.
 
-## social/requests/2026-12-21-morning-yt.json
+## social/requests/2026-12-28-morning-yt.json
 
 ₹42 lakh diye, flat mein pehle se koi aur | Scam Alert #2
 
@@ -48,19 +48,19 @@ Real estate explained, every morning: https://trueyards.in
 General information, not legal advice. Rules vary by state.
 Sources: Patna High Court judgment, 26 Nov 2026 (LiveLaw copy, Law Chakra); RERA Act 2016 s.11, s.13. Footage: Pixabay.
 
-## social/requests/2026-12-21-morning-threads.json
+## social/requests/2026-12-28-morning-threads.json
 
 
 
 ₹42 lakh diye, registry bhi ho gayi, par flat mein pehle se koi aur tha. Patna High Court ne 14 saal baad poora paisa 9% byaaj ke saath wapas karne ko kaha. Aapne flat lene se pehle EC nikalwaya tha? #PropertyFraud
 
-## social/requests/2026-12-21-morning-x.json
+## social/requests/2026-12-28-morning-x.json
 
 
 
 Builder ne ek hi flat ka sauda do logon se kiya. 14 saal baad Patna High Court: poora paisa wapas, 9% byaaj ke saath. Flat lene se pehle EC, RERA booked units aur khud ka site visit, teeno zaroori.
 
-## social/requests/2026-12-21-morning-li.json
+## social/requests/2026-12-28-morning-li.json
 
 Scam Alert #2: one flat, sold twice
 
