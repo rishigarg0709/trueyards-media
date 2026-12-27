@@ -1,0 +1,18 @@
+[
+ {
+  "kind": "voice",
+  "name": "2026-12-27-morning-vo-rishi-face",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {"stability": 0.45, "similarity_boost": 0.75, "use_speaker_boost": true},
+  "text": "Home loan jaldi band karo. Charge: zero. Ye us dost ko bhejo jo home loan bhar raha hai. Aapke bank ne kabhi ye charge maanga? Comment mein batao. TrueYards ko follow karo, real estate ki aisi aur baatein ke liye."
+ },
+ {
+  "kind": "voice",
+  "name": "2026-12-27-morning-vo-rishi-answers",
+  "voice_id": "JLgVelptv7yMGhTbvq2L",
+  "model": "eleven_v4",
+  "settings": {"stability": 0.45, "similarity_boost": 0.75, "use_speaker_boost": true},
+  "text": "Zero. ... Zero. Koi lock-in bhi nahi. ... Phir bhi zero. ... Wahan charge lag sakta hai. Sanction letter padho."
+ }
+]
