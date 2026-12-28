@@ -102,7 +102,7 @@ def follow(t):
     d.text((80, 230), " ".join("EVERY MORNING · 8:30 AM"), font=f1, fill=A + (int(255 * p),)); d.text((80, 300), "Follow", font=F("Light", 66), fill=OFF + (int(255 * p),))
     q = fade(t, .3, .4); f3 = F("Black", 66); w = d.textlength("@trueyards.in", font=f3); d.rectangle((66, 386, 66 + (w + 28) * q, 476), fill=A + (255,))
     if q > .6: d.text((80, 392), "@trueyards.in", font=f3, fill=INK + (255,))
-    r = fade(t, .8, .4); a = int(255 * r); d.text((80, 545), " ".join("TUESDAY"), font=f1, fill=DIM + (a,)); d.text((80, 590), "Property Battle #3", font=F("Black", 56), fill=OFF + (a,)); d.text((80, 668), "Freehold ya leasehold?", font=F("Light", 48), fill=OFF + (a,))
+    r = fade(t, .8, .4); a = int(255 * r); d.text((80, 545), " ".join("SATURDAY"), font=f1, fill=DIM + (a,)); d.text((80, 590), "Property Battle #3", font=F("Black", 56), fill=OFF + (a,)); d.text((80, 668), "Freehold ya leasehold?", font=F("Light", 48), fill=OFF + (a,))
     s = fade(t, 1.1, .3)
     if s > 0:
         on = t > 2.3; pl = 1 - .06 * max(0, 1 - abs(t - 2.3) / .12); bw, bh = int(360 * pl), int(92 * pl); tx = "Following" if on else "+ Follow"
