@@ -1,0 +1,18 @@
+> BLOCKERS FIRST (planner, 31 Dec 22:30 IST): (1) GitHub Actions still refuses every job in this repo (latest failures 31 Dec 16:17 UTC on balances, events and batch-poll; NeedsRishi N143 Open), so cloud-media, fetch-images, stock-search and the publish workflows cannot run; (2) ElevenLabs refused every voice take since 17 Dec (N133 Open). Push the voice job; if it is refused or never starts, follow D5: say so in the run report and Activity row, use no other voice, and leave this plan ready for a rerun.
+> NO NEW IMAGES (planner, 31 Dec): no batch prep-2027-01-01 was ordered. This reel is already built and needs only the voice and render; every image and clip is in library/ or its build folder, and a batch could not run while N143 is open.
+
+# 2027-01-01 midday (Fri 13:30 IST): India's Hidden Maps #17 · YOUTUBE SHORTS ONLY
+
+**YOUTUBE SHORTS ONLY (D127): post only to YouTube. Never to Instagram, Facebook, Threads, X or LinkedIn.** English, faceless.
+
+Carried over again by the nightly planner on 31 Dec 2026 (refused on the voice 18 and 20 to 27 Dec, Actions locked 28 to 31 Dec; displaced by news on 29 and 31 Dec). Still unpublished, still the next number, and #16's end card promised it. Build folder: **drafts/2026-12-18-hidden-maps-17**; tonight (31 Dec) the job and take names in voice-job.json and README.md were renamed from 2026-12-31-midday to 2027-01-01-midday.
+
+- Series and episode: **India's Hidden Maps #17**. Chosen hook: **"One side of this Mumbai field used to be the sea."** (Oval Maidan: Gothic east side vs Art Deco on 1920s reclaimed land). Other 4 hooks in the 22 Dec plan.
+- Format: D-style map story in English (the D128 language rule does not apply to this YouTube-only slot). Topic filter: proof on screen (old maps, reclamation dates), famous anchor (Mumbai's UNESCO-listed ensemble), aspiration. Keyword kit: none.
+- Look: explainer world, red accent, "slot_colour": "midday". Voice as in the build folder (Tara).
+- A real anomaly (half the field's edge was sea), not a place tour. Differs from tomorrow's morning (double sale of one flat) and evening (3D-printed building).
+- Facts: see the 18 Dec log note (decision date 1880s vs ICOMOS 1870s: say "late 1800s" if the script dates the Gothic group).
+- Next (end card, already in build.py): "Next: why big Indian cities have garbage mountains".
+
+## Images (batch prep-2027-01-01)
+None new. Everything is in drafts/2026-12-18-hidden-maps-17 and library/.
