@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "image",
+  "name": "2027-01-01-evening-1",
+  "prompt": "Photorealistic, vertical 9:16, natural daylight, bright and clean, shallow depth of field, no text, no logos, no brand names, no readable writing, a modern Indian bank branch desk, an open home loan file with a second separate form placed on top of it, pen beside it, no faces visible",
+  "hero": true
+ },
+ {
+  "kind": "image",
+  "name": "2027-01-01-evening-2",
+  "prompt": "Photorealistic, vertical 9:16, natural daylight, bright and clean, shallow depth of field, no text, no logos, no brand names, no readable writing, top-down view of home loan papers and a separate folded policy document on a wooden desk, a little apart, no people visible"
+ },
+ {
+  "kind": "image",
+  "name": "2027-01-01-evening-3",
+  "prompt": "Photorealistic, vertical 9:16, natural daylight, bright and clean, shallow depth of field, no text, no logos, no brand names, no readable writing, three plain unbranded brochures fanned on a table, one slightly pulled out towards the camera, no people visible"
+ },
+ {
+  "kind": "image",
+  "name": "2027-01-01-evening-4",
+  "prompt": "Photorealistic, vertical 9:16, natural daylight, bright and clean, shallow depth of field, no text, no logos, no brand names, no readable writing, a hand placing Indian rupee notes back into a brown leather wallet, warm light, close-up, no face visible"
+ },
+ {
+  "kind": "image",
+  "name": "2027-01-01-evening-5",
+  "prompt": "Photorealistic, vertical 9:16, natural daylight, bright and clean, shallow depth of field, no text, no logos, no brand names, no readable writing, a signed agreement with a pen lying on it and a desk calendar beside it, no people visible"
+ }
+]
