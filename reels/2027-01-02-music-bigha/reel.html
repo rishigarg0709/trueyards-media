@@ -1,0 +1,129 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IN;font-weight:900;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-900-normal.woff2)}
+@font-face{font-family:IN;font-weight:800;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2)}
+@font-face{font-family:IN;font-weight:700;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2)}
+@font-face{font-family:IN;font-weight:600;src:url(../../engine/node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2)}
+@font-face{font-family:FR;font-weight:900;src:url(../../engine/node_modules/@fontsource/fraunces/files/fraunces-latin-900-normal.woff2)}
+@font-face{font-family:FR;font-weight:800;src:url(../../engine/node_modules/@fontsource/fraunces/files/fraunces-latin-800-normal.woff2)}
+@font-face{font-family:PM;font-weight:500;src:url(../../engine/node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#17110C}
+#s{position:relative;width:1080px;height:1920px;overflow:hidden;background:#17110C;color:#FFF8EA;font-family:IN}
+.sc{position:absolute;inset:0;overflow:hidden;background:#17110C}
+.sc>*{position:absolute}
+.sh{left:0;top:0;width:1080px;height:1920px}
+.H{font:800 100px/1.16 IN;letter-spacing:-.03em;color:#FFF8EA}
+.HK{font:900 124px/1.1 IN;letter-spacing:-.035em;color:#FFF8EA}
+.nb{background:rgba(23,17,12,.84);padding:0 .14em;border-radius:8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.M{font:800 72px/1.1 IN;letter-spacing:-.03em;color:#FFF8EA}
+.K{font:500 30px/1.2 PM;letter-spacing:.18em;text-transform:uppercase;color:#F3E9D2;background:#8C2F2B;padding:8px 14px;border-radius:6px}
+.w{display:inline-block;white-space:pre}
+.hl{background:#8C2F2B;color:#FFF8EA;padding:0 .12em;border-radius:8px;text-shadow:none}
+.ts{text-shadow:0 4px 30px rgba(10,6,3,.9),0 1px 3px rgba(10,6,3,.7)}
+.big{font:900 190px/1 FR;letter-spacing:-.03em;color:#FFF8EA;white-space:nowrap}
+.paper{left:60px;top:290px;width:960px;height:680px;background:#F3E9D2;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.55);overflow:hidden}
+.paper:before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(140,47,43,.09) 2px,transparent 2px),linear-gradient(90deg,rgba(140,47,43,.09) 2px,transparent 2px);background-size:40px 40px;background-position:-2px -2px}
+.paper>*,.inset>*{position:absolute}
+.paper .tag{position:absolute;font:500 24px/1 PM;letter-spacing:.12em;color:#5A4634;text-transform:uppercase}
+.inset{left:70px;top:250px;width:330px;height:330px;background:#F3E9D2;border-radius:8px;box-shadow:0 16px 40px rgba(0,0,0,.5);overflow:hidden}
+.inset:before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(140,47,43,.1) 2px,transparent 2px),linear-gradient(90deg,rgba(140,47,43,.1) 2px,transparent 2px);background-size:30px 30px}
+#brand{position:absolute;left:70px;top:150px;font:800 32px/1 IN;letter-spacing:-.02em;z-index:21;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+#brand b{color:#28c39d}
+#fine{position:absolute;left:70px;width:860px;top:1466px;font:500 20px/1.35 PM;letter-spacing:.04em;z-index:21;color:rgba(255,248,234,.78);text-shadow:0 1px 6px rgba(0,0,0,.6)}
+#fol{position:absolute;inset:0;z-index:22;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(23,17,12,.985);color:#FFF8EA}
+#flash{position:absolute;inset:0;background:#FFF6E0;opacity:0;z-index:30}
+#grain{position:absolute;inset:0;width:1080px;height:1920px;opacity:.06;mix-blend-mode:overlay;z-index:25}
+#vig{position:absolute;inset:0;z-index:24;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 62%,rgba(10,6,3,.32) 100%)}
+svg.sq{position:absolute;left:0;top:0;overflow:visible}
+</style></head><body><div id="s">
+<div id="brand"><img src="img/logo.png" style="width:48px;height:48px;vertical-align:-12px;margin-right:12px;border-radius:10px">True<b>Yards</b></div>
+<div id="fol"><img src="img/logo.png" style="width:170px;height:170px;border-radius:34px;margin-bottom:40px"><div style="font:800 64px/1.15 IN;letter-spacing:-.03em;text-align:center">Follow for one real estate<br>story a day</div><div style="margin-top:34px;font:500 34px/1 PM;letter-spacing:.08em;color:#28c39d">@trueyards.in</div></div>
+<div id="fine"></div><div id="vig"></div><div id="flash"></div><img id="grain" src="img/grain.png">
+</div>
+<script>
+// Music-only reel, look D Archive Sepia (warm black #17110C, paper cream #F3E9D2, one oxblood accent #8C2F2B; Fraunces numbers, Inter, Plex Mono),
+// Hinglish text, no voiceover. Every cut on a steady 110 BPM grid (one card per 4 beats = 2.18 s). Story type: "same word, different size"
+// visual reveal: the squares are drawn to true scale (side = sqrt(area)); the 4x reveal slams in at beat 24 = 13.1 s (54%).
+const BPM=110,BT=60/BPM,b=k=>+(k*BT).toFixed(3);
+const CARDS_END=b(40);const END=+(CARDS_END+2.3).toFixed(3);
+const S=document.getElementById('s');
+const cl=(x,a=0,c=1)=>Math.max(a,Math.min(c,x)),eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},eb=x=>{x=cl(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const mk=(p,cls,css,html)=>{const e=document.createElement('div');if(cls)e.className=cls;e.style.cssText=css||'';if(html!=null)e.innerHTML=html;p.appendChild(e);return e};
+const T=(p,cls,css,toks,t0=.06,st=BT/2)=>{const e=mk(p,cls,css);e.ts=[];let i=0;toks.forEach(k=>{if(k[0]==='\n'){e.appendChild(document.createElement('br'));return}const s=document.createElement('span');s.className='w'+(k[1]?' '+k[1]:'');s.textContent=k[0];e.appendChild(s);e.appendChild(document.createTextNode(' '));s.t=t0+i*st*.5;s.pop=k[2];i++;e.ts.push(s)});return e};
+const rv=(e,t)=>{e.ts.forEach(s=>{const p=(t-s.t)/.16;const q=eo(p);s.style.opacity=cl(p*2);s.style.transform=s.pop?`scale(${.55+.45*eb((t-s.t)/.24)})`:`translateY(${(1-q)*28}px)`;s.style.filter=p<1&&p>0?`blur(${(1-q)*5}px)`:'none'})};
+const shake=(t,a,amp=10)=>t>=a&&t<a+.4?Math.sin(t*97)*amp*(1-(t-a)/.4):0;
+const GB=a=>`linear-gradient(180deg,rgba(23,17,12,.78) 0%,rgba(23,17,12,.5) 10%,rgba(23,17,12,0) 20%,rgba(23,17,12,0) ${a}%,rgba(23,17,12,.72) ${a+13}%,rgba(23,17,12,.95) ${a+23}%,#17110C ${a+29}%)`;
+const SC=[];const add=(k,fn)=>SC.push({t0:b(k),fn});
+const TOP=1010;
+const KK=(sc,w,top=TOP)=>{const e=T(sc,'K',`left:74px;top:${top}px`,('● '+w).split(' ').map(x=>[x]),.0,.1);return e};
+const H=(sc,t,top=TOP+56,cls='H ts')=>T(sc,cls,`left:66px;top:${top}px;width:960px`,t);
+const vid=(sc,dir,n,flt)=>{const v=mk(sc,'sh','');const im=document.createElement('img');im.className='vid';im.style.cssText='width:1080px;height:1920px;object-fit:cover;filter:'+(flt||'none');v.appendChild(im);sc.vid=im;sc.vdir=dir;sc.vn=n;return v};
+// true-scale squares: side in px = MAX * sqrt(area / 27,225)
+const A={uk:6806,hp:8712,as:14400,rj:27225};const side=(a,max)=>max*Math.sqrt(a/27225);
+const NS='http://www.w3.org/2000/svg';
+const svg=(p,css,w,h)=>{const s=document.createElementNS(NS,'svg');s.setAttribute('class','sq');s.setAttribute('width',w);s.setAttribute('height',h);s.setAttribute('viewBox',`0 0 ${w} ${h}`);s.style.cssText=css||'';p.appendChild(s);return s};
+const rect=(s,x,y,w,h,fill,stroke,sw,dash)=>{const r=document.createElementNS(NS,'rect');r.setAttribute('x',x);r.setAttribute('y',y);r.setAttribute('width',w);r.setAttribute('height',h);r.setAttribute('fill',fill||'none');if(stroke){r.setAttribute('stroke',stroke);r.setAttribute('stroke-width',sw||4)}if(dash)r.setAttribute('stroke-dasharray',dash);s.appendChild(r);return r};
+// draws a square outline on (p = 0..1 progress) via stroke-dashoffset
+const drawOn=(r,p)=>{const L=2*(+r.getAttribute('width')+ +r.getAttribute('height'));r.setAttribute('stroke-dasharray',L);r.setAttribute('stroke-dashoffset',L*(1-eio(p)))};
+// small paper inset (top-left, under the logo) with the squares seen so far, current one filled
+const inset=(sc,keys,cur)=>{const box=mk(sc,'inset','');const s=svg(box,'left:0;top:0',330,330);const M=270;const r={};
+ keys.forEach(k=>{const d=side(A[k],M);r[k]=rect(s,30,300-d,d,d,k==cur?'rgba(140,47,43,.85)':'none',k==cur?'#8C2F2B':'rgba(90,70,52,.6)',k==cur?5:3,k==cur?null:'10 8')});
+ const lab=mk(box,'',`left:0;top:0;width:330px;text-align:right;padding:12px 14px 0 0;font:500 20px/1 PM;letter-spacing:.1em;color:#5A4634`,'TO SCALE');return {box,r}};
+// 1. HOOK (beats 0-4): real terraced fields, hook text on frame 0 (D73)
+add(0,sc=>{const v=vid(sc,'hk',70,'brightness(1.22) saturate(1.12) contrast(1.03)');mk(sc,'sh','background:'+GB(50));mk(sc,'K',`left:66px;top:920px`,'● Zameen ka naap');
+ const h=mk(sc,'HK',`left:60px;top:980px;width:1000px;transform-origin:0 0`,'<span class="nb">Ek bigha,</span><br><span class="hl">har state mein</span><br><span class="hl">alag.</span>');
+ return t=>{const sk=shake(t,b(2),5);v.style.transform=`translate(${sk}px,-300px) scale(${1.1+.06*eo(t/2.2)})`;h.style.transform=`scale(${1.05-.05*eo(t/.2)})`}});
+// 2. the question: a blank bigha on the land record sheet
+add(4,sc=>{const p=mk(sc,'paper','');const s=svg(p,'left:0;top:0',960,680);const d=420;const r=rect(s,270,130,d,d,'rgba(140,47,43,.12)','#8C2F2B',6);
+ const lab=mk(p,'',`left:270px;top:${130+d/2-60}px;width:${d}px;text-align:center;font:900 120px/1 FR;color:#8C2F2B`,'?');mk(p,'tag','left:270px;top:80px','1 bigha');
+ const k=KK(sc,'1 bigha = kitne sq ft?'),h=H(sc,[['Andaza'],['\n'],['lagao.','hl',1]]);
+ return t=>{p.style.transform=`translateY(${(1-eo(t/.35))*60}px) rotate(${-1.2+1.2*eo(t/.5)}deg)`;drawOn(r,t/.9);lab.style.opacity=cl((t-.8)/.2);lab.style.transform=`scale(${.6+.4*eb((t-.8)/.25)})`;rv(k,t);rv(h,t)}});
+// state card on real footage with the running to-scale inset
+const stateCard=(k0,dir,keys,cur,kick,num,line,flt)=>add(k0,sc=>{const v=vid(sc,dir,70,flt||'brightness(1.08) saturate(1.06)');mk(sc,'sh','background:'+GB(44));const ins=inset(sc,keys,cur);
+ const k=KK(sc,kick,930);const n=mk(sc,'big',`left:58px;top:990px;transform-origin:0 50%`,num);const h=T(sc,'M ts',`left:66px;top:1200px;width:960px`,line,.35,.16);
+ return t=>{v.style.transform=`scale(${1.02+.05*eio(t/2.2)})`;ins.box.style.transform=`translateY(${(1-eo(t/.3))*-30}px)`;ins.box.style.opacity=cl(t/.15);drawOn(ins.r[cur],t/.6);
+  n.style.opacity=cl(t/.08);n.style.transform=`scale(${.62+.38*eb(t/.22)})`;rv(k,t);rv(h,t)}});
+stateCard(8,'uk',['uk'],'uk','Uttarakhand, pahad','~6,800',[['sq','hl'],['ft.','hl'],['Sabse'],['chhota.']]);
+stateCard(12,'hp',['uk','hp'],'hp','Himachal','8,712',[['sq','hl'],['ft.','hl'],['Thoda'],['bada.']]);
+// 5. Assam on the sheet, previous squares as dashed ghosts
+add(16,sc=>{const p=mk(sc,'paper','');const s=svg(p,'left:0;top:0',960,680);const M=560,x=200,y=620;const g=['uk','hp'].map(q=>{const d=side(A[q],M);return rect(s,x,y-d,d,d,'none','rgba(90,70,52,.55)',3,'12 9')});
+ const d=side(A.as,M);const r=rect(s,x,y-d,d,d,'rgba(140,47,43,.18)','#8C2F2B',6);mk(p,'tag',`left:${x}px;top:${y-d-40}px`,'Assam');
+ const k=KK(sc,'Assam'),n=mk(sc,'big',`left:58px;top:1050px;transform-origin:0 50%`,'14,400'),h=T(sc,'M ts',`left:66px;top:1262px;width:960px`,[['sq','hl'],['ft.','hl'],['Dugna'],['pahad'],['se.']],.35,.16);
+ return t=>{p.style.transform=`scale(${1.04-.04*eo(t/2.2)})`;drawOn(r,t/.6);g.forEach(q=>q.style.opacity=.9);n.style.opacity=cl(t/.08);n.style.transform=`scale(${.62+.38*eb(t/.22)})`;rv(k,t);rv(h,t)}});
+stateCard(20,'rj',['uk','hp','as','rj'],'rj','Rajasthan, pucca bigha','27,225',[['sq','hl'],['ft.','hl'],['Sabse'],['bada.']]);
+// 7. REVEAL: all four side by side, to scale; "4 guna" slams in
+add(24,sc=>{const p=mk(sc,'paper','');const s=svg(p,'left:0;top:0',960,680);const ks=['uk','hp','as','rj'],nm=['UK pahad','Himachal','Assam','Rajasthan'];
+ const f=(880-3*22)/ks.reduce((a,q)=>a+Math.sqrt(A[q]),0);let x=40;const rs=ks.map((q,i)=>{const d=f*Math.sqrt(A[q]);const r=rect(s,x,560-d,d,d,i==3?'rgba(140,47,43,.85)':i==0?'rgba(140,47,43,.35)':'rgba(140,47,43,.14)','#8C2F2B',i==0||i==3?6:3);mk(p,'tag',`left:${x}px;top:586px;font-size:19px;letter-spacing:.06em`,nm[i]);x+=d+22;return r});
+ const k=KK(sc,'Chhota vs bada',930);const n=mk(sc,'big',`left:58px;top:990px;transform-origin:0 50%`,'<span class="hl">4 guna</span>');const h=T(sc,'M ts',`left:66px;top:1210px;width:960px`,[['Naam'],['ek.'],['Zameen'],['alag.']],.5,.16);
+ return t=>{const sk=shake(t,.45,12);p.style.transform=`translate(${sk}px,${sk*.4}px)`;rs.forEach((r,i)=>{r.style.transformBox='fill-box';r.style.transformOrigin='50% 100%';r.style.transform=`scaleY(${eb((t-.08*i)/.3)})`});
+  n.style.opacity=cl((t-.45)/.06);n.style.transform=`scale(${.5+.5*eb((t-.45)/.22)})`;rv(k,t);rv(h,t)}});
+// 8. even inside one state: UP
+add(28,sc=>{const p=mk(sc,'paper','');const s=svg(p,'left:0;top:0',960,680);const M=470;const d1=side(6806,M),d2=side(27225,M);
+ const r1=rect(s,110,560-d1,d1,d1,'rgba(140,47,43,.3)','#8C2F2B',5),r2=rect(s,400,560-d2,d2,d2,'rgba(140,47,43,.14)','#8C2F2B',5);
+ mk(p,'tag','left:110px;top:586px','West UP ~6,800');mk(p,'tag','left:400px;top:586px','East UP ~27,200');mk(p,'tag','left:110px;top:44px;color:#8C2F2B','Uttar Pradesh: sq ft');
+ const k=KK(sc,'UP ke andar bhi'),h=H(sc,[['Ek'],['state,'],['\n'],['do','hl',1],['bigha.','hl',1]]);
+ return t=>{p.style.transform=`translateX(${(1-eo(t/.35))*80}px)`;drawOn(r1,t/.5);drawOn(r2,(t-.25)/.6);rv(k,t);rv(h,t)}});
+// 9. payoff on real footage: a stamp card with the one question to ask
+add(32,sc=>{const v=vid(sc,'pf',70,'brightness(1.06) saturate(1.06)');mk(sc,'sh','background:'+GB(44));
+ const st=mk(sc,'',`left:150px;top:330px;width:780px;height:420px;background:#F3E9D2;border:10px solid #8C2F2B;border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#8C2F2B`,'<div style="font:500 26px/1 PM;letter-spacing:.16em;margin-bottom:22px">PEHLE PUCHO</div><div style="font:900 120px/1 FR">Kaunsa</div><div style="font:900 120px/1.05 FR">bigha?</div>');
+ const k=KK(sc,'Deal se pehle'),h=H(sc,[['Area'],['sq','hl',1],['ft','hl',1],['mein'],['\n'],['likhwao.']]);
+ return t=>{v.style.transform=`scale(${1.02+.05*eio(t/2.2)})`;st.style.opacity=cl(t/.08);const sk=shake(t,.22,8);st.style.transform=`translate(${sk}px,0) rotate(-4deg) scale(${1.5-.5*eb(t/.25)})`;rv(k,t);rv(h,t)}});
+// 10. send line, loops to the hook footage
+add(36,sc=>{const v=vid(sc,'hk',70,'brightness(1.06) saturate(1.1)');mk(sc,'sh','background:'+GB(44));const k=KK(sc,'Gaon ki zameen wale'),h=H(sc,[['Family'],['group'],['\n'],['mein','hl',1],['bhejo.','hl',1]]);
+ return t=>{v.style.transform=`translateY(-300px) scale(${1.2-.08*eo(t/2.2)})`;rv(k,t);rv(h,t)}});
+const scenes=SC.map((o,i)=>{const sc=mk(S,'sc','');S.insertBefore(sc,document.getElementById('brand'));return {sc,u:o.fn(sc),t0:o.t0,t1:i+1<SC.length?SC[i+1].t0:END}});
+window.DUR=END;
+const FINE=[[0,'Representative footage: vikashkr50 / Pixabay.'],[b(4),'Sizes drawn to scale. Source: Wikipedia "Bigha"; Housing.com; Square Yards.'],[b(8),'Hill areas: 6,806 sq ft (Wikipedia), 6,804 (Housing.com). Footage: vikashkr50 / Pixabay, representative.'],[b(12),'8,712 sq ft: Wikipedia, Housing.com, Square Yards. Footage: vikashkr50 / Pixabay, representative.'],[b(16),'14,400 sq ft: Wikipedia, Housing.com, Square Yards. Drawn to scale.'],[b(20),'Pucca bigha 27,225 sq ft, kaccha 17,424. Footage: Pushkar, abhitoshniwal69 / Pixabay.'],[b(24),'27,225 / 6,806 = 4.0. Sizes vary by district too. Drawn to scale.'],[b(28),'Wikipedia: western UP 5 biswa = 6,806.25 sq ft; Purvanchal 20 biswa = 27,225 sq ft.'],[b(32),'Representative footage: vikashkr50 / Pixabay. Education only, not legal or buying advice.'],[b(36),'Representative footage: vikashkr50 / Pixabay. Education only, not advice.']];
+scenes.forEach(s=>{s.imgs=[...s.sc.querySelectorAll('img:not(.vid)')];s.imgs.forEach(i=>{i.dataset.src=i.getAttribute('src');i.removeAttribute('src')})});
+window.ready=Promise.all([document.fonts.ready,...[...document.images].filter(i=>i.getAttribute('src')).map(i=>i.decode().catch(()=>{}))]);
+window.setT=t=>{const P=[];scenes.forEach(s=>{const near=t>=s.t0-.4&&t<s.t1+.4;s.imgs.forEach(im=>{if(near&&im.dataset.src&&!im.getAttribute('src')){im.src=im.dataset.src;P.push(im.decode().catch(()=>{}))}else if(!near&&im.getAttribute('src'))im.removeAttribute('src')})});
+ scenes.forEach(v=>{if(!v.sc.vid||!(t>=v.t0-.05&&t<v.t1+.05))return;const im=v.sc.vid,n=Math.max(0,Math.min(v.sc.vn,Math.round((t-v.t0)*30)));const src='img/'+v.sc.vdir+'/'+String(n+1).padStart(3,'0')+'.jpg';if(im.getAttribute('src')!=src){im.src=src;P.push(im.decode().catch(()=>{}))}});
+ draw(t);return P.length?Promise.all(P).then(()=>{draw(t)}):undefined};
+const draw=t=>{window.GT=t;
+ scenes.forEach(s=>{const on=t>=s.t0&&t<s.t1;s.sc.style.display=on?'block':'none';if(on){const d=t-s.t0;s.u(d);s.sc.firstElementChild.style.scale=(s.t0?1+.1*(1-eo(d/.5)):1+.03*d/2.2).toFixed(4)}});
+ let ft='';FINE.forEach(([tt,s])=>{if(t>=tt)ft=s});document.getElementById('fine').textContent=ft;
+ let fl=0;scenes.forEach((s,i)=>{if(i&&t>=s.t0)fl=Math.max(fl,.14*Math.exp(-(t-s.t0)/.06))});
+ [b(24)+.45].forEach(e=>{if(t>=e)fl=Math.max(fl,.4*Math.exp(-(t-e)/.08))});document.getElementById('flash').style.opacity=fl;
+ document.getElementById('fol').style.opacity=cl((t-(END-1.75))/.2)*(1-cl((t-(END-.3))/.25));
+};
+</script></body></html>

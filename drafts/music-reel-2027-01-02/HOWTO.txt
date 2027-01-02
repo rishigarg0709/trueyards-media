@@ -1,0 +1,41 @@
+MUSIC-ONLY REEL, 2 Jan 2027: Ek bigha, har state mein alag (the same land word, 4 times the land)
+Test: does a trending song lift reach vs our usual voiceover reels? Post manually in the Instagram app. Do not use the API.
+
+FILES
+- reel-silent.mp4  (24.1 s, no audio track; upload this and add the song in the app)
+- reel-guide.mp4   (same video with a quiet music bed at 110 BPM; fallback, see option 3)
+- cover.jpg / cover-ig.jpg (set as the cover)
+- caption.txt (paste as is)
+
+TIMING GRID
+Every cut sits on a steady 110 BPM grid: one card every 4 beats (2.18 s). Cuts at 0.0, 2.2, 4.4, 6.5, 8.7, 10.9, 13.1, 15.3, 17.5, 19.6 s; follow card from 22.4 s. Any steady song from about 100 to 120 BPM fits; a 55 to 60 BPM song hits every other beat. The reveal ("4 guna", all four bighas side by side) slams in at 13.1 s, so a drop or chorus near there helps.
+
+3 SONG OPTIONS (top pick first)
+1) Dilruba Dilnasheen, Rito Riba and Siddhant Kaushal  [TOP PICK]
+   Why: the strongest Indian sound on this week's lists. Tengi (updated 1 Jan 2027) shows about 69,200 new reels a day with it, used for a "Desi outfit cinematic showcase"; Kabo (read 1 Jan 2027) has it at No. 2 by growth, 6.9M reels, +60.7K in 24 h. A desi, cinematic feel suits a story about village land.
+   Start: 0:00 of the clip Instagram highlights (its hook); drag so a strong beat lands on the first frame and the biggest lift is about 13 s later.
+2) Training Season (Live from the Royal Albert Hall), Dua Lipa
+   Why: the biggest sound worldwide this week: SocialPilot (30 Dec 2026) "peak", 1.7M reels, mood "Big, triumphant"; Kabo No. 1, +61.4K new reels in 24 h; Tengi "rising". Upbeat and steady, it carries a fast number montage.
+   Start: 0:00 of the highlighted clip; line the chorus up with 13 s if you can.
+3) Royalty-free, safe for a business account: our own track (upload reel-guide.mp4 with its sound and keep it as original audio), or any upbeat track of 100 to 120 BPM from Meta's royalty-free Sound Collection
+   Why: always available and cleared for business use (Tengi: Meta's Sound Collection is "cleared for commercial use, including ads"). Our bed is a Carnatic-flavoured pulse at 110 BPM, already cut to the grid.
+   Start: 0:00 (pre-aligned).
+
+Notes: no list gives a song's BPM or start second, so check in the preview that the cuts feel on the beat. Options 1 and 2 are licensed songs and may not show on a business account (New Engen: "Business accounts are limited to commercially licensed audio"; SocialPilot: none of its 12 is confirmed for business accounts); if so, use option 3. New Year and Christmas songs lead the lists this week but do not fit this story. Six earlier music reels (drafts/music-reel-2026-11-21 to 2026-12-26, N47 to N142) are still not posted, so the trending-audio test has not started: post any one of them to start it; this one is the newest.
+
+HOW TO POST
+Open Instagram > + > Reel > upload reel-silent.mp4 > Add audio (option 1, else 2, else 3) > set the start as above > Next > paste caption.txt > Edit cover > Add from camera roll > cover.jpg > Share as a normal reel on the main grid (D54: no Trial).
+Best time: about 7 pm IST today. No Instagram reel has gone out since 17 Dec, and this one needs no voiceover.
+
+SONG SOURCES: tengi.app/resources/trending-instagram-audio (1 Jan 2027), kabo.sh/tools/trending-instagram-audio (read 1 Jan 2027), socialpilot.co/blog/instagram-reels-trends (30 Dec 2026), newengen.com/insights/instagram-trends (1 Jan 2027), later.com/blog/instagram-reels-trends (1 Jan 2027), buffer.com/resources/trending-audio-instagram (Dec 2026).
+
+STORY SOURCES (sq ft for 1 bigha)
+- Himachal Pradesh 8,712: Wikipedia "Bigha", Housing.com, Square Yards (all three agree).
+- Assam 14,400: Wikipedia, Housing.com, Square Yards (all three agree; Wikipedia notes it can vary within Assam).
+- Rajasthan pucca bigha 27,225, kaccha bigha 17,424: Wikipedia, Housing.com, Square Yards.
+- Uttarakhand hill areas 6,806.25 (Wikipedia; plains 17,424); Housing.com and Square Yards give 6,804. Shown as "~6,800".
+- Uttar Pradesh: Wikipedia gives western UP 5 biswa = 6,806.25 sq ft and Purvanchal and Lucknow 20 biswa = 27,225 sq ft; Housing.com and Square Yards give one UP figure, 27,000. Shown as "West UP ~6,800, East UP ~27,200".
+- "4 guna": 27,225 / 6,806 = 4.0. Squares are drawn to true scale (side proportional to the square root of the area).
+- Housing.com: "In each state, a bigha area denotes a different land sizes"; Wikipedia: "Various states and often regions within the same state have different sizes attributed to the bigha."
+
+PICTURES: all real stock footage, representative (Pixabay Content License): vikashkr50 / Pixabay 175816 and 175815 (terraced fields and hills, Ladakh), abhitoshniwal69 / Pixabay 97919 (Pushkar, Rajasthan). The land record sheets and squares are drawn graphics. No generated images.
